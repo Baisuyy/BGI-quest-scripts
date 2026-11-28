@@ -63,3 +63,9 @@ __pycache__/
 
 # 同步时核心文件冲突的 diff：给人看的，不进版本库
 sync-review/
+
+# 秘境数据库抓取缓存（可重抓，不入库）
+tools/genshin-db/cache/
+
+# 本地维护说明，只留在工作区，不进版本库
+README-SPECIAL.md

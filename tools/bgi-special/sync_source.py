@@ -34,6 +34,12 @@ KEEP = (
     ".github/workflows/",
     ".github/release-notes-template.md",
     ".bgi-upstream",
+    # 仓库首页已换成个人工作区的中性说明，不再跟随上游。
+    # 不同步保留的话，每天 05:17 的同步会把上游那份带 logo、下载链接和功能列表的
+    # README 覆盖回来，等于白改。
+    "README.md",
+    # 本地维护说明：只留在工作区，已在 .gitignore 中排除，不入版本库。
+    # 仍列在 KEEP 里，是为了同步时别把它当无主文件清掉。
     "README-SPECIAL.md",
     "Docs/SPECIAL-API.md",
     "Docs/AI-内置决策.md",
@@ -108,7 +114,25 @@ KEEP = (
     # 特别版新增的单测：上游没有，不登记就在同步时被当「废弃文件」删掉，
     # 而且删了不会编译失败，只是悄悄少了一层保护。
     "Test/BetterGenshinImpact.UnitTest/HelperTests/RepeatSuppressorSinkTests.cs",
+    # 数据与抓取脚本：秘境/周本库、首页游戏一览、剧情脚本格式。
+    # tools/ 下只 KEEP 了 bgi-special，其余子目录必须逐个登记，否则同步时被当废弃文件清掉，
+    # 而且删了不会编译失败——JSON 是 Content，少一份只是运行时读不到。
+    "BetterGenshinImpact/GameTask/GenshinDatabase/",
     "tools/bgi-special/",
+    "tools/genshin-db/",
+    "tools/game-overview/",
+    "tools/story-script/",
+    # 首页游戏一览：控件、VM 分部类、数据层都是上游没有的
+    "BetterGenshinImpact/Core/GameOverview/",
+    "BetterGenshinImpact/View/Controls/GameOverviewPanel.xaml",
+    "BetterGenshinImpact/View/Controls/GameOverviewPanel.xaml.cs",
+    "BetterGenshinImpact/ViewModel/Pages/HomePageViewModel.GameOverview.cs",
+    # 体力计划看板：数据、计算、页面都是特别版自有（独立任务里那个 ResinPlan 是执行器，两者不重叠）
+    "BetterGenshinImpact/Core/ResinBoard/",
+    "BetterGenshinImpact/View/Pages/ResinPlannerPage.xaml",
+    "BetterGenshinImpact/View/Pages/ResinPlannerPage.xaml.cs",
+    "BetterGenshinImpact/ViewModel/Pages/ResinPlannerPageViewModel.cs",
+    "tools/resin-plan/",
 )
 
 
@@ -152,6 +176,7 @@ CORE = (
     "BetterGenshinImpact/View/MainWindow.xaml",
     "BetterGenshinImpact/View/MainWindow.xaml.cs",
     "BetterGenshinImpact/View/Pages/CommonSettingsPage.xaml",
+    "BetterGenshinImpact/View/Pages/HomePage.xaml",
     "BetterGenshinImpact/View/Pages/TaskSettingsPage.xaml",
     "BetterGenshinImpact/ViewModel/Pages/CommonSettingsPageViewModel.cs",
     "BetterGenshinImpact/ViewModel/Pages/TaskSettingsPageViewModel.cs",
