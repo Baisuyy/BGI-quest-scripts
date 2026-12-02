@@ -45,6 +45,23 @@ MUST_EXIST = (
     "BetterGenshinImpact/View/Controls/SpecialSettingsCards.xaml.cs",
     "BetterGenshinImpact/ViewModel/Pages/CommonSettingsPageViewModel.Special.cs",
     "BetterGenshinImpact/Core/Special/SpecialLogging.cs",
+    # 秘境/周本数据库与首页游戏一览（2026-11-27/28 新增）
+    "BetterGenshinImpact/GameTask/GenshinDatabase/",
+    "BetterGenshinImpact/GameTask/GenshinDatabase/Assets/game-overview.json",
+    "BetterGenshinImpact/Core/GameOverview/",
+    "BetterGenshinImpact/Core/GameOverview/Assets/avatars.json",
+    "BetterGenshinImpact/Core/GameOverview/Assets/weapons.json",
+    "BetterGenshinImpact/View/Controls/GameOverviewPanel.xaml",
+    "BetterGenshinImpact/ViewModel/Pages/HomePageViewModel.GameOverview.cs",
+    "tools/game-overview/build_overview.py",
+    "tools/game-overview/build_avatars.py",
+    "tools/game-overview/build_weapon_icons.py",
+    "tools/story-script/validate.py",
+    "BetterGenshinImpact/Core/ResinBoard/",
+    "BetterGenshinImpact/View/Pages/ResinPlannerPage.xaml",
+    "BetterGenshinImpact/ViewModel/Pages/ResinPlannerPageViewModel.cs",
+    "BetterGenshinImpact/GameTask/GenshinDatabase/Assets/resin_targets.json",
+    "tools/resin-plan/build_targets.py",
     # 特别版 CI 不跟上游。这两个文件上游没有，靠 KEEP 的 .github/workflows/ 保留；
     # 一旦 KEEP 被误删，它们会被当成「上游已废弃文件」清掉，这里立刻报出来。
     ".github/workflows/build-special.yml",
@@ -120,6 +137,48 @@ MUST_CONTAIN = (
      "插件市场", "插件页市场页签"),
     ("BetterGenshinImpact/ViewModel/Pages/Plugins/PluginsPageViewModel.cs",
      "MarketItems", "插件市场列表"),
+    # 首页游戏一览：HomePage.xaml 是上游文件，插的那行由 patch_special 第 19 节补回
+    ("BetterGenshinImpact/View/Pages/HomePage.xaml",
+     "<controls:GameOverviewPanel", "首页游戏一览面板引用"),
+    ("BetterGenshinImpact/ViewModel/Pages/HomePageViewModel.GameOverview.cs",
+     "GameOverviewAttach", "游戏一览挂载入口"),
+    ("BetterGenshinImpact/Core/Config/CommonConfig.Special.cs",
+     "showGameOverviewOnHome", "游戏一览开关"),
+    # 首页一览的数据源：狛荷屋首页快照（版本 / 祈愿 / 活动 / 前瞻）
+    ("BetterGenshinImpact/Core/GameOverview/KomaniyaOverviewClient.cs",
+     "data/home.json", "狛荷屋首页数据源"),
+    ("BetterGenshinImpact/Core/GameOverview/KomaniyaOverviewMapper.cs",
+     "BuildWishCards", "狛荷屋卡池拆分"),
+    ("BetterGenshinImpact/Core/GameOverview/Assets/komaniya-index.json",
+     '"chars"', "狛荷屋 ID 索引"),
+    ("BetterGenshinImpact/Core/GameOverview/BwikiOverviewParser.cs",
+     "ParseAskPools", "卡池结构化解析"),
+    ("BetterGenshinImpact/Core/GameOverview/BwikiOverviewParser.cs",
+     "ParseAbyss", "渊月祝福解析"),
+    ("BetterGenshinImpact/Core/GameOverview/BwikiOverviewParser.cs",
+     "ParsePreview", "前瞻直播时间解析"),
+    # 角色头像随包发布：断网 / 首启 / 换池都能立刻出图，运行时不撞 BWiki 的 WAF
+    ("BetterGenshinImpact/Core/GameOverview/Assets/avatars.json",
+     '"roles"', "角色头像索引"),
+    ("BetterGenshinImpact/Core/GameOverview/GameOverviewService.cs",
+     "AvatarAssetDir", "打包头像目录"),
+    # 武器图标随包发布：五星 77 把透明底立绘，运行时兜底才联网
+    ("BetterGenshinImpact/Core/GameOverview/Assets/weapons.json",
+     '\"weapons\"', "武器图标索引"),
+    ("BetterGenshinImpact/Core/GameOverview/GameOverviewService.cs",
+     "WeaponAssetDir", "打包武器图标目录"),
+    # 四星 UP 不再展示，集录池改成小标 + 小头像，三个分区可折叠
+    ("BetterGenshinImpact/View/Controls/GameOverviewPanel.xaml",
+     "ChronicledUp", "集录池小头像"),
+    ("BetterGenshinImpact/View/Controls/GameOverviewPanel.xaml",
+     "IsExpanded=\"True\"", "分区折叠"),
+    # 体力计划看板：页面注册与导航项在上游文件里，靠 patch 第 20 节补回
+    ("BetterGenshinImpact/App.xaml.cs",
+     "AddView<ResinPlannerPage", "体力计划页面注册"),
+    ("BetterGenshinImpact/View/MainWindow.xaml",
+     "pages:ResinPlannerPage", "体力计划导航项"),
+    ("BetterGenshinImpact/Core/ResinBoard/ResinBoardModels.cs",
+     "ResinBoardCalculator", "体力预算计算"),
 )
 
 # 反向检查：这些上游文件里不该出现特别版字段。
@@ -128,6 +187,7 @@ MUST_NOT_CONTAIN = (
     ("BetterGenshinImpact/Core/Config/CommonConfig.cs",
      ("_logUploadMode", "_logFileLevel", "_pathingResumeEnabled", "_lastNotifiedSpecialVersion"),
      "特别版字段请写在 CommonConfig.Special.cs"),
+
     ("BetterGenshinImpact/Core/Config/AllConfig.cs",
      ("AiConfig AiConfig", "RemoteTaskConfig RemoteTaskConfig"),
      "特别版节点请写在 AllConfig.Special.cs"),

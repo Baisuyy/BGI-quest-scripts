@@ -69,6 +69,16 @@ public partial class CommonConfig
     /// </summary>
     [ObservableProperty]
     private bool _pathingResumeEnabled = true;
+
+    /// <summary>
+    ///     首页「游戏一览」：版本日历、当期卡池、活动进度、挑战刷新倒计时。
+    ///     <para>
+    ///         数据从狛荷屋抓，只读展示，不影响任何任务逻辑。不想看、或者经常断网
+    ///         不想让它发请求的，在这里关掉即可，首页就回到原来的样子。
+    ///     </para>
+    /// </summary>
+    [ObservableProperty]
+    private bool _showGameOverviewOnHome = true;
 }
 
 /// <summary>日志文件保留级别。</summary>

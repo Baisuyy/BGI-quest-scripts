@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "info": {
+    "id": "example_talk_only",
+    "name": "示例：对话型任务模板",
+    "type": "story",
+    "version": "1.0",
+    "bgi_version": "0.67.0",
+    "region": "璃月",
+    "tags": ["示例", "对话"],
+    "note": "仅演示格式，不对应真实任务；坐标与选项文本都是占位"
+  },
+  "steps": [
+    { "type": "teleport", "point": "璃月港", "comment": "示例：传送到任务点" },
+    { "type": "talk", "option": "示例选项", "end_marker": "示例任务文本", "timeout_sec": 180 }
+  ]
+}

@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.22621.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <LangVersion>14.0</LangVersion>
+    <AssemblyName>RouteTpPlugin</AssemblyName>
+    <RootNamespace>RouteTpPlugin</RootNamespace>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>embedded</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 宿主提供，不要把主程序集拷进插件目录 -->
+    <Reference Include="BetterGI">
+      <HintPath>../../BetterGenshinImpact/bin/x64/Release/net10.0-windows10.0.22621.0/BetterGI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12">
+      <Private>false</Private>
+    </PackageReference>
+    <PackageReference Include="OpenCvSharp4" Version="4.11.0.20250507">
+      <Private>false</Private>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

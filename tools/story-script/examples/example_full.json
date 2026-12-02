@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "info": {
+    "id": "example_full_flow",
+    "name": "示例：对话 + 战斗 + 交互",
+    "type": "story",
+    "version": "1.0",
+    "bgi_version": "0.67.0",
+    "region": "璃月",
+    "min_adventure_rank": 40,
+    "tags": ["示例"],
+    "note": "仅演示格式，不对应真实任务；执行器尚未实现"
+  },
+  "steps": [
+    { "type": "teleport", "point": "璃月港", "comment": "示例：去任务点" },
+    { "type": "move", "x": 0, "y": 0, "tolerance": 3, "comment": "示例：走到 NPC 面前" },
+    { "type": "talk", "option": "示例选项", "timeout_sec": 180 },
+    { "type": "fight", "strategy": "默认策略", "party": "示例队伍", "rounds": 2, "timeout_sec": 300 },
+    { "type": "interact", "key": "F", "hold_ms": 80, "wait_sec": 2 },
+    { "type": "wait", "task_text": "示例任务文本", "timeout_sec": 90 },
+    { "type": "talk", "option": "示例选项二", "optional": true, "timeout_sec": 120 }
+  ]
+}

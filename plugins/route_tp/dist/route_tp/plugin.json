@@ -1,0 +1,10 @@
+{
+  "manifest_version": 1,
+  "id": "route_tp",
+  "name": "路网传送",
+  "version": "0.1.1",
+  "authors": ["Baisuyy"],
+  "description": "用提瓦特路网的通行代价挑传送锚点：不是直线最近的那个，而是沿路走过去最近的那个。",
+  "entry": "RouteTpPlugin.dll",
+  "sdk_version": "0.67.0"
+}

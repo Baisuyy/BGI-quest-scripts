@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "fetchedAt": "2026-11-30T08:21:46.1998034+08:00",
+  "source": "seed",
+  "version": {
+    "number": "7.2",
+    "title": "\u574F\u706D\u8087\u59CB\u4E4B\u65F6",
+    "event": "\u5168\u57DF\u9547\u536B\u00B7\u9006\u634D\u8C2C\u7F5A",
+    "start": "2026-11-04T11:00:00+08:00",
+    "end": "2026-12-16T06:00:00+08:00",
+    "preview": null,
+    "maintenanceNotice": "2026-12-14T12:00:00+08:00",
+    "nextNumber": "7.3",
+    "nextStart": "2026-12-16T06:00:00+08:00"
+  },
+  "pools": [
+    {
+      "name": "7.2 \u4E0B\u534A\u7948\u613F \u00B7 \u5179\u767D / \u8389\u5948\u5A05 \u0026 \u795E\u94F8\u8D4B\u5F62",
+      "short": "\u5179\u767D",
+      "type": "character",
+      "start": "2026-11-24T18:00:00+08:00",
+      "end": "2026-12-15T14:59:59+08:00",
+      "up": [
+        "\u5179\u767D",
+        "\u53F6\u6D1B\u4E9A",
+        "\u7231\u8BFA",
+        "\u51DD\u5149"
+      ],
+      "upFourStar": [
+        "\u53F6\u6D1B\u4E9A",
+        "\u7231\u8BFA",
+        "\u51DD\u5149"
+      ],
+      "period": "\u4E0B\u534A",
+      "fiveStar": "\u5179\u767D"
+    },
+    {
+      "name": "7.2 \u4E0B\u534A\u7948\u613F \u00B7 \u5179\u767D / \u8389\u5948\u5A05 \u0026 \u795E\u94F8\u8D4B\u5F62",
+      "short": "\u8389\u5948\u5A05",
+      "type": "character",
+      "start": "2026-11-24T18:00:00+08:00",
+      "end": "2026-12-15T14:59:59+08:00",
+      "up": [
+        "\u8389\u5948\u5A05",
+        "\u53F6\u6D1B\u4E9A",
+        "\u7231\u8BFA",
+        "\u51DD\u5149"
+      ],
+      "upFourStar": [
+        "\u53F6\u6D1B\u4E9A",
+        "\u7231\u8BFA",
+        "\u51DD\u5149"
+      ],
+      "period": "\u4E0B\u534A",
+      "fiveStar": "\u8389\u5948\u5A05"
+    },
+    {
+      "name": "7.2 \u4E0B\u534A\u7948\u613F \u00B7 \u5179\u767D / \u8389\u5948\u5A05 \u0026 \u795E\u94F8\u8D4B\u5F62",
+      "short": "\u795E\u94F8\u8D4B\u5F62",
+      "type": "weapon",
+      "start": "2026-11-24T18:00:00+08:00",
+      "end": "2026-12-15T14:59:59+08:00",
+      "up": [
+        "\u670F\u9B44\u542B\u5149",
+        "\u971C\u7ED3\u7684\u8A93\u91D1\u679D"
+      ],
+      "upFourStar": [],
+      "period": "\u4E0B\u534A",
+      "fiveStar": "\u670F\u9B44\u542B\u5149"
+    },
+    {
+      "name": "\u96C6\u5F55\u7948\u613F \u00B7 \u70BD\u707C\u82CD\u539F\u7684\u76DF\u540D\uFF08\u7EB3\u5854\uFF09",
+      "short": "\u96C6\u5F55\u7948\u613F",
+      "type": "chronicled",
+      "start": "2026-11-24T18:00:00+08:00",
+      "end": "2026-12-15T14:59:59+08:00",
+      "up": [
+        "\u74E6\u96F7\u838E",
+        "\u6070\u65AF\u5361",
+        "\u5E0C\u8BFA\u5B81",
+        "\u739B\u62C9\u59AE",
+        "\u57FA\u5C3C\u5947"
+      ],
+      "upFourStar": [],
+      "period": "",
+      "fiveStar": null
+    }
+  ],
+  "previousPools": [
+    {
+      "name": "7.2 \u4E0A\u534A\u7948\u613F \u00B7 \u4E07\u5E8F\u884D\u76C8 \u0026 \u795E\u94F8\u8D4B\u5F62",
+      "short": "\u7C73\u63D0\u4E9A",
+      "type": "character",
+      "start": "2026-11-04T11:00:00+08:00",
+      "end": "2026-11-24T17:59:59+08:00",
+      "up": [
+        "\u7C73\u63D0\u4E9A",
+        "\u74E6\u5217\u91CC"
+      ],
+      "upFourStar": [
+        "\u74E6\u5217\u91CC"
+      ],
+      "period": "\u4E0A\u534A",
+      "fiveStar": "\u7C73\u63D0\u4E9A"
+    },
+    {
+      "name": "7.2 \u4E0A\u534A\u7948\u613F \u00B7 \u4E07\u5E8F\u884D\u76C8 \u0026 \u795E\u94F8\u8D4B\u5F62",
+      "short": "\u8299\u5B81\u5A1C",
+      "type": "character",
+      "start": "2026-11-04T11:00:00+08:00",
+      "end": "2026-11-24T17:59:59+08:00",
+      "up": [
+        "\u8299\u5B81\u5A1C",
+        "\u74E6\u5217\u91CC"
+      ],
+      "upFourStar": [
+        "\u74E6\u5217\u91CC"
+      ],
+      "period": "\u4E0A\u534A",
+      "fiveStar": "\u8299\u5B81\u5A1C"
+    }
+  ],
+  "activities": [
+    {
+      "name": "\u5343\u97F3\u96C5\u96C6 \u00B7 \u60A0\u4E45\u65C5\u9014\u4E4B\u6687",
+      "short": "\u5343\u97F3\u96C5\u96C6 \u00B7 \u60A0\u4E45\u65C5\u9014\u4E4B\u6687",
+      "start": "2026-11-04T11:00:00+08:00",
+      "end": "2026-12-15T14:59:59+08:00"
+    },
+    {
+      "name": "\u9B54\u795E\u4EFB\u52A1 \u00B7 \u574F\u706D\u8087\u59CB\u4E4B\u65F6",
+      "short": "\u9B54\u795E\u4EFB\u52A1 \u00B7 \u574F\u706D\u8087\u59CB\u4E4B\u65F6",
+      "start": "2026-11-04T11:00:00+08:00",
+      "end": "2026-12-15T14:59:59+08:00"
+    },
+    {
+      "name": "\u6676\u77F3\u5982\u6797\u751F\u957F\u4E4B\u5730",
+      "short": "\u6676\u77F3\u5982\u6797\u751F\u957F\u4E4B\u5730",
+      "start": "2026-11-04T11:00:00+08:00",
+      "end": "2027-01-26T14:59:59+08:00"
+    },
+    {
+      "name": "\u5168\u57DF\u9547\u536B\u00B7\u9006\u634D\u8C2C\u7F5A",
+      "short": "\u5168\u57DF\u9547\u536B\u00B7\u9006\u634D\u8C2C\u7F5A",
+      "start": "2026-11-06T10:00:00+08:00",
+      "end": "2026-12-16T03:59:59+08:00"
+    },
+    {
+      "name": "\u4E03\u5723\u53EC\u5524 \u00B7 \u70ED\u6597\u6A21\u5F0F",
+      "short": "\u4E03\u5723\u53EC\u5524 \u00B7 \u70ED\u6597\u6A21\u5F0F",
+      "start": "2026-11-20T10:00:00+08:00",
+      "end": "2026-12-07T03:59:59+08:00"
+    },
+    {
+      "name": "\u5389\u5F71\u5B9A\u683C\u5F55",
+      "short": "\u5389\u5F71\u5B9A\u683C\u5F55",
+      "start": "2026-11-27T10:00:00+08:00",
+      "end": "2026-12-07T03:59:59+08:00"
+    },
+    {
+      "name": "\u5730\u8109\u79FB\u6D8C \u00B7 \u53CC\u500D\u6389\u843D",
+      "short": "\u5730\u8109\u79FB\u6D8C \u00B7 \u53CC\u500D\u6389\u843D",
+      "start": "2026-12-07T04:00:00+08:00",
+      "end": "2026-12-14T03:59:59+08:00"
+    }
+  ],
+  "challenges": [
+    {
+      "key": "abyss",
+      "name": "\u6DF1\u5883\u87BA\u65CB",
+      "subtitle": "\u6E0A\u6708\u87BA\u65CB",
+      "start": "2026-11-16T04:00:00+08:00",
+      "end": "2026-12-16T04:00:00+08:00",
+      "rule": "\u6BCF\u6708 16 \u65E5 04:00 \u91CD\u7F6E",
+      "period": "",
+      "buffTitle": "",
+      "buff": "",
+      "burstEnd": null
+    },
+    {
+      "key": "theater",
+      "name": "\u5E7B\u60F3\u771F\u5883\u5267\u8BD7",
+      "subtitle": "\u6BCF\u6708 1 \u65E5\u5237\u65B0",
+      "start": "2026-11-01T04:00:00+08:00",
+      "end": "2026-12-01T04:00:00+08:00",
+      "rule": "\u6BCF\u6708 1 \u65E5 04:00 \u5237\u65B0",
+      "period": "",
+      "buffTitle": "",
+      "buff": "",
+      "burstEnd": null
+    },
+    {
+      "key": "war",
+      "name": "\u5E7D\u5883\u5371\u6218",
+      "subtitle": "\u7248\u672C\u5185\u9650\u65F6",
+      "start": "2026-11-11T15:00:00+08:00",
+      "end": "2026-12-16T04:00:00+08:00",
+      "rule": "\u7248\u672C\u5185\u9650\u65F6\u5F00\u653E\uFF08\u6309\u7248\u672C\u63A8\u7B97\uFF09",
+      "period": "",
+      "buffTitle": "",
+      "buff": "",
+      "burstEnd": null
+    }
+  ],
+  "preview": {
+    "version": "7.3",
+    "liveAt": "2026-12-04T20:00:00+08:00",
+    "codes": [],
+    "codeExpire": null,
+    "pageUrl": ""
+  },
+  "sources": [
+    "\u72DB\u8377\u5C4B home.json"
+  ]
+}

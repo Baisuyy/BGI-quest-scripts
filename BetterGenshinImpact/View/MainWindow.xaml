@@ -209,6 +209,15 @@
                     </ui:NavigationViewItem.Icon>
                 </ui:NavigationViewItem>
 
+                <!--  体力计划看板：挑内容 → 排次数 → 算体力缺口，只做预算不驱动游戏。  -->
+                <ui:NavigationViewItem Content="体力计划(test)"
+                                       NavigationCacheMode="Enabled"
+                                       TargetPageType="{x:Type pages:ResinPlannerPage}">
+                    <ui:NavigationViewItem.Icon>
+                        <ui:SymbolIcon Symbol="Food24" />
+                    </ui:NavigationViewItem.Icon>
+                </ui:NavigationViewItem>
+
                 <!--<ui:NavigationViewItemSeparator />-->
 
                 <ui:NavigationViewItem Content="{i18n:T 一条龙}"

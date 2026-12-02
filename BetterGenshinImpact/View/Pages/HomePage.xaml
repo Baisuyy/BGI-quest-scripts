@@ -687,5 +687,8 @@
         <!--<ui:Button x:Name="Test" Margin="0,20,0,0" Content="测试" Command="{Binding TestCommand}" />-->
 
 
+
+        <!--  游戏一览：版本日历 / 当期卡池 / 版本活动 / 挑战刷新。可在「设置 → 特别版」里关掉。  -->
+        <controls:GameOverviewPanel />
     </StackPanel>
 </Page>

@@ -418,5 +418,45 @@
                 </Grid>
             </StackPanel>
         </ui:CardExpander>
+
+        <!-- 首页游戏一览：版本日历、当期卡池、版本活动、挑战刷新 -->
+        <ui:CardExpander Margin="0,0,0,12"
+                         ContentPadding="0"
+                         Icon="{ui:SymbolIcon Timer24}">
+            <ui:CardExpander.Header>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <ui:TextBlock Grid.Row="0"
+                                  Grid.Column="0"
+                                  FontTypography="Body"
+                                  Text="首页游戏一览"
+                                  TextWrapping="Wrap" />
+                    <ui:TextBlock Grid.Row="1"
+                                  Grid.Column="0"
+                                  Margin="0,4,0,0"
+                                  Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                  Text="在首页显示版本日历、当期卡池、活动剩余时间和深渊刷新倒计时。"
+                                  TextWrapping="Wrap" />
+                    <ui:ToggleSwitch Grid.Row="0"
+                                     Grid.RowSpan="2"
+                                     Grid.Column="1"
+                                     Margin="0,0,36,0"
+                                     VerticalAlignment="Center"
+                                     IsChecked="{Binding Config.CommonConfig.ShowGameOverviewOnHome, Mode=TwoWay}" />
+                </Grid>
+            </ui:CardExpander.Header>
+            <StackPanel Margin="16">
+                <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                              Text="数据从狛荷屋（Komaniya）的公开快照获取，只读展示，不参与任何任务逻辑，也不会读取游戏内存。卡池剩余时间精确到秒；关掉后首页不再发起任何相关请求。"
+                              TextWrapping="Wrap" />
+            </StackPanel>
+        </ui:CardExpander>
     </StackPanel>
 </UserControl>

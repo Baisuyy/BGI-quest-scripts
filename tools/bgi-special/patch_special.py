@@ -92,6 +92,45 @@ CATEGORY_BLOCK = '''    /// <summary>
 '''
 
 
+# ---------------------------------------------------------------- 11b. 资源复制
+#
+# 特别版新增的内置数据（秘境库、游戏一览、角色头像）都是 json/png 文件，必须
+# CopyToOutputDirectory 才会进运行目录。csproj 跟随上游覆盖后这些条目会没，
+# 表现是「编译通过、运行时读不到种子数据」，所以每次同步都按路径补一遍。
+EXTRA_ASSET_GLOBS = (
+    ("GameTask\\GenshinDatabase\\Assets\\**", "PreserveNewest"),
+    ("Core\\GameOverview\\Assets\\**", "PreserveNewest"),
+)
+
+
+def ensure_asset_copies() -> None:
+    path = ROOT / CSPROJ
+    if not path.is_file():
+        print(f"[x] 找不到 {CSPROJ}", file=sys.stderr)
+        raise SystemExit(2)
+
+    text = path.read_text(encoding="utf-8")
+    missing = [(glob, mode) for glob, mode in EXTRA_ASSET_GLOBS
+               if f'Update="{glob}"' not in text]
+    if not missing:
+        print("[=] 资源复制条目：齐全，跳过")
+        return
+
+    idx = text.rfind("</ItemGroup>")
+    if idx == -1:
+        print(f"[x] {CSPROJ} 里找不到 ItemGroup 结尾，上游结构可能已改动", file=sys.stderr)
+        raise SystemExit(3)
+
+    block = "".join(
+        f'\t\t<None Update="{glob}">\n'
+        f'\t\t  <CopyToOutputDirectory>{mode}</CopyToOutputDirectory>\n'
+        f'\t\t</None>\n'
+        for glob, mode in missing)
+
+    path.write_text(text[:idx] + block + text[idx:], encoding="utf-8")
+    print(f"[+] 补回资源复制条目：{', '.join(glob for glob, _ in missing)}")
+
+
 def patch_download_category() -> None:
     path = ROOT / DOWNLOAD_CATEGORY
     if not path.is_file():
@@ -798,8 +837,112 @@ def patch_plugin_version_compare() -> None:
         raise SystemExit(3)
 
 
+# ---------------------------------------------------------------- 19. 首页游戏一览
+#
+# 面板本身（控件 + VM 分部 + Core/GameOverview）都是特别版新增文件，同步不会动。
+# 只有 HomePage.xaml 是上游文件，需要把那一行引用补回去——上游一换首页布局这行就没了，
+# 面板静默消失，而编译照过。
+HOME_PAGE = "BetterGenshinImpact/View/Pages/HomePage.xaml"
+GAME_OVERVIEW_XMLNS = 'xmlns:controls="clr-namespace:BetterGenshinImpact.View.Controls"'
+
+
+def patch_game_overview() -> None:
+    path = ROOT / HOME_PAGE
+    if not path.is_file():
+        print(f"[x] 找不到 {HOME_PAGE}", file=sys.stderr)
+        raise SystemExit(2)
+
+    text = path.read_text(encoding="utf-8")
+    if "<controls:GameOverviewPanel" in text:
+        return
+
+    anchor = "    </StackPanel>\n</Page>"
+    if anchor not in text:
+        print("[x] 首页：没有找到 </StackPanel></Page> 锚点，上游结构可能已改动", file=sys.stderr)
+        raise SystemExit(3)
+
+    block = (
+        "\n        <!--  游戏一览：版本日历 / 当期卡池 / 版本活动 / 挑战刷新。可在「设置 → 特别版」里关掉。  -->\n"
+        "        <controls:GameOverviewPanel />\n\n"
+    )
+    text = text.replace(anchor, block + anchor, 1)
+
+    if GAME_OVERVIEW_XMLNS not in text:
+        ua = '      xmlns:converters="clr-namespace:BetterGenshinImpact.View.Converters"'
+        if ua not in text:
+            print("[x] 首页：没有找到 xmlns 锚点", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(ua, "      " + GAME_OVERVIEW_XMLNS + "\n" + ua, 1)
+        print("[+] 首页补充 controls 命名空间")
+
+    path.write_text(text, encoding="utf-8")
+    print("[+] 首页插入游戏一览面板")
+
+
+# ---------------------------------------------------------------- 20. 体力计划看板
+#
+# 页面、VM、数据都在特别版自有目录里（KEEP 保留），但两处接入点在上游文件上：
+# App.xaml.cs 的 AddView 注册、MainWindow.xaml 的导航项。同步覆盖后必须补回。
+RESIN_PAGE_REG = "                services.AddView<ResinPlannerPage, ResinPlannerPageViewModel>();\n"
+
+RESIN_NAV_BLOCK = """                <!--  体力计划看板：挑内容 → 排次数 → 算体力缺口，只做预算不驱动游戏。  -->
+                <ui:NavigationViewItem Content="体力计划(test)"
+                                       NavigationCacheMode="Enabled"
+                                       TargetPageType="{x:Type pages:ResinPlannerPage}">
+                    <ui:NavigationViewItem.Icon>
+                        <ui:SymbolIcon Symbol="Food24" />
+                    </ui:NavigationViewItem.Icon>
+                </ui:NavigationViewItem>
+
+"""
+
+
+def patch_resin_board() -> None:
+    # 1) 注册页面与 ViewModel
+    app = ROOT / APP
+    if not app.is_file():
+        print(f"[x] 找不到 {APP}", file=sys.stderr)
+        raise SystemExit(2)
+
+    text = app.read_text(encoding="utf-8")
+    if "ResinPlannerPageViewModel" in text:
+        print("[=] 体力计划页面注册：已存在，跳过")
+    else:
+        anchor = "                services.AddView<CommonSettingsPage, CommonSettingsPageViewModel>();"
+        if anchor not in text:
+            print(f"[x] {APP} 里找不到 AddView 锚点，上游结构可能已改动", file=sys.stderr)
+            raise SystemExit(3)
+        idx = text.index(anchor) + len(anchor)
+        text = text[:idx] + "\n" + RESIN_PAGE_REG.rstrip("\n") + text[idx:]
+        app.write_text(text, encoding="utf-8")
+        print("[+] 注册体力计划页面")
+
+    # 2) 导航项，挂在「狛荷屋(test)」后面，保持测试功能集中在一处
+    win = ROOT / MAIN_WINDOW
+    if not win.is_file():
+        print(f"[x] 找不到 {MAIN_WINDOW}", file=sys.stderr)
+        raise SystemExit(2)
+
+    text = win.read_text(encoding="utf-8")
+    if "ResinPlannerPage" in text:
+        print("[=] 体力计划导航项：已存在，跳过")
+        return
+
+    marker = 'TargetPageType="{x:Type pages:AccountRecordsPage}">'
+    if marker not in text:
+        print(f"[x] {MAIN_WINDOW} 里找不到狛荷屋导航项，上游结构可能已改动", file=sys.stderr)
+        raise SystemExit(3)
+
+    start = text.index(marker)
+    end = text.index("</ui:NavigationViewItem>", start) + len("</ui:NavigationViewItem>")
+    text = text[:end] + "\n\n" + RESIN_NAV_BLOCK.rstrip("\n") + text[end:]
+    win.write_text(text, encoding="utf-8")
+    print("[+] 导航新增体力计划(test)")
+
+
 def main() -> int:
     ensure_packages()
+    ensure_asset_copies()
     patch_download_category()
     patch(ENGINE_EXTEND, 'AddHostObject("ocr"', HOST_ANCHOR,
           HOST_ANCHOR + HOST_BLOCK, "脚本宿主 ocr/quest/ai")
@@ -824,6 +967,8 @@ def main() -> int:
     patch_special_settings_cards()
     patch_remote_task_and_logging()
     patch_plugin_version_compare()
+    patch_game_overview()
+    patch_resin_board()
 
     # EngineExtend / App / VM 需要引用 Core.Ai 里的 AiKernel
     for rel, anchor, line in (

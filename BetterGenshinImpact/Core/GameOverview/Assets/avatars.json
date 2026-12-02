@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T09:13:24+08:00",
+  "size": 128,
+  "source": "https://api-takumi-static.mihoyo.com/common/blackboard/ys_obc/v1/home/content/list?app_sn=ys_obc&channel_id=25",
+  "roles": {
+    "七七": {
+      "file": "七七.png",
+      "source": "cache"
+    },
+    "丝柯克": {
+      "file": "丝柯克.png",
+      "source": "cache"
+    },
+    "丽莎": {
+      "file": "丽莎.png",
+      "source": "cache"
+    },
+    "久岐忍": {
+      "file": "久岐忍.png",
+      "source": "cache"
+    },
+    "九条裟罗": {
+      "file": "九条裟罗.png",
+      "source": "cache"
+    },
+    "云堇": {
+      "file": "云堇.png",
+      "source": "cache"
+    },
+    "五郎": {
+      "file": "五郎.png",
+      "source": "cache"
+    },
+    "伊安珊": {
+      "file": "伊安珊.png",
+      "source": "cache"
+    },
+    "伊法": {
+      "file": "伊法.png",
+      "source": "cache"
+    },
+    "伊涅芙": {
+      "file": "伊涅芙.png",
+      "source": "cache"
+    },
+    "优菈": {
+      "file": "优菈.png",
+      "source": "cache"
+    },
+    "克洛琳德": {
+      "file": "克洛琳德.png",
+      "source": "cache"
+    },
+    "八重神子": {
+      "file": "八重神子.png",
+      "source": "cache"
+    },
+    "兹白": {
+      "file": "兹白.png",
+      "source": "cache"
+    },
+    "凝光": {
+      "file": "凝光.png",
+      "source": "cache"
+    },
+    "凯亚": {
+      "file": "凯亚.png",
+      "source": "cache"
+    },
+    "刻晴": {
+      "file": "刻晴.png",
+      "source": "cache"
+    },
+    "北斗": {
+      "file": "北斗.png",
+      "source": "cache"
+    },
+    "千织": {
+      "file": "千织.png",
+      "source": "cache"
+    },
+    "卡维": {
+      "file": "卡维.png",
+      "source": "cache"
+    },
+    "卡齐娜": {
+      "file": "卡齐娜.png",
+      "source": "cache"
+    },
+    "可莉": {
+      "file": "可莉.png",
+      "source": "cache"
+    },
+    "叶洛亚": {
+      "file": "叶洛亚.png",
+      "source": "cache"
+    },
+    "哥伦比娅": {
+      "file": "哥伦比娅.png",
+      "source": "cache"
+    },
+    "嘉明": {
+      "file": "嘉明.png",
+      "source": "cache"
+    },
+    "坎蒂丝": {
+      "file": "坎蒂丝.png",
+      "source": "cache"
+    },
+    "埃洛伊": {
+      "file": "埃洛伊.png",
+      "source": "cache"
+    },
+    "基尼奇": {
+      "file": "基尼奇.png",
+      "source": "cache"
+    },
+    "塔利雅": {
+      "file": "塔利雅.png",
+      "source": "cache"
+    },
+    "夏沃蕾": {
+      "file": "夏沃蕾.png",
+      "source": "cache"
+    },
+    "夏洛蒂": {
+      "file": "夏洛蒂.png",
+      "source": "cache"
+    },
+    "多莉": {
+      "file": "多莉.png",
+      "source": "cache"
+    },
+    "夜兰": {
+      "file": "夜兰.png",
+      "source": "cache"
+    },
+    "奇偶·女性": {
+      "file": "奇偶·女性.png",
+      "source": "cache"
+    },
+    "奇偶·男性": {
+      "file": "奇偶·男性.png",
+      "source": "cache"
+    },
+    "奈芙尔": {
+      "file": "奈芙尔.png",
+      "source": "cache"
+    },
+    "奥黛塔": {
+      "file": "奥黛塔.png",
+      "source": "cache"
+    },
+    "妮露": {
+      "file": "妮露.png",
+      "source": "cache"
+    },
+    "娜维娅": {
+      "file": "娜维娅.png",
+      "source": "cache"
+    },
+    "安娜丝塔夏": {
+      "file": "安娜丝塔夏.png",
+      "source": "cache"
+    },
+    "安柏": {
+      "file": "安柏.png",
+      "source": "cache"
+    },
+    "宵宫": {
+      "file": "宵宫.png",
+      "source": "cache"
+    },
+    "尼可": {
+      "file": "尼可.png",
+      "source": "cache"
+    },
+    "布伦妮": {
+      "file": "布伦妮.png",
+      "source": "cache"
+    },
+    "希格雯": {
+      "file": "希格雯.png",
+      "source": "cache"
+    },
+    "希诺宁": {
+      "file": "希诺宁.png",
+      "source": "cache"
+    },
+    "恰斯卡": {
+      "file": "恰斯卡.png",
+      "source": "cache"
+    },
+    "托马": {
+      "file": "托马.png",
+      "source": "cache"
+    },
+    "提纳里": {
+      "file": "提纳里.png",
+      "source": "cache"
+    },
+    "旅行者·冰": {
+      "file": "旅行者·冰.png",
+      "source": "cache"
+    },
+    "旅行者·岩": {
+      "file": "旅行者·岩.png",
+      "source": "cache"
+    },
+    "旅行者·水": {
+      "file": "旅行者·水.png",
+      "source": "cache"
+    },
+    "旅行者·火": {
+      "file": "旅行者·火.png",
+      "source": "cache"
+    },
+    "旅行者·草": {
+      "file": "旅行者·草.png",
+      "source": "cache"
+    },
+    "旅行者·雷": {
+      "file": "旅行者·雷.png",
+      "source": "cache"
+    },
+    "旅行者·风": {
+      "file": "旅行者·风.png",
+      "source": "cache"
+    },
+    "早柚": {
+      "file": "早柚.png",
+      "source": "cache"
+    },
+    "杜林": {
+      "file": "杜林.png",
+      "source": "cache"
+    },
+    "林尼": {
+      "file": "林尼.png",
+      "source": "cache"
+    },
+    "枫原万叶": {
+      "file": "枫原万叶.png",
+      "source": "cache"
+    },
+    "柯莱": {
+      "file": "柯莱.png",
+      "source": "cache"
+    },
+    "桑多涅": {
+      "file": "桑多涅.png",
+      "source": "cache"
+    },
+    "梦见月瑞希": {
+      "file": "梦见月瑞希.png",
+      "source": "cache"
+    },
+    "欧洛伦": {
+      "file": "欧洛伦.png",
+      "source": "cache"
+    },
+    "沃雅妮莎": {
+      "file": "沃雅妮莎.png",
+      "source": "cache"
+    },
+    "法尔伽": {
+      "file": "法尔伽.png",
+      "source": "cache"
+    },
+    "洛恩": {
+      "file": "洛恩.png",
+      "source": "cache"
+    },
+    "流浪者": {
+      "file": "流浪者.png",
+      "source": "cache"
+    },
+    "温迪": {
+      "file": "温迪.png",
+      "source": "cache"
+    },
+    "烟绯": {
+      "file": "烟绯.png",
+      "source": "cache"
+    },
+    "爱可菲": {
+      "file": "爱可菲.png",
+      "source": "cache"
+    },
+    "爱诺": {
+      "file": "爱诺.png",
+      "source": "cache"
+    },
+    "玛拉妮": {
+      "file": "玛拉妮.png",
+      "source": "cache"
+    },
+    "玛薇卡": {
+      "file": "玛薇卡.png",
+      "source": "cache"
+    },
+    "珊瑚宫心海": {
+      "file": "珊瑚宫心海.png",
+      "source": "cache"
+    },
+    "珐露珊": {
+      "file": "珐露珊.png",
+      "source": "cache"
+    },
+    "班尼特": {
+      "file": "班尼特.png",
+      "source": "cache"
+    },
+    "琳妮特": {
+      "file": "琳妮特.png",
+      "source": "cache"
+    },
+    "琴": {
+      "file": "琴.png",
+      "source": "cache"
+    },
+    "瑶瑶": {
+      "file": "瑶瑶.png",
+      "source": "cache"
+    },
+    "瓦列里": {
+      "file": "瓦列里.png",
+      "source": "cache"
+    },
+    "瓦雷莎": {
+      "file": "瓦雷莎.png",
+      "source": "cache"
+    },
+    "甘雨": {
+      "file": "甘雨.png",
+      "source": "cache"
+    },
+    "申鹤": {
+      "file": "申鹤.png",
+      "source": "cache"
+    },
+    "白术": {
+      "file": "白术.png",
+      "source": "cache"
+    },
+    "砂糖": {
+      "file": "砂糖.png",
+      "source": "cache"
+    },
+    "神里绫人": {
+      "file": "神里绫人.png",
+      "source": "cache"
+    },
+    "神里绫华": {
+      "file": "神里绫华.png",
+      "source": "cache"
+    },
+    "米卡": {
+      "file": "米卡.png",
+      "source": "cache"
+    },
+    "米提亚": {
+      "file": "米提亚.png",
+      "source": "cache"
+    },
+    "纳西妲": {
+      "file": "纳西妲.png",
+      "source": "cache"
+    },
+    "绮良良": {
+      "file": "绮良良.png",
+      "source": "cache"
+    },
+    "罗莎莉亚": {
+      "file": "罗莎莉亚.png",
+      "source": "cache"
+    },
+    "胡桃": {
+      "file": "胡桃.png",
+      "source": "cache"
+    },
+    "艾尔海森": {
+      "file": "艾尔海森.png",
+      "source": "cache"
+    },
+    "艾梅莉埃": {
+      "file": "艾梅莉埃.png",
+      "source": "cache"
+    },
+    "芙宁娜": {
+      "file": "芙宁娜.png",
+      "source": "cache"
+    },
+    "芭芭拉": {
+      "file": "芭芭拉.png",
+      "source": "cache"
+    },
+    "茜特菈莉": {
+      "file": "茜特菈莉.png",
+      "source": "cache"
+    },
+    "荒泷一斗": {
+      "file": "荒泷一斗.png",
+      "source": "cache"
+    },
+    "莉奈娅": {
+      "file": "莉奈娅.png",
+      "source": "cache"
+    },
+    "莫娜": {
+      "file": "莫娜.png",
+      "source": "cache"
+    },
+    "莱依拉": {
+      "file": "莱依拉.png",
+      "source": "cache"
+    },
+    "莱欧斯利": {
+      "file": "莱欧斯利.png",
+      "source": "cache"
+    },
+    "菈乌玛": {
+      "file": "菈乌玛.png",
+      "source": "cache"
+    },
+    "菲林斯": {
+      "file": "菲林斯.png",
+      "source": "cache"
+    },
+    "菲米尼": {
+      "file": "菲米尼.png",
+      "source": "cache"
+    },
+    "菲谢尔": {
+      "file": "菲谢尔.png",
+      "source": "cache"
+    },
+    "蓝砚": {
+      "file": "蓝砚.png",
+      "source": "cache"
+    },
+    "薇斯纳": {
+      "file": "薇斯纳.png",
+      "source": "cache"
+    },
+    "行秋": {
+      "file": "行秋.png",
+      "source": "cache"
+    },
+    "诺艾尔": {
+      "file": "诺艾尔.png",
+      "source": "cache"
+    },
+    "赛索斯": {
+      "file": "赛索斯.png",
+      "source": "cache"
+    },
+    "赛诺": {
+      "file": "赛诺.png",
+      "source": "cache"
+    },
+    "辛焱": {
+      "file": "辛焱.png",
+      "source": "cache"
+    },
+    "达妮卡": {
+      "file": "达妮卡.png",
+      "source": "cache"
+    },
+    "达达利亚": {
+      "file": "达达利亚.png",
+      "source": "cache"
+    },
+    "迪卢克": {
+      "file": "迪卢克.png",
+      "source": "cache"
+    },
+    "迪奥娜": {
+      "file": "迪奥娜.png",
+      "source": "cache"
+    },
+    "迪希雅": {
+      "file": "迪希雅.png",
+      "source": "cache"
+    },
+    "那维莱特": {
+      "file": "那维莱特.png",
+      "source": "cache"
+    },
+    "重云": {
+      "file": "重云.png",
+      "source": "cache"
+    },
+    "钟离": {
+      "file": "钟离.png",
+      "source": "cache"
+    },
+    "闲云": {
+      "file": "闲云.png",
+      "source": "cache"
+    },
+    "阿罗夏": {
+      "file": "阿罗夏.png",
+      "source": "cache"
+    },
+    "阿蕾奇诺": {
+      "file": "阿蕾奇诺.png",
+      "source": "cache"
+    },
+    "阿贝多": {
+      "file": "阿贝多.png",
+      "source": "cache"
+    },
+    "雅珂达": {
+      "file": "雅珂达.png",
+      "source": "cache"
+    },
+    "雷泽": {
+      "file": "雷泽.png",
+      "source": "cache"
+    },
+    "雷电将军": {
+      "file": "雷电将军.png",
+      "source": "cache"
+    },
+    "香菱": {
+      "file": "香菱.png",
+      "source": "cache"
+    },
+    "魈": {
+      "file": "魈.png",
+      "source": "cache"
+    },
+    "鹿野院平藏": {
+      "file": "鹿野院平藏.png",
+      "source": "cache"
+    }
+  }
+}
