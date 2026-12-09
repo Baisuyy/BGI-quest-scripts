@@ -124,7 +124,7 @@
                     Grid.Column="0"
                     Grid.ColumnSpan="6"
                     ClipToBounds="True">
-                <controls:MiniMapPointsCanvas Visibility="{Binding Config.MapMaskConfig.MiniMapMaskEnabled, Converter={StaticResource BooleanToVisibilityConverter}}"
+                <controls:MiniMapPointsCanvas Visibility="{Binding IsMiniMapMaskVisible, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}"
                                               PointsSource="{Binding MapPoints}"
                                               LabelsSource="{Binding MapPointLabels}"
                                               Viewport="{Binding MiniMapViewport}"
@@ -525,6 +525,113 @@
                         </ItemsControl.ItemTemplate>
                     </ItemsControl>
                 </overlay:AdjustableOverlayItem>
+
+                <!-- 剧情简介展示区域：运行时由绘制层按此区域绘制，编辑模式下显示示例面板供拖拽调整位置和最大范围 -->
+                <overlay:AdjustableOverlayItem x:Name="SynopsisWrapper"
+                                               MinWidth="200"
+                                               MinHeight="80"
+                                               IsEditEnabled="{Binding Config.MaskWindowConfig.OverlayLayoutEditEnabled}"
+                                               LayoutKey="Synopsis"
+                                               Visibility="{Binding IsSynopsisLayoutVisible, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    <Canvas.Left>
+                        <MultiBinding Converter="{StaticResource OverlayRelativeOrAbsoluteConverter}">
+                            <Binding Path="Config.MaskWindowConfig.SynopsisLeftRatio" />
+                            <Binding RelativeSource="{RelativeSource AncestorType=Window}" Path="ActualWidth" />
+                        </MultiBinding>
+                    </Canvas.Left>
+                    <Canvas.Top>
+                        <MultiBinding Converter="{StaticResource OverlayRelativeOrAbsoluteConverter}">
+                            <Binding Path="Config.MaskWindowConfig.SynopsisTopRatio" />
+                            <Binding RelativeSource="{RelativeSource AncestorType=Window}" Path="ActualHeight" />
+                        </MultiBinding>
+                    </Canvas.Top>
+                    <overlay:AdjustableOverlayItem.Width>
+                        <MultiBinding Converter="{StaticResource OverlayRelativeOrAbsoluteConverter}">
+                            <Binding Path="Config.MaskWindowConfig.SynopsisWidthRatio" />
+                            <Binding RelativeSource="{RelativeSource AncestorType=Window}" Path="ActualWidth" />
+                        </MultiBinding>
+                    </overlay:AdjustableOverlayItem.Width>
+                    <overlay:AdjustableOverlayItem.Height>
+                        <MultiBinding Converter="{StaticResource OverlayRelativeOrAbsoluteConverter}">
+                            <Binding Path="Config.MaskWindowConfig.SynopsisHeightRatio" />
+                            <Binding RelativeSource="{RelativeSource AncestorType=Window}" Path="ActualHeight" />
+                        </MultiBinding>
+                    </overlay:AdjustableOverlayItem.Height>
+                    <b:Interaction.Triggers>
+                        <b:EventTrigger EventName="LayoutCommitted">
+                            <b:InvokeCommandAction Command="{Binding OverlayLayoutCommittedCommand}"
+                                                   PassEventArgsToCommand="True" />
+                        </b:EventTrigger>
+                        <b:EventTrigger EventName="PreviewMouseRightButtonDown">
+                            <b:InvokeCommandAction Command="{Binding ExitOverlayLayoutEditModeCommand}" />
+                        </b:EventTrigger>
+                    </b:Interaction.Triggers>
+                    <mask:MaskWindowTextPanelPreview Title="{i18n:T 剧情简介}"
+                                                     MarkupText="{i18n:T 剧情简介展示区域示例。拖动可调整位置，拖动边缘可调整&lt;b&gt;最大宽度和高度&lt;/b&gt;；实际展示时面板会按简介内容自动收缩，超出区域的内容以省略号截断。}"
+                                                     PanelForeground="{Binding Config.MaskWindowConfig.SynopsisTextColor, Converter={StaticResource ColorStringToColorConverter}, ConverterParameter=#FFE6F0FF}"
+                                                     PanelBackground="{Binding Config.MaskWindowConfig.SynopsisBackgroundColor, Converter={StaticResource ColorStringToColorConverter}, ConverterParameter=#D9161B26}"
+                                                     PanelAccent="{Binding Config.MaskWindowConfig.SynopsisAccentColor, Converter={StaticResource ColorStringToColorConverter}, ConverterParameter=#FFE0C38C}">
+                        <mask:MaskWindowTextPanelPreview.PanelFontSize>
+                            <MultiBinding Converter="{StaticResource OverlayScaledSizeConverter}">
+                                <Binding Path="Config.MaskWindowConfig.SynopsisFontSize" />
+                                <Binding Path="Config.MaskWindowConfig.SynopsisFontScale" />
+                                <Binding Path="ScaleTo1080PRatio" />
+                                <Binding Path="DisplayDpiScale" />
+                                <Binding Path="Config.MaskWindowConfig.OverlayScalingEnabled" />
+                            </MultiBinding>
+                        </mask:MaskWindowTextPanelPreview.PanelFontSize>
+                    </mask:MaskWindowTextPanelPreview>
+                </overlay:AdjustableOverlayItem>
+
+                <!-- 技能冷却计时器可移动范围：编辑模式下以虚线框提示，计时器只能在角色头像附近调整 -->
+                <Grid Canvas.Left="{Binding SkillCdDragArea.X, Mode=OneWay}"
+                      Canvas.Top="{Binding SkillCdDragArea.Y, Mode=OneWay}"
+                      Width="{Binding SkillCdDragArea.Width, Mode=OneWay}"
+                      Height="{Binding SkillCdDragArea.Height, Mode=OneWay}"
+                      IsHitTestVisible="False"
+                      Visibility="{Binding IsSkillCdLayoutVisible, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    <Rectangle Fill="#1FFFFFFF"
+                               RadiusX="6"
+                               RadiusY="6"
+                               Stroke="#B3FFFFFF"
+                               StrokeDashArray="4 3"
+                               StrokeThickness="1" />
+                    <Border Margin="0,-26,0,0"
+                            Padding="8,2"
+                            HorizontalAlignment="Left"
+                            VerticalAlignment="Top"
+                            Background="#B3000000"
+                            CornerRadius="4">
+                        <TextBlock FontSize="12"
+                                   Foreground="White"
+                                   Text="{i18n:T 技能冷却：可在虚线框内拖动}" />
+                    </Border>
+                </Grid>
+
+                <!-- 技能冷却计时器：运行时由绘制层按头像位置绘制，编辑模式下显示示例计时器供整体拖动，只保存相对头像的偏移 -->
+                <overlay:AdjustableOverlayItem x:Name="SkillCdWrapper"
+                                               MinWidth="0"
+                                               MinHeight="0"
+                                               Canvas.Left="{Binding SkillCdLayoutRect.X, Mode=OneWay}"
+                                               Canvas.Top="{Binding SkillCdLayoutRect.Y, Mode=OneWay}"
+                                               Width="{Binding SkillCdLayoutRect.Width, Mode=OneWay}"
+                                               Height="{Binding SkillCdLayoutRect.Height, Mode=OneWay}"
+                                               DragBounds="{Binding SkillCdDragArea, Mode=OneWay}"
+                                               IsEditEnabled="{Binding Config.MaskWindowConfig.OverlayLayoutEditEnabled}"
+                                               IsResizable="False"
+                                               LayoutKey="SkillCd"
+                                               Visibility="{Binding IsSkillCdLayoutVisible, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    <b:Interaction.Triggers>
+                        <b:EventTrigger EventName="LayoutCommitted">
+                            <b:InvokeCommandAction Command="{Binding OverlayLayoutCommittedCommand}"
+                                                   PassEventArgsToCommand="True" />
+                        </b:EventTrigger>
+                        <b:EventTrigger EventName="PreviewMouseRightButtonDown">
+                            <b:InvokeCommandAction Command="{Binding ExitOverlayLayoutEditModeCommand}" />
+                        </b:EventTrigger>
+                    </b:Interaction.Triggers>
+                    <mask:MaskWindowBadgePreview Badges="{Binding SkillCdPreviewBadges, Mode=OneWay}" />
+                </overlay:AdjustableOverlayItem>
             </Canvas>
 
             <Grid Grid.Row="0"
@@ -544,7 +651,7 @@
                             <DropShadowEffect Opacity="0.8" BlurRadius="10" ShadowDepth="0" />
                         </TextBlock.Effect>
                     </TextBlock>
-                    <TextBlock Text="{i18n:T 可以调整日志框、状态栏控件的位置和大小}"
+                    <TextBlock Text="{i18n:T 可以调整日志框、状态栏、指标栏和剧情简介的位置和大小}"
                                Margin="0,8,0,0"
                                FontSize="22"
                                FontWeight="SemiBold"
@@ -707,7 +814,7 @@
             <controls:PointsCanvas Grid.Row="0" Grid.Column="0" Grid.RowSpan="4" Grid.ColumnSpan="6"
                                    x:Name="PointsCanvasControl"
                                    x:FieldModifier="private"
-                                   Visibility="{Binding IsInBigMapUi, Converter={StaticResource BooleanToVisibilityConverter}}"
+                                   Visibility="{Binding IsBigMapMaskVisible, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}"
                                    HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
                                    PointsSource="{Binding MapPoints}"
                                    LabelsSource="{Binding MapPointLabels}"
@@ -727,7 +834,7 @@
                   Grid.RowSpan="4"
                   Grid.ColumnSpan="6"
                   IsHitTestVisible="False"
-                  Visibility="{Binding IsMapPointsLoading, Converter={StaticResource BooleanToVisibilityConverter}}">
+                  Visibility="{Binding IsMapPointsLoadingVisible, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}">
                 <Border HorizontalAlignment="Center"
                         VerticalAlignment="Top"
                         Margin="0,16,0,0"
@@ -1013,7 +1120,7 @@
                   Panel.ZIndex="2001"
                   HorizontalAlignment="Stretch"
                   VerticalAlignment="Stretch"
-                  Visibility="{Binding IsInBigMapUi, Converter={StaticResource BooleanToVisibilityConverter}}">
+                  Visibility="{Binding IsBigMapMaskVisible, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}">
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="108*" />

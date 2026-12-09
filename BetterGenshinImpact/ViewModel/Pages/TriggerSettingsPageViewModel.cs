@@ -11,6 +11,8 @@ using BetterGenshinImpact.View.Pages;
 using BetterGenshinImpact.View.Windows;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using CommunityToolkit.Mvvm.Messaging;
+using BetterGenshinImpact.ViewModel.Message;
 using System.Linq;
 using System.Windows;
 using BetterGenshinImpact.GameTask;
@@ -40,6 +42,15 @@ public partial class TriggerSettingsPageViewModel : ViewModel
         {
             { nameof(PictureSourceType.CaptureLoop), "60帧模式" },
             { nameof(PictureSourceType.TriggerDispatcher), "截图器供图" }
+        };
+    
+    [ObservableProperty] private string[] _synopsisPerformanceModels = ["低", "中", "高"];
+    
+    [ObservableProperty] private Dictionary<string, string> _synopsisStyleDict =
+        new()
+        {
+            { nameof(SynopsisStyleType.Serious), "正经风格" },
+            { nameof(SynopsisStyleType.Funny), "搞笑风格" }
         };
 
     public AllConfig Config { get; set; }
@@ -175,6 +186,24 @@ public partial class TriggerSettingsPageViewModel : ViewModel
         window.ShowDialog();
     }
 
+    /// <summary>
+    /// 进入遮罩编辑模式，在游戏画面上拖动示例计时器调整技能冷却提示的位置
+    /// </summary>
+    [RelayCommand]
+    private void OnEnterSkillCdLayoutEdit()
+    {
+        Config.MaskWindowConfig.OverlayLayoutEditEnabled = true;
+    }
+
+    /// <summary>
+    /// 技能冷却计时器位置恢复默认
+    /// </summary>
+    [RelayCommand]
+    private void OnResetSkillCdLayout()
+    {
+        Config.SkillCdConfig.ResetLayout();
+    }
+
     [RelayCommand]
     private void ToggleVoiceDiagnosticRecording()
     {
@@ -185,5 +214,15 @@ public partial class TriggerSettingsPageViewModel : ViewModel
     public void OnGoToHotKeyPage()
     {
         _navigationService.Navigate(typeof(HotKeyPage));
+    }
+
+    /// <summary>
+    /// 跳转到设置页，并展开定位到遮罩设置中的剧情简介样式
+    /// </summary>
+    [RelayCommand]
+    private void OnGoToSynopsisOverlaySettings()
+    {
+        _navigationService.Navigate(typeof(CommonSettingsPage));
+        WeakReferenceMessenger.Default.Send(new OverlaySettingsFocusMessage(OverlayStyleSettingGroupKind.Synopsis));
     }
 }
