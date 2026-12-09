@@ -213,7 +213,8 @@ public class RunnerContext : Singleton<RunnerContext>
 
                 ResumeAutoPick();
 
-            }).Start();
+            })
+            { IsBackground = true }.Start();
         }
 
     }

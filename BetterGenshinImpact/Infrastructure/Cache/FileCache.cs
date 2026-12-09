@@ -56,6 +56,15 @@ public sealed class FileCache : IFileCache, IStorageAreaProvider, IDisposable
     private readonly MemoryCache _memory = new(new MemoryCacheOptions { SizeLimit = MemorySizeLimitBytes });
 
     /// <summary>
+    /// 释放标志：FileCache 以 FileCache/IFileCache/IStorageAreaProvider 三种身份注册为
+    /// 同一实例，容器退出时会对其 Dispose 多次。Dispose 必须幂等，否则第二次
+    /// _lifetime.Cancel() 会抛 ObjectDisposedException，中断 DI 容器的串行释放，
+    /// 导致后面的后台服务（定时器、HttpClient、QQ 机器人、WebView2 IPC 等）不被释放，
+    /// 进程残留在后台。
+    /// </summary>
+    private int _disposed;
+
+    /// <summary>
     /// 进行中的读取，同一条目只调用一次 factory
     /// </summary>
     private readonly ConcurrentDictionary<string, Lazy<Task<byte[]?>>> _inflight = new(StringComparer.Ordinal);
@@ -345,6 +354,12 @@ public sealed class FileCache : IFileCache, IStorageAreaProvider, IDisposable
     /// <inheritdoc />
     public void Dispose()
     {
+        // 幂等：同一实例可能被容器以多个服务身份重复释放；只有第一次真正执行。
+        if (Interlocked.Exchange(ref _disposed, 1) != 0)
+        {
+            return;
+        }
+
         _lifetime.Cancel();
         _lifetime.Dispose();
         _memory.Dispose();
