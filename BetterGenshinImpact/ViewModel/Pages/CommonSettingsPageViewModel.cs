@@ -32,6 +32,8 @@ using BetterGenshinImpact.Service;
 using BetterGenshinImpact.Service.ExternalAccess;
 using BetterGenshinImpact.Service.I18n;
 using BetterGenshinImpact.Service.Interface;
+using BetterGenshinImpact.Service.Voice;
+using BetterGenshinImpact.Service.Voice.CosyVoice;
 using BetterGenshinImpact.Service.Notification;
 using BetterGenshinImpact.View;
 using BetterGenshinImpact.View.Controls.Webview;
@@ -74,6 +76,16 @@ public partial class CommonSettingsPageViewModel : ViewModel
     /// 存储区域的统计，用于设置页的存储空间摘要。
     /// </summary>
     private readonly IStorageService _storageService;
+
+    /// <summary>
+    /// 语音合成入口，用来读模型状态。
+    /// </summary>
+    private readonly VoiceSynthesisService _voiceService;
+
+    /// <summary>
+    /// 语音模型仓库，负责下载与完整性检查。
+    /// </summary>
+    private readonly CosyVoiceModelStore _voiceModelStore;
 
     /// <summary>
     /// 按需创建存储空间窗口。
@@ -134,9 +146,13 @@ public partial class CommonSettingsPageViewModel : ViewModel
         RecognitionTemplateEditorService recognitionTemplateEditorService, I18nService i18nService,
         ExternalAccessState externalAccessState, ExternalAccessTokenService externalAccessTokenService,
         IStorageService storageService, Func<StorageManagementWindow> storageManagementWindowFactory,
-        NetworkSettingsViewModel networkSettings, PluggableRegistry pluggables, GameTextService gameTextService)
+        NetworkSettingsViewModel networkSettings, PluggableRegistry pluggables, GameTextService gameTextService,
+        VoiceSynthesisService voiceService, CosyVoiceModelStore voiceModelStore)
     {
         NetworkSettings = networkSettings;
+        _voiceService = voiceService;
+        _voiceModelStore = voiceModelStore;
+        RefreshVoiceStatus();
         // OCR 模型是可插拔能力：可选项为内置的 PP-OCRv6 和已启用的 OCR 插件，与插件页“功能选择”保持同步
         OcrModel = new PluggableItemViewModel(pluggables, pluggables.GetDescriptor<IOcrService>());
         _storageService = storageService;

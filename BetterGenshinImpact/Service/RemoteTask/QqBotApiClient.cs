@@ -201,6 +201,65 @@ public sealed class QqBotApiClient(
     }
 
     /// <summary>
+    /// 上传语音并以富媒体消息（msg_type=7）回传。
+    /// <para>
+    /// QQ 的语音条支持 silk / mp3 / wav / ogg；本地模型输出 wav，在线音色输出 mp3，
+    /// 都能直接发。二进制直传上限 5MB，超过时抛异常由调用方降级成文字。
+    /// </para>
+    /// </summary>
+    /// <param name="target">回复目标。</param>
+    /// <param name="audioBytes">音频字节。</param>
+    /// <param name="fileName">文件名，后缀决定 QQ 侧识别成哪种音频。</param>
+    /// <param name="messageId">被动回复所对应的消息 ID。</param>
+    /// <param name="cancellationToken">取消令牌。</param>
+    public async Task SendVoiceAsync(
+        QqBotTarget target,
+        byte[] audioBytes,
+        string fileName,
+        string? messageId = null,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(audioBytes);
+        if (audioBytes.Length == 0)
+        {
+            return;
+        }
+
+        const int maxDirect = 5 * 1024 * 1024;
+        if (audioBytes.Length > maxDirect)
+        {
+            throw new QqBotApiException($"语音文件 {audioBytes.Length / 1024} KB 超过直传上限 5MB。");
+        }
+
+        var upload = new JsonObject
+        {
+            ["file_type"] = 3,
+            ["file_name"] = fileName,
+            ["file_data"] = Convert.ToBase64String(audioBytes),
+            ["srv_send_msg"] = false
+        };
+        var uploadBody = await PostAsync($"{target.BaseUrl}/files", upload, cancellationToken).ConfigureAwait(false);
+
+        using var document = JsonDocument.Parse(uploadBody);
+        var fileInfo = document.RootElement.TryGetProperty("file_info", out var info)
+            ? info.GetString()
+            : null;
+        if (string.IsNullOrEmpty(fileInfo))
+        {
+            throw new QqBotApiException($"上传语音未返回 file_info：{uploadBody}");
+        }
+
+        var message = new JsonObject
+        {
+            ["content"] = string.Empty,
+            ["msg_type"] = 7,
+            ["media"] = new JsonObject { ["file_info"] = fileInfo }
+        };
+        AppendReply(message, messageId);
+        await PostAsync($"{target.BaseUrl}/messages", message, cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <summary>
     /// 取网关地址。
     /// </summary>
     /// <param name="cancellationToken">取消令牌。</param>

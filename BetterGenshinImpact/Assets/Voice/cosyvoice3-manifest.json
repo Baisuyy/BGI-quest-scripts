@@ -1,0 +1,308 @@
+{
+  "format": 1,
+  "id": "cosyvoice3-0.5b-zh-dit-q8-v1",
+  "engine": "cosyvoice3",
+  "sampleRate": 24000,
+  "totalBytes": 1182485223,
+  "config": {
+    "hiddenSize": 896,
+    "layers": 24,
+    "kvHeads": 2,
+    "headSize": 64,
+    "speechTokens": 6761,
+    "speechVocabSize": 6561,
+    "sosTokenId": 6561,
+    "eosTokenId": 6562,
+    "taskIdTokenId": 6563,
+    "maxContext": 2048,
+    "vocabSize": 151936,
+    "embedRowsPerShard": 16384,
+    "embedDtype": "float16",
+    "promptPrefix": "You are a helpful assistant.<|endofprompt|>",
+    "ditSteps": 10,
+    "cfgRate": 0.7
+  },
+  "models": {
+    "decoder": {
+      "graph": "decoder/decoder.onnx",
+      "externalData": [
+        "decoder/decoder-000.bin",
+        "decoder/decoder-001.bin",
+        "decoder/decoder-002.bin",
+        "decoder/decoder-003.bin",
+        "decoder/decoder-004.bin",
+        "decoder/decoder-005.bin",
+        "decoder/decoder-006.bin",
+        "decoder/decoder-007.bin",
+        "decoder/decoder-008.bin",
+        "decoder/decoder-009.bin",
+        "decoder/decoder-010.bin",
+        "decoder/decoder-011.bin",
+        "decoder/decoder-012.bin"
+      ],
+      "speechEmbedding": "decoder/speech-embedding.f32"
+    },
+    "flow": {
+      "pre": {
+        "graph": "flow/flow_pre.onnx",
+        "externalData": []
+      },
+      "dit": {
+        "graph": "flow/flow_dit_q8.onnx",
+        "externalData": [
+          "flow/flow_dit_q8-000.bin",
+          "flow/flow_dit_q8-001.bin",
+          "flow/flow_dit_q8-002.bin",
+          "flow/flow_dit_q8-003.bin",
+          "flow/flow_dit_q8-004.bin",
+          "flow/flow_dit_q8-005.bin",
+          "flow/flow_dit_q8-006.bin",
+          "flow/flow_dit_q8-007.bin",
+          "flow/flow_dit_q8-008.bin",
+          "flow/flow_dit_q8-009.bin",
+          "flow/flow_dit_q8-010.bin",
+          "flow/flow_dit_q8-011.bin"
+        ]
+      },
+      "hift": {
+        "graph": "flow/hift_fp32.onnx",
+        "externalData": [
+          "flow/hift_fp32-000.bin",
+          "flow/hift_fp32-001.bin",
+          "flow/hift_fp32-002.bin"
+        ]
+      }
+    }
+  },
+  "llm": {
+    "embedShards": [
+      "llm/embed-tokens-000.bin",
+      "llm/embed-tokens-001.bin",
+      "llm/embed-tokens-002.bin",
+      "llm/embed-tokens-003.bin",
+      "llm/embed-tokens-004.bin",
+      "llm/embed-tokens-005.bin",
+      "llm/embed-tokens-006.bin",
+      "llm/embed-tokens-007.bin",
+      "llm/embed-tokens-008.bin",
+      "llm/embed-tokens-009.bin"
+    ]
+  },
+  "tokenizer": {
+    "vocab": "tokenizer/vocab.json",
+    "merges": "tokenizer/merges.txt",
+    "config": "tokenizer/tokenizer_config.json"
+  },
+  "defaultRole": {
+    "manifest": "roles/aether/role.json",
+    "promptToken": "roles/aether/prompt-token.i32",
+    "promptFeat": "roles/aether/prompt-feat.f32",
+    "speaker": "roles/aether/speaker.f32"
+  },
+  "files": {
+    "decoder/decoder-000.bin": {
+      "bytes": 33549312,
+      "sha256": "122af88effaf5bc673ad1c5350333654201b8af7ea928fe9bb33dc8780da146e"
+    },
+    "decoder/decoder-001.bin": {
+      "bytes": 29211648,
+      "sha256": "6f420e8d17c871c78fc62233f7d550eff3d689cdcad1058c2078f0448dae52fe"
+    },
+    "decoder/decoder-002.bin": {
+      "bytes": 33025024,
+      "sha256": "2480f69a75fd1b3bc46c6ba6a26e115d7cbc4675dcbd8a07b7dcd538abf7295a"
+    },
+    "decoder/decoder-003.bin": {
+      "bytes": 29211648,
+      "sha256": "e00ccfd07e8297e7744369cb41d75aeb7603618b518312b52bc645b6b1cd125a"
+    },
+    "decoder/decoder-004.bin": {
+      "bytes": 33025024,
+      "sha256": "4351cbfb186dd29d0ee6d9cc38433ce603b4cb52179275fee02e871e88d17340"
+    },
+    "decoder/decoder-005.bin": {
+      "bytes": 29211648,
+      "sha256": "6e64aadf62bd261a1592e374620770179d9d3bffcde798a8da41b43cbad34ff2"
+    },
+    "decoder/decoder-006.bin": {
+      "bytes": 33465856,
+      "sha256": "0fea88be9105cade6b5a81b257df5b32923d3ec91beec768eba1f81d4270c38e"
+    },
+    "decoder/decoder-007.bin": {
+      "bytes": 32766976,
+      "sha256": "c2f98f151901c1950bef915c1935960ba712f0915b7fe0fdda9e6658a4b9099b"
+    },
+    "decoder/decoder-008.bin": {
+      "bytes": 33440256,
+      "sha256": "20d984617b841a827bb5aa8209ddd907ef71807d9b2e73ae4034bd4b6f31b8c3"
+    },
+    "decoder/decoder-009.bin": {
+      "bytes": 33440256,
+      "sha256": "9cf07c7881b8d71e55da05f3477b3d0a5462a1cf2865252ab0619cd826f79eb9"
+    },
+    "decoder/decoder-010.bin": {
+      "bytes": 33465856,
+      "sha256": "12c90f7f61eca48c4f70d100dc77bac2bafe9eb22f3f7e334f0cda4f3cda35fc"
+    },
+    "decoder/decoder-011.bin": {
+      "bytes": 32766976,
+      "sha256": "31be6e5014856e5e7e6761aeca8abcb4cbbb499cddc39d8ebd7fc4d42db7e50f"
+    },
+    "decoder/decoder-012.bin": {
+      "bytes": 28900608,
+      "sha256": "d5f676df5ddf79377f1b52c36547b0be65d64cbf110cbf0579d1b54928ef0ec5"
+    },
+    "decoder/decoder.json": {
+      "bytes": 514,
+      "sha256": "6aa72b7f13a923ded52cb72371a5ae81f73347b304ba672105892b4876f5a2fe"
+    },
+    "decoder/decoder.onnx": {
+      "bytes": 129083,
+      "sha256": "2000d213282dcde05841fd131554199a8fb6cb8023499df4b8cdaf0522a45747"
+    },
+    "decoder/speech-embedding.f32": {
+      "bytes": 24231424,
+      "sha256": "e0eb7679d738bc9e28c6a29da7b089c9fbf5b754ef4f0840d62e8c4aa895863c"
+    },
+    "flow/flow_dit_q8-000.bin": {
+      "bytes": 32776192,
+      "sha256": "b9be05cea0735196b8433d4c32bf911193dca6c9ae7c27d8df6cad216c7f8fb8"
+    },
+    "flow/flow_dit_q8-001.bin": {
+      "bytes": 33030144,
+      "sha256": "4bb75fbb458331ff752bd925200378fc347ca6d3ed8d6a0fed5eb582c2faa9e3"
+    },
+    "flow/flow_dit_q8-002.bin": {
+      "bytes": 33030144,
+      "sha256": "f7a0018a37d56cdfc892478abbdd9b02a8db0c4a2995eeb69c37792df1c4c659"
+    },
+    "flow/flow_dit_q8-003.bin": {
+      "bytes": 33030144,
+      "sha256": "56e6a365233d3342086f338cba285ceb0e274f5f92c1428f191249adc46f9869"
+    },
+    "flow/flow_dit_q8-004.bin": {
+      "bytes": 33030144,
+      "sha256": "5f7c59a8d10ac9dee903aa14f8beccb83cb4192fa567d7da7362908f6b799d5f"
+    },
+    "flow/flow_dit_q8-005.bin": {
+      "bytes": 33030144,
+      "sha256": "d08fe6969e907c0952c78391b80c564316c7d129c2ffb37975183a8c3c011f92"
+    },
+    "flow/flow_dit_q8-006.bin": {
+      "bytes": 33030144,
+      "sha256": "e28b36ce99350404c8bc8387cc0baf701e88ec45295ac4524ae2339c19970d63"
+    },
+    "flow/flow_dit_q8-007.bin": {
+      "bytes": 33030144,
+      "sha256": "19a1712e64ae4a609604951d37b133dbcefd1371e14cf88bb69b41e124e452dd"
+    },
+    "flow/flow_dit_q8-008.bin": {
+      "bytes": 33030144,
+      "sha256": "2413d14be5201410647cea88edd6cfecba175d667f0a787548c1d80dd29e227e"
+    },
+    "flow/flow_dit_q8-009.bin": {
+      "bytes": 33030144,
+      "sha256": "64f92f3391614c3b46540ca2f7d58cb2d9dab96bd754b7511af0b7ae6da51703"
+    },
+    "flow/flow_dit_q8-010.bin": {
+      "bytes": 33030144,
+      "sha256": "d41f919f78ff89bed0422ecfdc16ace3939fdb848b4b80e63ea52f287e4e3287"
+    },
+    "flow/flow_dit_q8-011.bin": {
+      "bytes": 12664832,
+      "sha256": "bd231021bc9c55c977cb7aed91a2dd46473a7873683a67397571063ec8e9be90"
+    },
+    "flow/flow_dit_q8.onnx": {
+      "bytes": 2336655,
+      "sha256": "754ade4296546a4915facf4041051697bd39e72f79530a06cf798a26b399347f"
+    },
+    "flow/flow_pre.onnx": {
+      "bytes": 4466482,
+      "sha256": "5a8d33648de78d52a7d8ad6273b1a95165d3a585905a474f140746069c4814f0"
+    },
+    "flow/hift_fp32-000.bin": {
+      "bytes": 32065536,
+      "sha256": "b0d23cea19af49eb109b94b12a8ba8a8a05e65ef1cf07191fd13a6397e18c301"
+    },
+    "flow/hift_fp32-001.bin": {
+      "bytes": 31883264,
+      "sha256": "c8c92b3c34048b108a9f26a933b201b85443fad65dae08723b67fa3ad65a06ab"
+    },
+    "flow/hift_fp32-002.bin": {
+      "bytes": 19004928,
+      "sha256": "1f0b46da719af7de9d4e7eb3746b34dc61027f26e8b92a7275f748a972bd3703"
+    },
+    "flow/hift_fp32.onnx": {
+      "bytes": 527605,
+      "sha256": "05a4a189c8340aa545ed897bbeabbfbb0cd4bc40466c060dd72e0ef93ff45c6d"
+    },
+    "llm/embed-tokens-000.bin": {
+      "bytes": 29360128,
+      "sha256": "7fbadace581fbfd865f8bda82b4637250d6cd059cd4a88d8830db4d9d05afda0"
+    },
+    "llm/embed-tokens-001.bin": {
+      "bytes": 29360128,
+      "sha256": "f9e4c4ad0d2044ebadfa5072acf3299e537d586fd8b53efd6c11096f6a2e46a7"
+    },
+    "llm/embed-tokens-002.bin": {
+      "bytes": 29360128,
+      "sha256": "c302f2319d07f08c980a4993f58046abe9c9787c2f51a6a2bc1ea84ca8613567"
+    },
+    "llm/embed-tokens-003.bin": {
+      "bytes": 29360128,
+      "sha256": "145a3d5ecf5874e814cdbd5af478606e82eb5d9394eea631a8640102ff300d9f"
+    },
+    "llm/embed-tokens-004.bin": {
+      "bytes": 29360128,
+      "sha256": "8a42b020985686e69d7135c674ad78580e48f209bbdc3f53ad5976ec23b48fce"
+    },
+    "llm/embed-tokens-005.bin": {
+      "bytes": 29360128,
+      "sha256": "d6dc5a9b179edb673c4d66cb8e32a0e7e95720a93ba3a6f95352c13b5de6f08c"
+    },
+    "llm/embed-tokens-006.bin": {
+      "bytes": 29360128,
+      "sha256": "368a991fb8c8b594b89be185561227d59cdfa8cf6f10329aa0bbcc0266af62ec"
+    },
+    "llm/embed-tokens-007.bin": {
+      "bytes": 29360128,
+      "sha256": "162885ac12dc813670a1dc11f67e5cf7e07312058b6fb6544e58e354dcb8acff"
+    },
+    "llm/embed-tokens-008.bin": {
+      "bytes": 29360128,
+      "sha256": "1152ba9b9f6c6da97554f6c3abd1b8c01c91a0a377058c980ca2fc650fefb313"
+    },
+    "llm/embed-tokens-009.bin": {
+      "bytes": 8028160,
+      "sha256": "41d31844be07dfe1af4ef6581f3acac03f27048a74cd0565235991302cc186b3"
+    },
+    "roles/aether/prompt-feat.f32": {
+      "bytes": 114560,
+      "sha256": "2389baab970fe121cfef85677d3ccd2d75d61f602493daa8f9fd8496a346f25e"
+    },
+    "roles/aether/prompt-token.i32": {
+      "bytes": 716,
+      "sha256": "49aa9fc6d772e72c685dc0e03beb6afd31f69007c6f66b91c55a0e6eefc8ecca"
+    },
+    "roles/aether/role.json": {
+      "bytes": 499,
+      "sha256": "9027fd663bdc884703dbdf5fb10e15f47a078de26112c66a181d0b99a4ca4984"
+    },
+    "roles/aether/speaker.f32": {
+      "bytes": 768,
+      "sha256": "2be5ff9780b7150e2e2c993b88d0ebe1b4377af362b1d756571f61def740691a"
+    },
+    "tokenizer/merges.txt": {
+      "bytes": 1402109,
+      "sha256": "ac8ff86a72bee70828fbc1119bc4398c6f3a9a6e490d7b0dbe917be025478bd0"
+    },
+    "tokenizer/tokenizer_config.json": {
+      "bytes": 51383,
+      "sha256": "df613a4a554deffefa0d7c11281bbbb9d4059e268c33eaeaf4515508cdb1649c"
+    },
+    "tokenizer/vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  }
+}

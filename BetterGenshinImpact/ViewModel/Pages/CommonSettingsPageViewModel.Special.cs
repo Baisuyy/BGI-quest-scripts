@@ -1,7 +1,11 @@
+using System;
+using System.Collections.Generic;
 using System.Threading.Tasks;
 using System.Windows;
 using BetterGenshinImpact.Core.Config;
 using BetterGenshinImpact.Core.Special;
+using BetterGenshinImpact.Service.Voice;
+using BetterGenshinImpact.Service.Voice.CosyVoice;
 using BetterGenshinImpact.View.Windows;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -111,5 +115,114 @@ public partial class CommonSettingsPageViewModel
 
         // 直接打开目录比弹一个「成功了」更省事：用户下一步就是把 zip 拖出去。
         Core.Special.SpecialDiagnostics.OpenFolder();
+    }
+
+    /// <summary>
+    /// AI 语音总开关。打开时如果本地模型还没下完，会自动开始下载。
+    /// </summary>
+    public bool VoiceEnabled
+    {
+        get => Config.RemoteTaskConfig.QqBotVoiceEnabled;
+        set
+        {
+            if (Config.RemoteTaskConfig.QqBotVoiceEnabled == value)
+            {
+                return;
+            }
+
+            Config.RemoteTaskConfig.QqBotVoiceEnabled = value;
+            OnPropertyChanged();
+            if (value && !_voiceModelStore.IsModelReady)
+            {
+                _ = DownloadVoiceModelAsync(silent: true);
+            }
+        }
+    }
+
+    /// <summary>可选音色，供下拉框绑定。</summary>
+    public IReadOnlyList<VoiceRole> VoiceRoles => VoiceCatalog.Roles;
+
+    /// <summary>模型下载状态文字。</summary>
+    [ObservableProperty]
+    private string _voiceStatusText = string.Empty;
+
+    /// <summary>下载进度，0~100。</summary>
+    [ObservableProperty]
+    private double _voiceDownloadPercent;
+
+    /// <summary>是否正在下载。</summary>
+    [ObservableProperty]
+    private bool _isVoiceDownloading;
+
+    /// <summary>
+    /// 打开开关时先刷新一次状态文字，进页面就能看到「已就绪 / 未下载」。
+    /// </summary>
+    public void RefreshVoiceStatus()
+    {
+        VoiceStatusText = _voiceModelStore.IsModelReady
+            ? $"本地模型已就绪（{_voiceModelStore.TotalBytes / 1024.0 / 1024 / 1024:F2} GB），合成时会直接调用"
+            : $"本地模型未下载（约 {_voiceModelStore.TotalBytes / 1024.0 / 1024 / 1024:F2} GB），当前用在线音色兜底";
+        VoiceDownloadPercent = _voiceModelStore.IsModelReady ? 100 : 0;
+    }
+
+    /// <summary>
+    /// 手动下载/补全模型。
+    /// </summary>
+    [RelayCommand]
+    public async Task OnDownloadVoiceModel()
+    {
+        await DownloadVoiceModelAsync(silent: false);
+    }
+
+    private async Task DownloadVoiceModelAsync(bool silent)
+    {
+        if (IsVoiceDownloading)
+        {
+            return;
+        }
+
+        IsVoiceDownloading = true;
+        try
+        {
+            if (_voiceModelStore.IsModelReady)
+            {
+                RefreshVoiceStatus();
+                if (!silent)
+                {
+                    _ = ThemedMessageBox.ShowAsync("语音模型已经下载完整，不需要重复下载。", "AI 语音",
+                        MessageBoxButton.OK, ThemedMessageBox.MessageBoxIcon.Success);
+                }
+
+                return;
+            }
+
+            VoiceStatusText = "正在下载语音模型，1.2GB，取决于网速…";
+            var progress = new Progress<ModelDownloadProgress>(p =>
+            {
+                VoiceDownloadPercent = p.TotalFiles <= 0 ? 0 : (double)p.DoneFiles / p.TotalFiles * 100;
+                VoiceStatusText = $"正在下载语音模型：{p.DoneFiles}/{p.TotalFiles} 个文件，"
+                    + $"{p.DoneBytes / 1024.0 / 1024:F0} MB"
+                    + (p.TotalBytes > 0 ? $" / {p.TotalBytes / 1024.0 / 1024:F0} MB" : string.Empty);
+            });
+
+            await _voiceModelStore.EnsureAsync(progress);
+            RefreshVoiceStatus();
+            VoiceStatusText = "语音模型下载完成，首次合成会自动加载。";
+            if (!silent)
+            {
+                _ = ThemedMessageBox.ShowAsync("语音模型已下载完成。发送「语音 绮良良 你好」试试。", "AI 语音",
+                    MessageBoxButton.OK, ThemedMessageBox.MessageBoxIcon.Success);
+            }
+        }
+        catch (Exception exception)
+        {
+            VoiceStatusText = $"下载失败：{exception.Message}";
+            _ = ThemedMessageBox.ShowAsync($"语音模型下载失败：{exception.Message}", "AI 语音",
+                MessageBoxButton.OK, ThemedMessageBox.MessageBoxIcon.Error);
+        }
+        finally
+        {
+            IsVoiceDownloading = false;
+        }
     }
 }

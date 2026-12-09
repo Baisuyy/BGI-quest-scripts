@@ -50,6 +50,8 @@ using BetterGenshinImpact.Service.ExternalAccess.Logging;
 using BetterGenshinImpact.Service.Guide;
 using BetterGenshinImpact.Service.Search;
 using BetterGenshinImpact.Service.Instance;
+using BetterGenshinImpact.Service.Voice;
+using BetterGenshinImpact.Service.Voice.CosyVoice;
 using BetterGenshinImpact.GameTask.I18n;
 using BetterGenshinImpact.Service.I18n;
 using BetterGenshinImpact.Service.Interface;
@@ -457,6 +459,11 @@ public partial class App : Application
                 services.AddSingleton<RemoteTaskPlanRunner>();
                 services.AddSingleton<RemoteTaskCommandHandler>();
                 services.AddSingleton<RemoteTaskIntentResolver>();
+                // AI 语音：本地 CosyVoice3 走 ONNX Runtime，在线 Edge 音色做兜底
+                services.AddSingleton<CosyVoiceModelStore>();
+                services.AddSingleton<CosyVoiceEngine>();
+                services.AddSingleton<EdgeTtsClient>();
+                services.AddSingleton<VoiceSynthesisService>();
                 services.AddSingleton<QqBotService>();
                 services.AddHostedService(sp => sp.GetRequiredService<QqBotService>());
                 // 定时任务：按时间点或树脂阈值自动触发，与手动点开始同一条执行路径

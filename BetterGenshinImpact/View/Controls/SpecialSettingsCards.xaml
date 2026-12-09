@@ -419,6 +419,185 @@
             </StackPanel>
         </ui:CardExpander>
 
+        <!-- AI 语音：本地 CosyVoice3 角色音色 + 在线兜底；打开开关会自动下载 1.2GB 模型 -->
+        <ui:CardExpander Margin="0,0,0,12"
+                         ContentPadding="0"
+                         Icon="{ui:SymbolIcon Speaker224}">
+            <ui:CardExpander.Header>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <ui:TextBlock Grid.Row="0"
+                                  Grid.Column="0"
+                                  FontTypography="Body"
+                                  Text="AI 语音（角色音色）"
+                                  TextWrapping="Wrap" />
+                    <ui:TextBlock Grid.Row="1"
+                                  Grid.Column="0"
+                                  Margin="0,4,0,0"
+                                  Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                  Text="在 QQ 里发「语音 绮良良 今天辛苦了」就能收到角色语音；119 个音色来自「提瓦特神之嘴」"
+                                  TextWrapping="Wrap" />
+                    <ui:ToggleSwitch Grid.Row="0"
+                                     Grid.RowSpan="2"
+                                     Grid.Column="1"
+                                     Margin="0,0,36,0"
+                                     VerticalAlignment="Center"
+                                     IsChecked="{Binding VoiceEnabled, Mode=TwoWay}" />
+                </Grid>
+            </ui:CardExpander.Header>
+            <StackPanel>
+                <Grid Margin="16">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="2*" />
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,16,12">
+                        <ui:TextBlock FontTypography="Body" Text="合成引擎" />
+                        <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                      Text="自动：模型就绪时用本地，否则用在线近似音色"
+                                      TextWrapping="Wrap" />
+                    </StackPanel>
+                    <ComboBox Grid.Row="0" Grid.Column="1" Margin="0,0,36,12"
+                              SelectedValue="{Binding Config.RemoteTaskConfig.QqBotVoiceProvider, Mode=TwoWay}"
+                              SelectedValuePath="Tag">
+                        <ComboBoxItem Content="自动（本地优先）" Tag="auto" />
+                        <ComboBoxItem Content="只用本地 CosyVoice3" Tag="cosyvoice" />
+                        <ComboBoxItem Content="只用在线音色" Tag="edge" />
+                    </ComboBox>
+
+                    <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,16,12">
+                        <ui:TextBlock FontTypography="Body" Text="默认音色" />
+                        <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                      Text="指令里不写角色时用它"
+                                      TextWrapping="Wrap" />
+                    </StackPanel>
+                    <ComboBox Grid.Row="1" Grid.Column="1" Margin="0,0,36,12"
+                              MaxDropDownHeight="320"
+                              DisplayMemberPath="Name"
+                              ItemsSource="{Binding VoiceRoles}"
+                              SelectedValue="{Binding Config.RemoteTaskConfig.QqBotVoiceDefaultRole, Mode=TwoWay}"
+                              SelectedValuePath="Id" />
+
+                    <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,0,16,12">
+                        <ui:TextBlock FontTypography="Body" Text="语速与情绪" />
+                        <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                      Text="情绪只对在线音色里支持的发音人生效"
+                                      TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Grid Grid.Row="2" Grid.Column="1" Margin="0,0,36,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Slider Grid.Column="0"
+                                VerticalAlignment="Center"
+                                IsSnapToTickEnabled="True"
+                                Maximum="1.2"
+                                Minimum="0.8"
+                                TickFrequency="0.1"
+                                Value="{Binding Config.RemoteTaskConfig.QqBotVoiceSpeed, Mode=TwoWay}" />
+                        <ComboBox Grid.Column="1" Margin="12,0,0,0" Width="110"
+                                  SelectedValue="{Binding Config.RemoteTaskConfig.QqBotVoiceEmotion, Mode=TwoWay}"
+                                  SelectedValuePath="Tag">
+                            <ComboBoxItem Content="自然" Tag="" />
+                            <ComboBoxItem Content="开心" Tag="cheerful" />
+                            <ComboBoxItem Content="温柔" Tag="gentle" />
+                            <ComboBoxItem Content="严肃" Tag="serious" />
+                            <ComboBoxItem Content="难过" Tag="sad" />
+                            <ComboBoxItem Content="生气" Tag="angry" />
+                        </ComboBox>
+                    </Grid>
+
+                    <StackPanel Grid.Row="3" Grid.Column="0" Margin="0,0,16,0">
+                        <ui:TextBlock FontTypography="Body" Text="最长朗读字数" />
+                        <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                      Text="超出会被截断，避免几十秒的长语音"
+                                      TextWrapping="Wrap" />
+                    </StackPanel>
+                    <ui:NumberBox Grid.Row="3" Grid.Column="1" Margin="0,0,36,0"
+                                  Maximum="600" Minimum="20" SpinButtonPlacementMode="Compact"
+                                  Value="{Binding Config.RemoteTaskConfig.QqBotVoiceMaxChars, Mode=TwoWay, ValidatesOnNotifyDataErrors=True}" />
+                </Grid>
+                <Grid Margin="16,0,16,12">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="2*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,16,0">
+                        <ui:TextBlock FontTypography="Body" Text="在线音色网关" />
+                        <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                      Text="留空用默认公共实例；也可以填自建地址"
+                                      TextWrapping="Wrap" />
+                    </StackPanel>
+                    <ui:TextBox Grid.Row="0" Grid.Column="1" Margin="0,0,36,0"
+                                PlaceholderText="https://log.kelibb.top/tts"
+                                Text="{Binding Config.RemoteTaskConfig.QqBotVoiceTtsEndpoint, Mode=TwoWay}" />
+                </Grid>
+                <Separator Margin="-18,0" BorderThickness="0,1,0,0" />
+                <Grid Margin="16">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <ui:TextBlock Grid.Row="0" FontTypography="Body" Text="任务结束时语音播报" />
+                    <ui:TextBlock Grid.Row="1"
+                                  Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                  Text="只念标题和结果，不念中间的执行过程"
+                                  TextWrapping="Wrap" />
+                    <ui:ToggleSwitch Grid.Row="0"
+                                     Grid.RowSpan="2"
+                                     Grid.Column="1"
+                                     Margin="0,0,36,0"
+                                     IsChecked="{Binding Config.RemoteTaskConfig.QqBotVoiceAutoBroadcast, Mode=TwoWay}" />
+                </Grid>
+                <Separator Margin="-18,0" BorderThickness="0,1,0,0" />
+                <Grid Margin="16">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <ui:TextBlock Grid.Row="0" Grid.Column="0" FontTypography="Body" Text="本地语音模型" />
+                    <ui:TextBlock Grid.Row="1" Grid.Column="0" Margin="0,4,20,0"
+                                  Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                  Text="{Binding VoiceStatusText}"
+                                  TextWrapping="Wrap" />
+                    <ui:Button Grid.Row="0" Grid.RowSpan="2" Grid.Column="1"
+                               Margin="0,0,36,0" VerticalAlignment="Center"
+                               Command="{Binding DownloadVoiceModelCommand}"
+                               Content="下载 / 补全模型" />
+                    <ProgressBar Grid.Row="2" Grid.ColumnSpan="2" Height="4" Margin="0,10,36,0"
+                                 Maximum="100" Value="{Binding VoiceDownloadPercent}" />
+                </Grid>
+            </StackPanel>
+        </ui:CardExpander>
+
         <!-- 首页游戏一览：版本日历、当期卡池、版本活动、挑战刷新 -->
         <ui:CardExpander Margin="0,0,0,12"
                          ContentPadding="0"

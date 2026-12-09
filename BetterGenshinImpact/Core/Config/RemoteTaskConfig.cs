@@ -174,4 +174,65 @@ public partial class RemoteTaskConfig : ObservableValidator
     [NotifyDataErrorInfo]
     [Range(20, 200, ErrorMessage = "树脂阈值必须在 20 到 200 之间。")]
     private int _resinAlertThreshold = 160;
+
+    /// <summary>
+    /// 是否启用 AI 语音：允许机器人把文字念出来，也允许合成角色语音发到聊天里。
+    /// <para>
+    /// 关掉后所有语音指令都只回文字，不下载模型、不占内存。
+    /// </para>
+    /// </summary>
+    [ObservableProperty]
+    private bool _qqBotVoiceEnabled;
+
+    /// <summary>
+    /// 合成引擎：<c>auto</c> 本地模型就绪时用 CosyVoice3、否则用在线音色；
+    /// <c>cosyvoice</c> 只用本地；<c>edge</c> 只用在线。
+    /// </summary>
+    [ObservableProperty]
+    private string _qqBotVoiceProvider = "auto";
+
+    /// <summary>
+    /// 默认角色音色 id，例如 <c>dendro_077</c>（绮良良）。留空时用绮良良。
+    /// </summary>
+    [ObservableProperty]
+    private string _qqBotVoiceDefaultRole = "dendro_077";
+
+    /// <summary>
+    /// 语速倍率。0.8 偏慢、1.2 偏快，本地模型和在线音色都支持。
+    /// </summary>
+    [ObservableProperty]
+    [NotifyDataErrorInfo]
+    [Range(0.8, 1.2, ErrorMessage = "语速必须在 0.8 到 1.2 之间。")]
+    private double _qqBotVoiceSpeed = 1.0;
+
+    /// <summary>
+    /// 情绪：空串表示自然朗读，可选 <c>cheerful</c> / <c>sad</c> / <c>angry</c> / <c>gentle</c> / <c>serious</c>。
+    /// <para>在线音色只有部分发音人支持情绪，不支持时会忽略。</para>
+    /// </summary>
+    [ObservableProperty]
+    private string _qqBotVoiceEmotion = string.Empty;
+
+    /// <summary>
+    /// 单条语音最长朗读字数。超过会被截断，避免几十秒的长语音。
+    /// </summary>
+    [ObservableProperty]
+    [NotifyDataErrorInfo]
+    [Range(20, 600, ErrorMessage = "朗读字数必须在 20 到 600 之间。")]
+    private int _qqBotVoiceMaxChars = 180;
+
+    /// <summary>
+    /// 在线音色的语音网关地址。留空时用项目默认的公共实例。
+    /// <para>
+    /// 网关负责和微软朗读服务握手、签名与重试；自己搭一个也不复杂，返回 MP3 即可。
+    /// </para>
+    /// </summary>
+    [ObservableProperty]
+    private string _qqBotVoiceTtsEndpoint = "https://log.kelibb.top/tts";
+
+    /// <summary>
+    /// 任务结束时额外发一条语音播报。
+    /// <para>默认关闭：任务通知已经很频繁，语音只在主动要的时候发。</para>
+    /// </summary>
+    [ObservableProperty]
+    private bool _qqBotVoiceAutoBroadcast;
 }

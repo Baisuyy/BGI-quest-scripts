@@ -12,6 +12,8 @@ using BetterGenshinImpact.GameTask.SoloTask.Execution;
 using BetterGenshinImpact.Infrastructure.Network;
 using BetterGenshinImpact.Service.Instance;
 using BetterGenshinImpact.Service.Interface;
+using BetterGenshinImpact.Service.Voice;
+using BetterGenshinImpact.Service.Voice.CosyVoice;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
@@ -86,6 +88,11 @@ public sealed class QqBotService : IHostedService
     private readonly RemoteTaskPlanRunner _planRunner;
 
     /// <summary>
+    /// 语音合成服务。
+    /// </summary>
+    private readonly VoiceSynthesisService _voice;
+
+    /// <summary>
     /// 创建远程任务宿主。
     /// </summary>
     public QqBotService(
@@ -96,6 +103,7 @@ public sealed class QqBotService : IHostedService
         RemoteTaskPlanRunner planRunner,
         IHttpClientFactory httpClientFactory,
         InstanceService instanceService,
+        VoiceSynthesisService voice,
         ILogger<QqBotService> logger)
     {
         _configService = configService;
@@ -105,6 +113,7 @@ public sealed class QqBotService : IHostedService
         _planRunner = planRunner;
         _httpClientFactory = httpClientFactory;
         _instanceService = instanceService;
+        _voice = voice;
         _logger = logger;
     }
 
@@ -201,6 +210,12 @@ public sealed class QqBotService : IHostedService
         _lastChat = (message.Target, message.MessageId);
         PruneStalePending();
 
+        // 语音指令放在最前：它既不是任务，也不该走「/」的自由接管分支
+        if (await TryHandleVoiceAsync(message).ConfigureAwait(false))
+        {
+            return;
+        }
+
         RemoteTaskReply reply;
         await _commandGate.WaitAsync().ConfigureAwait(false);
         try
@@ -263,6 +278,127 @@ public sealed class QqBotService : IHostedService
         {
             RestartForUpdate();
         }
+    }
+
+    /// <summary>
+    /// 处理语音相关指令。返回 true 表示这条消息已经被语音分支消费，不再走任务解析。
+    /// <para>
+    /// 支持的写法：<c>语音列表</c>、<c>语音 绮良良 今天辛苦了</c>、<c>切换音色 雷电将军</c>。
+    /// 角色名可以省略，此时用设置里的默认音色。
+    /// </para>
+    /// </summary>
+    private async Task<bool> TryHandleVoiceAsync(QqBotIncomingMessage message)
+    {
+        var content = (message.Content ?? string.Empty).Trim();
+        var normalized = content.TrimStart('/');
+        var prefix = normalized.StartsWith("语音", StringComparison.Ordinal) ? "语音"
+            : normalized.StartsWith("音色", StringComparison.Ordinal) ? "音色"
+            : normalized.StartsWith("voice", StringComparison.OrdinalIgnoreCase) ? "voice"
+            : null;
+        if (prefix is null)
+        {
+            return false;
+        }
+
+        var config = _configService.Get().RemoteTaskConfig;
+        var rest = normalized[prefix.Length..].Trim();
+
+        if (!config.QqBotVoiceEnabled)
+        {
+            await ReplyAsync(
+                    message.Target,
+                    "AI 语音还没启用。\n到「设置 → 远程任务 → AI 语音」打开开关。",
+                    null,
+                    message.MessageId)
+                .ConfigureAwait(false);
+            return true;
+        }
+
+        if (rest.Length == 0 || rest is "列表" or "帮助" or "list" or "help")
+        {
+            var list = VoiceCatalog.Describe();
+            await ReplyAsync(
+                    message.Target,
+                    $"可用音色（{VoiceCatalog.Roles.Count} 个）：\n{list}\n\n用法：语音 角色名 要说的话",
+                    null,
+                    message.MessageId)
+                .ConfigureAwait(false);
+            return true;
+        }
+
+        if (rest.StartsWith("切换", StringComparison.Ordinal)
+            || rest.StartsWith("改用", StringComparison.Ordinal)
+            || rest.StartsWith("设置", StringComparison.Ordinal))
+        {
+            var target = rest[2..].Trim();
+            var picked = VoiceCatalog.Find(target);
+            if (picked is null)
+            {
+                await ReplyAsync(message.Target, $"没找到「{target}」这个音色。发送「语音列表」看看有哪些。", null, message.MessageId)
+                    .ConfigureAwait(false);
+                return true;
+            }
+
+            config.QqBotVoiceDefaultRole = picked.Id;
+            _configService.Save();
+            await ReplyAsync(message.Target, $"默认音色已切换为「{picked.Name}」。", null, message.MessageId)
+                .ConfigureAwait(false);
+            return true;
+        }
+
+        var role = VoiceCatalog.TrySplitRole(rest, out var pickedRole, out var speech) ? pickedRole : null;
+        if (role is null)
+        {
+            role = VoiceCatalog.Find(config.QqBotVoiceDefaultRole) ?? VoiceCatalog.Default;
+            speech = rest;
+        }
+
+        if (speech.Length == 0)
+        {
+            await ReplyAsync(message.Target, "要说点什么？格式：语音 角色名 内容", null, message.MessageId)
+                .ConfigureAwait(false);
+            return true;
+        }
+
+        var provider = _voice.ResolveProvider(config);
+        var hint = provider == VoiceSynthesisService.ProviderCosyVoice
+            ? $"正在用「{role.Name}」的声音合成，本地模型大约需要半分钟到一分钟…"
+            : $"正在用「{role.Name}」的近似音色合成…";
+        await ReplyAsync(message.Target, hint, null, message.MessageId).ConfigureAwait(false);
+
+        try
+        {
+            var clip = await _voice.SynthesizeAsync(speech, role, CancellationToken.None).ConfigureAwait(false);
+            var api = GetApi();
+            if (api is null)
+            {
+                return true;
+            }
+
+            await api.SendVoiceAsync(message.Target, clip.Audio, clip.FileName, message.MessageId)
+                .ConfigureAwait(false);
+            _logger.LogInformation(
+                "已回传语音：角色 {Role}，{Seconds:F1} 秒，{Bytes} KB",
+                role.Name,
+                clip.DurationSeconds,
+                clip.Audio.Length / 1024);
+        }
+        catch (OperationCanceledException)
+        {
+            throw;
+        }
+        catch (Exception exception)
+        {
+            _logger.LogWarning(exception, "语音合成失败");
+            await ReplyAsync(
+                    message.Target,
+                    $"语音合成失败：{exception.Message}\n可以在设置里改用在线音色，或检查模型是否下载完整。",
+                    null,
+                    null)
+                .ConfigureAwait(false);
+        }
+
+        return true;
     }
 
     /// <summary>
@@ -416,10 +552,38 @@ public sealed class QqBotService : IHostedService
                 _logger.LogInformation("被动回复结束通知失败，改用主动消息：{Message}", exception.Message);
                 await ReplyAsync(pending.Target, text, image, null).ConfigureAwait(false);
             }
+
+            // 语音播报只念标题，不念告警详情：几十字的播报比一串报错更适合听
+            if (config.QqBotVoiceEnabled && config.QqBotVoiceAutoBroadcast)
+            {
+                await BroadcastVoiceAsync(pending.Target, headline).ConfigureAwait(false);
+            }
         }
         catch (Exception exception)
         {
             _logger.LogError(exception, "回传任务结束通知失败");
+        }
+    }
+
+    /// <summary>
+    /// 用默认音色播报一句话。失败只记日志，不影响任务通知本身。
+    /// </summary>
+    private async Task BroadcastVoiceAsync(QqBotTarget target, string text)
+    {
+        try
+        {
+            var clip = await _voice.SynthesizeAsync(text, null, CancellationToken.None).ConfigureAwait(false);
+            var api = GetApi();
+            if (api is null)
+            {
+                return;
+            }
+
+            await api.SendVoiceAsync(target, clip.Audio, clip.FileName, null).ConfigureAwait(false);
+        }
+        catch (Exception exception)
+        {
+            _logger.LogDebug(exception, "任务结束语音播报失败");
         }
     }
 
