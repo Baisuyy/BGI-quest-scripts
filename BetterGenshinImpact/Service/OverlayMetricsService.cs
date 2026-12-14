@@ -1,4 +1,5 @@
 using BetterGenshinImpact.Core.Config;
+using BetterGenshinImpact.GameTask.QuestVoice;
 using BetterGenshinImpact.GameTask.Runtime;
 using BetterGenshinImpact.Platform.Wine;
 using BetterGenshinImpact.Service.Interface;
@@ -30,6 +31,9 @@ public sealed class OverlayMetricsService : IDisposable
 
     private readonly ILogger<OverlayMetricsService> _logger = App.GetLogger<OverlayMetricsService>();
     private readonly IConfigService? _configService = App.GetService<IConfigService>();
+
+    /// <summary>剧情配音服务，按需获取；未启动剧情配音时语音指标不占位。</summary>
+    private QuestVoiceService? _questVoiceService;
     private readonly object _locker = new();
     private readonly object _hardwareLocker = new();
     private readonly MaskWindowConfig? _maskWindowConfig;
@@ -270,6 +274,8 @@ public sealed class OverlayMetricsService : IDisposable
         AddMetric(items, config, triggerIntervalMs, OverlayMetricItem.MemoryUsage, _memoryUsage, value => $"{value:0}%");
         AddMetric(items, config, triggerIntervalMs, OverlayMetricItem.BgiMemoryUsage, GetBgiMemoryMb(), value => FormatMemory(value));
         AddMetric(items, config, triggerIntervalMs, OverlayMetricItem.BgiCpuUsage, GetBgiCpuPercent(), value => $"{value:F1}%");
+        // 剧情配音是文本型指标，独立于数值指标追加在最后，形成「语音」分组。
+        AddQuestVoiceMetrics(items, config);
 
         if (items.Count == 0)
         {
@@ -304,6 +310,94 @@ public sealed class OverlayMetricsService : IDisposable
         var display = new OverlayMetricDisplayItem(OverlayMetricItemDefaults.GetOverlayName(item), text.PadLeft(maxLength, FigureSpace),
             GetLevel(item, value.Value, triggerIntervalMs));
         items.Add((item, display));
+    }
+
+    /// <summary>
+    /// 追加剧情配音状态。配音未启动时整组隐藏，避免在指标栏留下无意义的占位。
+    /// </summary>
+    private void AddQuestVoiceMetrics(List<(OverlayMetricItem Item, OverlayMetricDisplayItem Display)> items, MaskWindowConfig config)
+    {
+        var stateEnabled = config.IsOverlayMetricEnabled(OverlayMetricItem.QuestVoiceState);
+        var characterEnabled = config.IsOverlayMetricEnabled(OverlayMetricItem.QuestVoiceCharacter);
+        if (!stateEnabled && !characterEnabled)
+        {
+            return;
+        }
+
+        var status = (_questVoiceService ??= App.GetService<QuestVoiceService>())?.Status;
+        if (status is null || !status.IsRunning)
+        {
+            return;
+        }
+
+        if (stateEnabled)
+        {
+            var (state, level) = DescribeQuestVoiceState(status);
+            AddTextMetric(items, OverlayMetricItem.QuestVoiceState, state, level);
+        }
+
+        if (characterEnabled && !string.IsNullOrWhiteSpace(status.Character) && status.Character != "—")
+        {
+            AddTextMetric(items, OverlayMetricItem.QuestVoiceCharacter, status.Character.Trim());
+        }
+    }
+
+    /// <summary>
+    /// 文本型指标同样按历史最长显示宽度补齐，中文按两个数字宽度计算，避免切换台词角色时指标栏左右抖动。
+    /// </summary>
+    private void AddTextMetric(List<(OverlayMetricItem Item, OverlayMetricDisplayItem Display)> items,
+        OverlayMetricItem item, string text, OverlayMetricLevel level = OverlayMetricLevel.Normal)
+    {
+        var maxWidth = Math.Max(DisplayWidth(text), _maxValueLengths.GetValueOrDefault(item));
+        _maxValueLengths[item] = maxWidth;
+        items.Add((item, new OverlayMetricDisplayItem(OverlayMetricItemDefaults.GetOverlayName(item),
+            PadToDisplayWidth(text, maxWidth), level)));
+    }
+
+    private static (string Text, OverlayMetricLevel Level) DescribeQuestVoiceState(QuestVoiceStatus status)
+    {
+        if (!string.IsNullOrEmpty(status.Error) || status.OverallStatusState == QuestVoiceStageState.Failed)
+        {
+            return ("异常", OverlayMetricLevel.Critical);
+        }
+
+        if (status.PlaybackStage == QuestVoiceStageState.InProgress)
+        {
+            return ("播放", OverlayMetricLevel.Normal);
+        }
+
+        if (status.TtsStage == QuestVoiceStageState.InProgress)
+        {
+            return ("合成", OverlayMetricLevel.Normal);
+        }
+
+        if (status.OcrStage == QuestVoiceStageState.InProgress
+            || status.SceneStage == QuestVoiceStageState.InProgress
+            || status.SpeakerStage == QuestVoiceStageState.InProgress
+            || status.RoutingStage == QuestVoiceStageState.InProgress)
+        {
+            return ("识别", OverlayMetricLevel.Normal);
+        }
+
+        return ("空闲", OverlayMetricLevel.Normal);
+    }
+
+    private static int DisplayWidth(string text)
+    {
+        var width = 0;
+        foreach (var c in text)
+        {
+            // CJK 等全角字符按两个数字宽度计，其余按一个字符位计。
+            width += c >= 0x2E80 ? 2 : 1;
+        }
+
+        return width;
+    }
+
+    private static string PadToDisplayWidth(string text, int width)
+    {
+        var pad = width - DisplayWidth(text);
+        return pad > 0 ? text.PadRight(text.Length + pad, FigureSpace) : text;
     }
 
     /// <summary>

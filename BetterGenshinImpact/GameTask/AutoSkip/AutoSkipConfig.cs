@@ -106,6 +106,18 @@ public partial class AutoSkipConfig : ObservableObject
     /// </summary>
     [ObservableProperty]
     private int _beforeClickConfirmDelay = 0;
+
+    /// <summary>
+    /// 快速跳过对话时，若剧情配音正在为当前台词合成或播放语音，先等这句配音结束再跳过
+    /// </summary>
+    [ObservableProperty]
+    private bool _waitQuestVoiceEnabled = true;
+
+    /// <summary>
+    /// 等待剧情配音结束的最大等待时间（秒），超时后恢复快速跳过，避免配音异常时卡住剧情
+    /// </summary>
+    [ObservableProperty]
+    private int _waitQuestVoiceMaxWaitSeconds = 30;
     
     /// <summary>
     /// 自动领取每日委托奖励

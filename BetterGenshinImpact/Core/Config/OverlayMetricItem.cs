@@ -14,7 +14,9 @@ public enum OverlayMetricItem
     GpuUsage,
     MemoryUsage,
     BgiMemoryUsage,
-    BgiCpuUsage
+    BgiCpuUsage,
+    QuestVoiceState,
+    QuestVoiceCharacter
 }
 
 /// <summary>
@@ -32,7 +34,10 @@ public enum OverlayMetricGroup
     System,
 
     /// <summary>BetterGI 进程自身的资源占用</summary>
-    Bgi
+    Bgi,
+
+    /// <summary>剧情配音的运行状态</summary>
+    Voice
 }
 
 public static class OverlayMetricItemDefaults
@@ -48,7 +53,9 @@ public static class OverlayMetricItemDefaults
         OverlayMetricItem.CpuUsage,
         OverlayMetricItem.MemoryUsage,
         OverlayMetricItem.BgiMemoryUsage,
-        OverlayMetricItem.BgiCpuUsage
+        OverlayMetricItem.BgiCpuUsage,
+        OverlayMetricItem.QuestVoiceState,
+        OverlayMetricItem.QuestVoiceCharacter
     ];
 
     public static Dictionary<string, bool> CreateDefaultItems()
@@ -80,6 +87,8 @@ public static class OverlayMetricItemDefaults
             OverlayMetricItem.MemoryUsage => "内存占用",
             OverlayMetricItem.BgiMemoryUsage => "BGI内存",
             OverlayMetricItem.BgiCpuUsage => "BGI CPU",
+            OverlayMetricItem.QuestVoiceState => "剧情配音状态",
+            OverlayMetricItem.QuestVoiceCharacter => "剧情配音角色",
             _ => item.ToString()
         };
     }
@@ -94,6 +103,7 @@ public static class OverlayMetricItemDefaults
             OverlayMetricItem.GameFps => OverlayMetricGroup.Game,
             OverlayMetricItem.CpuUsage or OverlayMetricItem.GpuUsage or OverlayMetricItem.MemoryUsage => OverlayMetricGroup.System,
             OverlayMetricItem.BgiMemoryUsage or OverlayMetricItem.BgiCpuUsage => OverlayMetricGroup.Bgi,
+            OverlayMetricItem.QuestVoiceState or OverlayMetricItem.QuestVoiceCharacter => OverlayMetricGroup.Voice,
             _ => OverlayMetricGroup.Recognition
         };
     }
@@ -109,6 +119,7 @@ public static class OverlayMetricItemDefaults
             OverlayMetricGroup.Recognition => "识别",
             OverlayMetricGroup.System => "系统",
             OverlayMetricGroup.Bgi => "BGI",
+            OverlayMetricGroup.Voice => "语音",
             _ => group.ToString()
         };
     }
@@ -127,6 +138,8 @@ public static class OverlayMetricItemDefaults
             OverlayMetricItem.CpuUsage or OverlayMetricItem.BgiCpuUsage => "CPU",
             OverlayMetricItem.GpuUsage => "GPU",
             OverlayMetricItem.MemoryUsage or OverlayMetricItem.BgiMemoryUsage => "内存",
+            OverlayMetricItem.QuestVoiceState => "状态",
+            OverlayMetricItem.QuestVoiceCharacter => "角色",
             _ => GetDisplayName(item)
         };
     }
@@ -144,6 +157,8 @@ public static class OverlayMetricItemDefaults
             OverlayMetricItem.MemoryUsage => "系统内存占用率，读取不到时自动隐藏。",
             OverlayMetricItem.BgiMemoryUsage => "BetterGI 进程自身的专用工作集，与任务管理器“内存”列一致（不含 WebView2 子进程）。",
             OverlayMetricItem.BgiCpuUsage => "BetterGI 进程自身占用的 CPU 使用率。",
+            OverlayMetricItem.QuestVoiceState => "剧情配音当前阶段：识别、合成、播放或异常；未启动剧情配音时不显示。",
+            OverlayMetricItem.QuestVoiceCharacter => "剧情配音最近识别的对白角色，未识别到角色时不显示。",
             _ => string.Empty
         };
     }

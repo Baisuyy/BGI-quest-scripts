@@ -10,6 +10,7 @@ using BetterGenshinImpact.GameTask.AutoSkip.Model;
 using BetterGenshinImpact.GameTask.Common;
 using BetterGenshinImpact.GameTask.Common.Element.Assets;
 using BetterGenshinImpact.GameTask.Model.Area;
+using BetterGenshinImpact.GameTask.QuestVoice;
 using BetterGenshinImpact.GameTask.Runtime;
 using BetterGenshinImpact.Helpers;
 using BetterGenshinImpact.Service;
@@ -106,6 +107,16 @@ public partial class AutoSkipTrigger : ITaskTrigger
     /// 剧情简介展示器
     /// </summary>
     private SynopsisDisplayer? _synopsisDisplayer;
+
+    /// <summary>
+    /// 剧情配音服务，按需获取；用于在快速跳过时避让正在播放/合成的配音
+    /// </summary>
+    private QuestVoiceService? _questVoiceService;
+
+    /// <summary>
+    /// 本轮开始等待配音播完的时间，配音不忙时清空
+    /// </summary>
+    private DateTime _questVoiceWaitSince = DateTime.MinValue;
     
     private static RecognitionObject GetRecognitionObject(string objectName, ImageRegion region)
     {
@@ -369,7 +380,7 @@ public partial class AutoSkipTrigger : ITaskTrigger
                 _synopsisDisplayer?.CatchDialogue(content.CaptureRectArea);
             }
 
-            if (_config.QuicklySkipConversationsEnabled)
+            if (_config.QuicklySkipConversationsEnabled && !ShouldWaitQuestVoice())
             {
                 if (_config.BeforeClickConfirmDelay > 0)
                 {
@@ -1041,6 +1052,42 @@ public partial class AutoSkipTrigger : ITaskTrigger
         RefreshOperationMode();
         _chooseOptionWaitRecheckUntil = DateTime.Now.AddMilliseconds(1200);
         _logger.LogDebug("自动剧情：选项等待结束，放弃本轮旧识别结果，等待下一帧重新判断选项与前后台状态");
+        return true;
+    }
+
+    /// <summary>
+    /// 剧情配音正在为当前台词合成或播放语音时暂缓快速跳过，等这句配音播完再继续，避免台词被跳过。
+    /// 配音未启动、配置关闭或超过最大等待时间时立即放行，防止配音异常卡住剧情。
+    /// </summary>
+    private bool ShouldWaitQuestVoice()
+    {
+        if (!_config.WaitQuestVoiceEnabled)
+        {
+            _questVoiceWaitSince = DateTime.MinValue;
+            return false;
+        }
+
+        var status = (_questVoiceService ??= App.GetService<QuestVoiceService>())?.Status;
+        var busy = status is { IsRunning: true }
+                   && (status.TtsStage == QuestVoiceStageState.InProgress
+                       || status.PlaybackStage == QuestVoiceStageState.InProgress);
+        if (!busy)
+        {
+            _questVoiceWaitSince = DateTime.MinValue;
+            return false;
+        }
+
+        if (_questVoiceWaitSince == DateTime.MinValue)
+        {
+            _questVoiceWaitSince = DateTime.Now;
+        }
+
+        var maxWaitSeconds = Math.Clamp(_config.WaitQuestVoiceMaxWaitSeconds, 0, 600);
+        if (maxWaitSeconds <= 0 || (DateTime.Now - _questVoiceWaitSince).TotalSeconds >= maxWaitSeconds)
+        {
+            return false;
+        }
+
         return true;
     }
 
