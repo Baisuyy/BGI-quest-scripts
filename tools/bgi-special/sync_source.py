@@ -85,15 +85,10 @@ KEEP = (
     "BetterGenshinImpact/View/Pages/SearchResultPage.xaml",
     "BetterGenshinImpact/View/Pages/SearchResultPage.xaml.cs",
     "BetterGenshinImpact/ViewModel/Pages/SearchResultPageViewModel.cs",
-    # 插件市场
+    # 插件市场（旧）：索引模型与配置仍保留；页面/卡片 VM 已交由上游官方插件商店提供，
+    # 不再列入 KEEP，跟随上游更新。
     "BetterGenshinImpact/Core/Plugins/Market/",
     "BetterGenshinImpact/Core/Config/PluginMarketConfig.cs",
-    "BetterGenshinImpact/ViewModel/Pages/Plugins/PluginMarketItemViewModel.cs",
-    # 插件页的界面与 VM 由特别版自己维护：页签、市场卡片改动太大，
-    # 做不成锚点补丁。上游改这两个文件时不会自动跟进来，同步会打印冲突提醒，
-    # 需要人工比对一次再决定要不要合并。
-    "BetterGenshinImpact/View/Pages/PluginsPage.xaml",
-    "BetterGenshinImpact/ViewModel/Pages/Plugins/PluginsPageViewModel.cs",
     "plugin-market/",
     # 路径进度（断点续跑）
     "BetterGenshinImpact/GameTask/AutoPathing/PathProgressStore.cs",

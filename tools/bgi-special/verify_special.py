@@ -35,10 +35,9 @@ MUST_EXIST = (
     "BetterGenshinImpact/Core/Pathing/",
     "BetterGenshinImpact/GameTask/AutoPathing/PathProgressStore.cs",
     "Test/BetterGenshinImpact.UnitTest/HelperTests/RepeatSuppressorSinkTests.cs",
-    # 插件市场：索引模型、下载校验、卡片 VM，以及索引文件本身
+    # 旧插件市场：索引模型与配置（市场卡片 VM 与页面已由上游官方插件商店替代，不再保留）
     "BetterGenshinImpact/Core/Plugins/Market/",
     "BetterGenshinImpact/Core/Config/PluginMarketConfig.cs",
-    "BetterGenshinImpact/ViewModel/Pages/Plugins/PluginMarketItemViewModel.cs",
     "plugin-market/index.json",
     # 设置页的特别版卡片与日志策略（2026-11-26 同步把这两块从上游文件里吃掉了）
     "BetterGenshinImpact/View/Controls/SpecialSettingsCards.xaml",
@@ -100,7 +99,7 @@ MUST_CONTAIN = (
     ("BetterGenshinImpact/Core/Config/Global.cs",
      "public static string StripSpecialSuffix", "版本后缀剥离已公开"),
     ("BetterGenshinImpact/Core/Plugins/Hosting/PluginCompatibility.cs",
-     "StripSpecialSuffix(Global.Version)", "插件版本比较剥后缀"),
+     "Global.StripSpecialSuffix(", "插件版本比较剥后缀"),
     # 同步闸门本身：核心文件三方比较 + 基线传入，缺一条这道闸就形同虚设
     ("tools/bgi-special/sync_source.py",
      "def review_core", "核心文件三方比较"),
@@ -130,13 +129,13 @@ MUST_CONTAIN = (
     # 版本需求比较：上游文件，改一次被冲一次
     ("BetterGenshinImpact/Core/Config/Global.cs",
      "IsRequirementMet", "版本需求比较"),
-    # 插件市场：PluginsPage 的两个文件由特别版自己维护（见 KEEP 注释）
+    # 插件市场：页面与列表已由上游官方插件商店实现（PluginStoreView / PluginStoreViewModel）
     ("BetterGenshinImpact/App.xaml.cs",
      "AddSingleton<PluginMarketClient>", "插件市场注册"),
     ("BetterGenshinImpact/View/Pages/PluginsPage.xaml",
-     "插件市场", "插件页市场页签"),
+     "PluginStoreView", "插件页市场页签"),
     ("BetterGenshinImpact/ViewModel/Pages/Plugins/PluginsPageViewModel.cs",
-     "MarketItems", "插件市场列表"),
+     "PluginStoreViewModel", "插件市场列表"),
     # 首页游戏一览：HomePage.xaml 是上游文件，插的那行由 patch_special 第 19 节补回
     ("BetterGenshinImpact/View/Pages/HomePage.xaml",
      "<controls:GameOverviewPanel", "首页游戏一览面板引用"),
