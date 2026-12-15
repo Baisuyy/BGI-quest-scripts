@@ -254,7 +254,9 @@ internal sealed class InstanceConnection : IAsyncDisposable
         {
             if (!linkedCancellationTokenSource.IsCancellationRequested)
             {
-                _logger.LogDebug(exception, "实例命名管道连接已断开");
+                // 对端正常关闭或进程退出都会走到这里，属于预期内的断开：
+                // 只记一行原因，避免把整段 Pipe is broken 堆栈写进上传日志。
+                _logger.LogDebug("实例命名管道连接已断开：{Type}: {Message}", exception.GetType().Name, exception.Message);
             }
         }
         finally

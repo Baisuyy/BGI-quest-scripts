@@ -191,8 +191,10 @@ public class TpTask : ITpTask
         NeighborSafetyDistance,
     }
 
-    private sealed class TeleportPanelNotOpenedException(string message) : TpPointNotActivate(message)
+    private sealed class TeleportPanelNotOpenedException(string message, string? targetTpId = null) : TpPointNotActivate(message)
     {
+        /// <summary>未能打开交互面板的传送点 Id，供上层换点重试。</summary>
+        public string? TargetTpId { get; } = targetTpId;
     }
 
     private sealed class TeleportTargetContext
@@ -433,7 +435,8 @@ public class TpTask : ITpTask
         double tpX,
         double tpY,
         string mapName = "Teyvat",
-        bool force = false)
+        bool force = false,
+        IReadOnlySet<string>? excludedTpIds = null)
     {
         ClearRememberedAreaSwitchCenterPoint();
 
@@ -441,7 +444,7 @@ public class TpTask : ITpTask
         await OpenBigMapUi(1, mapName);
         await SwitchToGroundMapLayerIfNeeded();
 
-        var target = ResolveTeleportTarget(tpX, tpY, mapName, force);
+        var target = ResolveTeleportTarget(tpX, tpY, mapName, force, excludedTpIds);
         LogTeleportTarget(target);
         await SwitchToTeleportTargetMap(target);
 
@@ -454,9 +457,25 @@ public class TpTask : ITpTask
         return (target.X, target.Y);
     }
 
-    private TeleportTargetContext ResolveTeleportTarget(double tpX, double tpY, string mapName, bool force)
+    private TeleportTargetContext ResolveTeleportTarget(
+        double tpX,
+        double tpY,
+        string mapName,
+        bool force,
+        IReadOnlySet<string>? excludedTpIds = null)
     {
-        var nTpPoints = GetNearestNTpPoints(tpX, tpY, mapName, 2);
+        var excludedCount = excludedTpIds?.Count ?? 0;
+        var nTpPoints = GetNearestNTpPoints(tpX, tpY, mapName, 2 + excludedCount);
+        if (excludedCount > 0)
+        {
+            nTpPoints = nTpPoints.Where(tp => !excludedTpIds!.Contains(tp.Id)).ToList();
+            if (nTpPoints.Count < 2)
+            {
+                // 可替代的传送点不够时退回原始最近点，避免取不到 NearTp 计算出错。
+                nTpPoints = GetNearestNTpPoints(tpX, tpY, mapName, 2);
+            }
+        }
+
         var targetTp = nTpPoints[0];
         var nearTp = nTpPoints[1];
         var (x, y, country) = force ? (tpX, tpY, null) : (targetTp.X, targetTp.Y, targetTp.Country);
@@ -973,7 +992,7 @@ public class TpTask : ITpTask
         }
 
         // 面板始终未出现：点空，或点到未激活点/标点且未弹出可交互面板。
-        throw new TeleportPanelNotOpenedException("点击传送点后未出现交互面板，可能是传送点未激活");
+        throw new TeleportPanelNotOpenedException("点击传送点后未出现交互面板，可能是传送点未激活", target.TargetTp.Id);
     }
 
     private async Task<bool> WaitForTeleportPanelAndConfirm(GiTpPosition? targetTp)
@@ -1270,21 +1289,27 @@ public class TpTask : ITpTask
 
     private async Task<(double, double)> TpWithRetries(double tpX, double tpY, string mapName, bool force)
     {
+        var excludedTpIds = new HashSet<string>();
         for (var i = 0; i < 3; i++)
         {
             try
             {
-                return await TpOnce(tpX, tpY, mapName, force);
+                return await TpOnce(tpX, tpY, mapName, force, excludedTpIds);
             }
             catch (TeleportPanelNotOpenedException e)
             {
-                // 同一视野内点击后未出现面板，重试只会重复点击同一位置。
-                
-                // 抛出异常按下 ESC 退出大地图，避免影响后续路径追踪任务
+                // 先按 ESC 退出可能残留的详情面板/大地图，避免影响后续操作
                 InputHub.Foreground.Keyboard.KeyPress(User32.VK.VK_ESCAPE);
                 await _runtime.Delay(300, ct);
-                
-                throw;
+
+                // 点到未激活点或点空时，重试同一个点只会得到同样的结果。
+                // 排除该点，改用次近的传送点再试一次，避免直接中断整个脚本组。
+                if (string.IsNullOrWhiteSpace(e.TargetTpId) || !excludedTpIds.Add(e.TargetTpId) || excludedTpIds.Count >= 2)
+                {
+                    throw;
+                }
+
+                Logger.LogWarning("传送点点击后未出现交互面板，改用次近传送点重试：{Message}", e.Message);
             }
             catch (TpPointNotActivate e)
             {
