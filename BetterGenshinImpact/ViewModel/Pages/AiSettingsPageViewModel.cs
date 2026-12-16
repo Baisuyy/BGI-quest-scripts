@@ -167,6 +167,22 @@ public partial class AiSettingsPageViewModel : ObservableObject, IViewModel
     [RelayCommand]
     private void Clear() => Output = "";
 
+    [RelayCommand]
+    private void CopyOutput()
+    {
+        try
+        {
+            if (!string.IsNullOrEmpty(Output))
+            {
+                Clipboard.SetText(Output);
+            }
+        }
+        catch
+        {
+            // 剪贴板被占用时忽略，不影响当前任务
+        }
+    }
+
     /// <summary>
     /// 打开游戏内的常驻小面板。与热键 <c>Ctrl+Alt+A</c> 是同一个窗口。
     /// </summary>

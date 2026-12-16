@@ -79,67 +79,72 @@
 
             <!--  版本日历：整条横过来，左侧版本号，右侧剩余时间  -->
             <Border Margin="16,16,16,0"
-                    Padding="16,12"
+                    Padding="16,14,16,12"
                     CornerRadius="10"
                     BorderThickness="1"
-                    BorderBrush="{ui:ThemeResource CardStrokeColorDefaultBrush}">
-                <Border.Background>
-                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                        <GradientStop Offset="0" Color="#26D9B45B" />
-                        <GradientStop Offset="1" Color="#08D9B45B" />
-                    </LinearGradientBrush>
-                </Border.Background>
+                    BorderBrush="{ui:ThemeResource CardStrokeColorDefaultBrush}"
+                    Background="{ui:ThemeResource CardBackgroundFillColorDefaultBrush}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="3" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Border Grid.Column="0"
+                            Margin="0,0,12,0"
+                            Background="#D9B45B"
+                            CornerRadius="2" />
+                    <StackPanel Grid.Column="1">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
 
-                <StackPanel>
-                    <Grid>
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="Auto" />
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="Auto" />
-                        </Grid.ColumnDefinitions>
+                            <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                                <TextBlock VerticalAlignment="Bottom"
+                                           FontSize="12"
+                                           Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                           Text="版本" />
+                                <TextBlock Margin="6,0,0,0"
+                                           FontSize="26"
+                                           FontWeight="SemiBold"
+                                           Foreground="#D9B45B"
+                                           Text="{Binding GameVersionNumber}" />
+                            </StackPanel>
 
-                        <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
-                            <TextBlock FontSize="12"
+                            <TextBlock Grid.Column="1"
+                                       Margin="12,0,12,0"
+                                       VerticalAlignment="Center"
+                                       FontSize="13.5"
                                        Foreground="{ui:ThemeResource TextFillColorSecondaryBrush}"
-                                       Text="版本"
-                                       VerticalAlignment="Bottom" />
-                            <TextBlock Margin="6,0,0,0"
-                                       FontSize="24"
-                                       FontWeight="SemiBold"
-                                       Text="{Binding GameVersionNumber}" />
-                        </StackPanel>
+                                       Text="{Binding GameVersionTitle}"
+                                       TextTrimming="CharacterEllipsis" />
 
-                        <TextBlock Grid.Column="1"
-                                   Margin="12,0,12,0"
-                                   VerticalAlignment="Center"
-                                   FontSize="14"
-                                   Foreground="{ui:ThemeResource TextFillColorSecondaryBrush}"
-                                   Text="{Binding GameVersionTitle}"
-                                   TextTrimming="CharacterEllipsis" />
+                            <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                                <TextBlock HorizontalAlignment="Right"
+                                           FontSize="10.5"
+                                           Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                           Text="剩余" />
+                                <TextBlock HorizontalAlignment="Right"
+                                           FontSize="15"
+                                           FontWeight="SemiBold"
+                                           Text="{Binding GameVersionRemaining}" />
+                            </StackPanel>
+                        </Grid>
 
-                        <StackPanel Grid.Column="2" VerticalAlignment="Center">
-                            <TextBlock HorizontalAlignment="Right"
-                                       FontSize="11"
-                                       Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
-                                       Text="剩余" />
-                            <TextBlock HorizontalAlignment="Right"
-                                       FontSize="15"
-                                       FontWeight="SemiBold"
-                                       Text="{Binding GameVersionRemaining}" />
-                        </StackPanel>
-                    </Grid>
+                        <ProgressBar Margin="0,12,0,0"
+                                     Foreground="#D9B45B"
+                                     Style="{StaticResource SlimProgressBar}"
+                                     Value="{Binding GameVersionProgress, Mode=OneWay}" />
 
-                    <ProgressBar Margin="0,10,0,0"
-                                 Foreground="#D9B45B"
-                                 Style="{StaticResource SlimProgressBar}"
-                                 Value="{Binding GameVersionProgress, Mode=OneWay}" />
-
-                    <TextBlock Margin="0,8,0,0"
-                               FontSize="11"
-                               Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
-                               Text="{Binding GameVersionFooter}"
-                               TextWrapping="Wrap" />
-                </StackPanel>
+                        <TextBlock Margin="0,8,0,0"
+                                   FontSize="11"
+                                   Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
+                                   Text="{Binding GameVersionFooter}"
+                                   TextWrapping="Wrap" />
+                    </StackPanel>
+                </Grid>
             </Border>
 
             <!--  当期祈愿；每个分区都能单独收起，首页不至于一直很长  -->
@@ -161,7 +166,7 @@
                     </StackPanel>
                 </Expander.Header>
 
-                <ItemsControl Margin="0,8,0,0" ItemsSource="{Binding GamePools}">
+                <ItemsControl Margin="0,10,0,0" ItemsSource="{Binding GamePools}">
                     <ItemsControl.ItemsPanel>
                         <ItemsPanelTemplate>
                             <UniformGrid Columns="2" />
@@ -169,8 +174,8 @@
                     </ItemsControl.ItemsPanel>
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
-                            <Border Margin="0,0,8,8"
-                                    Padding="10"
+                            <Border Margin="0,0,10,10"
+                                    Padding="12"
                                     CornerRadius="10"
                                     BorderThickness="1"
                                     BorderBrush="{ui:ThemeResource CardStrokeColorDefaultBrush}"
@@ -266,8 +271,8 @@
                                                    Foreground="{ui:ThemeResource TextFillColorSecondaryBrush}"
                                                    Text="{Binding Title}"
                                                    TextTrimming="CharacterEllipsis" />
-                                        <TextBlock Margin="0,2,0,0"
-                                                   FontSize="17"
+                                        <TextBlock Margin="0,3,0,0"
+                                                   FontSize="16"
                                                    FontWeight="SemiBold"
                                                    Text="{Binding FiveStarLine}"
                                                    TextTrimming="CharacterEllipsis"
@@ -310,7 +315,7 @@
                                             </ItemsControl.Style>
                                         </ItemsControl>
 
-                                        <TextBlock Margin="0,6,0,0"
+                                        <TextBlock Margin="0,8,0,0"
                                                    FontSize="12"
                                                    FontWeight="SemiBold"
                                                    Text="{Binding Remaining}">
@@ -350,11 +355,11 @@
                     </StackPanel>
                 </Expander.Header>
 
-                <ItemsControl Margin="0,8,0,0" ItemsSource="{Binding GameActivities}">
+                <ItemsControl Margin="0,10,0,0" ItemsSource="{Binding GameActivities}">
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
-                            <Grid Height="30" Margin="0,0,0,6">
-                                <Border CornerRadius="6"
+                            <Grid Height="32" Margin="0,0,0,8">
+                                <Border CornerRadius="8"
                                         BorderThickness="1"
                                         BorderBrush="{ui:ThemeResource CardStrokeColorDefaultBrush}"
                                         Background="{ui:ThemeResource CardBackgroundFillColorDefaultBrush}" />
@@ -417,7 +422,7 @@
                     </StackPanel>
                 </Expander.Header>
 
-                <ItemsControl Margin="0,8,0,0" ItemsSource="{Binding GameChallenges}">
+                <ItemsControl Margin="0,10,0,0" ItemsSource="{Binding GameChallenges}">
                     <ItemsControl.ItemsPanel>
                         <ItemsPanelTemplate>
                             <UniformGrid Columns="3" />
@@ -425,8 +430,8 @@
                     </ItemsControl.ItemsPanel>
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
-                            <Border Margin="0,0,8,0"
-                                    Padding="10"
+                            <Border Margin="0,0,10,10"
+                                    Padding="12"
                                     CornerRadius="10"
                                     BorderThickness="1"
                                     BorderBrush="{ui:ThemeResource CardStrokeColorDefaultBrush}"

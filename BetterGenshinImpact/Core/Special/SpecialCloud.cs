@@ -32,6 +32,10 @@ public sealed class SpecialCloudUpdate
 
     [JsonProperty("download_url")] public string DownloadUrl { get; set; } = "";
 
+    [JsonProperty("fallback_url")] public string FallbackUrl { get; set; } = "";
+
+    [JsonProperty("release_url")] public string ReleaseUrl { get; set; } = "";
+
     [JsonProperty("sha256")] public string Sha256 { get; set; } = "";
 
     [JsonProperty("size")] public long Size { get; set; }

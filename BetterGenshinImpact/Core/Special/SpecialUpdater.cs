@@ -672,11 +672,28 @@ public static class SpecialUpdater
             message += "这是强制更新，请尽快升级。\n\n";
         }
 
-        message += "是否现在打开下载页？";
+        string fallback = (update.FallbackUrl ?? string.Empty).Trim();
+        bool hasFallback = fallback.Length > 0
+                           && !string.Equals(fallback, update.DownloadUrl, StringComparison.OrdinalIgnoreCase);
+        message += hasFallback
+            ? "是否现在打开 GitHub 下载页？（打不开可改用网盘兜底）"
+            : "是否现在打开下载页？";
         var open = await ThemedMessageBox.QuestionAsync(message, "发现新版本", MessageBoxButton.YesNo);
         if (open == MessageBoxResult.Yes)
         {
             Open(update.DownloadUrl);
+            return;
+        }
+
+        if (hasFallback)
+        {
+            var useFallback = await ThemedMessageBox.QuestionAsync(
+                "GitHub 下载页打不开？改用移动云盘分享页下载（需要登录网盘，安装包在分发目录）。",
+                "网盘兜底", MessageBoxButton.YesNo);
+            if (useFallback == MessageBoxResult.Yes)
+            {
+                Open(fallback);
+            }
         }
     }
 
