@@ -222,6 +222,24 @@ public static class SpecialUpdater
         bool manual = option.Trigger == UpdateTrigger.Manual;
         string current = CurrentVersion();
 
+        // 云控优先：更新与公告都从自建 loghub 取；不可用时自动回退下面的 GitHub 流程
+        var cloud = await SpecialCloud.FetchManifestAsync(
+            httpClientFactory, current, ChannelName(option.Channel), logger).ConfigureAwait(true);
+        if (cloud?.Update is { } cloudUpdate
+            && !string.IsNullOrWhiteSpace(cloudUpdate.Version)
+            && !string.IsNullOrWhiteSpace(cloudUpdate.DownloadUrl)
+            && CompareVersion(cloudUpdate.Version, current) > 0)
+        {
+            await HandleCloudUpdateAsync(cloudUpdate, current, manual, logger).ConfigureAwait(true);
+            await SpecialCloud.ShowUnreadNoticesAsync(httpClientFactory, cloud.Notices, logger).ConfigureAwait(true);
+            return true;
+        }
+
+        if (!manual)
+        {
+            await SpecialCloud.ShowUnreadNoticesAsync(httpClientFactory, cloud?.Notices, logger).ConfigureAwait(true);
+        }
+
         var (releases, error) = await FetchReleasesAsync(httpClientFactory, logger).ConfigureAwait(false);
         if (releases == null)
         {
@@ -617,6 +635,51 @@ public static class SpecialUpdater
         }
     }
 
+    private static string ChannelName(UpdateChannel channel)
+    {
+        return channel == UpdateChannel.Alpha ? "beta" : "stable";
+    }
+
+    /// <summary>
+    ///     处理云控下发的更新。自动检查时同一版本只提醒一次（强制更新除外），
+    ///     手动检查每次都弹。确认后打开下载页，链接由后台发布记录决定。
+    /// </summary>
+    private static async Task HandleCloudUpdateAsync(
+        SpecialCloudUpdate update, string current, bool manual, ILogger logger)
+    {
+        if (!manual && !update.Required)
+        {
+            string? notified = App.GetService<IConfigService>()?.Get()?.CommonConfig.LastNotifiedSpecialVersion;
+            if (string.Equals(notified, update.Version, StringComparison.OrdinalIgnoreCase))
+            {
+                logger.LogInformation("云控版本 {Version} 已提醒过，跳过本次弹窗", update.Version);
+                return;
+            }
+
+            RememberNotified(update.Version, logger);
+            logger.LogInformation("云控下发新版本 {Version}（当前 {Current}），弹出更新提示", update.Version, current);
+        }
+
+        string message = $"特别版最新发布：{update.Version}\n当前版本：{current}\n\n";
+        string notes = (update.Notes ?? string.Empty).Trim();
+        if (notes.Length > 0)
+        {
+            message += notes + "\n\n";
+        }
+
+        if (update.Required)
+        {
+            message += "这是强制更新，请尽快升级。\n\n";
+        }
+
+        message += "是否现在打开下载页？";
+        var open = await ThemedMessageBox.QuestionAsync(message, "发现新版本", MessageBoxButton.YesNo);
+        if (open == MessageBoxResult.Yes)
+        {
+            Open(update.DownloadUrl);
+        }
+    }
+
     /// <summary>
     ///     依次尝试直连 API、gh-proxy 的 API，再退到 releases.atom。
     ///     全部失败返回 null 与最后一次的错误，调用方据此提示。
@@ -745,7 +808,7 @@ public static class SpecialUpdater
     ///     用户点检查更新能拿到提示；同时 <c>special.7</c> 与 <c>special.7.1</c>
     ///     也能分出先后（前者是后者的前缀，比较时为小）。
     /// </summary>
-    private static string ParseVersion(string text)
+    internal static string ParseVersion(string text)
     {
         text ??= string.Empty;
         var m = Regex.Match(text, @"(\d+)\.(\d+)\.(\d+)");
@@ -774,7 +837,7 @@ public static class SpecialUpdater
         return string.Join('.', parts.Select(p => p.ToString("D5")));
     }
 
-    private static int CompareVersion(string left, string right)
+    internal static int CompareVersion(string left, string right)
     {
         return string.CompareOrdinal(ParseVersion(left), ParseVersion(right));
     }

@@ -1,0 +1,28 @@
+<ui:FluentWindow x:Class="BetterGenshinImpact.View.Windows.SpecialNoticeWindow"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+                 xmlns:webview="clr-namespace:BetterGenshinImpact.View.Controls.Webview"
+                 Title="公告"
+                 Width="580"
+                 Height="520"
+                 MinWidth="480"
+                 MinHeight="360"
+                 Background="#202020"
+                 ExtendsContentIntoTitleBar="True"
+                 FontFamily="{DynamicResource TextThemeFontFamily}"
+                 WindowBackdropType="Auto"
+                 WindowStartupLocation="CenterOwner"
+                 ui:Design.Background="{DynamicResource ApplicationBackgroundBrush}"
+                 ui:Design.Foreground="{DynamicResource TextFillColorPrimaryBrush}">
+    <Grid Margin="0,48,0,0" RowDefinitions="*,Auto">
+        <webview:WebpagePanel x:Name="WebpagePanel"
+                              Grid.Row="0"
+                              Margin="12,0,12,8" />
+        <ui:Button Grid.Row="1"
+                   Margin="0,0,16,14"
+                   HorizontalAlignment="Right"
+                   Content="我知道了"
+                   Click="OnCloseClick" />
+    </Grid>
+</ui:FluentWindow>
