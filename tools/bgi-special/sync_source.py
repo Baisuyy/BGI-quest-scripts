@@ -54,6 +54,26 @@ KEEP = (
     "BetterGenshinImpact/Core/Pathing/",
     # 特别版更新检查（改走自己的 Release）
     "BetterGenshinImpact/Core/Special/",
+    # 云控公告独立窗口
+    "BetterGenshinImpact/View/Windows/SpecialNoticeWindow.xaml",
+    "BetterGenshinImpact/View/Windows/SpecialNoticeWindow.xaml.cs",
+    # 剧情配音：合成引擎与音色清单
+    "BetterGenshinImpact/Service/Voice/",
+    "BetterGenshinImpact/Assets/Voice/",
+    # 插件路由扩展（特别版自带）
+    "plugins/route_tp/",
+    # 以下上游文件含特别版直接改动，尚未迁移成 patch_special 补丁；
+    # 先整体保留，避免每日同步把改动覆盖掉（后续可逐项改为 CORE 补丁）。
+    "BetterGenshinImpact/Core/Config/OverlayMetricItem.cs",
+    "BetterGenshinImpact/GameTask/AutoDomain/Model/ResinStatus.cs",
+    "BetterGenshinImpact/GameTask/AutoSkip/AutoSkipConfig.cs",
+    "BetterGenshinImpact/GameTask/AutoSkip/AutoSkipTrigger.cs",
+    "BetterGenshinImpact/GameTask/AutoTrackPath/TpTask.cs",
+    "BetterGenshinImpact/GameTask/RunnerContext.cs",
+    "BetterGenshinImpact/Infrastructure/Cache/FileCache.cs",
+    "BetterGenshinImpact/Service/Instance/InstanceConnection.cs",
+    "BetterGenshinImpact/Service/OverlayMetricsService.cs",
+    "BetterGenshinImpact/View/Pages/TriggerSettingsPage.xaml",
     "BetterGenshinImpact/Core/Config/AiConfig.cs",
     # 跑图 AI 接管与设置卡片
     "BetterGenshinImpact/GameTask/AutoPathing/PathExecutor.Ai.cs",
