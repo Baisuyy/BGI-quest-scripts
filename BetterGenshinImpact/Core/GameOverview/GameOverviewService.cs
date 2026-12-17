@@ -10,6 +10,7 @@ using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 using BetterGenshinImpact.Core.Config;
+using Microsoft.Extensions.Logging;
 
 namespace BetterGenshinImpact.Core.GameOverview;
 
@@ -34,12 +35,15 @@ public sealed class GameOverviewService
 
     private static readonly HttpClient AvatarHttp = CreateAvatarClient();
 
+    private static readonly ILogger Logger = App.GetLogger<GameOverviewService>();
+
     private readonly SemaphoreSlim _refreshGate = new(1, 1);
     private readonly ConcurrentDictionary<string, Task<string?>> _avatarTasks = new();
 
     private static readonly Lazy<Task<Dictionary<string, string>>> RoleIconIndex =
         new(LoadRoleIconIndexAsync);
     private readonly KomaniyaOverviewClient _client = new();
+    private readonly BwikiOverviewClient _wikiClient = new();
 
     private DateTimeOffset _lastAttempt = DateTimeOffset.MinValue;
 
@@ -138,12 +142,7 @@ public sealed class GameOverviewService
 
             var now = DateTimeOffset.Now;
             _lastAttempt = now;
-            var data = await _client.FetchAsync(now).ConfigureAwait(false);
-
-            if (data.Pools.Count == 0 && data.Activities.Count == 0)
-            {
-                throw new InvalidOperationException("没有解析到卡池或活动");
-            }
+            var data = await FetchLatestAsync(now).ConfigureAwait(false);
 
             data = Normalize(data);
             Data = data;
@@ -165,6 +164,53 @@ public sealed class GameOverviewService
             RaiseChanged();
         }
     }
+
+    /// <summary>
+    ///     先取狛荷屋快照；如果它还没有当前正在进行的卡池（版本刚更新时常见），
+    ///     回退到 BWiki 的卡池与版本页，避免首页「当期祈愿」停在上一期。
+    ///     狛荷屋失败时也走 BWiki 兜底。
+    /// </summary>
+    private async Task<GameOverviewData> FetchLatestAsync(DateTimeOffset now)
+    {
+        GameOverviewData? komaniya = null;
+        Exception? komaniyaError = null;
+
+        try
+        {
+            var data = await _client.FetchAsync(now).ConfigureAwait(false);
+            if (data.Pools.Count > 0 || data.Activities.Count > 0)
+            {
+                komaniya = data;
+                if (HasActiveWish(data, now)) return data;
+            }
+        }
+        catch (Exception e)
+        {
+            komaniyaError = e;
+        }
+
+        try
+        {
+            var wiki = await _wikiClient.FetchAsync(now).ConfigureAwait(false);
+            if (HasActiveWish(wiki, now)
+                || (komaniya is null && (wiki.Pools.Count > 0 || wiki.Activities.Count > 0)))
+            {
+                Logger.LogInformation("狛荷屋数据没有进行中的卡池，已回退 BWiki 获取游戏一览");
+                return wiki;
+            }
+        }
+        catch (Exception wikiError)
+        {
+            Logger.LogWarning(wikiError, "BWiki 兜底获取游戏一览失败");
+        }
+
+        if (komaniya is not null) return komaniya;
+        throw komaniyaError ?? new InvalidOperationException("没有解析到卡池或活动");
+    }
+
+    /// <summary>当前时间是否落在某一期卡池的开放区间内。</summary>
+    private static bool HasActiveWish(GameOverviewData data, DateTimeOffset now)
+        => data.Pools.Any(p => p.Start is { } start && p.End is { } end && start <= now && now < end);
 
     /// <summary>
     ///     长时间没联网时，缓存里的挑战时间会全部过期。这里用官方规则重新算一遍，
