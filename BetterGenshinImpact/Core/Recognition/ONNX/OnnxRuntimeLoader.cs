@@ -215,20 +215,28 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
         foreach (var dir in pathEnv.Split(Path.PathSeparator,
                      StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
             AddCandidate(Path.Combine(dir, "onnxruntime.dll"));
-        // 兜底扫描单文件解压根目录。
-        var extractRoot = Environment.GetEnvironmentVariable("DOTNET_BUNDLE_EXTRACT_BASE_DIR");
-        if (string.IsNullOrWhiteSpace(extractRoot))
-            extractRoot = Path.Combine(Path.GetTempPath(), ".net");
-        try
+        // 单文件发布时原生库会解压到提取目录（%TEMP%\.net\<app>\<hash> 等），不同 .NET 版本位置略有差异。
+        void AddExtractRoot(string? extractRoot)
         {
-            var appName = Path.GetFileNameWithoutExtension(Environment.ProcessPath ?? "BetterGI");
-            var appExtract = Path.Combine(extractRoot, appName);
-            if (Directory.Exists(appExtract))
-                foreach (var dir in Directory.EnumerateDirectories(appExtract))
-                    AddCandidate(Path.Combine(dir, "onnxruntime.dll"));
+            if (string.IsNullOrWhiteSpace(extractRoot)) return;
+            try
+            {
+                var appName = Path.GetFileNameWithoutExtension(Environment.ProcessPath ?? "BetterGI");
+                var appExtract = Path.Combine(extractRoot, appName);
+                if (Directory.Exists(appExtract))
+                {
+                    AddCandidate(Path.Combine(appExtract, "onnxruntime.dll"));
+                    foreach (var dir in Directory.EnumerateDirectories(appExtract))
+                        AddCandidate(Path.Combine(dir, "onnxruntime.dll"));
+                }
+            }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
         }
-        catch (IOException) { }
-        catch (UnauthorizedAccessException) { }
+        AddExtractRoot(Environment.GetEnvironmentVariable("DOTNET_BUNDLE_EXTRACT_BASE_DIR"));
+        AddExtractRoot(Path.Combine(Path.GetTempPath(), ".net"));
+        AddExtractRoot(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".net"));
+        AddExtractRoot(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), ".net"));
 
         string lastVersion = "";
         foreach (var path in candidates)
@@ -301,6 +309,8 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
         {
             NativeLibrary.SetDllImportResolver(typeof(InferenceSession).Assembly,
                 (name, _, _) => IsOnnxRuntimeLibraryName(name) ? _libraryHandle : IntPtr.Zero);
+            // 已经由我们接管，禁止托管绑定在静态构造时再安装自带的解析器。
+            OrtEnv.DisableDllImportResolver = true;
         }
         catch (InvalidOperationException)
         {

@@ -99,6 +99,12 @@ public partial class App : Application
     /// <summary>宿主由 WPF 应用实例创建，静态访问 App 不会执行启动流程。</summary>
     private readonly IHost _host = CreateHost();
 
+    static App()
+    {
+        // 先于宿主构建安装原生崩溃捕获，启动早期崩溃也能留下 dump。
+        Core.Special.CrashCapture.Install();
+    }
+
     /// <summary>在 WPF 初始化资源之前发布已构建的应用服务。</summary>
     public App()
     {

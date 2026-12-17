@@ -194,6 +194,24 @@ jobs:
           Get-ChildItem $src -Recurse -Include *.pdb, *.lib -File | Remove-Item -Force
           Get-ChildItem $src -Recurse -Filter '*ffmpeg*.dll' -File | Remove-Item -Force
 
+          # ONNX Runtime 原生库必须随包分发：单文件发布不会把它们打进 exe，
+          # 缺失时 Windows 11 会落到 System32 自带的旧版 onnxruntime.dll，OCR 在
+          # CompileApi 初始化处 0xc0000005 崩溃。发布目录里没有就从 NuGet 缓存补回。
+          $required = @{
+            'onnxruntime.dll' = "$env:USERPROFILE\.nuget\packages\microsoft.ml.onnxruntime.directml\1.24.4\runtimes\win-x64\native\onnxruntime.dll"
+            'onnxruntime_providers_shared.dll' = "$env:USERPROFILE\.nuget\packages\microsoft.ml.onnxruntime.directml\1.24.4\runtimes\win-x64\native\onnxruntime_providers_shared.dll"
+            'DirectML.dll' = "$env:USERPROFILE\.nuget\packages\microsoft.ai.directml\1.15.4\bin\x64-win\DirectML.dll"
+          }
+          foreach ($name in $required.Keys) {
+            $dest = Join-Path $src $name
+            if (-not (Test-Path $dest)) {
+              $fallback = $required[$name]
+              if (-not (Test-Path $fallback)) { throw "发布目录缺少 $name，NuGet 缓存里也找不到：$fallback" }
+              Copy-Item $fallback $dest -Force
+              Write-Host "补回发布遗漏的原生库：$name"
+            }
+          }
+
           New-Item -ItemType Directory -Path 'dist/BetterGI' -Force | Out-Null
           Copy-Item "$src/*" 'dist/BetterGI' -Recurse -Force
 
