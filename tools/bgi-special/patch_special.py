@@ -50,6 +50,35 @@ EXTRA_PACKAGES = (
     ("WPF-UI.Tray", "4.3.0"),
 )
 
+# 特别版语音（CosyVoice3）编译用的托管绑定是 1.24.x，必须与随包 native 版本一致；
+# 上游 csproj 锁定 1.21.0，整份覆盖后会把这三条改回旧版，导致版本错配。这里强制锁回。
+ONNX_PACKAGES = (
+    "Microsoft.ML.OnnxRuntime.DirectML",
+    "Microsoft.ML.OnnxRuntime",
+    "Microsoft.ML.OnnxRuntime.Managed",
+)
+ONNX_VERSION = "1.24.4"
+
+
+def ensure_onnx_runtime() -> None:
+    path = ROOT / CSPROJ
+    if not path.is_file():
+        print(f"[x] 找不到 {CSPROJ}", file=sys.stderr)
+        raise SystemExit(2)
+
+    text = path.read_text(encoding="utf-8")
+    changed = []
+    for name in ONNX_PACKAGES:
+        pattern = re.compile(r'(<PackageReference Include="' + re.escape(name) + r'" Version=")([^"]+)(")')
+        if pattern.search(text) and pattern.search(text).group(2) != ONNX_VERSION:
+            text = pattern.sub(lambda m: m.group(1) + ONNX_VERSION + m.group(3), text)
+            changed.append(name)
+    if not changed:
+        print("[=] ONNX Runtime 版本：已锁定，跳过")
+        return
+    path.write_text(text, encoding="utf-8")
+    print(f"[+] 锁定 ONNX Runtime 版本为 {ONNX_VERSION}：{', '.join(changed)}")
+
 
 def ensure_packages() -> None:
     path = ROOT / CSPROJ
@@ -100,6 +129,8 @@ CATEGORY_BLOCK = '''    /// <summary>
 EXTRA_ASSET_GLOBS = (
     ("GameTask\\GenshinDatabase\\Assets\\**", "PreserveNewest"),
     ("Core\\GameOverview\\Assets\\**", "PreserveNewest"),
+    ("Assets\\Voice\\**", "PreserveNewest"),
+    ("Service\\Voice\\voice-catalog.json", "PreserveNewest"),
 )
 
 
@@ -942,6 +973,7 @@ def patch_resin_board() -> None:
 
 def main() -> int:
     ensure_packages()
+    ensure_onnx_runtime()
     ensure_asset_copies()
     patch_download_category()
     patch(ENGINE_EXTEND, 'AddHostObject("ocr"', HOST_ANCHOR,

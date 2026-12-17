@@ -74,6 +74,8 @@ KEEP = (
     "BetterGenshinImpact/Service/Instance/InstanceConnection.cs",
     "BetterGenshinImpact/Service/OverlayMetricsService.cs",
     "BetterGenshinImpact/View/Pages/TriggerSettingsPage.xaml",
+    # ONNX 运行库加载：补齐内置运行库显式加载与 DllImport 解析，避免被 System32 旧版 onnxruntime.dll 顶替
+    "BetterGenshinImpact/Core/Recognition/ONNX/OnnxRuntimeLoader.cs",
     "BetterGenshinImpact/Core/Config/AiConfig.cs",
     # 跑图 AI 接管与设置卡片
     "BetterGenshinImpact/GameTask/AutoPathing/PathExecutor.Ai.cs",

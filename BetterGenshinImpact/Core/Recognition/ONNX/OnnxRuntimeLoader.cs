@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.ComponentModel;
 using System.IO;
 using System.Linq;
@@ -26,6 +27,8 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
     // 原生库必须与编译时引用的托管 ONNX Runtime 主次修订版一致，不再另外维护版本号。
     public static string RequiredVersion { get; } = GetRequiredVersion();
     private IntPtr _libraryHandle;
+    private bool _resolverRegistered;
+    private readonly bool _allowRuntimeResolution;
     private readonly Func<string, IntPtr> _loadLibrary;
     private readonly Func<IntPtr, string> _readRuntimeVersion;
     private readonly Action<IntPtr> _freeLibrary;
@@ -39,13 +42,21 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
     public OnnxRuntimeLoader(HardwareAccelerationConfig config, string baseDirectory)
         : this(config, baseDirectory,
             path => LoadLibraryEx(path, IntPtr.Zero, 0x00000008), // LOAD_WITH_ALTERED_SEARCH_PATH
-            ReadRuntimeVersion, NativeLibrary.Free)
+            ReadRuntimeVersion, NativeLibrary.Free, true)
     {
     }
 
     internal OnnxRuntimeLoader(HardwareAccelerationConfig config, string baseDirectory,
         Func<string, IntPtr> loadLibrary, Func<IntPtr, string> readRuntimeVersion, Action<IntPtr> freeLibrary)
+        : this(config, baseDirectory, loadLibrary, readRuntimeVersion, freeLibrary, false)
     {
+    }
+
+    private OnnxRuntimeLoader(HardwareAccelerationConfig config, string baseDirectory,
+        Func<string, IntPtr> loadLibrary, Func<IntPtr, string> readRuntimeVersion, Action<IntPtr> freeLibrary,
+        bool allowRuntimeResolution)
+    {
+        _allowRuntimeResolution = allowRuntimeResolution;
         _loadLibrary = loadLibrary;
         _readRuntimeVersion = readRuntimeVersion;
         _freeLibrary = freeLibrary;
@@ -62,13 +73,18 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
         if (directoryName is null)
         {
             InferenceDevice = InferenceDeviceType.Cpu;
+            LoadBundledRuntime(baseDirectory);
             return;
         }
 
         var directory = OnnxRuntimePackageCatalog.RuntimeDirectory(PluginsDirectory, InferenceDevice);
         var libraryPath = Path.Combine(directory, "onnxruntime.dll");
         // DirectML 已随主程序提供，固定目录中的运行库仅用于可选替换。
-        if (InferenceDevice == InferenceDeviceType.DirectML && !File.Exists(libraryPath)) return;
+        if (InferenceDevice == InferenceDeviceType.DirectML && !File.Exists(libraryPath))
+        {
+            LoadBundledRuntime(baseDirectory);
+            return;
+        }
 
         var previousPath = Environment.GetEnvironmentVariable("PATH", EnvironmentVariableTarget.Process);
         string version = "";
@@ -121,8 +137,7 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
                     Path.Combine(directory, missingDependencies[0]));
             }
 
-            NativeLibrary.SetDllImportResolver(typeof(InferenceSession).Assembly,
-                (name, _, _) => name == "onnxruntime" ? _libraryHandle : IntPtr.Zero);
+            RegisterResolver();
         }
         catch (Exception e)
         {
@@ -153,6 +168,7 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
             InferenceDevice = InferenceDeviceType.Cpu;
             StatusText = $"内置运行库（CPU）；{directoryName} 加载失败：{e.Message}";
             Log.Warning(e, "[ONNX]运行库 {Library} 加载失败，回退到 CPU", libraryPath);
+            LoadBundledRuntime(baseDirectory);
             return;
         }
 
@@ -163,6 +179,138 @@ public sealed class OnnxRuntimeLoader : IOnnxRuntimeSelection
         // 句柄由本进程持有至退出。推理会话、OrtEnv 和托管静态函数指针仍可能引用它，
         // 不能在服务 Dispose 或设置页关闭时 Free，否则会产生悬空函数指针。
     }
+
+    /// <summary>
+    /// 显式加载随包内置的 onnxruntime.dll 并注册 DllImport 解析器。
+    /// 不能依赖裸名 <c>[DllImport("onnxruntime")]</c>：新版 Windows 会在 System32 放置
+    /// 旧版 onnxruntime.dll（Windows ML 1.17），系统搜索顺序里它排在应用目录之后、
+    /// 单文件解压目录之前，导致托管绑定 1.24 读到 1.17 的 OrtApi 表并在 CompileApi 初始化时访问冲突。
+    /// </summary>
+    private void LoadBundledRuntime(string baseDirectory)
+    {
+        if (!OperatingSystem.IsWindows()) return;
+        if (_libraryHandle != IntPtr.Zero) return;
+
+        var candidates = new List<string>();
+        void AddCandidate(string? path)
+        {
+            if (string.IsNullOrWhiteSpace(path)) return;
+            string full;
+            try { full = Path.GetFullPath(path); }
+            catch { return; }
+            if (!candidates.Contains(full, StringComparer.OrdinalIgnoreCase)) candidates.Add(full);
+        }
+
+        var root = Path.GetFullPath(baseDirectory);
+        AddCandidate(Path.Combine(root, "onnxruntime.dll"));
+        AddCandidate(Path.Combine(root, "runtimes", "win-x64", "native", "onnxruntime.dll"));
+        if (AppContext.GetData("NATIVE_DLL_SEARCH_DIRECTORIES") is string nativeDirs)
+        {
+            foreach (var dir in nativeDirs.Split(Path.PathSeparator,
+                         StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                AddCandidate(Path.Combine(dir, "onnxruntime.dll"));
+        }
+        // 单文件发布时运行库会被解压到临时目录，宿主通常把该目录加进 PATH。
+        var pathEnv = Environment.GetEnvironmentVariable("PATH") ?? "";
+        foreach (var dir in pathEnv.Split(Path.PathSeparator,
+                     StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+            AddCandidate(Path.Combine(dir, "onnxruntime.dll"));
+        // 兜底扫描单文件解压根目录。
+        var extractRoot = Environment.GetEnvironmentVariable("DOTNET_BUNDLE_EXTRACT_BASE_DIR");
+        if (string.IsNullOrWhiteSpace(extractRoot))
+            extractRoot = Path.Combine(Path.GetTempPath(), ".net");
+        try
+        {
+            var appName = Path.GetFileNameWithoutExtension(Environment.ProcessPath ?? "BetterGI");
+            var appExtract = Path.Combine(extractRoot, appName);
+            if (Directory.Exists(appExtract))
+                foreach (var dir in Directory.EnumerateDirectories(appExtract))
+                    AddCandidate(Path.Combine(dir, "onnxruntime.dll"));
+        }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
+
+        string lastVersion = "";
+        foreach (var path in candidates)
+        {
+            if (!File.Exists(path)) continue;
+            var handle = _loadLibrary(path);
+            if (handle == IntPtr.Zero) continue;
+            var version = "";
+            try
+            {
+                version = _readRuntimeVersion(handle);
+            }
+            catch (Exception e)
+            {
+                _freeLibrary(handle);
+                Log.Warning(e, "[ONNX]读取内置运行库版本失败 {Library}", path);
+                continue;
+            }
+
+            if (version != RequiredVersion)
+            {
+                lastVersion = version;
+                _freeLibrary(handle);
+                continue;
+            }
+
+            _libraryHandle = handle;
+            RegisterResolver();
+            Log.Information("[ONNX]已加载内置运行库 {Library}，版本 {Version}", path, version);
+            return;
+        }
+
+        // 再交给宿主按 deps.json / 单文件清单解析一次，结果同样校验版本。
+        if (_allowRuntimeResolution
+            && NativeLibrary.TryLoad("onnxruntime", typeof(InferenceSession).Assembly, null, out var hostHandle)
+            && hostHandle != IntPtr.Zero)
+        {
+            try
+            {
+                var version = _readRuntimeVersion(hostHandle);
+                if (version == RequiredVersion)
+                {
+                    _libraryHandle = hostHandle;
+                    RegisterResolver();
+                    Log.Information("[ONNX]已加载内置运行库（宿主解析），版本 {Version}", version);
+                    return;
+                }
+                lastVersion = version;
+            }
+            catch (Exception e)
+            {
+                Log.Warning(e, "[ONNX]读取宿主解析的运行库版本失败");
+            }
+            _freeLibrary(hostHandle);
+        }
+
+        var reason = string.IsNullOrEmpty(lastVersion)
+            ? $"未找到与当前程序匹配的内置 ONNX Runtime {RequiredVersion}，请确认安装包完整。"
+            : $"内置 ONNX Runtime 版本为 {lastVersion}，必须为 {RequiredVersion}。可能被系统目录（如 System32）中的旧版 onnxruntime.dll 抢先加载。";
+        if (string.IsNullOrWhiteSpace(FailureReason))
+            FailureReason = reason;
+        Log.Warning("[ONNX]无法加载内置运行库：{Reason}", reason);
+    }
+
+    private void RegisterResolver()
+    {
+        if (_resolverRegistered) return;
+        _resolverRegistered = true;
+        try
+        {
+            NativeLibrary.SetDllImportResolver(typeof(InferenceSession).Assembly,
+                (name, _, _) => IsOnnxRuntimeLibraryName(name) ? _libraryHandle : IntPtr.Zero);
+        }
+        catch (InvalidOperationException)
+        {
+            // 同一进程内已注册过解析器时忽略（正常启动只会创建一次加载器）。
+        }
+    }
+
+    private static bool IsOnnxRuntimeLibraryName(string name)
+        => name.Equals("onnxruntime", StringComparison.OrdinalIgnoreCase)
+           || name.Equals("onnxruntime.dll", StringComparison.OrdinalIgnoreCase);
 
     private static string ReadRuntimeVersion(IntPtr libraryHandle)
     {
