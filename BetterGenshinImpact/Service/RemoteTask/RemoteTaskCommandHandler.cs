@@ -31,11 +31,13 @@ namespace BetterGenshinImpact.Service.RemoteTask;
 /// <param name="Image">要一并回传的 JPEG 截图。</param>
 /// <param name="RunId">本次指令启动的独立任务运行标识，未启动任务时为 null。</param>
 /// <param name="RestartAfterSend">发送这条回复后保存配置并退出进程，让更新脚本接手替换文件。</param>
+/// <param name="Speak">是否用 TTS 把回复正文合成语音一并发出（AI 聊天回答用）。</param>
 public sealed record RemoteTaskReply(
     string Text,
     byte[]? Image = null,
     Guid? RunId = null,
-    bool RestartAfterSend = false);
+    bool RestartAfterSend = false,
+    bool Speak = false);
 
 /// <summary>
 /// 把远程指令映射到游戏内操作：启动/停止独立任务、查树脂、开界面、关游戏、自由操作。
@@ -148,7 +150,9 @@ public sealed class RemoteTaskCommandHandler(
                     command.Args ?? message.Content, onRunStarted, cancellationToken)
                 .ConfigureAwait(false),
             RemoteTaskCommandKind.Plan => StartPlan(command),
-            RemoteTaskCommandKind.Chat => new RemoteTaskReply(command.Say ?? BuildHelp()),
+            RemoteTaskCommandKind.Chat => new RemoteTaskReply(
+                command.Say ?? BuildHelp(),
+                Speak: !string.IsNullOrWhiteSpace(command.Say)),
             _ => await HandleUnknownAsync(command, message, cancellationToken).ConfigureAwait(false)
         };
     }

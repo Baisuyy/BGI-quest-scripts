@@ -273,6 +273,12 @@ public sealed class QqBotService : IHostedService
 
         await ReplyAsync(message.Target, reply.Text, reply.Image, message.MessageId).ConfigureAwait(false);
 
+        // 玩家问 AI 时，回答正文除了文字再合成一条语音发出去；失败只记日志，不影响文字回复。
+        if (reply.Speak && config.QqBotVoiceEnabled)
+        {
+            await SpeakReplyAsync(message.Target, reply.Text, message.MessageId).ConfigureAwait(false);
+        }
+
         // 更新脚本要等进程退出才动文件，所以先把这句话发出去，再让程序自己退出
         if (reply.RestartAfterSend)
         {
@@ -562,6 +568,44 @@ public sealed class QqBotService : IHostedService
         catch (Exception exception)
         {
             _logger.LogError(exception, "回传任务结束通知失败");
+        }
+    }
+
+    /// <summary>
+    /// 把 AI 聊天回复合成语音发出。先按被动回复带上原消息 ID，过期则退回主动消息。
+    /// </summary>
+    private async Task SpeakReplyAsync(QqBotTarget target, string text, string? messageId)
+    {
+        if (string.IsNullOrWhiteSpace(text))
+        {
+            return;
+        }
+
+        try
+        {
+            var clip = await _voice.SynthesizeAsync(text, null, CancellationToken.None).ConfigureAwait(false);
+            var api = GetApi();
+            if (api is null)
+            {
+                return;
+            }
+
+            try
+            {
+                await api.SendVoiceAsync(target, clip.Audio, clip.FileName, messageId).ConfigureAwait(false);
+            }
+            catch (QqBotApiException exception)
+            {
+                _logger.LogInformation("被动回复 AI 语音失败，改用主动消息：{Message}", exception.Message);
+                await api.SendVoiceAsync(target, clip.Audio, clip.FileName, null).ConfigureAwait(false);
+            }
+
+            _logger.LogInformation("已回传 AI 回复语音：{Seconds:F1} 秒，{Bytes} KB",
+                clip.DurationSeconds, clip.Audio.Length / 1024);
+        }
+        catch (Exception exception)
+        {
+            _logger.LogWarning(exception, "AI 回复语音合成或发送失败");
         }
     }
 

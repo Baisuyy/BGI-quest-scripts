@@ -442,7 +442,7 @@
                                   Grid.Column="0"
                                   Margin="0,4,0,0"
                                   Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
-                                  Text="在 QQ 里发「语音 绮良良 今天辛苦了」就能收到角色语音；119 个音色来自「提瓦特神之嘴」"
+                                  Text="在 QQ 里发「语音 绮良良 今天辛苦了」就能收到角色语音；玩家问 AI 时，回答也会用默认音色合成语音一并发出"
                                   TextWrapping="Wrap" />
                     <ui:ToggleSwitch Grid.Row="0"
                                      Grid.RowSpan="2"
