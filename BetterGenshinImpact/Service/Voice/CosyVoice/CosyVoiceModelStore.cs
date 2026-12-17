@@ -52,6 +52,10 @@ public sealed class CosyVoiceModelStore
     {
         _httpClient = httpClientFactory.CreateClient();
         _httpClient.Timeout = TimeSpan.FromMinutes(10);
+        // ModelScope 的 LFS 下载接口会拒绝没有 User-Agent 的请求，直接返回 403 Forbidden。
+        // HttpClient 默认不带 UA，这里必须显式补上，否则模型永远下载不了。
+        _httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("BetterGI-Special/1.0");
+        _httpClient.DefaultRequestHeaders.Referrer = new Uri("https://modelscope.cn/");
         _logger = logger;
         Root = Path.Combine(AppContext.BaseDirectory, "User", "Voice", "cosyvoice3");
     }
