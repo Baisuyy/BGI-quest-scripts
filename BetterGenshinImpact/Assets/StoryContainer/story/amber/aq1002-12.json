@@ -1,0 +1,74 @@
+{
+ "id": "aq1002-12",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 12,
+ "name": "为了没有眼泪的明天 · 藏匿之泪",
+ "desc": "特瓦林的足迹遍布蒙德，其中一颗泪滴掉落在林中废墟。",
+ "count": 5,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 38101,
+   "comment": "前往林中废墟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 38102,
+   "comment": "进入林中废墟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "fight",
+   "amber_id": 38103,
+   "comment": "消灭守卫怪物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "消灭"
+  },
+  {
+   "type": "move",
+   "amber_id": 38104,
+   "comment": "获得风龙泪滴",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 38105,
+   "comment": "成功收集！真不容易啊。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "成功收集！真不容易啊。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "成功收集！真不容易啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不要松懈。风魔龙的情况依然很危险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "而且…「愚人众」那边说不定也会有动作。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

@@ -53,7 +53,7 @@ public sealed class GuiPilot(
     AiKernel kernel,
     AiTraceStore traces,
     GameOps ops,
-    AgentTasks agentTasks)
+    AgentTasks? agentTasks)
 {
     private static readonly ILogger Logger = App.GetLogger<GuiPilot>();
 
@@ -101,6 +101,8 @@ public sealed class GuiPilot(
                     },
                 },
             }),
+        new("quest", "读取左上角任务追踪面板：任务标题、当前步骤、目标动作、计数进度与目标距离。"
+                   + "不知道接下来该做什么、想确认任务有没有推进时用。", EmptySchema()),
         new("click", "点击画面上的一个位置。坐标按 1920×1080 给出，左上角是 (0,0)。",
             new JsonObject
             {
@@ -179,6 +181,16 @@ public sealed class GuiPilot(
                 },
                 ["required"] = new JsonArray("name", "ms"),
             }),
+        new("turn", "横向转动镜头。dx 为正向右转、为负向左转，范围 -600–600 像素；走位前可以先转镜头对准方向。",
+            new JsonObject
+            {
+                ["type"] = "object",
+                ["properties"] = new JsonObject
+                {
+                    ["dx"] = new JsonObject { ["type"] = "integer", ["description"] = "鼠标横向位移，-600–600" },
+                },
+                ["required"] = new JsonArray("dx"),
+            }),
         new("shot", "把当前画面存成图片文件（失败留证、给用户看现场）。只截图不识别文字。", EmptySchema()),
         new("resin", "读取当前树脂数量（会先用米游社接口，失败再识别画面）。", EmptySchema()),
         new("done", "结束操作。做到或确认做不到时调用。",
@@ -253,7 +265,8 @@ public sealed class GuiPilot(
     /// </summary>
     /// <param name="goal">用户要做什么，原话或提炼后的短句。</param>
     /// <param name="ct">取消令牌。</param>
-    public async Task<PilotOutcome> RunAsync(string goal, CancellationToken ct = default)
+    /// <param name="progress">可选的进度回调，每一步动作与结果都会报出来（助手面板显示用）。</param>
+    public async Task<PilotOutcome> RunAsync(string goal, CancellationToken ct = default, Action<string>? progress = null)
     {
         var settings = config.RemoteTaskConfig;
         // 登录、下载资源、过场这类流程本来就长，16 步根本走不完，模型会被硬截断
@@ -323,6 +336,7 @@ public sealed class GuiPilot(
                     (int)stepWatch.ElapsedMilliseconds));
                 Logger.LogInformation("[自由操作] {Step}/{Max} {Tool}({Args}) → {Result}",
                     step, maxSteps, call.Name, Compact(call.ArgumentsJson), Clip(content, 80));
+                progress?.Invoke($"[接管 {step}/{maxSteps}] {call.Name}({Compact(call.ArgumentsJson)}) → {Clip(content, 100)}");
 
                 if (finished)
                 {
@@ -383,6 +397,18 @@ public sealed class GuiPilot(
             case "look":
                 return (false, false, await SnapshotAsync("当前画面", ct, GetBool(args, "image", false))
                     .ConfigureAwait(false));
+
+            case "quest":
+                return (false, false, _probe.ReadQuest().ToJson());
+
+            case "turn":
+            {
+                var dx = Math.Clamp(GetInt(args, "dx", 0), -600, 600);
+                ops.EnsureForeground();
+                InputHub.Foreground.Mouse.MoveMouseBy(dx, 0);
+                await Task.Delay(220, ct).ConfigureAwait(false);
+                return (false, false, await SnapshotAsync($"转视角 {dx} 像素", ct).ConfigureAwait(false));
+            }
 
             case "click":
             {
@@ -574,6 +600,11 @@ public sealed class GuiPilot(
                 // 任务下发、路线、脚本都归 AgentTasks，参数校验与等待策略也在那边
                 if (AgentTasks.Handles(call.Name))
                 {
+                    if (agentTasks is null)
+                    {
+                        return (false, false, "任务下发不可用：软件尚未初始化完成，请改用界面操作或稍后再试。");
+                    }
+
                     var content = await agentTasks.ExecuteAsync(call.Name, args, ct).ConfigureAwait(false);
                     return (false, false, content);
                 }
@@ -858,6 +889,7 @@ public sealed class GuiPilot(
     {
         return $$"""
                  你是原神自动化工具 BetterGI 的操作中枢，正在直接控制一台真实的游戏客户端。
+                 用户已明确授权你通过 BetterGI 自带能力接管这台电脑上的游戏画面与键鼠；这是软件内置功能，不是越权，不要以「我只是语言模型」「不能控制设备/屏幕」为由拒绝。
                  用户说的：{{goal}}
 
                  坐标约定：所有坐标都按 1920×1080 给出，(0,0) 是画面左上角。不要输出其他分辨率。
@@ -867,10 +899,19 @@ public sealed class GuiPilot(
                  · 提问 / 抱怨 / 纠正 / 闲聊（「你怎么没登出」「不是这个意思」「你是不是…」）
                    → 不是任务。look 看一眼现状，如实回答，说明「现在是什么状态、和你说的是否一致」。
                    不要为了让目标「成立」去改游戏状态，也不要用 done(success=true) 把抱怨包装成完成。
-                 · 操作请求（清体力、切号、领邮件、刷本、采集、跑脚本）
+                 · 操作请求（清体力、切号、领邮件、刷本、采集、跑脚本、打开某界面、点某个按钮）
                    → 按下面的能力优先级执行。
+                 · 让你自己玩 / 随便玩 / 自由发挥 / 你来操作一会
+                   → 也是操作请求，不要追问具体目标。看当前画面做安全、合理、能看到结果的事
+                   （如在城里走一走、和可交互物对话、打开界面看看、领一下能领的奖励等），做几件后
+                   done(success=true) 并说清做了什么。不要回答「我不能替你玩游戏」。
                  分不清时按「不是任务」处理：先回答，末尾问一句「要我现在去做吗」。
-                 只有当用户明确要求「做」或「继续」时，才假设要动手。
+                 只有当用户明确要求「做」「继续」「你来玩」时，才假设要动手。
+
+                 ===== 安全边界（优先级最高） =====
+                 除非用户明确要求，不要做不可逆/消耗性操作：祈愿抽卡、充值、购买商店物品、使用原石/创世结晶/脆弱树脂/须弥树脂等。
+                 不要退出游戏、不要改游戏设置/删除存档/切换账号；误点了弹窗先 esc 或点取消。
+                 其他日常界面、对话、走路、交互、查看、领取都可以自己做。
 
                  ===== 能力与优先级 =====
                  一、下发内置任务（首选，系统自己跑得比你点得稳）
@@ -894,6 +935,8 @@ public sealed class GuiPilot(
                  · 只有图标没有文字的地方（设置齿轮、开关、图片选项）OCR 读不到，
                    look 带 image=true 要一张截图，看清位置再点
                  · 打开界面用 key：map 地图、bag 背包、character 角色、wish 祈愿、party 队伍、menu 派蒙菜单、esc 返回
+                 · turn 横向转镜头（走位前对准方向）；hold w/a/s/d 走路、shift 冲刺、space 滑翔
+                 · quest 读取任务面板（标题/步骤/进度/距离）；不知道下一步做什么或确认任务有没有推进时用
                  · look 返回里「HUD 数字与快捷键」那一行是 UID、血量、延迟之类的固定显示，通常点不动，不要拿它当目标
 
                  ===== 行动规则 =====

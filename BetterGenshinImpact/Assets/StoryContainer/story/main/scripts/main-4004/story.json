@@ -1,0 +1,31 @@
+{
+ "id": "main-4004",
+ "name": "4004 独舞者的序幕",
+ "desc": "第四章 第一幕·白露与黑潮的序诗 · 3 段 82 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第一幕-白露与黑潮的序诗/4004-独舞者的序幕",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4004/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往喀万驿 → 前往喀万驿",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4004/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往枫丹的海露港 → 乘坐巡轨船前往枫丹廷",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4004/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 乘坐巡轨船前往枫丹廷 → 前往枫丹廷",
+   "optional": true
+  }
+ ]
+}

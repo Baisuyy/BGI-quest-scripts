@@ -1,0 +1,368 @@
+{
+  "info": {
+    "name": "7023 僭越者的试炼 1/1",
+    "description": "第七章 第六幕·寄自彼岸的昨日｜回到至冬宫分享与更新情报 → 知晓女皇的权能",
+    "author": "Baisuyy",
+    "version": "1.0.0",
+    "type": "farming",
+    "order": 1,
+    "map_name": "Teyvat",
+    "map_match_method": "TemplateMatch"
+  },
+  "positions": [
+    {
+      "x": 6607.5,
+      "y": 9654.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6602.3,
+      "y": 9660.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6597.1,
+      "y": 9666.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6592.0,
+      "y": 9672.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6586.8,
+      "y": 9678.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6581.6,
+      "y": 9684.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6576.4,
+      "y": 9690.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6571.3,
+      "y": 9696.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6566.1,
+      "y": 9703.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6560.9,
+      "y": 9709.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6555.7,
+      "y": 9715.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6550.6,
+      "y": 9721.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6545.4,
+      "y": 9727.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6540.2,
+      "y": 9733.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6535.0,
+      "y": 9739.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6529.9,
+      "y": 9745.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6524.7,
+      "y": 9751.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6519.5,
+      "y": 9757.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6514.3,
+      "y": 9764.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6509.2,
+      "y": 9770.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6504.0,
+      "y": 9776.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6498.8,
+      "y": 9782.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6493.6,
+      "y": 9788.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6492.6,
+      "y": 9789.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6500.2,
+      "y": 9787.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6507.9,
+      "y": 9784.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6515.5,
+      "y": 9782.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6523.2,
+      "y": 9780.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6530.8,
+      "y": 9777.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6538.4,
+      "y": 9775.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6546.1,
+      "y": 9773.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6553.7,
+      "y": 9770.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6561.4,
+      "y": 9768.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6569.0,
+      "y": 9765.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6576.6,
+      "y": 9763.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6584.3,
+      "y": 9761.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6591.9,
+      "y": 9758.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6599.5,
+      "y": 9756.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6607.2,
+      "y": 9754.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6614.8,
+      "y": 9751.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6622.5,
+      "y": 9749.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6630.1,
+      "y": 9746.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6637.7,
+      "y": 9744.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6638.3,
+      "y": 9744.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6636.0,
+      "y": 9736.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6633.6,
+      "y": 9729.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6631.3,
+      "y": 9721.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6628.9,
+      "y": 9713.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6626.6,
+      "y": 9706.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6624.2,
+      "y": 9698.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6621.9,
+      "y": 9690.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6619.5,
+      "y": 9683.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6617.2,
+      "y": 9675.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6614.8,
+      "y": 9667.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6612.5,
+      "y": 9660.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6610.1,
+      "y": 9652.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6607.8,
+      "y": 9644.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6605.5,
+      "y": 9637.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 6603.7,
+      "y": 9631.5,
+      "type": "target",
+      "move_mode": "run"
+    }
+  ]
+}

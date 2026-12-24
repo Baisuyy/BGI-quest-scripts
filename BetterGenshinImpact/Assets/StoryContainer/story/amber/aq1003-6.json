@@ -1,0 +1,36 @@
+{
+ "id": "aq1003-6",
+ "quest": "巨龙与自由之歌",
+ "quest_id": 1003,
+ "act": 6,
+ "name": "巨龙与自由之歌 · 为了青色的身影",
+ "desc": "追逐着被深渊法师蛊惑的特瓦林，你们即将迎来与它的正面对决。",
+ "count": 3,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "puzzle",
+   "amber_id": 39401,
+   "comment": "跨越封印",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "封印"
+  },
+  {
+   "type": "fight",
+   "amber_id": 39402,
+   "comment": "击败特瓦林",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 39404,
+   "comment": "乘风追逐并击败特瓦林",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  }
+ ]
+}

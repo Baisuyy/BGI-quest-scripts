@@ -1,0 +1,24 @@
+{
+ "id": "main-6013",
+ "name": "6013 特别行动",
+ "desc": "空月之歌 第三幕·不存在的国土 · 2 段 42 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第三幕-不存在的国土/6013-特别行动",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6013/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往月矩力试验设计局 → 阻挡狂猎进攻",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6013/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 总结关于「猎月人」的线索 → 总结关于「猎月人」的线索",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

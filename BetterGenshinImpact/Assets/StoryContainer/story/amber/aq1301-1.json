@@ -1,0 +1,772 @@
+{
+ "id": "aq1301-1",
+ "quest": "穿越烟帷与暗林",
+ "quest_id": 1301,
+ "act": 1,
+ "name": "穿越烟帷与暗林 · 林中遇变",
+ "desc": "你和派蒙来到须弥，准备寻找觐见小吉祥草王的办法…",
+ "count": 8,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 300011,
+   "comment": "前往「草神的国度」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 300001,
+   "comment": "向林中继续前进",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "既然我们已经到了须弥，接下来的目标就是前往须弥城，想办法见到「小吉祥草王」。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "既然我们已经到了须弥，接下来的目标就是前往须弥城，想办法见到「小吉祥草王」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#说起「小吉祥草王」，我们之前虽然打听到的消息不多，但她不太像是当年带走你的那位神…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，须弥也被称为「智慧的国度」，如果能见到这位智慧之神，应该能从她那里获得一些有价值的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也这么觉得。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不知道须弥城在什么方向，我们要不爬到七天神像所在的那块大岩石上看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就算看不见须弥城，至少也能找找附近有没有村子什么的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等，你看，前面有行人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "太好啦，这下就省了我们到处找路的功夫了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你好——我们是外国来的旅行者，想向你问个路！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道是没听见…喂——前面的行人，不好意思能向你问个路吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这到底是怎么回事啊？她明明听见我们在叫她，却对我们不理不睬的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "别生气，应该只是个例…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "或许是有什么原因？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哼！不过…虽说她不肯理睬我们，但只要我们远远跟着她的话，应该就能走到有人烟的地方吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "到时候，我们再向其他人问路好了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "别生气，应该只是个例…",
+     "options": [
+      "别生气，应该只是个例…",
+      "或许是有什么原因？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 300002,
+   "comment": "悄悄跟上沉默的行人",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 300003,
+   "comment": "观察山洞里的情况",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "咦，她走到那个小瀑布旁边不见了，我们也过去看看。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦，她走到那个小瀑布旁边不见了，我们也过去看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还以为这个山洞会是通往村子的入口什么的，看来是我猜错了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你看，她在那边坐下了，该不会她就住在这儿吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们现在怎么办，要试着再向她问问路吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "努力和她沟通一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，好吧。好不容易才碰到一个行人，哪怕她不太欢迎我们，只要能说服她给我们指个方向就行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还是不要打扰她了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，她那种状态应该是叫做「冥想」吧。如果我们打断了她，可能就不是像刚才瞪我们一眼那么简单了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…好清新的香味啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是从那个香炉里传来的吧。虽说住在这么简陋的地方，但能沐浴在芬芳中冥想，似乎也是种不错的生活呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你怎么了？突然脸色变得这么难看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这种香味…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我感觉有点奇怪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么，香味让你感觉不舒服吗？可为什么我什么感觉也没有…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我必须离开这里！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不好，我的意识…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，你怎么了？振作一点…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "努力和她沟通一下吧。",
+     "options": [
+      "努力和她沟通一下吧。",
+      "还是不要打扰她了。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这种香味…",
+     "options": [
+      "这种香味…",
+      "我感觉有点奇怪…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 300004,
+   "comment": "观察山洞里的情况",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 300005,
+   "comment": "向着声音的方向前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 300007,
+   "comment": "继续向着声音前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 300010,
+   "comment": "了解周遭的情况",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…真的不要紧吗？可都已经过了这么长时间了…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…真的不要紧吗？可都已经过了这么长时间了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "#你别着急…师父的知识很渊博的，既然说了没事，那就肯定不会有什么问题的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "啊，你醒了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，太好了，你总算醒过来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里是什么地方？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里是…啊，对哦，之前你昏迷的时候我太紧张，都忘了问这里究竟是哪里了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "这里叫「化城郭」，最早是须弥的学者们在雨林中搭建的临时休息处，现在这里主要由巡林员驻扎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "你好，那个…我叫柯莱，是个见习巡林员。今天我和师父在巡视时刚好发现你晕倒，于是就把你带到这里来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢你的帮助。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "不不，不用谢我，我其实没做什么。对了，你现在感觉怎么样，有没有哪里不舒服？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "身体没有不舒服。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只有嘴里…好苦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "哈哈…那是师父调配的汤药，刚才他在你昏迷的时候给你灌了一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "啊对了，师父说等你醒来之后，还要再喝一次才行，我拿药给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "呜哇…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "柯莱，怎么了？是想拿药吗？都说过了，这些你别乱碰…等下我来处理吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "对不起师父…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "唉，「道成林食用蕈图谱」就在公告板上，如果法伯德再记不住，就只能换个地方——贴在他脑门上，让其他人去提醒他了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "娜丝琳",
+     "text": "就是，他这个月都吃坏两次了，我去好好说说他！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "但如果他就是喜欢眼前有彩色小人跳舞，刚才的话就算我没说。不过下次再给他抓药，就得找他要钱了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "怎么样，你好些了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "这位就是我师父，巡林官提纳里先生，也是化城郭所有巡林员的上司。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "你失去意识的原因我之前对派蒙解释过，既然你醒了，我就再向你说明一遍：",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "须弥有些学派的学者需要在林中修行，他们会借助一种叫做「灵酚香」的植物熏香稳定心神，进入沉思状态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "你们两个为了问路，靠近了学者海芭夏隐居的山洞，那时候洞里就正燃烧着这种熏香。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "熏香对大多数人没有影响，但它的确会刺激极少数人的精神，你就是这种情况。我解释明白了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "解释得很清楚了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "嗯，那就好。接下来回答个问题：在倒下之后你有没有什么其他的感觉？比如你还有自我意识吗，看到了什么东西吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "描述了在黑暗中见到的景象…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "嗯…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "柯莱，你去通知一下其他人，让他们先不要把巡查日志拿到这里来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "啊，什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "#因为这些天会暂时住在我的房间，我去阿米尔家挤一挤。照我说的做，快去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "啊、是，我知道了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等一下等一下，现在是什么情况？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "情况是这样的：原本我以为你醒后再喝一碗药就可以走了，但现在我觉得，你有必要待在化城郭疗养观察一段时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「疗养观察」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可我还要去须弥城…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "你先别急，你只要是个明辨是非的人，听我说完就能明白情况的严重性了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "从你刚才的描述看，熏香让你产生了非常强烈的「幻觉」，你的精神状况很不乐观。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "如果你还是没办法相信的话，可以闻一闻这个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "唔——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，你没事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "是不是和你倒下那时的感觉很像？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "虽说你目前神志清醒，可如果贸然让你离开，你很可能又会突然在什么地方失去知觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "雨林里有不少猛兽，也存在十分危险的区域，到时候可能就不会像这次一样好运了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "这些天你需要每天按时吃药，尽量不要独自行动，直到你闻到这种气味不再感到不适，可以吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "你再休息一下吧，我去重新熬一碗药汤给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉，怎么会这样…我们才刚到须弥，你就碰上了这种事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，我知道你想早点见到小吉祥草王，不过你现在的情况确实有点严重，还是先恢复身体吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂，你到底有没有在听我说话？我很担心你呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我觉得有点奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "奇怪？你是说你的身体状况吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "身体的确不太对劲，不过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那些应该不是「幻觉」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是说你看到的那些树根和红色的天空？可如果不是幻觉的话，那些究竟是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那个时候我有种感觉，我正站在很深的地底。那片红色的天空，难道是…「坎瑞亚」？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…好吧。你的体质特殊，我相信你的判断。可你刚才为什么不把这件事告诉提纳里呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在他误判了你的病情，你的情况不会越变越糟吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我觉得他没有误判。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是没有说实话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，你的意思是…提纳里知道你看见的不是幻觉，却故意这么说来搪塞我们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对。所以我想弄清真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好吧，我明白你刚才保持沉默的原因了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那这段时间我们就安心留在这里，一边恢复身体，一边想办法搞清你究竟看到了什么吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，直接向提纳里打探看来不太行，你有什么想法吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "和柯莱聊聊吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有道理，柯莱对我们还是挺亲切的，明天我们也可以先向她打听一下草神和须弥的风土人情什么的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在房间里休息了一夜…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "身体没有不舒服。",
+     "options": [
+      "身体没有不舒服。",
+      "只有嘴里…好苦！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "身体的确不太对劲，不过…",
+     "options": [
+      "身体的确不太对劲，不过…",
+      "那些应该不是「幻觉」。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我觉得他没有误判。",
+     "options": [
+      "我觉得他没有误判。",
+      "只是没有说实话。"
+     ]
+    }
+   ]
+  }
+ ]
+}

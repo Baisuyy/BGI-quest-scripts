@@ -1,0 +1,436 @@
+{
+ "id": "aq1203-1",
+ "quest": "无念无想，泡影断灭",
+ "quest_id": 1203,
+ "act": 1,
+ "name": "无念无想，泡影断灭 · 在审判的雷鸣声中",
+ "desc": "木漏茶室空无一人，太郎丸在不安地吠叫，一种不祥的预感涌上你的心头。",
+ "count": 6,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 200805,
+   "comment": "等到第二天，再次前往木漏茶室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "汪汪…汪！",
+   "role": "太郎丸",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪汪…汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道说，又是这种双簧演出吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "托马——托马——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪！汪！…汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂——不要再躲了，我已经看见你啦——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？完全没有人回应，托马跑到哪里去了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪汪汪！汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？平时一直那么老实的太郎丸，今天好像很急躁的样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "两位，有看到托马吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们还以为他跟你在一起呢，发生什么事了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "糟糕…我在来这里的路上，听说托马被天领奉行的人抓走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "我没办法判断消息是真是假，就立刻跑过来确认。如果托马没有按照约定出现在这里，意味着传闻大概率是真的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "雷电将军会在千手百眼神像前，举办第一百颗神之眼的「狩眼仪式」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "而那第一百颗神之眼的持有者…也就是即将被公开狩眼的对象，恐怕…就是托马。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道托马之前听说的，天领奉行正在筹备的「仪式」，刚好就是为他准备的「狩眼仪式」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "应该…是的，将军和天领奉行的人准备以第一百颗神之眼的「狩眼仪式」，来证明眼狩令的阶段性成果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "…不行，我必须去救他！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪汪！汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "冷静。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但「白鹭公主」也代表了社奉行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，如果你亲自过去的话，不就代表社奉行要和雷电将军为敌了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "公然反抗雷电将军的话，社奉行那些普通人也会被牵连进来吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "这也是没办法的事…时间已经不多了，仪式就要开始，我不能就这样放弃托马。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "他是我的朋友，明明不久之前，我们大家还一起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他也是我的朋友，我去救他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你刚才说过吧？——时间不多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "…嗯，我会…等你们平安回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "放心吧，绫华，事关朋友的性命，我们绝对不会失手的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200806,
+   "comment": "前往木漏茶室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "奇怪，今天怎么这么安静，和平时完全不一样。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "奇怪，今天怎么这么安静，和平时完全不一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪汪…汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道说，又是这种双簧演出吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "托马——托马——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪！汪！…汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂——不要再躲了，我已经看见你啦——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？完全没有人回应，托马跑到哪里去了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪汪汪！汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？平时一直那么老实的太郎丸，今天好像很急躁的样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "两位，有看到托马吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们还以为他跟你在一起呢，发生什么事了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "糟糕…我在来这里的路上，听说托马被天领奉行的人抓走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "我没办法判断消息是真是假，就立刻跑过来确认。如果托马没有按照约定出现在这里，意味着传闻大概率是真的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "雷电将军会在千手百眼神像前，举办第一百颗神之眼的「狩眼仪式」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "而那第一百颗神之眼的持有者…也就是即将被公开狩眼的对象，恐怕…就是托马。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道托马之前听说的，天领奉行正在筹备的「仪式」，刚好就是为他准备的「狩眼仪式」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "应该…是的，将军和天领奉行的人准备以第一百颗神之眼的「狩眼仪式」，来证明眼狩令的阶段性成果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "…不行，我必须去救他！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "太郎丸",
+     "text": "汪汪！汪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "冷静。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但「白鹭公主」也代表了社奉行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，如果你亲自过去的话，不就代表社奉行要和雷电将军为敌了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "公然反抗雷电将军的话，社奉行那些普通人也会被牵连进来吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "这也是没办法的事…时间已经不多了，仪式就要开始，我不能就这样放弃托马。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "他是我的朋友，明明不久之前，我们大家还一起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他也是我的朋友，我去救他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你刚才说过吧？——时间不多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "…嗯，我会…等你们平安回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "放心吧，绫华，事关朋友的性命，我们绝对不会失手的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200801,
+   "comment": "前往「狩眼仪式」现场",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "fight",
+   "amber_id": 200803,
+   "comment": "击败雷电将军",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200804,
+   "comment": "救出托马",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "请务必小心…",
+   "role": "神里绫华"
+  },
+  {
+   "type": "move",
+   "amber_id": 200808,
+   "comment": "救出托马",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

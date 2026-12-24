@@ -1,0 +1,22 @@
+{
+ "id": "main-5002",
+ "name": "5002 温泉之乡",
+ "desc": "第五章 第一幕·荣花与炎日之途 · 2 段 118 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第一幕-荣花与炎日之途/5002-温泉之乡",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5002/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「流泉之众」 → 击溃深渊界门",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5002/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与玛拉妮对话 → 参加温泉聚会",
+   "optional": true
+  }
+ ]
+}

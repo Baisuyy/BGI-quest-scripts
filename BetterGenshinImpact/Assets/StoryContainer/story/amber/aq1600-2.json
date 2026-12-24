@@ -1,0 +1,5091 @@
+{
+ "id": "aq1600-2",
+ "quest": "雪浪与苍林之舞",
+ "quest_id": 1600,
+ "act": 2,
+ "name": "雪浪与苍林之舞 · 于月光下重逢",
+ "desc": "这片土地的秘密，仿佛古老的歌谣一般萦绕在你心头，挥之不去…夜晚的挪德卡莱，又会为你呈现出怎样的曲调呢…",
+ "count": 41,
+ "holds": 5,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 600101,
+   "comment": "回到「旗舰」休息",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到",
+   "text": "呼…呼…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（挪德卡莱…这片土地埋藏着好多古老的历史…也是我「最初」踏入提瓦特时来到的地方…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（「愚人众」…他们似乎在围绕「古月遗骸」做着什么研究…同时还需要「霜月之子」的「月髓」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（还有「少女」…月下诞生的「库塔尔」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（为什么她当初要离开「霜月之子」？现在又为什么要离开「愚人众」？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（菈乌玛提到了「家人」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（…当初我们的飞船到底发生了什么…为什么会降落到提瓦特…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（糟糕…脑子好乱…要睡不着了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（先不想了，试着睡吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…呼…嘿嘿…再来一份…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（哈…真羡慕派蒙…在哪儿都能倒头就睡…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（实在睡不着…出去散会儿步吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「派蒙，我出去一趟。如果醒了没看到我的话不用担心，我很快就回来。」",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600102,
+   "comment": "在月下散步",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1866.18,
+   "y": 200.45,
+   "text": "（法尔伽也不巧去了其他地方…是和「深渊」有关的事吗？）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（法尔伽也不巧去了其他地方…是和「深渊」有关的事吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（说来…这里被称作「狂猎」的深渊现象，总感觉有什么不一样的地方…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（咦？不知不觉都走到这里来了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（差不多回去吧…离开太久派蒙要担心的…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "♪~♪~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这是…歌声？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努昂诺塔",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你怎么也跟过来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "花…我记得你出现的时候，周围就有这种模样的花…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努昂诺塔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（它往歌声的方向走了…跟上去看看吧…）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600103,
+   "comment": "跟随努昂诺塔的指引",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "x": 1866.18,
+   "y": 200.45,
+   "text": "平时的战斗训练松懈了吗？是因为没人在身边督促你？",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "平时的战斗训练松懈了吗？是因为没人在身边督促你？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不是那样。我…我只是想让你赢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来是训练到嘴上功夫去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（有多久没有和像这样拌嘴了呢？我真的很怀念…）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600105,
+   "comment": "进入山洞",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": 2116.19,
+   "y": 108.73,
+   "text": "♪~♪~",
+   "role": "「少女」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "♪~♪~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那位少女的样子…和那些「霜月之子」所雕刻的神像一样…难道她就是…！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "谁在那里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "你怎么进来的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只是一位路过的旅者，循着你的歌声来到了这里。如果打扰到你的话，我很抱歉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努昂诺塔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "月灵…原来是它带你进来的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（现在怎么办…好像不小心闯入了她的私人空间…要走吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（但是…我有些问题想要问她…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…请问，你就是人们口中的「库塔尔」吗？也是「愚人众」口中的执行官「少女」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…「愚人众」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "你是为了「愚人众」而来的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…！怎么回事？这里的花…突然变红了？这种危险的压迫感…！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请不要误会！我无意为愚人众做任何事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只是想询问一些有关挪德卡莱，有关「月亮」的事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…月亮？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…不要相信你能看见的东西，真正重要的东西是看不见的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那股压迫感散去了，看来她暂时没有再把我视作威胁…但…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这话是什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "♪~♪~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（是不打算回答了吗？她好像并没有主动开口的意愿…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我重新来一次吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#你好，我是。如今正在提瓦特诸国间旅行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "#你好，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…这就结束了？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…是不懂对话抛接球的游戏吗，还是说她根本不在意呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可以告诉我你的名字吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "哥伦比娅…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（果然是她…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "库塔尔、「少女」、月神大人…选你喜欢的吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…我不知道自己的名字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（名字是需要被人赋予的…但照菈乌玛的说法，她当初独自诞生在了提瓦特…所以才…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那…哥伦比娅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "嗯?",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…虽然很想问关于「愚人众」的问题，但从刚才的情况来看…还是算了吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努昂诺塔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这只月灵，努昂诺塔，是你让它诞生的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "过来，小东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…唔，被赐福的痕迹，但那不是我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那或许就像菈乌玛说的…是很久以前留下的赐福…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "他们总觉得我能做很多事，总觉得我做了很多事…但其实我没有…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我只不过是想…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（她的思绪好像又飘走了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（谜团几乎没有解开，但再这样交流下去实在有点困难…或许是时机不合适吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那我差不多告辞了。很抱歉今天打扰到了你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（回去吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努昂诺塔",
+     "text": "……！……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（努昂诺塔…它想和我一起走吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哥伦比娅…那只月灵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "嗯？哦…要走了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（是不愿放手吗…她好像很中意这只努昂诺塔…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努昂诺塔",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…小心点。月亮是会骗人的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "欸？什么意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "♪~♪~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…算了，下次有机会再问她吧。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600135,
+   "comment": "打扰了…",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2116.19,
+   "y": 108.73,
+   "text": "打扰了…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "打扰了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…咦？没人吗？不是说菈乌玛刚刚才进来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿舍鲁",
+     "text": "喵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "只有一只…呃，看前台的猫？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "请问是在这边登记吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿舍鲁",
+     "text": "喵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "搞不懂…这难道是菈乌玛的专属前台吗…总觉得只有她才知道这只猫在说什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿舍鲁",
+     "text": "喵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？它往那个房间去了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…为什么不能？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "…我都跟你解释过了，这就是…嗯？有客人来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜啊！原来你们都在这个房间里面啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你们有什么事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#，派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "哦？你认识？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#嗯，们昨天光顾过希汐岛，我们共进了晚餐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "二位，我来介绍一下吧。这是「秘闻馆」的老板，奈芙尔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "幸会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#们是昨天刚到挪德卡莱的旅者，被鸟兽迎接、受月光洗礼的善良之人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（嗯…？哈…有趣…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那个…其实我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "其实你不用为我介绍的，菈乌玛。这二位，可是在其他国度名声远扬的大英雄啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "欸？真的吗…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你可别忘了我是做情报生意的。挪德卡莱的人不太关心他国动向，不代表「秘闻馆」不关心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#之前传得沸沸扬扬，于深渊危机中拯救了纳塔的大英雄就是们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（救命…这么痛苦地听人夸自己还是头一次…昨晚的事越来越说不出口了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "居然是这样…「霜月之子」平日深居简出，未曾听闻过二位的英雄事迹，还请谅解…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，这没什么，我们原本还想藏一藏呢。不然要是把以前的名号还有做过的好事都说一遍，那可到天黑都说不完。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？怎么了？还是有些不舒服吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "所以，二位今天到「秘闻馆」有何贵干？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#哦，我们刚才吃饭时听人聊到了「霜月之子」圣物失窃的事，就拉着我过来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（哦…原来是这样…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "哦，原来是这样！你们一定是因为担心菈乌玛才过来的吧？不愧是大英雄啊。不仅本领高强，而且品格高洁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我不行了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "既然这样的话，菈乌玛，我倒是有个好主意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "不如就让这两位身经百战的大英雄去帮你解决委托吧？小店实在是有些接不下来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "还有你这「小店」接不下的委托？你只是不愿做…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我的确不想做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么委托呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难不成是帮「霜月之子」找回圣物的委托吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#这既是作为「咏月使」的职责，也是为了做到我所承诺过的，帮助寻找过去真相一事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "可奈芙尔再三拒绝了「霜月之子」的委托。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "所幸，月亮仍会在「秘闻馆」上空照常升起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "月亮会保佑你，不论日夜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "…行了，别念了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对不起，各位…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我有件事要坦白…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#（按的说法…并没有接触到「圣物」，所以觉得或许是被自己的拿走了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "呼…事情的经过我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的非常抱歉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…「霜月之子」的秘所，从很早以前开始，便隐匿于世人的视野之外。禁止外人进入，并非完全是为了防止偷盗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "在那座秘所中，有着许多自古以来便设下的考验，它们起到了评定受试者资格的作用。擅自闯入乃极端危险的举动…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#所以请不要过多责怪自己，。你能够通过那些考验，其实证明了你拥有面见「圣物」的资格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "换句话说，「月髓」认可了你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…你不责怪我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "不，从你的坦诚中我感受到了，你从未因自己的私欲动过偷盗「月髓」的念头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "至于最后…我猜是圣所启动了排异的保护机制。一同进入那最终圣所的人中，有心念不纯之人，或是…深渊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "深渊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#的确会使用深渊力量…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "或许正因如此吧。但「月髓」依旧被拿走了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#我相信你，。所以现在的问题仍然不变，我需要寻回属于「霜月之子」的「圣物」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我会帮助你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我也想找到…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我说什么来着？你的委托总会得到解决的，不是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#不过在你们庆祝结盟之前，容我多问一句——，你真的确定是自己的拿走了「圣物」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么意思？当时不就只有他们两个人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#这可说不好，你看啊，你的用深渊力量破坏了封印，那按理说岂不是其他人也能进去了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…理论上来说，是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "而且，我今早刚好从线人那里获得了一个情报——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "据说就在今天，「愚人众」突然撤回了寻找「圣物」的命令。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "什么…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？为什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "要不就是他们一觉醒来，突然对这个东西不感兴趣了，要不就是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们已经拿到了「月髓」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "聪明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（可是…不对…怎么可能和「愚人众」合作？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#你是在想自己的和「愚人众」合作的可能吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#所以我才那么问嘛，你真的确定是自己的拿走了「圣物」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#或者换句话说——你真的了解自己的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（！！我…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（她说得对…我其实…并不知道到底想做什么…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "也就是说…现在「愚人众」拥有「月髓」的可能性很大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，那我们只要去一趟那个什么试验设计局，应该就能真相大白了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "恭喜！你们已经找到了解决问题的答案。看来这次用不着「秘闻馆」出手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "看在这么多年交情，还有这位大英雄的份上，菈乌玛，这次咨询费我就不收你的了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…你真的不打算帮忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我以为自己帮的已经够多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "想要潜入那座「愚人众」的试验设计局，我们还需要一位专业人手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "哈…为了不让这边两位误会，我再解释一次——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "「秘闻馆」向来希望保持绝对的中立，我们不会偏袒挪德卡莱的任何势力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我不能就这么帮助一位「霜月之子」的领导者踏入试验设计局，那意味着我已与「愚人众」为敌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "就像「愚人众」那位执行官想要我帮忙侵入你们地盘的时候，我也回答了「不」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "好吧…我知道了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但我还有最后一个请求。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "希望真的是最后一个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "不论等下谁进了这道门，希望你都能帮我劝他加入我们的队伍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（这女人在打什么主意…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你就这么饥不择食吗？要是等下进来个愚人众，你要怎么办？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "无妨。你完全可以把我们要潜入试验设计局的计划告诉他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我只需要你帮我劝一句，哪怕一句就好。我保证，如果你这么做了，我便不再要求更多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "考虑好了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "好吧好吧，我就陪你玩这一出。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "反正只要不是我亲自出面帮你们，「秘闻馆」就不会失去中立…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "老板，我回来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "跟你说啊，今天真是太幸运了。你不是派我去找那只离家出走的猫吗？还说我肯定天黑才能回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "结果你猜怎么着？刚出门不久就飞来一只长翎鹮，它爪子里就是那只小猫！然后它飞到我面前时突然爪子一松…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "呜啊！老板，原来你在谈生意啊…对不起对不起…我这就走。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那只长翎鹮…绝对是菈乌玛派过去的吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "雅珂达，乖，过来一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "欸？我？有…有什么事吗？啊…你们好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "亲爱的雅珂达，问你一个问题…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（噫！老板这是怎么了？好…好可怕的语气…我做错什么了吗！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "请问，能否劳您远驾，去帮助这三位可爱的委托人，潜入一下「愚人众」的「月矩力试验设计局」呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（发生什么了！！老板平时都是「喂，去做这个」、「哎，去解决那个」，今天态度怎么这么可怕！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（而且…「愚人众」的试验设计局？！这不是要我的命吗！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "想好了吗？亲爱的雅珂达。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "欸？！我…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（老板也太反常了吧！这到底该不该答应呀？还…还是说因为任务困难，老板特意关照员工，顾忌我的感受才…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（为什么大家都一脸期待地看着我呀！这…这是老板对我的考验吗？我是不是不能辜负老板的期待…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "想·好·了·吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "噫！我…这个…我…那个，那…好？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗？你真的愿意帮我们吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "啊？嗯…嗯…我当然愿意…愿意的吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "太感谢你了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我也代表「霜月之子」感谢你的帮助，雅珂达小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（欸！！到底是怎么个事啊？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（为什么老板一脸无奈的表情！我难道不该答应的吗！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（哈…平时那些如何同各势力打交道的学问算是白教她了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "奈芙尔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你这下算是得偿所愿，说好不再来烦我了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我知道这事对你来说不合原则。这份人情我不会忘记的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "哈…你是想让我收回之前的决定吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "当然不。我只是想向你表达感谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "谢谢你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "雅珂达小姐，那么行动安排就交给你来决定。具体的我们换个地方聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "啊？好…好的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "（我到底被卷进什么事情里了啊…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "哦，对了，既然这样的话，雅珂达。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "什…什么事？老板。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你被开除了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "…欸？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "从现在算起，当下，此刻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "只有等你解决了这三位的委托之后，才能重新加入「秘闻馆」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "…啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "有什么问题吗？这次没我从委托费中提成，你还能多赚一笔呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "…所以这到底是个什么事啦！！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "对不起，各位…",
+     "options": [
+      "对不起，各位…",
+      "我有件事要坦白…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "#我的…",
+     "options": [
+      "#我的…",
+      "#的确会使用深渊力量…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我会帮助你的。",
+     "options": [
+      "我会帮助你的。",
+      "#我也想找到…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600104,
+   "comment": "继续散步",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1819.52,
+   "y": 204.84
+  },
+  {
+   "type": "talk",
+   "amber_id": 600106,
+   "comment": "继续散步",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1819.52,
+   "y": 204.84,
+   "text": "（没想到「少女」就在希汐岛这边…但若不是努昂诺塔，就连我也无法找到通往那里的门…）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（没想到「少女」就在希汐岛这边…但若不是努昂诺塔，就连我也无法找到通往那里的门…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（看她的样子，似乎对外面发生的事也不太在意。「愚人众」到底为什么要寻找她…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（「月亮是会骗人的」…这句话又是什么意思？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那个是？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（为什么会出现在这里？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（只有一个人…是在计划什么行动吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600108,
+   "comment": "#靠近",
+   "class": "move",
+   "hold": 0,
+   "evidence": "靠近",
+   "text": "#…！",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#是你啊。。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（看样子对我来这里的事并不意外，是早就知道我在挪德卡莱了吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#怎么会来希汐岛？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果我说，我来这里是为了寻找霜月之子的「圣物」…你怎么想？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……!",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（居然也在寻找「月髓」？但的立场不可能与「愚人众」相同，这么说来…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#难道…也想知道以前的事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于我们过去的经历，如何来到提瓦特，飞船为何迫降…我也有些在意的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（就连也不知道吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但我不会在这空等两个月。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "等等…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "此刻，我尚有未竟之事需要完成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……！那个方向，是「库塔尔」的神像…）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600107,
+   "comment": "#跟上",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#（来这里的目的，难道是要…）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（来这里的目的，难道是要…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "等一下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那是霜月之子的「圣物」，我们不该…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不该借用它寻找真相？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "至少也要经过许可…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你如此信任那位才认识不久的「咏月使」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这话是什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她对你说，只有祈月之夜来临，月矩力到达最高点的时候，秘所的封印才能被解除吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…你都听见了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "啊，这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "明白了吗？「咏月使」在推诿搪塞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只要向神像的底座注入足够的力量，任何时候都能打开秘所。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（使用的是深渊的力量，并非月矩力，但封印却被解除了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（是因为深渊力量瓦解了月矩力，破除了限制？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（还是说…说的全是真话…是菈乌玛不想打破自古以来的规矩？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我到底该…信任谁？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果没有将自己所知的信息尽数告诉对方即为隐瞒，为什么你会在意我的隐瞒，却不在意其他人的隐瞒呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…不是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#，你一定误解了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "尽管心里并不乐意，尽管一直以来我都想好好问问你…到底发生了什么，才让你有了这样的改变？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#但经过这么久的旅程，就连身上的任性之处我都渐渐接受了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我信任着你，和我跨越诸多世界，始终陪在我身边的你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#既然有一时不便解释的难言之隐…那我就在旅行的同时等待吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "直到你愿意开口的那一天。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（或许我不该把这些话说出来的，它听起来有些感情用事…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（但它真的在我心里藏了好久…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我要借用那个「月髓」，不仅仅是用来观看过去那么简单。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「月髓」之中，还蕴藏着关于提瓦特更本源的答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只有用双眼亲自见证故事的始末，才能辨析事情的真假。我向来都是这么坚信的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#，我不会要求你信任我，但请你不要阻止我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果这样的抉择有违你的内心，那就让我一个人去吧，当作今晚我们没有在此相遇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "事到如今说这种话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但或许在我心底深处，也一直等待着这样的机会吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哪怕它只是一个夜晚的奇迹…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我…要和你一起去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "想好了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "来吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很久没有两个人一起冒险了，我很期待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的吗…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我怎么会骗你呢？。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600110,
+   "comment": "进入霜月之子的圣所",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": 1955.08,
+   "y": 224.21
+  },
+  {
+   "type": "wait",
+   "amber_id": 600111,
+   "comment": "向更深处前进",
+   "class": "wait",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 600112,
+   "comment": "向更深处前进",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#，你了解月矩力牵引与排斥的特性吗？",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#，你了解月矩力牵引与排斥的特性吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没问题，交给我吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "具体要怎么做？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我看看…我会暂时为你消除附着在山壁上的月矩力，将平台挪至中央。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "趁此机会，你要利用月矩力的斥力，前往对岸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好，看你的了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好，看你的了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没问题，交给我吧。",
+     "options": [
+      "没问题，交给我吧。",
+      "具体要怎么做？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600113,
+   "comment": "前往对岸",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 600122,
+   "comment": "#帮助建立通路",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 600123,
+   "comment": "#帮助建立通路",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 600114,
+   "comment": "向更深处前进",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "空旷的房间…总该迎来战斗了吧？",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "空旷的房间…总该迎来战斗了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就这点程度吗？让人失望…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（脸上的表情…好陌生…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（是那些我不在身边的日子凿刻出的痕迹吗？一笔一划，最终累积成了这样…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你怎么一直看着我？这些对手不堪一击…我说错了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，可能是因为试炼刚开始吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我倒是想到一个主意…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#一较高低吧，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "让我看看，迄今为止的旅程有没有让你的身手退步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我不会输给的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 600115,
+   "comment": "消灭出现的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "消灭"
+  },
+  {
+   "type": "fight",
+   "amber_id": 600124,
+   "comment": "消灭出现的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "消灭"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600141,
+   "comment": "#与对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "好了，比不过你。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好了，比不过你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我看你也没有那么想赢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在这种地方拿出全部本事？未免有些小题大做了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（有多久没有和像这样拌嘴了呢？我真的很怀念…）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600116,
+   "comment": "前往下一处「考验」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "这里是…",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没有魔物活动的气息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "感觉像是仪式的场地，但现在还缺少了某种东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它在前方，像镜子一样的东西里…我能感觉到它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但…它是不是被封在里面了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "月矩力呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好像不行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你说…这里的封印会不会跟「霜月之子」的血脉有关？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "呵，血脉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "若说血脉，我们的血脉不会输给任何阻碍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我来尝试吧，你去看看别的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…找到了，用这个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "果然，石柱似乎可以跟它产生呼应！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就交给你了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "puzzle",
+   "amber_id": 600117,
+   "comment": "#与一同完成解谜",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "解谜"
+  },
+  {
+   "type": "move",
+   "amber_id": 600109,
+   "comment": "前往下一处「考验」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 600121,
+   "comment": "前往下一处「考验」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 600126,
+   "comment": "前往下一处「考验」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600118,
+   "comment": "继续前进",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（让她们静静休息一会儿吧…）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（让她们静静休息一会儿吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来前面就是最终试炼了。做好迎战准备了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "随时随地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#和一起冒险的感觉很开心…不知道为什么，突然间有种虚幻的感觉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可能是因为太久远了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这还是我们一起在提瓦特醒来后，第二次并肩作战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "或许是吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#，让我们彼此剑刃的光芒再一次交错吧，像过去那样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是一个奇迹交汇的夜晚，属于你我的冒险的夜晚。它不需要掺杂多余的担忧和失落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是属于你我的冒险。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 600119,
+   "comment": "战胜眼前的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战胜"
+  },
+  {
+   "type": "fight",
+   "amber_id": 600127,
+   "comment": "战胜眼前的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战胜"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600146,
+   "comment": "#与对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "结束了！",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "结束了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "漂亮，很利落的身手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#还要多亏了和我配合。也不赖嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于你之前提到的，我该早些来见你的，至少…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多和我共同经历一些这样的冒险？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "差不多吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "而不是总让你追随我的脚步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "等等！这不是正式的道歉吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "当然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "走吧，该去开启冒险尽头的宝藏了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600120,
+   "comment": "进入存放「圣物」的秘所",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "这就是…「月髓」…冒险尽头的宝藏…",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这就是…「月髓」…冒险尽头的宝藏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#好了。去把那东西拿来，，那是属于我的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（……？…在说什么？又变为了令我感到陌生的样子…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#怎么了？，到现在这步了，你还不相信我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你不是和我一样，想知道当时到底发生了什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "别担心，在此之后，我当然会和你分享答案的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "现在，去把它拿来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…怎么回事？！这种雾气是哪里来的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600131,
+   "comment": "#寻找",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "x": 1935.43,
+   "y": 236.57,
+   "text": "#！",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（咦？这里是…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…！深渊的气息！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这是…狂猎？是在我们进入秘境时出现的吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "#嗯？…您为什么会在这里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你是…菲林斯…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "嗯，我们下午在「旗舰」有过一次碰面，我很荣幸您还记得。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（…不见了吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "您是在此寻找什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（啊…闯入了「霜月之子」的秘所…寻找「圣物」…这么一想还是说不出口…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我在散步…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我在赏月…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "您在…「狂猎」的正中心做这事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "啊，我无意对此做任何指摘。这么一想，我的行为又何尝不是与您相似呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你也在散步？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你也在赏月？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "不太准确。「执灯人」有巡夜的传统，我恰好行至附近，发现这边爆发了「狂猎」，便顺手履行了自己的职责。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "话说回来，我刚才还看见一人匆忙离去，难道是您的同伴？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（…！…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那是…我最重要的亲人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "或许我该就此告辞了，巡夜工作还未完成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "夜晚的挪德卡莱很危险，您也快回去吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我在散步…",
+     "options": [
+      "我在散步…",
+      "我在赏月…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你也在散步？",
+     "options": [
+      "你也在散步？",
+      "你也在赏月？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600132,
+   "comment": "回到旅馆休息",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到",
+   "text": "（哈…出去这一趟，结果遇到了更多在意的事…）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（哈…出去这一趟，结果遇到了更多在意的事…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（…到底在想什么呢…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（嗯？这是…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「醒来发现你不在，就给你泡了杯助眠的浆果汁，是我私藏的配方！回来后喝掉它美美睡一觉吧。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哈哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（派蒙说得对。睡吧，冒险还在继续…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…！早上好…欸？还是说已经中午了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你昨天什么时候回来的？睡得还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多亏派蒙的浆果汁…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "睡得还不错…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，那就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "昨天晚上你去哪儿散步了呀？夜晚的挪德卡莱，有什么有趣的风景吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多到你不敢相信…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦~那快讲给我听听！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好吧，看来在喂饱我的好奇心之前，得先喂饱你自己的肚子呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们出去边吃边聊吧！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "多亏派蒙的浆果汁…",
+     "options": [
+      "多亏派蒙的浆果汁…",
+      "睡得还不错…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600133,
+   "comment": "前往「旗舰」大厅",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "唔！活过来了…吃住都有人买单的感觉真好…我要和法尔伽做一辈子朋友！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔！活过来了…吃住都有人买单的感觉真好…我要和法尔伽做一辈子朋友！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "欸，你知道了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "亚霍",
+     "text": "嗯？知道什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "「霜月之子」那边出大事了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（嗯…？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "亚霍",
+     "text": "啊？什么大事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "哎呀…所以说你这人根本不关心周围发生的事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "「霜月之子」的「圣物」被偷了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…！咳咳咳…咳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃！你…你慢点吃，我知道你饿了，今天我不抢你的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "亚霍",
+     "text": "什么！是「愚人众」干的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "不知道呀，但事情早就已经传到那夏镇这里了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "亚霍",
+     "text": "那位「霜月之子」的大祭司…还是咏月使什么的，她怎么说？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "还能怎么说？就是她发现那东西被盗的呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "她一大早就来了那夏镇，希望联合伏尼契商会共同调查此事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#天哪，你听到了吗？菈乌玛他们的「圣物」居然被偷了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "到底是哪个不守规矩又胆大包天的人偷的？我猜就是那群可恶的「愚人众」！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（但昨晚就只有我和进入了那个秘所…难道说是拿走了？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？你怎么了？哪里不舒服吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "亚霍",
+     "text": "共同调查？我看没什么用，这里的人只能从里面嗅出商机和赏金的味道吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "约兰妲",
+     "text": "我也这么觉得。所以嘛，她转头去那个什么事都能解决的「秘闻馆」了！就在几分钟前！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔欸！你，你吓我一跳…怎么了嘛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "走，派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "去「秘闻馆」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？哦…好…好，呃！别拽我呀！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "走，派蒙…",
+     "options": [
+      "走，派蒙…",
+      "去「秘闻馆」…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600134,
+   "comment": "前往「秘闻馆」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 600136,
+   "comment": "离开「秘闻馆」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开",
+   "x": 1634.13,
+   "y": 238.28,
+   "text": "告知了雅珂达事情的原委，众人计划在第二天夜晚潜入愚人众试验设计局…",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "告知了雅珂达事情的原委，众人计划在第二天夜晚潜入愚人众试验设计局…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "雅珂达没事吧？她刚才一直都是一副万念俱灰的样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "她只是还没缓过神来罢了，但「秘闻馆」的专业水平向来都无需质疑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "从她有信心只用一天的时间来准备就能看出这一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "为表歉意，我以后也会叫小动物们多帮她些忙的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#另外…。谢谢你的坦诚，这对我来说无比珍贵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是我有错在先…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "有错吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "在我看来，相信自己的亲人并不是错误，我们不妨以失误来看待吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "人或多或少都会失误，重要的是如何去面对后果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "所以…算是对你真诚的回应，我也有一件事需要向你们陈述…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？什么事呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…这或许需要伴随今夜的月光才能说清。可以请二位晚上到希汐岛来一趟吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，听起来是挺重要的事呢。这里人多，的确应该找个安静的地方说才对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "多谢二位的理解。那我们晚些时候，在月下相会。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600137,
+   "comment": "等待至约定时间（晚上19-24点）",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1634.13,
+   "y": 238.28
+  },
+  {
+   "type": "move",
+   "amber_id": 600138,
+   "comment": "与菈乌玛会合",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2049.24,
+   "y": 200.56
+  },
+  {
+   "type": "talk",
+   "amber_id": 600139,
+   "comment": "与菈乌玛会合",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1634.13,
+   "y": 238.28,
+   "text": "菈乌玛！我们来了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "菈乌玛！我们来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？菈乌玛你这是…在祈祷吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "没错…从我出生之日起，族人们便在传颂——「看啊，其眸如月汐，角似月锋，血液则如水中银色的月影…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "于是自我还没记事起，就被奉为「霜月之神使」、「月汐之圣女」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我学会的第一句话是霜月的祷词，记下的第一个动作是祭月的手礼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，那一定很辛苦吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "那时也不知道其他的生活方式，只觉得这一切理所当然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "「霜月之子」的血脉流传至今，早已稀释殆尽，就连头上拥有角冠的人都已屈指可数，更别谈对「月矩力」的感知了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "而我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇…好漂亮的角…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "据说这是百年难遇的体质…我对月光、对「月矩力」的潮汐波动极为敏感。小时候，还一度因此无法入眠。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么严重吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "对别人来说，月矩力的变化至多如同轻拍沙滩的海浪，很容易便能适应。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但对我来说，那潮汐就如同滔天的海啸，冲击着我的身躯…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "当然，伴随着年月增长，我已经学会了要如何抑制自己的感官和力量，让它变得不那么煎熬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但也正因如此…我不得不走上了「隐瞒」的道路…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "隐瞒…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "从我学会祈祷的那一刻起，族人们便指给我看夜晚高天中那轮明月，说这是「残存的霜月」、「唯一的真实」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "可我却问：「为什么？明明我从那里什么都感觉不到。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "后来我才知道，她们无法分辨那真实的潮汐来自何方。她们无法感知到…那藏在天幕之外，「真实」的月亮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（菈乌玛说的，难道是「虚假之天」？真正的「霜月」…在「虚假之天」之外？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "「月亮是虚假的」…我很早就得到了这个结论。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但没有人能让我倾诉这些想法，至少在这之前，一个人都没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "「难道错的是我？」、「到底月亮是虚假的，还是我的感觉是虚假的？」…我时常这么问自己…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你感受到的没错…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "提瓦特的天空是虚假的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#谢谢你…。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "当你自述为「降临者」时，我已有此预感：你应当能为我证实真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "听到你这么说，我果然如想象中那般，如释重负。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我大概明白你为什么不能和别人说了…几百年的信仰，没办法这么轻易改变。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "这就是我所说的「隐瞒」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我因知晓过多而不得不对族人隐去真实，每日的祈祷又像是在用假象安慰自己…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（原来这就是菈乌玛那晚问我的问题…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（「如果你有一个秘密会伤害到家人，那么到底应该诚实地对他们说出，还是应该为他们隐瞒呢？」）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#…你已经见过我们的「库塔尔」了，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？什么时候！我怎么都不知道？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就是我独自散步的那晚…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怪不得…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "你觉得她是个怎么样的人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有些…轻飘飘的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有些…孤独。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "轻飘飘的是什么意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#我能理解指的是什么，那位神明对自身之外发生的事不怎么关心，但…这也怪不得她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你也见过她了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "嗯，在「古月遗骸」坠落到挪德卡莱后不久，我就遇到了她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我询问过她「霜月之子」对她来说意味着什么，也问过她当初为什么要离开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "或许…答案由她亲口告诉你们会更合适。他者的转述最易滋生不必要的误会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但我可以肯定的是…虽然曾经无人倾诉，但我仍有家人，有「霜月之子」这个家。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "而那位月亮下诞生的少女…或许二者都未曾拥有…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "不…应该说她本可以拥有，但当初的「霜月之子」辜负了她…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…上次见她的时候，她也时常仰望着天空的方向…她是在看天幕外那真实的月亮吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "现在的「霜月之子」行走在错误的道路上，向着虚假的月亮祈祷，向着无法回应我们的神明祈祷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我想要改变这一切…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但如今「愚人众」对我们步步紧逼，又正是需要「霜月之子」团结的时候…我还需要等待一个契机…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "加普依",
+     "text": "菈乌玛大人！菈乌玛大人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "加普依…？难道是加莉娜的病情又恶化了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#，派蒙，我们稍后再说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，我们也跟你一起去！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你感受到的没错…",
+     "options": [
+      "你感受到的没错…",
+      "提瓦特的天空是虚假的…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "有些…轻飘飘的。",
+     "options": [
+      "有些…轻飘飘的。",
+      "还有些…孤独。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": [
+      "难道说…",
+      "你也见过她了？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600140,
+   "comment": "查看加莉娜的病情",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": 1791.03,
+   "y": 222.63,
+   "text": "唔…",
+   "role": "加莉娜",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "加莉娜",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "加普依",
+     "text": "为什么…是我做错了什么吗？我明明已经每天都向月神祈祷了，为什么她的病还不好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（月神无法回应…菈乌玛刚才说过…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "加普依，你先回避一下，我要开始为她治疗了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "加普依",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有什么我们能做的吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "等下发生什么都不要惊讶，还有…不要让那位母亲看到我将要做的事就好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…！那是…刀？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…银色的血液。还有…药粉？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "嘘…拜托了…为我保守这个秘密…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "加莉娜",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她看起来好多了。菈乌玛…那个难道是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "是那夏镇医师开的药，我的血液对于普通人来说，有着中和月矩力的效果…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（菈乌玛的手上…有不少伤口…难道她经常偷偷为这样的病人治病…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "哈…又让你们看到了一场「隐瞒」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "本想赶在加莉娜的病情恶化到这种程度前改变「霜月之子」的现状。但现在看来…还是慢了些…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（改变谈何容易…一些古老的思想根深蒂固，就像那位母亲…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这不是你的错…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这不是任何人的错…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我的生活…简直就像月亮的背面，不被人们知晓。但人们，又恰恰需要那明亮的正面来指引方向…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "若是当月亮正反面互换的那一天来临…他们真的能接受吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（为什么我会在这种时候想到…也有一部分生活在月亮背面吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（如果是的话…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果是「家人」的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们一定能够理解的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…有你这么说，我安心了许多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，要是有什么我们能为「霜月之子」做的，那我一定帮忙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "眼下最紧迫的…还是从「愚人众」手中夺回属于我们的「圣物」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但我明白…告诉大家真相的那一天，已经不远了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这不是你的错…",
+     "options": [
+      "这不是你的错…",
+      "这不是任何人的错…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "如果是「家人」的话…",
+     "options": [
+      "如果是「家人」的话…",
+      "他们一定能够理解的…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600143,
+   "comment": "离开霜月之坊",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开",
+   "x": 1742.24,
+   "y": 224.72,
+   "text": "哎…没想到菈乌玛有着这么多心事…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哎…没想到菈乌玛有着这么多心事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "欸！当心脚下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜啊！怎么了？吓我一跳！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "啊…还好还好，差点就踩到我布置的陷阱了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "陷阱？怎么会放在这种地方啦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "这也不是什么大路嘛，况且如果是「霜月之子」的话一眼就能看出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是用来抓什么的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "唔…好吧，你们不像是「愚人众」那边的，告诉你们也无妨。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "这是菈乌玛叫我布置了用来阻碍「愚人众」的陷阱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…这么算算，三天的期限的确也要到了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "是啊…希望他们能就此收手…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你也和菈乌玛一样，为「霜月之子」的人做了很多呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "薇尔米娜？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "啊！没什么，我…我只是在想，这真的值得吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "「霜月之子」有着太多顽固不化而又保守的人…死死抱住自己相信的「真相」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "他们…真的值得菈乌玛这么做吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也不是全都如此…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "虽然这么说，但…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们只是害怕改变…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "害怕…哈…你说得对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "…！不，我不该说这些的…请你们忘了吧！再见！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "（哎…我为什么要说这些…或者说…我为什么还在做这些…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔米娜",
+     "text": "（哈…反正…这已经是我在「霜月之子」的最后一晚了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她就这么跑掉了…那我们呢？要回「旗舰」休息了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我还有个想去的地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你该不会是想去见那个轻飘飘的「少女」吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她掌握着很多信息…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但如果她始终不愿意开口交流…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她那种身份…来硬的肯定不行，那就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "给她带点好吃的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "面对不愿开口的人，用美食来让她开口就好啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真会那么简单吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "试试看总行的！至少我们这边先展现出了诚意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我想想，伊涅芙打出9.12分的浆果煎肉，霜月之子的今日收获，再选上一道你满意的拿手好菜…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有荤有素…总有合她口味的吧！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "也不是全都如此…",
+     "options": [
+      "也不是全都如此…",
+      "他们只是害怕改变…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "她掌握着很多信息…",
+     "options": [
+      "她掌握着很多信息…",
+      "但如果她始终不愿意开口交流…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600144,
+   "comment": "离开霜月之坊",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开",
+   "x": 2017.98,
+   "y": 200.07,
+   "text": "好，饭菜都准备好了。就是这里了对吧？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好，饭菜都准备好了。就是这里了对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "简直像是去探望病人…呃，我还是严肃一点好了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600145,
+   "comment": "与「少女」见面",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2146.73,
+   "y": 115.55,
+   "text": "♪~♪~",
+   "role": "「少女」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "♪~♪~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "你是…是谁来着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（才过一天就忘了吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…上次飘在你身边的不是这只。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（「这只」是什么意思啦！不对…我的开场白全乱了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#呃，你…你好，我是派蒙，这位是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "啊，你在这里。还是你比较可爱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（我原来输给了那家伙吗！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哥伦比娅…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…什么事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你有什么喜欢吃的东西吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "嗯？你要…请客？…还是…供奉？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#呃…那还是请客更合适点。别见外，这都是的手艺，你就尝尝看吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（她好像既没有答应，也没有要拒绝的意思。她在想什么？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这就是我的为难之处，现在你懂了吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "你想问什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（哦！在这方面她还挺上道的嘛！快趁现在！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你知道天空中的月亮是假的，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我知道天空中只有一个月亮，只是有的人看得见，有的人看不见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…它对你来说意味着什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "故事丢失的序章。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "♪~♪~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（她那话是什么意思啊？她不打算解释了吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可以和我说说这首歌吗？上次你也在哼这段旋律，它对你来说一定意义重大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "这是我诞生时，唯一记得的东西。一段旋律、几句歌词，就像懵懂时听到的摇篮曲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "噢，是谁唱的呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "除了这段音乐，我一无所有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "那时看到了我的「霜月之子」也一样，除了希望，他们也一无所有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "在我还不知发生了什么的时候，他们就将我视作了自己的「神明」。我没有拒绝的理由。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "于是就像交换两个迷失的婴儿一般，我领养了他们的信仰，他们领养了我的人生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "然而领养是在叙事的中途才将你丢进故事里，前面的故事被写在了错误的稿纸上，没有订入书本。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "这种残缺的空白感滋生了「霜月之子」的贪婪与怀疑，而贪婪与怀疑，让我知道了这里从来不是「家」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "贪婪与怀疑？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "「神明大人，请为我们铸造兵器、驱逐外敌、开疆扩土…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "「神明大人，请为我们复原断肢、免除苦痛、增添伟力…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "他们予取予求，我回应他们，直到我听到的愿望无法被回应。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "如果人在无力之时可以向神乞求，那么神在无力之时又要向谁倾诉呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…把我问住了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "在那时的「霜月之子」心中，「信仰」比「事实」更重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（所以，她才选择离开了「霜月之子」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "现实用我看不懂的文字重新书写了天空，我不想看被篡改的语句，所以就不看了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "而我真正的序章丢失在了月球上，那个我无法触及的地方。像一段怎么也摸不到的盲文。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "唔…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎…怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（花…变成了白色？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "哈…你们该走了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在？不太好吧！你的状态看起来很不好啊，是出什么事了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "需要我们为你做点什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "不用…除了「答案」，我没有其他能够付给你们的回报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…这是第二次离家出走的代价。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "离家出走…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（呃，那是…饭菜的方向？是我问题太多把她聊饿了吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "还有很多问题吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我知道我该对「请客」做出足够的回应，但我也有些累了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真不好意思！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "呼…「女皇」说得对，自由总需要我们付出一些代价。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "她说我可以将「愚人众」当作另一个家。但到头来，那里只是另一个渴求「月神」力量的地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "…不愉快的事，我不想说了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（看来…是「愚人众」不愿放弃「月神」这枚棋子，所以才要抓回「少女」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "虽然消耗了我许多力量，但曾经答应「女皇」的事我已经做完了，这无关背叛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以，你现在是在这边休息，慢慢恢复体力对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那这些花是…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "这种花长期生长在挪德卡莱，对「月矩力」的变化很敏感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（「月矩力」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（难道说…当「少女」虚弱的时候，它们会变成白色。那天的红色，则是「少女」在驱使力量…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我也想过借用「霜月之子」藏起来的那个东西，我能从中感受到丰富的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "但出去一趟好麻烦…还会被人看到…我答应过菈乌玛不在别人面前露面的…何况我知道它现在不见了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "菈乌玛？你们还有这种约定？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（她又转向饭菜的方向了！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我…我这里还有些小蛋卷，你待会儿当甜品也行！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "菈乌玛说想要改变现在的「霜月之子」。为此她希望我尽量不要被别人看到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我不是很懂，也不是很关心。不过我本来也不想见其他人，有人自己找到了这里不能怪我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如果「少女」出现在人们面前，现在的「霜月之子」恐怕会以为「库塔尔」回来拯救自己了吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（从这个角度想的话…能够理解菈乌玛的做法…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "菈乌玛…那位「苍林的圣女」，她和我以前见过的「霜月之子」不太一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "听我说完以前的故事后，她甚至为那时的「霜月之子」向我道歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她说自己像生活在月亮的背面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "是吗？我感受到的恰恰相反…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "她在抑制着自己的力量。那股光芒太过耀眼，她害怕人们因此而扭过头去，不再愿意看她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（就像当初的「库塔尔」太过耀眼，所以没一个人把她当自己的「家人」一样吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那现在的你，想要的是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我想要回到月亮上去…那个写有我故事的家…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "这就是…我现在的愿望…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "那之后，「少女」望着天空的方向，没再说什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你和派蒙则回到了「旗舰」，一边思考着发生的事，一边准备着第二天的行动…",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "main-7020",
+ "name": "7020 于饯别之时散落的黑羽",
+ "desc": "第七章 第四幕·往冥府的安魂歌 · 3 段 8 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第四幕-往冥府的安魂歌/7020-于饯别之时散落的黑羽",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7020/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往参加「木偶」的茶会 → 前往参加「木偶」的茶会",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7020/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往曙光车站 → 与米提亚对话",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7020/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 与派蒙对话 → 与派蒙对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

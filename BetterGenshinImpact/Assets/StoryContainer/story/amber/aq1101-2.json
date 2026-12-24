@@ -1,0 +1,226 @@
+{
+ "id": "aq1101-2",
+ "quest": "浮世浮生千岩间",
+ "quest_id": 1101,
+ "act": 2,
+ "name": "浮世浮生千岩间 · 惊变",
+ "desc": "典仪吉时，仙驾如约而至。然而当云散霞收，落在香案上打翻了供品的，却是毫无生气的神躯。全场陷入迷茫与混乱，七星下令搜捕刺客。你难以洗清嫌疑，不得不在逃离过程中接受了愚人众执行官「公子」的帮助，按照他的指引，前往仙人隐居的「绝云间」…",
+ "count": 4,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 100201,
+   "comment": "绝云间遇仙",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 100202,
+   "comment": "尔是何人，因何擅闯「绝云间」？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "尔是何人，因何擅闯「绝云间」？",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "尔是何人，因何擅闯「绝云间」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我受人之托…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请您看看这个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「百无禁忌箓」…多年不见这东西了，原来凡人手中还有残余。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我乃三眼五显仙人，削月筑阳真君。旅者，说出你的来意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "其实…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "千岩军教头",
+     "text": "是刺客！他们居然潜逃到了这里！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "千岩军士兵",
+     "text": "头儿，我们已经太深入「绝云间」了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "千岩军教头",
+     "text": "这…没法子，捉拿刺客是头等大事，硬着头皮也要上啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…滋扰清境。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "送走他们，莫要杀生。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我受人之托…",
+     "options": [
+      "我受人之托…",
+      "请您看看这个…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 100204,
+   "comment": "仙人加持下的战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 100205,
+   "comment": "那么，重归正题——旅者，说出你的来意。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "那么，重归正题——旅者，说出你的来意。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "那么，重归正题——旅者，说出你的来意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "其实…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "岂有此理…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "岂有此理！！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "璃月七星…实在令人失望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「请仙典仪」上，如何能有人行刺帝君…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "帝君遇刺之后…又如何能将嫌疑推给观礼凡民？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "旅者，你受诬为刺客的冤情，我也已然知晓。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "此事我心已有判断。然我独断，或有差错，尚需知会众仙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "去吧。拿着你的「百无禁忌箓」，为我去传口信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我该去找谁呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我该去哪里呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "理水叠山真君、留云借风真君，这两位常在此间，但你未必有缘相遇——随缘即可。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "还有一位降魔大圣、护法夜叉。去往「望舒客栈」，或可觅其踪迹。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我该去找谁呢？",
+     "options": [
+      "我该去找谁呢？",
+      "我该去哪里呢？"
+     ]
+    }
+   ]
+  }
+ ]
+}

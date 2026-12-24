@@ -20,10 +20,8 @@
       "type": "OcrMatch",
       "roi": "rect(100 * s, 35 * s, 85 * s, 35 * s)",
       "oneContains": [
-        "播",
-        "番",
-        "放",
-        "中"
+        "自动",
+        "播放"
       ],
       "draw": true
     },

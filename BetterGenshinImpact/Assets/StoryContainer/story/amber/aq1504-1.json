@@ -1,0 +1,186 @@
+{
+ "id": "aq1504-1",
+ "quest": "炽烈的还魂诗",
+ "quest_id": 1504,
+ "act": 1,
+ "name": "炽烈的还魂诗 · 地中残景",
+ "desc": "关键的时刻即将来临，今天就好好休息吧…",
+ "count": 8,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 502201,
+   "comment": "等到两天之后",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 502203,
+   "comment": "回「倦意之屋」休息",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "闭上眼睛，在小派蒙的打呼声中慢慢睡去…",
+   "role": "？？？"
+  },
+  {
+   "type": "move",
+   "amber_id": 502205,
+   "comment": "回「倦意之屋」休息",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 502204,
+   "comment": "在梦境中探索",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（这里是什么地方？难道说…是夜神之国？）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这里是什么地方？难道说…是夜神之国？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我为什么会在这里？刚才我分明是在…呃…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（头昏沉沉的，没办法正常思考。先到附近走一走吧。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 502206,
+   "comment": "向前探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 502207,
+   "comment": "接近人影的聚集处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "接近",
+   "text": "（穿过光墙的那一刹那，身体仿佛被冻结了一样。）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（穿过光墙的那一刹那，身体仿佛被冻结了一样。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（夜神的庇护似乎无法触达这里，冰冷与黑暗钻入五官，耳边全都是疲惫而痛苦的叹息。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（他们不知道已经走了多久，不知道还要走多久…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（欸，那个人是…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "故乡迢远，战火肆燃，我等已流尽最后的鲜血。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "再等一等，战士们啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（为什么「队长」会在这里？他在说什么…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "终有一日，我会将你们带到约定的地方。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 502209,
+   "comment": "接近人影的聚集处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "接近"
+  },
+  {
+   "type": "talk",
+   "amber_id": 502208,
+   "comment": "与派蒙交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "早上好，昨晚做噩梦了吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "早上好，昨晚做噩梦了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我听见你的床上一直传来翻滚声，总感觉你睡得不是很好。是不是决战快到了，有点紧张？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（昨天晚上的梦…转眼间记忆已经开始模糊了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（梦里的东西就像是隔着一层细纱，看不真切。努力去回忆的时候，脑袋隐隐作痛…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，今天是我们与玛薇卡约好见面的日子，可要打起精神来哦！",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "id": "aq1003-1",
+ "quest": "巨龙与自由之歌",
+ "quest_id": 1003,
+ "act": 1,
+ "name": "巨龙与自由之歌 · 深渊法师",
+ "desc": "你们用天空之琴唤来了风魔龙，却在深渊教团的阻挠下，没能成功挽回它的心意。但你们并没有放弃，迪卢克很快得到了新的线索…",
+ "count": 4,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 39701,
+   "comment": "去酒庄找迪卢克",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 39702,
+   "comment": "与迪卢克对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "深渊教团…这些与人类为敌的怪物，地下情报网也很少出现它们的消息。",
+   "role": "迪卢克",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "深渊教团…这些与人类为敌的怪物，地下情报网也很少出现它们的消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "但虽然麻烦，终归也还是被我找出一些线索了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这么快就有线索了吗？不愧是消息灵通的迪卢克老爷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过说起来，风神巴巴托斯大人，为什么要借助人类的力量…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "哈哈，怎么说呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "人们所说的七神，更本源的称谓是「尘世七执政」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "划分尘世、各自统治七分之一，这是我们作为神明的责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "履行神职，才能积累神力。但我不喜欢统治…我觉得蒙德也不会喜欢的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "「你们建立无人称王的自由城邦罢」——巴巴托斯大人的理念，我们牢记于心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真虔诚啊，琴团长！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "完全没有想过可能是某人太过自由散漫、不想管事的原因呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "咳咳。总之你们看，我都这么久没有回过蒙德了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "所以现在的我，毫无疑问，正是七神中最弱的一个！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这话说得真是掷地有声啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不愧是「自由之都」的神。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "过奖过奖。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "呵…我们有这样一位风神大人，该说是好还是坏呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不过现在就先抛开七国与七神的话题，重新关注一下人类共同的敌人吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "这一次查出的<color=#00E1FFFF>深渊法师踪迹</color>，就在<color=#00E1FFFF>酒庄</color>附近。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "不能让它全身而退。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "开始追猎吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这话说得真是掷地有声啊…",
+     "options": [
+      "这话说得真是掷地有声啊…",
+      "不愧是「自由之都」的神。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 39703,
+   "comment": "击败来袭的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 39704,
+   "comment": "与温迪对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "咦？这是什么…",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "咦？这是什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "深渊法师被击败以后，散逸出了某种能量…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "它原本的用途，似乎是隔绝我和特瓦林之间的联系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#，你知道<color=#00E1FFFF>「风龙废墟」</color>吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯，但琴团长和迪卢克老爷想必都是知道的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "似乎在蒙德城里听人提起过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯，同样来自蒙德的各位，想必都是知道的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "特瓦林苏醒以后，把一片远古的废墟当作了它的巢穴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "与先前封锁蒙德四方的暴风一样，废墟的入口也有特殊的障壁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "但现在，从深渊法师散逸的能量里，我能读出编织魔力的韵律。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "虽然那种韵律比丘丘人的合唱还要难听，但…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "也足够让我们破除暴风障壁、抵达<color=#00E1FFFF>「风龙废墟」</color>内部了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "那，就是要正面挑战风龙了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "我倒是没有意见…话说回来，琴才是那个想要避免开战的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "不。在没有更好的选择时，就由我承担改变方针的责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "如果讨伐风龙是唯一的方案，那我就会成为冲锋在前的骑士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "——现在还没到那一步喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "温迪阁下的意思是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我的意思是，天空之琴不是我们的底牌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#真正的底牌——是呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是因为我净化了泪滴结晶吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是因为我很能打吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#唔嗯…当然，的战力是很强的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "但在你的身上，还有更珍贵的闪光点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "泪滴里的污秽杂质，和缠绕在特瓦林身上的诅咒，是同一种邪力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "所以——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "卖唱的，这太危险了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你看特瓦林发火的样子，动手前就会被特瓦林一口吞掉吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "都说了我很能打。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这一战需要借助大家的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "…嘿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "有趣的计划，值得尝试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我也当然会与你同在，荣誉骑士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "敌人是…深渊的怪物，和龙！压迫感很强呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "人类也有人类的底蕴。我们走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那么——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "英雄的诗篇，终于进入决战的篇章啦。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不知道。",
+     "options": [
+      "不知道。",
+      "似乎在蒙德城里听人提起过。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是因为我净化了泪滴结晶吗？",
+     "options": [
+      "是因为我净化了泪滴结晶吗？",
+      "是因为我很能打吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "都说了我很能打。",
+     "options": [
+      "都说了我很能打。",
+      "这一战需要借助大家的力量。"
+     ]
+    }
+   ]
+  }
+ ]
+}

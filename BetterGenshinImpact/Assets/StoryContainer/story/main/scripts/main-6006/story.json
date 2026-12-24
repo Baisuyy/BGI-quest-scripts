@@ -1,0 +1,15 @@
+{
+ "id": "main-6006",
+ "name": "6006 逆焰",
+ "desc": "空月之歌 序奏·归途 · 1 段 67 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/序奏-归途/6006-逆焰",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6006/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 进入遗迹 → 在花羽会打开信件",
+   "optional": true
+  }
+ ]
+}

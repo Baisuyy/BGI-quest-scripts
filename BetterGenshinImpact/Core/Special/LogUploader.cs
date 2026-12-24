@@ -50,6 +50,12 @@ public static class LogUploader
     /// <summary>签名路径。要与服务端的 base_path + API 拼接结果完全一致，改动要同步。</summary>
     private const string SignPath = "/loghub/api/v1/logs";
 
+    /// <summary>路径录制上传的签名路径（服务端 /api/v1/records）。</summary>
+    private const string RecordSignPath = "/loghub/api/v1/records";
+
+    /// <summary>单份录制上限，与服务端一致。</summary>
+    private const long MaxRecordBytes = 16L * 1024 * 1024;
+
     private const string SignScheme = "BGI-LOG1";
 
     // 内置密钥：它随二进制分发，藏不住，所以服务端那边靠配额、限流、内容校验兜底。
@@ -170,6 +176,59 @@ public static class LogUploader
     }
 
     /// <summary>
+    ///     把一份路径录制（PathRecorder 存的 JSON）传到服务端录制接口。
+    ///     <para>同样走签名和 gzip；失败只返回结果、不抛异常，也不影响本地文件。</para>
+    /// </summary>
+    public static async Task<LogUploadResult> UploadRecordAsync(string filePath, CancellationToken ct = default)
+    {
+        if (!await Gate.WaitAsync(TimeSpan.FromSeconds(3), ct).ConfigureAwait(false))
+        {
+            return new LogUploadResult(false, "上一次上传还没结束");
+        }
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(filePath) || !File.Exists(filePath))
+            {
+                return new LogUploadResult(false, "没找到录制文件");
+            }
+
+            byte[] raw = await File.ReadAllBytesAsync(filePath, ct).ConfigureAwait(false);
+            if (raw.Length == 0)
+            {
+                return new LogUploadResult(false, "录制文件是空的");
+            }
+
+            if (raw.Length > MaxRecordBytes)
+            {
+                return new LogUploadResult(false, "录制文件超过 16 MB");
+            }
+
+            byte[] payload = await Task.Run(() => Gzip(raw), ct).ConfigureAwait(false);
+            string name = Path.GetFileName(filePath);
+            string query = $"?name={Uri.EscapeDataString(SafeName(name))}"
+                           + "&app=bgi-special"
+                           + $"&version={Uri.EscapeDataString(Global.Version ?? "unknown")}"
+                           + $"&instance={Uri.EscapeDataString(InstanceTag("record"))}";
+            return await PostSignedAsync(payload, RecordSignPath, "/api/v1/records" + query,
+                $"BetterGI/{Global.Version ?? "0"} (special; record-client)", ct).ConfigureAwait(false);
+        }
+        catch (OperationCanceledException)
+        {
+            return new LogUploadResult(false, "上传超时，已中断");
+        }
+        catch (Exception e)
+        {
+            Serilog.Log.Warning(e, "录制上传失败");
+            return new LogUploadResult(false, "上传失败：" + e.Message);
+        }
+        finally
+        {
+            Gate.Release();
+        }
+    }
+
+    /// <summary>
     ///     自动模式下的上传入口：出错或退出时调用。
     ///     不等待、不抛异常，10 分钟内只发一次，避免崩溃循环把服务端刷满。
     /// </summary>
@@ -252,14 +311,26 @@ public static class LogUploader
 
     // -- 网络 --------------------------------------------------------------- //
 
-    private static async Task<LogUploadResult> PostAsync(
+    private static Task<LogUploadResult> PostAsync(
         byte[] payload, string fileName, string reason, CancellationToken ct)
+    {
+        string query = $"?name={Uri.EscapeDataString(SafeName(fileName))}"
+                       + "&app=bgi-special"
+                       + $"&version={Uri.EscapeDataString(Global.Version ?? "unknown")}"
+                       + "&kind=log"
+                       + $"&instance={Uri.EscapeDataString(InstanceTag(reason))}";
+        return PostSignedAsync(payload, SignPath, "/api/v1/logs" + query,
+            $"BetterGI/{Global.Version ?? "0"} (special; loghub-client)", ct);
+    }
+
+    private static async Task<LogUploadResult> PostSignedAsync(
+        byte[] payload, string signPath, string relativeUrlAndQuery, string userAgent, CancellationToken ct)
     {
         long ts = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
         string nonce = Convert.ToHexString(RandomNumberGenerator.GetBytes(8)).ToLowerInvariant();
         string sha = Convert.ToHexString(SHA256.HashData(payload)).ToLowerInvariant();
 
-        string canonical = string.Join("\n", SignScheme, "POST", SignPath,
+        string canonical = string.Join("\n", SignScheme, "POST", signPath,
             ts.ToString(CultureInfo.InvariantCulture), nonce, sha);
         string signature;
         using (var hmac = new HMACSHA256(Encoding.UTF8.GetBytes(KeySecret)))
@@ -268,12 +339,7 @@ public static class LogUploader
                 hmac.ComputeHash(Encoding.UTF8.GetBytes(canonical))).ToLowerInvariant();
         }
 
-        string url = $"{Endpoint}/api/v1/logs"
-                     + $"?name={Uri.EscapeDataString(SafeName(fileName))}"
-                     + "&app=bgi-special"
-                     + $"&version={Uri.EscapeDataString(Global.Version ?? "unknown")}"
-                     + $"&kind=log"
-                     + $"&instance={Uri.EscapeDataString(InstanceTag(reason))}";
+        string url = Endpoint + relativeUrlAndQuery;
 
         using var req = new HttpRequestMessage(HttpMethod.Post, url)
         {
@@ -285,7 +351,7 @@ public static class LogUploader
         req.Headers.Add("X-BGI-Timestamp", ts.ToString(CultureInfo.InvariantCulture));
         req.Headers.Add("X-BGI-Nonce", nonce);
         req.Headers.Add("X-BGI-Signature", signature);
-        req.Headers.UserAgent.ParseAdd($"BetterGI/{Global.Version ?? "0"} (special; loghub-client)");
+        req.Headers.UserAgent.ParseAdd(userAgent);
 
         using var resp = await Http.SendAsync(req, HttpCompletionOption.ResponseContentRead, ct)
             .ConfigureAwait(false);

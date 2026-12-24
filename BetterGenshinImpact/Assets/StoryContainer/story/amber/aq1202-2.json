@@ -1,0 +1,2487 @@
+{
+ "id": "aq1202-2",
+ "quest": "不动鸣神，恒常乐土",
+ "quest_id": 1202,
+ "act": 2,
+ "name": "不动鸣神，恒常乐土 · 异乡人的忏悔录",
+ "desc": "顺利抵达稻妻的离岛，并与接头人托马相遇。不过异乡人似乎在离岛并不怎么受欢迎…",
+ "count": 17,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 201201,
+   "comment": "随托马一起，前往监察站登记",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "你好，几位请告知身份和登岛目的，哦托马先生就不必了。",
+   "role": "荫山",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "你好，几位请告知身份和登岛目的，哦托马先生就不必了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "你们是…完全陌生的面孔呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "怎么了？麻烦告知一下二位的详细情报，以及是否有随行货物…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们来做…酒和矿石生意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "是吗？目前只有「万国商会」的商人获准进行此类进出口生意，二位有来自商会的经商许可吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我们是来找你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "哦？如果没有符合规则的理由，原则上我们是不会因为这类人情世故而通融的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，我、我们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "抱歉，还是请二位…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这是两位的登岛手续文件，请你过目下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！早点拿出来啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈，只是稍微想看看你们打算如何应对，抱歉抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "荫山",
+     "text": "…嗯嗯，原来是这样，文件没什么问题，欢迎来到离岛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那接下来我们去哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "「远国监司」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这里只是查验登岛许可，想要在离岛停留的话，还要到远国监司办理驻留手续。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…果然好严格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "毕竟在稻妻，外国人都会被叫做「异人」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "从字面上也能看得出，在锁国令的封锁下，外国人可没有那么受欢迎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "就算在设有「异人居留地」的离岛也是如此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不受欢迎也没办法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "旅途还是要前进的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呵呵，我喜欢你的觉悟，我们肯定会很合得来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "走吧，到远国监司去。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们来做…酒和矿石生意。",
+     "options": [
+      "我们来做…酒和矿石生意。",
+      "#我们是来找你的。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不受欢迎也没办法…",
+     "options": [
+      "不受欢迎也没办法…",
+      "旅途还是要前进的。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201202,
+   "comment": "随托马一起，前往远国监司办理手续",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "登岛手续都办过了吧？是要驻留手续吗？两位？",
+   "role": "百合华",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "百合华",
+     "text": "登岛手续都办过了吧？是要驻留手续吗？两位？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "两位！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "百合华",
+     "text": "好的，请缴纳一下手续费，两百万摩拉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "两百万！办个手续就要两百万吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "百合华",
+     "text": "嗯，一个人一百万，所以是两百万，放心我没有算错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不是算不算错的问题…唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈哈…小姐，这两位是我的朋友，你看看，我是不是还算挺面熟的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "百合华",
+     "text": "是你啊，托马先生。那看在您的面子上，四十万摩拉好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那也有些贵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "忽然便宜了好多！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "真是太谢谢你了，百合华小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "但依我看，手续费的事…六百摩拉就差不多了，我替他们出，外加请你一顿饭，如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还有这样砍价的吗！不管怎么说也太…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "百合华",
+     "text": "好吧，那就依托马先生的。我来登记一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嘿嘿，多谢照顾。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸欸！两百万可以砍价砍到六百，稻妻人的金钱观念是不是有什么问题！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "其中有什么隐情么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "金钱观糟糕到让我想起一位熟人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呵呵，没什么好大惊小怪的，「手续费」本身就是一种私立名目而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "对远国监司的监察来说，不论给多少手续费，都会直接落入他们口袋，只是赚多赚少的问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "万一遇上哪个不幸滞留于此的外国富商，又为人老实逆来顺受的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就可以敲他好大一笔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "是的，这时候有个本地朋友的重要性，就体现出来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纯粹是在欺负外国人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道没有人反抗吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嗯，可毕竟身在异乡为异客，在如今稻妻锁国的现状下，确实没有什么好办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "那些外国商人最多能做到的，便只有「抱团取暖」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这也就是离岛上「万国商会」的由来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是外国人自己建立的商会吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "没错，商会除了盈利，也兼顾调节、组织、协助在稻妻的外国人生存。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "可谓是同时在钻研商道与生存之道的商会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "既然如此…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "面见雷电将军的机会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，感觉外国人在稻妻，只是生存就已经很难了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这就是你们此行的目的吗，原来如此，以你们的身份来说，确实算是个「宏伟」的目标。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "毕竟雷电将军，可是最为殊胜尊贵的存在，是众生只能仰视的神明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "即便如此…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也要想办法！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我本来想说，这世上的相遇从来都是捉摸不定的，说不定你会在某个酒足饭饱的下午偶遇雷电将军呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…你说的这种事情，概率究竟有多低呀…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "好吧，我可以直白地告诉你，我有办法将你引荐给雷电将军。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗！离岛的地头蛇居然还有这种门路！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "唔…呵呵，动员一切资源的话总会有办法的。但在此之前…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "门路也是一种很贵的买卖，你明白的吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你也要来这套！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈哈，我说的买卖，可并不是要你们付摩拉的意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "应该说，没有人要付出什么代价。只是…如果你想要得偿所愿，就要先帮忙解决一些他人的麻烦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "找到能让所有人都开心的方式，这就是我的处事原则。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说得好听，我懂了，你是想做赚人情的中间商！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怪不得能成为地头蛇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "说吧，该做任务了对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "欸…我怎么觉得我好像突然变成你们眼里的反派人物了。算了，不管了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "情况是这样，正如我之前所说，万国商会的会员一直处在生存的困境之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "最近有些情况似乎愈演愈烈了，你们去看看能够派上什么用场好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "商会会长名叫久利须，是我的好朋友。我就先在这里等你们了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那也有些贵…",
+     "options": [
+      "那也有些贵…",
+      "忽然便宜了好多！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "其中有什么隐情么？",
+     "options": [
+      "其中有什么隐情么？",
+      "金钱观糟糕到让我想起一位熟人…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "纯粹是在欺负外国人…",
+     "options": [
+      "纯粹是在欺负外国人…",
+      "难道没有人反抗吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "既然如此…",
+     "options": [
+      "既然如此…",
+      "面见雷电将军的机会…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "即便如此…",
+     "options": [
+      "即便如此…",
+      "也要想办法！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "怪不得能成为地头蛇。",
+     "options": [
+      "怪不得能成为地头蛇。",
+      "说吧，该做任务了对吧？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201203,
+   "comment": "前往万国商会，了解商会成员的处境",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "哦？朋友，你是来寻求万国商会的庇护么。莫非远国监司那边让你大出血了？",
+   "role": "久利须",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "哦？朋友，你是来寻求万国商会的庇护么。莫非远国监司那边让你大出血了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "差一点点…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还好有朋友在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "那就好那就好，唉…可别一上来就把本钱全丢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "最近商会有什么难处吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "难处…左右为难，处处碰壁，早已经是习惯了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "锁国令，真的让从国外来的大家很难办呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "问题的根源倒不是锁国令，即便限制活动范围，原本日子也可以过得很好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "真正压榨我们这些外国商人的，是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "…是勘定奉行那些唯利是图的家伙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，就是三奉行中管理离岛的那个奉行吧，我记得呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "没错，高额的税收，不合常理的条条框框，这些还都不算最糟糕的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "最糟的是这段时间，新的税收法令刚刚发布，需要上缴的税金形式居然从摩拉变成了一种叫做「晶化骨髓」的货物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「晶化骨髓」是…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "在法令颁布之前，商会里的大多数商人也都没听说过这种货物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "直到一位来自璃月的老商人辨别出，这是他年轻时候曾经往至冬国运输过的材料。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "尽管很不情愿，大家还是去各处搜罗了「晶化骨髓」，然后当做税金上缴了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "但后来发现，这也不过是饮鸩止渴而已，随着上缴税金的需求量越来越大，外部「晶化骨髓」的价格也在不断上升…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "直到后来，只剩下一位商人那里才有存货，其他地方都买不到了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…一般来说这种情况，叫做垄断，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "你很懂嘛。于是那个商人就不断抬高价格，但碍于法令的压力，我们又不得不去买…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "一再恶性循环的结果，就是税金已经快要超过我们的利润了…这样下去的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "欺人太甚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "和勘定奉行的人商量的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "我们也有试过和勘定奉行沟通法令的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "可这片充斥着雷鸣之声的国土上，又有谁还能听得到我们这些绝境中的商人的呼声呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "唉…枫丹，枫丹啊，我的故乡…我好想念你啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然有这样的事，根本不给人活路嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，你怎么看？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再试试尽全力说服勘定奉行？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可会长他们试过了吧，而且我们其实也是外乡人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "嗯，甚至可能…我们现在的处境就是他们的目的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以从另一个角度看的话，解决问题的可能性还有…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我觉得那个商人应该有蹊跷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "那个商人吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "其实我以前和他有过来往，不过后来他和我们断绝了联系。他的货源也不知道究竟是从哪里来的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…这么看确实很不合理，要怎么找到他呢？我们去试试看能不能套出什么情报吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "哦~！这可是个好主意，你们作为商会之外的人，又是新上岛的外国人，他应该会放松些警惕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "我记得要找他的话，就到居民区海边的树下看看吧，那是平时我们和他接头的地点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "知道了，交给我们吧！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "差一点点…",
+     "options": [
+      "差一点点…",
+      "还好有朋友在。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "欺人太甚。",
+     "options": [
+      "欺人太甚。",
+      "和勘定奉行的人商量的话…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "再试试尽全力说服勘定奉行？",
+     "options": [
+      "再试试尽全力说服勘定奉行？",
+      "我觉得那个商人应该有蹊跷。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201204,
+   "comment": "寻找贩卖晶化骨髓的商人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "嗯？没见过的面孔，新来的吗？",
+   "role": "韦尔纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "嗯？没见过的面孔，新来的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没错，最近刚刚登岛的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我是离岛的地头蛇，连我都不认识？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "哈哈，笑话，哪儿有自己叫自己是地头蛇的，想糊弄我还早了八百年呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "所以说，找我是想做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于你的货源…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "去去去，懂不懂规矩？把货源的路子都告诉你了，我的买卖还做不做了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "商业机密，商业机密懂不懂？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这人态度好差…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "价格的事…能不能便宜点？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "你买不买就问价格？哦~我知道了，是不是久利须那帮人叫你来说情的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "呵，这可由不得他们，价钱我分文不少。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么这样！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "走吧走吧，跟久利须他们说，能从我这儿买到货就该好好感谢我了，没有我他们连差都交不了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么办，和他根本讲不通…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只有拜托真正的地头蛇…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "去找托马问问情报吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，也是，我们再去找他一次吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没错，最近刚刚登岛的。",
+     "options": [
+      "没错，最近刚刚登岛的。",
+      "我是离岛的地头蛇，连我都不认识？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "只有拜托真正的地头蛇…",
+     "options": [
+      "只有拜托真正的地头蛇…",
+      "去找托马问问情报吧…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201205,
+   "comment": "向托马寻求情报上的帮助",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "嗯？这么快就回来了，事情解决得怎么样了？",
+   "role": "托马",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嗯？这么快就回来了，事情解决得怎么样了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，有点小困难…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哦？但说无妨，我可以提供力所能及的帮助。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "让你们一来就在人生地不熟的地方解决问题，确实有点苛刻了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于韦尔纳的情报…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "那个家伙啊，我有了解过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "之前是个在沙滩上捡贝壳谋生的可怜家伙，但最近不知怎么似乎突然发迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "或许是离开万国商会之后，找到什么靠山了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？他以前也是万国商会的会员吗？也就是说他其实也是外国人咯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "你注意过他头发和眼睛的颜色么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是蒙德人吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "反正不是本地人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "没错，韦尔纳出生在蒙德，后来在璃月和稻妻之间经商，做海运生意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "锁国之后，他便成为了滞留离岛的异乡人之一。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "原本万国商会待他不薄，但后来受到各种法令的影响，商会成员人人自身难保…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以他退出了商会，做了那个忘恩负义的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈，倒也不必说得这么绝对，我相信不会有完全不念旧情的人，也不会有永远都冷漠和残酷的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我再去找他一次。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？这样就够了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嗯，看来你找到那个真正的「切入点」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "叫我们办事，你也总要表现下吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是蒙德人吧。",
+     "options": [
+      "是蒙德人吧。",
+      "反正不是本地人。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我明白了。",
+     "options": [
+      "我明白了。",
+      "我再去找他一次。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201206,
+   "comment": "再次与商人韦尔纳交涉",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你们又来干嘛？我虽然闲得很，但也不准备把时间浪费在你们身上。",
+   "role": "韦尔纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "你们又来干嘛？我虽然闲得很，但也不准备把时间浪费在你们身上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，闲或许也是一种「自由」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是「风」指引我回来找你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "啊？你在说些什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这样的日子，适合来杯蒲公英酒啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有吟游诗人来一段小曲就更好了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "嗯，闲或许也是一种「自由」吧。",
+     "options": [
+      "嗯，闲或许也是一种「自由」吧。",
+      "是「风」指引我回来找你的。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这样的日子，适合来杯蒲公英酒啊。",
+     "options": [
+      "这样的日子，适合来杯蒲公英酒啊。",
+      "有吟游诗人来一段小曲就更好了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201210,
+   "comment": "向韦尔纳展示来自蒙德的物品",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "蒙德…你在说蒙德？",
+   "role": "韦尔纳"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201211,
+   "comment": "继续与韦尔纳交涉",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这是！你居然带在身上，我已经记不清上次见到这东西是什么时候了…",
+   "role": "韦尔纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "这是！你居然带在身上，我已经记不清上次见到这东西是什么时候了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "令人怀念…蒙德城的气息…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "愿风神护佑你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "听凭风引。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "故乡，唉，好想回去啊…自由自在的城邦…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有效果了欸…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "啊，咳咳…你们打得这是什么感情牌，我差点上了你们的当。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "闭上眼睛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "嗯？这是又想做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "让你闭上就闭上啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "仔细听，是不是有些熟悉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "你是说…海浪的声音？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "中原杂碎，好吃不贵！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "新鲜的烤吃虎鱼嘞！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "啊！璃月港！我的眼前，这海浪声，这吆喝声，璃月港的样子浮现了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "愿薪火相传…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "美德不灭…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "是霄灯！是海灯节！我好像看到霄灯升起来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "噗，该说是想象力丰富呢，还是太怀念璃月港了呢…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "愿风神护佑你。",
+     "options": [
+      "愿风神护佑你。",
+      "听凭风引。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "中原杂碎，好吃不贵！",
+     "options": [
+      "中原杂碎，好吃不贵！",
+      "新鲜的烤吃虎鱼嘞！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "愿薪火相传…",
+     "options": [
+      "愿薪火相传…",
+      "美德不灭…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201216,
+   "comment": "向韦尔纳展示来自璃月的物品",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "唉…璃月啊璃月…",
+   "role": "韦尔纳"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201217,
+   "comment": "继续与韦尔纳交涉",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这不是…够了够了…别再让我回忆了，我的内心已经…",
+   "role": "韦尔纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "这不是…够了够了…别再让我回忆了，我的内心已经…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有很多和你同病相怜的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们甚至还帮助过你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "你是说，万国商会的那些人吗，的确…和我一样都是些背井离乡的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "我在晚上时常会偷偷来海边，听听浪的声音，就当做是从家乡传来的声音了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "而这种时候，我不止一次地偶遇过商会的那些人，但我只能遮起脸来偷偷离开…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "唉，我又何尝不想和他们开怀聊一场，排解这长久以来的苦闷呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那你又是为何…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "他们太坚强了，一群原本无依无靠的人团结在一起，想办法生存…可我、我不敢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "给我一点点承诺、一点点好处，我就…我就愿意为了那些家伙做任何事，我丢尽了我家乡的脸面…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你说的「那些家伙」是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "好吧，我愿意说，我也受够这种内心的折磨了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "要开口了嘛？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "万国商会会保护你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "去和商会的朋友们喝喝酒吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "可是我背叛了他们，实在没有脸面…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你果然胆子很小啊，做错了事就好好赎罪呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以快说吧，究竟是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "是负责收税的足轻，庆次郎他们搞的鬼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "他们告知商人们的税率，本身就是抬高过后的，而多出来的那部分替代税金的「晶化骨髓」，就囤积起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "等到商人们无处搜罗，再叫我去高价卖回给那些商人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真是…好阴险的手段呀，无本万利嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "虽然我做了他们的傀儡，但其实分给我的部分完全是九牛一毛，能够勉强维持生活的程度而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们还需要证据。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "证据…证据…也是，如果没有决定性证据，他是不会承认的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "说起来，每次我卖了货找他交差，他都会在那之后去一个地方，我怀疑很久了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "前面我刚刚和他搭完线不久，不如我带你们去看看他到底要往哪儿去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那还等什么，我们快去呀。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "有很多和你同病相怜的人。",
+     "options": [
+      "有很多和你同病相怜的人。",
+      "他们甚至还帮助过你。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "万国商会会保护你。",
+     "options": [
+      "万国商会会保护你。",
+      "去和商会的朋友们喝喝酒吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201212,
+   "comment": "寻找足轻庆次郎的踪迹",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "是他，庆次郎！",
+   "role": "韦尔纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "是他，庆次郎！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们跟上！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201207,
+   "comment": "在不被发现的情况下，跟随庆次郎",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201213,
+   "comment": "与韦尔纳分析情况",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "他来这种地方做什么…",
+   "role": "韦尔纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "他来这种地方做什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "刚才那是他埋了什么东西在那边么？我们去看看吧？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201208,
+   "comment": "找寻庆次郎作恶的证据",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 201214,
+   "comment": "与韦尔纳讨论后续计划",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "唔~这是…账本？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔~这是…账本？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好遗憾呀，我还以为他把摩拉也都藏这里了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这才是你的目的吗，派蒙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "即使找到了也要还给商人们的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸嘿？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "让我看看吧，这里面是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "没错，就是这个，一笔一笔记得清清楚楚，每一笔都是他的罪证。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "既然拿到证据了，就先去告诉久利须会长这个好消息吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "那、那我就不送你们了，我先回去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？你不和我们一起去吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦尔纳",
+     "text": "要见会长的话，我…我还需要一点时间，不好意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "韦尔纳真是个别别扭扭的人呀。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这才是你的目的吗，派蒙？",
+     "options": [
+      "这才是你的目的吗，派蒙？",
+      "即使找到了也要还给商人们的。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201209,
+   "comment": "将事情的原貌告知万国商会",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "真的没有了，这样下去我们卖货只会亏钱，只能等着饿死了啊…",
+   "role": "久利须",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "真的没有了，这样下去我们卖货只会亏钱，只能等着饿死了啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "法令就是法令，规矩就是规矩，该交的货分文不能少，哪儿有这么多借口？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不守规矩的是你吧，庆次郎！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "嗯？你是谁，商会的新人么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你的账本我们已经拿到啦，还有你私藏货物，转卖赚钱的事，我们就是来公之于众的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "什么？原来是这样吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈里森",
+     "text": "我们原来被你算计了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "这个…税的事…我…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "能把账本给我看一下吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "（黑屏文字：久利须认真读完了每一笔记账。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "这账目和商会之前的每一笔税金都对得上，果然没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "庆次郎先生，想必这也没什么好解释的了，这件事我们该怎么解决…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "哼，别、别真的以为这就抓到我的把柄了，我不过是谋求点小利而已…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "我听说奉行武士都很看重声誉和名望，哪怕奉行府的人不会怪罪你，传出去的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "我听出来了，我听出来了！你是在威胁我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "没有没有，只是认为像您这样的君子，落下任何污点都实在太可惜了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "唉…那…那就当你说的有道理吧，你想怎么处理？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "阁下手上还应该有一批「晶化骨髓」吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "就让那些货来抵掉最近一段时间的税收，给我们这些小商贩一些喘息的时间吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样就可以了吗…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "哼，那些货也算我辛辛苦苦搬运过，还费尽心思藏起来的。好吧好吧，给你们个面子，我就当白送你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真是好厚的脸皮…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈里森",
+     "text": "怎么能就这样算了！我的店铺已经关门好多天了，全靠朋友接济，这些损失就不管了吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "喂，哈里森！这样已经很好了，别再说了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈里森",
+     "text": "我真是受够你们的欺负了，这件事可没那么容易就算了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "哈里森！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "谁在这里大喊大叫，是想抗拒法令还是如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "您来了，胜家组头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "嗯，这里刚才在吵些什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "嗨呀，只是税金上的一点小事，我照顾他们，他们还不领情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈里森",
+     "text": "那哪里算照顾！这种中饱私囊的行为，我一定要让慎介大人知道这件事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "哦？居然敢直呼勘定奉行大人的名字，哼，外来人果真是一点规矩都没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "把这些商人都带走，有事到奉行府再谈！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "糟了，这样下去的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "唉，各位各位，怎么搞得这么严肃，有事可以一起喝点酒，商量商量，都会过去的嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "你又是谁，谁要跟你喝酒？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他可是这一带的地头蛇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙，一般理性而论…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这个名号在他们面前不管用…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这是我的名帖…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "哦？居然是…社奉行的人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嘘…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "哼，这里是勘定奉行的地盘，社奉行的权能就算再怎么厉害，也无权插手离岛的事宜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "的确如此，不过还请各位能给我家小姐一个面子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "二位不希望呈给将军的上奏公文中…出现你们的名字吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "那扇子是…白鹭公主？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "…无须劳烦你家小姐，我们也多一事不如少一事，算了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "庆次郎",
+     "text": "胜家组头，可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胜家",
+     "text": "走！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "改天一起吃个饭吧，二位兄弟，我请客，千万别客气。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "唔…不理我吗，又不得不做了败坏好人缘的事啊，唉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "久利须",
+     "text": "真是多谢托马先生，不过…是我们害得你和勘定奉行的人起了冲突…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "#哎~我刚才是开玩笑的，这点代价不过小意思而已。要谢还是先谢谢这位旅行者吧，是抓住了「扭转事态的契机」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "今后想必那些足轻至少会收敛一些了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "托马，你刚才究竟…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嘘…人多耳杂，我们换个地方聊，哈哈。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "派蒙，一般理性而论…",
+     "options": [
+      "派蒙，一般理性而论…",
+      "这个名号在他们面前不管用…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201215,
+   "comment": "与托马对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这勘定奉行果然迂腐得要死，要烂到骨子里了吧，唉…",
+   "role": "托马",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这勘定奉行果然迂腐得要死，要烂到骨子里了吧，唉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "好了好了，进入坦诚相见的环节，你们想问什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于「社奉行」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于「白鹭公主」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈，果然是开门见山吗，是时候重新介绍一下自己了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我归属于鸣神岛社奉行神里家，是「白鹭公主」的近仆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真是的，你居然把真正的身份瞒着我们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以社奉行也是三奉行之一吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "没错，社奉行的神里家，目前是掌管祭祀活动与人文艺术之类的家系，很多具体的职责连我也不甚了了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "而我只是有幸被神里家收留，负责照顾有着「白鹭公主」美誉的神里家大小姐——神里绫华。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「白鹭公主」…从之前那两个人的反应来看，似乎是在稻妻很有名的名人呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈哈…那是自然，端庄得体又心地善良的神里大小姐一直备受稻妻民众的爱戴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "名望甚至要盖过当代家主，也就是她的哥哥——神里绫人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "毕竟神里小姐就连对我这样的家仆，都一直以平等的友人身份相待，这就是温柔之人会被温柔以待的表现吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那地头蛇的身份又是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "所以这些都是神里小姐安排的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "问到重点了。说实话，如果可能的话，我也不想欺瞒你们什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "要知道地头蛇这种身份可是伪装不了的，我可是真正花了将近一个月的时间，把整座岛上的人都混熟了，又结交了北斗大姐头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "一个月不是已经很了不起了么！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈，稍微有点天赋罢了，而且这可都是为了第一时间与你们接洽呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "即便有锁国令，你们在蒙德和璃月的种种事迹也已经传到了很多稻妻人的耳朵里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "而神里小姐听闻你们有意来到稻妻之后，便一直期待着你们的到来，同时也期待着——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "——你们是否如传闻中一样，拥有着改变时局的能力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "改变…时局？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "对于刚才的「考验」，尽管最后出了些小插曲，但终归你们还是抓住了「扭转事态的契机」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "巧妙地周旋于势力之间，利用人心的破绽，正如小姐所期待的那样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "如此一来，有你们助力的话…「眼狩令」也就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我可没说要帮什么忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我拒绝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "…啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "唔，意料之外的展开，是情报上出了问题么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我的目的只是去见雷电将军。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "…嗯嗯，没错，我很理解，而且我也答应过会为你提供门路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，托马接受得好干脆…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呼…反正我在离岛的任务也已经完成了，不如就暂时分别吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哦，对了，这封邀请函给你…等你们来到鸣神岛，可以按这个上面写的，到「木漏茶室」来找我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "再见，祝你们一切顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "托马其实是个还不错的家伙，是吧？我们也该继续前进了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "总感觉哪里不对…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？你的意思是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "外国人无法离开离岛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，是啊！我怎么忘了这一点！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道托马也把这件事忘了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "或许不是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这应该也是「考验」的一环吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…好生气！我说他怎么走得那么干脆！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等我们出了离岛，一定要去「木漏茶室」找他算账！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉，总之我们还是先试试看吧，到出离岛的关口那里。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "关于「社奉行」。",
+     "options": [
+      "关于「社奉行」。",
+      "关于「白鹭公主」。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那地头蛇的身份又是怎么回事？",
+     "options": [
+      "那地头蛇的身份又是怎么回事？",
+      "所以这些都是神里小姐安排的吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我可没说要帮什么忙。",
+     "options": [
+      "我可没说要帮什么忙。",
+      "我拒绝。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "可是…",
+     "options": [
+      "可是…",
+      "总感觉哪里不对…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "或许不是…",
+     "options": [
+      "或许不是…",
+      "这应该也是「考验」的一环吧。"
+     ]
+    }
+   ]
+  }
+ ]
+}

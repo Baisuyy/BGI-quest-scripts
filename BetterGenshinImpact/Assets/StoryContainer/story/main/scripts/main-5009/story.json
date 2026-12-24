@@ -1,0 +1,15 @@
+{
+ "id": "main-5009",
+ "name": "5009 秘源之下",
+ "desc": "第五章 第四幕·命定将焚的虹光 · 1 段 56 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第四幕-命定将焚的虹光/5009-秘源之下",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5009/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「秘源遗迹」的入口 → 离开「秘源遗迹」",
+   "optional": true
+  }
+ ]
+}

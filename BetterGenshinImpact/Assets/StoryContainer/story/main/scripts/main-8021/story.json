@@ -1,0 +1,15 @@
+{
+ "id": "main-8021",
+ "name": "8021 以世界之格的诉说",
+ "desc": "第四章 第六幕·睡前故事 · 1 段 44 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-旅人章/第六幕-睡前故事/8021-以世界之格的诉说",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-8021/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 返回维摩庄 → 回到维摩庄",
+   "optional": true
+  }
+ ]
+}

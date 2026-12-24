@@ -1,0 +1,26 @@
+{
+ "id": "opt-main-7030",
+ "name": "7030 如同消融的积雪",
+ "desc": "第七章 第五幕·坏灭肇始之时 · 2 段 179 点（路径优化）",
+ "source": "Baisuyy/BGI-quest-scripts@main:路径优化-第七章-至冬/第五幕-坏灭肇始之时/7030-如同消融的积雪",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/opt-main-7030/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往雪桦车站 → 乘坐火车前往贝洛沃迪",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "脚本配置 skipSegs 跳过"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/opt-main-7030/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 击败涌出的魔物 → 与此同时，贝洛沃迪车站…",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "脚本配置 skipSegs 跳过"
+  }
+ ]
+}

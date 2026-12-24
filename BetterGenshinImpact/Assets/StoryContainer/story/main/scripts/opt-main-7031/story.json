@@ -1,0 +1,22 @@
+{
+ "id": "opt-main-7031",
+ "name": "7031 迈向未来的一步",
+ "desc": "第七章 第五幕·坏灭肇始之时 · 2 段 214 点（路径优化）",
+ "source": "Baisuyy/BGI-quest-scripts@main:路径优化-第七章-至冬/第五幕-坏灭肇始之时/7031-迈向未来的一步",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/opt-main-7031/pathing/02.json",
+   "map": "TempleOfSpace",
+   "comment": "[2] 与尼可、艾莉丝对话 → 寻找并收集符文",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/opt-main-7031/pathing/03.json",
+   "map": "TempleOfSpace",
+   "comment": "[3] 寻找并收集符文 → 与光之镜对话",
+   "optional": true
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "main-5013",
+ "name": "5013 我们不会孤军奋战",
+ "desc": "第五章 第四幕·命定将焚的虹光 · 3 段 217 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第四幕-命定将焚的虹光/5013-我们不会孤军奋战",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5013/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「深渊瘤石」出现之处 → 清除魔物与「深渊界门」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5013/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与伙伴共享战场情报 → 与伙伴共享战场情报",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5013/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 守住大门，抵御最后的攻势 → 守住大门，抵御最后的攻势",
+   "optional": true
+  }
+ ]
+}

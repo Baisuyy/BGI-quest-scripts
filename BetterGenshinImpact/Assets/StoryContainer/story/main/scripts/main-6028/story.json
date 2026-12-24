@@ -1,0 +1,26 @@
+{
+ "id": "main-6028",
+ "name": "6028 回到月亮上去",
+ "desc": "空月之歌 第六幕·散于晨雾的月芒 · 2 段 2 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第六幕-散于晨雾的月芒/6028-回到月亮上去",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6028/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 踏上回月亮的路 → 踏上回月亮的路",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6028/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 出门看看月亮 → 出门看看月亮",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

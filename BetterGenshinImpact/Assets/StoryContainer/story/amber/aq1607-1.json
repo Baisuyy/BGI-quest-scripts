@@ -1,0 +1,1118 @@
+{
+ "id": "aq1607-1",
+ "quest": "如果在冬夜，一个旅人",
+ "quest_id": 1607,
+ "act": 1,
+ "name": "如果在冬夜，一个旅人 · 无月之夜",
+ "desc": "一场关乎同伴与挪德卡莱未来的战斗，已然揭幕…",
+ "count": 11,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 600312,
+   "comment": "等待到第二天（8-12点）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 600301,
+   "comment": "前往秘闻馆",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "看起来人都到齐了呢！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "看起来人都到齐了呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "#是的，我们都已经准备好了。，派蒙，你们呢？状态如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我准备好了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也准备好了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "那太好了，马上进入正题吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好，再确认一下议题如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "哈哈，是不是有点紧张？那也不怪你，我们大家都是第一次碰到这种事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "哥伦比娅小姐不久前刚遭到「博士」袭击…而在那短暂的瞬间，你看到她消失在了那个「月亮倒影」内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "嗯。事件发生时，我们所有人都只看到「博士」出现并使用了某种力量。随后哥伦比娅就消失了，你也从空中坠入大海。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "必须救回哥伦比娅小姐，此外，愚人众执行官「博士」夺取三月的权柄一定有其目的。我们必须阻止他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "寻回「月神」原本是我们霜月之子的职责，没想到大家都愿意帮忙…我谨代表霜月之子，向诸位送上谢意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（删除）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "那么，首先…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "等等！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "有声音。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我们听见你的脚步声了，不过嘛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "#您来这里有一会儿了，也许是跟着过来的？但您的气息，似乎不带有恶意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "进来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "各位果然如我所想，反应快得很。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "我奉「仆人」大人命令，前来传达她的口信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "多托雷佯装返回至冬，那显然是借口。但他并没回到月矩力试验设计局，也并未出现在那夏镇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "所以他只可能在最北面的那个实验室。哈，我说为什么他要申请自己的场地…原来是早有计划！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "告诉他们，我和桑多涅先行一步。假如他们也关心此事的后续，那我们就在挪德卡莱最北方的研究所见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "那两位都是哥伦比娅小姐的至交，但她们行动前仍不忘与我们分享信息…诚挚感谢愚人众的帮助。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "虽说「少女」大人已经脱离组织…但大人们对她的关心绝非虚假。何况，目前看来「博士」大人的行为充满谜团，我们必须关注。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "我们常与人为敌，可那仅仅基于立场。人情与道义，我们向来都明白的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "各位是「少女」大人的朋友，有权知情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "到底是最懂得审时度势的阿蕾奇诺，替我们省去了许多功夫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "地图我放在这里了。如果你们决定前往最北部的研究所，请务必注意安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "务必记得，至少在挪德卡莱，「仆人」大人的下属可以是你们的同伴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "感谢您的周到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格迪米纳什",
+     "text": "分内之事罢了。那我就先告辞了，如有需要，可以到月矩力试验设计局找我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「博士」离开了月矩力试验设计局，去了最北方的研究所…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "「木偶」说「博士」早有准备，难道他在来挪德卡莱之前就有这个计划了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "为女皇办事多半只是他的谎言。又或者，更简单一些——阳奉阴违。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "「博士」行事果断，作风狠辣歹毒，很不好对付。我们得做好准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "现阶段，「博士」的行动难以预测。我建议兵分两路，留一些人守住那夏镇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "唔…虽然很想帮忙啦，但我确实不是潜入研究所的最佳人选…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "伊涅芙小姐是否和往常一样，决定留下保护爱诺小姐呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "检测到行动逻辑：保护爱诺，优先级：高。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "以防万一，法尔伽先生也留下比较好，研究所那边交给我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "身为北风骑士，我不应在这种时候留守，但…好吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "那夏镇交给我。几位也请务必注意安全，如果情况不可控，一定要及时撤退。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "雅珂达也会帮各位的。我不在的时候，情报工作就交给她了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "明白了老板。你们要安全回来哦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我们会的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "夜长梦多，早点出发比较好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这次情况可能很凶险…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙留下帮大家吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "潜入任务，还是研究所的话…好吧，既然你们打算狠狠打一场恶战，那我就帮其他人忙好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我们都得尽全力了。在那之前，你有没有没做完的事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "但至少把「冷静一下鸭」带上吧！它应该能在战斗中帮到你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有一些事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "那等你准备完毕，我们再一起出发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我随时可以行动！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们现在就行动吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "好。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我也准备好了！",
+     "options": [
+      "我也准备好了！",
+      "好，再确认一下议题如何？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这次情况可能很凶险…",
+     "options": [
+      "这次情况可能很凶险…",
+      "派蒙留下帮大家吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "还有一些事…",
+     "options": [
+      "还有一些事…",
+      "我随时可以行动！"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有一些事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "那等你准备完毕，我们再一起出发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我随时可以行动！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们现在就行动吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "好。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600302,
+   "comment": "我们都得尽全力了。在那之前，你有没有没做完的事？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我们都得尽全力了。在那之前，你有没有没做完的事？",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我们都得尽全力了。在那之前，你有没有没做完的事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有一些事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "那等你准备完毕，我们再一起出发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我随时可以行动！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们现在就行动吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "好。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "还有一些事…",
+     "options": [
+      "还有一些事…",
+      "我随时可以行动！"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600304,
+   "comment": "进入「博士」的研究所",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": 6394.06,
+   "y": 218.63
+  },
+  {
+   "type": "move",
+   "amber_id": 600305,
+   "comment": "寻找前进的通路",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "x": 6394.06,
+   "y": 218.63,
+   "text": "你们…你们竟然敢到这里来！",
+   "role": "捷塔纳什",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "你们…你们竟然敢到这里来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "据我们所知，「博士」现在可能在这间研究所里，而你正在向外逃离。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "哈，如果是来找「博士」大人的麻烦…我不敢说你们还有多少机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "您还能活多久，很可能取决于您发言的价值。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "已经有两个执行官在这里了。可是那又怎么样？「博士」大人敢做这些，就绝不会毫无准备…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "是吗？依我看你好像并不乐意做他的部下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "而且，这附近有怪物的痕迹和气息，你难道喜欢与这些东西在一起？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们需要知道「博士」究竟在谋划什么，如果你知道任何信息，请务必告诉我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "并不是只为我们的利益，他的行为很可能关乎整个挪德卡莱，甚至还有你们自己的至冬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "大人他…正在制造某件不得了的东西。我认为，大人的计划并非一朝一夕，而是进行很久了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "不久前，「博士」大人说要回至冬一趟，可没想到那么快就回来了，还带着两颗发光的宝石一样的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…是月髓。「博士」从哥伦比娅那里，夺走了本属于她的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "你说「少女」大人么？她早就脱离我们了，临走前她说，女皇陛下的嘱托她已办到，现在要去完成自己的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "我一直认为，脱离组织未必就是好事。我最敬仰的「队长」大人就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "为了完成计划，上头派遣了三支部队，分别隶属于「博士」、「木偶」和「少女」三位执行官。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "当时，我是跟着「少女」大人的队伍过来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "她很少跟我们交流。她…并不关心周围，但并非心不在焉，而是给我一种感觉，这世界变成怎样她都不在意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "那种感觉就像是，她没能找到为之而活的事物，才不得不遥望很远的地方…是的，她总是仰头看天空。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "「博士」大人常站在不远处看着。据说他和「少女」大人一度关系不错，后来「少女」大人却忌惮他，不怎么与他接触了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "「少女」大人离开后，我被合并到「博士」大人手下。他…也同样不关心周围，唯独对月亮充满期待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "对现在的「博士」大人而言，三月是他最想得到的东西。他还说，少一个月亮的话，自己造就行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "人造月髓？难道是靠那些「亥珀波瑞亚」的虚影提供的知识？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "很详细，感谢您的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我能感觉到，您其实更愿意做哥伦比娅的部下，是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "…不，她已经不是执行官了。何况我们愚人众最应效忠的，永远只有女皇陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "捷塔纳什",
+     "text": "说这些是因为我无法完全相信「博士」大人。他的行为，并不符合我们来到挪德卡莱的初衷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我明白了。我们会尽力阻止他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「仆人」的部下在月矩力试验设计局，你可以去那里与他们会合。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "都听到了吧。人造月髓，而且快完工了…多托雷的技术竟然到了这个地步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "接下来想必是场恶战，还请做好心理准备。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600308,
+   "comment": "我随时可以行动！",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 6394.06,
+   "y": 218.63,
+   "text": "我随时可以行动！",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我随时可以行动！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们现在就行动吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "好。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600309,
+   "comment": "寻找「博士」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "x": 6394.06,
+   "y": 218.63,
+   "text": "欢迎欢迎，我已恭候多时了。希望各位能喜欢我这间小研究所。",
+   "role": "「博士」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "欢迎欢迎，我已恭候多时了。希望各位能喜欢我这间小研究所。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "喜欢？一路上都是怪物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "你竟敢以如此悠闲的姿态等候在此！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "当然。我有什么可着急的？一切都那么顺利，你们也如期到来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "先是桑多涅和阿蕾奇诺，然后是你们。今天客人还真多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "假如是在找那两位女士，那我得告诉你，阿蕾奇诺进入研究所后立刻消失了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "而桑多涅刚刚就站在这里，大声质问我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "她总是这样，没什么礼貌。不过至少有一点令我意外，我实在没想到，连桑多涅都在意起他人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "和你们走得近的人难道都会变成这样吗？可那对研究人员来说不是好事。不够客观。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "桑多涅在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "关于这一点…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "你的梦做得还真远，多托雷。难道你认为有了月髓就能在这世界称神？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "称神这个说法我不喜欢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "不是自称，而是事实如此。身为研究员的你，不会不能理解二者之间的差距吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "哈？就凭你吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "噢，淑女偶尔也有出言不逊的时刻，请别介意。毕竟同事一场，你什么做派我们都清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "同事一场，我也猜到你会这么说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你我都明白，事实胜于雄辩，所以，我派人给你送了点小礼物，帮助你直观理解我如今的位格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "礼物？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "你手下那些人，都去哪儿了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "谁知道呢。也许他们已追随着未知之神的脚步去往新世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "虽然你缺乏教养又眼高于顶，但亲爱的桑多涅，我并不会因此迁怒你的下属。他们也享有同等权利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "你胆敢派人去月矩力试验设计局？那可是女皇陛下的试验场所！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "是啊，陛下的吩咐我们自当谨记在心。但你也知道，那跟我现在的目标并不冲突。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "既然如此，我只是做些想做的实验，有问题吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你可以赌一把，是我在撒谎，其实只想调虎离山，还是我的话句句属实，你的下属正身处危险之中？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "连愚人众自己的士兵都要下手，你丧心病狂！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "如今我为自己定了一条新的规矩，要给每个人一次机会。我自然也会这样对你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你若想离开，我不会阻拦。毕竟，我们大家都是好同事嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "该死的东西！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "不过我确实没想到，连桑多涅都关心起这世界的人来了。真可惜啊，还以为自我中心是她身上仅存的优点呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "连一个试验设计局都要保护，这种心性又能干成什么大事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "挟持人质可不是什么上得了台面的做法。还是说对如今的您而言，脸面已经不再重要？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "脸面？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我手里有两枚月髓，缺失的那一枚也即将制造完成。对即将成为新世界神明的我谈论脸面？未免风趣过头了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "你根本就不配握有那等圣物！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "而依我看，世上还有许多人不配活着呢，我不也仁慈地允许他们存在了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你会为你的所作所为后悔的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "那就得看你们有没有让人后悔的本事了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600307,
+   "comment": "还有一些事…",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 6394.06,
+   "y": 218.63,
+   "text": "还有一些事…",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有一些事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "那等你准备完毕，我们再一起出发。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 600310,
+   "comment": "与「博士」战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 6394.06,
+   "y": 218.63
+  },
+  {
+   "type": "talk",
+   "amber_id": 600311,
+   "comment": "撤离「博士」的研究所",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "在未完成的人工月髓加持下，多托雷的力量已经达到我们无法匹敌的地步…不要恋战。",
+   "role": "阿蕾奇诺",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "在未完成的人工月髓加持下，多托雷的力量已经达到我们无法匹敌的地步…不要恋战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "抓紧时机！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "走！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "逃跑比投降明智，我向来这样认为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "小心！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "别管我，你们——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#人呢？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "啧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "突破不了的话，只能先撤退。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600313,
+   "comment": "撤离「博士」的研究所",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

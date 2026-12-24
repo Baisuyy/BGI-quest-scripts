@@ -1,0 +1,988 @@
+{
+ "id": "aq1308-3",
+ "quest": "卡利贝尔",
+ "quest_id": 1308,
+ "act": 3,
+ "name": "卡利贝尔 · 命运尽头的垂泪者",
+ "desc": "拯救卡利贝尔的药并没有如预想的那样发挥效果，在重新制药的过程中，你们似乎见到了某种诡异的现象…",
+ "count": 18,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 801113,
+   "comment": "进入屋内",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "fight",
+   "amber_id": 801101,
+   "comment": "跟上丘丘人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "丘丘",
+   "text": "好像…不是卡利贝尔。",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "好像…不是卡利贝尔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不是他…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他的胳膊上没有丝巾。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "嗯。卡利贝尔胳膊上的丝巾是我曾经送给他母亲的礼物，如今被我拿来做记号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我怕是眼睛也快撑不住了，连自己的儿子都认不清了，这副身体…唉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不过这个丘丘人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "稍微有些奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "是啊，好像对我们完全没有兴趣，只是坚定地往那个方向走…那边有什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "跟上去看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "嗯，关于丘丘人…知道的越多越好。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不是他…",
+     "options": [
+      "不是他…",
+      "他的胳膊上没有丝巾。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不过这个丘丘人…",
+     "options": [
+      "不过这个丘丘人…",
+      "稍微有些奇怪。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不清楚。",
+     "options": [
+      "不清楚。",
+      "跟上去看看吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 801102,
+   "comment": "跟上丘丘人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "丘丘",
+   "text": "这里好阴森，这个地方…以前也存在吗？好像从来没有发现过这里。",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "这里好阴森，这个地方…以前也存在吗？好像从来没有发现过这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你看…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那些丘丘人在做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "啊？他们…他们是在膜拜什么吗？一边走，一边跪拜…看起来很虔诚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我从未见过这样的景象，这个地方究竟藏了些什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "只有一探究竟了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这里的气氛，诡异的情景，难道…）",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你看…",
+     "options": [
+      "你看…",
+      "那些丘丘人在做什么？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801114,
+   "comment": "跟着丘丘人进入洞窟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801103,
+   "comment": "跟着丘丘人进入洞窟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801104,
+   "comment": "与埃德对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 801105,
+   "comment": "向前继续探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 801116,
+   "comment": "与埃德对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（……）",
+   "role": "埃德"
+  },
+  {
+   "type": "move",
+   "amber_id": 801117,
+   "comment": "向前继续探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 801120,
+   "comment": "与埃德对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 801121,
+   "comment": "向前继续探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 801106,
+   "comment": "与埃德对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "停下，人类。汝等并未获准来此地探寻「命运」…",
+   "role": "命运使徒",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "命运使徒",
+     "text": "停下，人类。汝等并未获准来此地探寻「命运」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（深渊使徒？不对，好像从未在深渊教团见过这样的家伙…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "命运使徒",
+     "text": "怎么，汝等执意要「觐见」么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "命运使徒",
+     "text": "…也无妨，那就赐予汝等「命运的试炼」吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 801107,
+   "comment": "击败命运使徒",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "text": "……",
+   "role": "卡利贝尔"
+  },
+  {
+   "type": "talk",
+   "amber_id": 801108,
+   "comment": "与埃德对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "刚才那个家伙到底是什么？简直是…",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "刚才那个家伙到底是什么？简直是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "吓到了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我以前见过类似的家伙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "…简直是完美的生命体，令人赞叹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "他身上透露着的那股神秘的气息，危险却又优雅的力量，真是太吸引人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "真亏你能将这样的存在击败，你的实力有些超乎我的想象了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你的品味还真是独特。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只是经验丰富罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我们继续前进吧，我已经越来越好奇，越来越兴奋了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "吓到了么？",
+     "options": [
+      "吓到了么？",
+      "我以前见过类似的家伙。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你的品味还真是独特。",
+     "options": [
+      "你的品味还真是独特。",
+      "我只是经验丰富罢了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801109,
+   "comment": "向前继续探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 801110,
+   "comment": "向前继续探索",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这里就是…终点？",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "这里就是…终点？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那个东西是！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（锁链层层缠绕，悬吊在空中，散发着不祥的气息…没错，和「污秽逆位神像」非常类似！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（果然和深渊教团有关系吗，这些正在膜拜的丘丘人，也像极了当时的「那个家伙」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "埃德，这里很不吉利，快走！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "埃德？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "…生命啊，为何在跪拜呢，因恐惧未知而跪拜？因贪图力量而跪拜？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（什么声音，好像从我头脑里传来的…埃德，好像听不到？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "…生命啊，为何在跪拜呢，我又不是什么神明，我只是——「罪人」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（「罪人」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "诞生于罪孽，但尚且无垢的花朵啊，我通晓你的命运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "无需压抑你一切的不甘，无需容忍那全部的谎言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "去成为「超然」的存在吧，超越一切「被赋予的命运」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "我将在时间的尽头垂泪…回望你的一切。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…你究竟是谁，这些话是什么意思？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "合成",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（声音…消失了么…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…埃德？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "呼…呼…刚才发生了什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我好像见到那东西的瞬间，内心所有的情绪都平息了，只剩下说不出是敬畏…还是幸福的感觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你现在没事了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "没事，我感觉很好，不如说…比刚进来这里的时候要好多了，真是奇怪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里有问题，我们赶紧离开吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "是、是吗…好吧，那先听你的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 801112,
+   "comment": "卡利贝尔，谢天谢地，这里一切如常。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "卡利贝尔，谢天谢地，这里一切如常。",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "卡利贝尔，谢天谢地，这里一切如常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不去祭拜七天神像了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么直接回来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我…只是隐隐有种感觉，刚刚的事是某种命运的安排。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "在我最不想祭拜神像的时候，发生了刚才的那件事，仿佛是对我的某种引导…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "听你说，我好像在「那个东西」前跪拜了，说不定…效果也差不多呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "简直莫名其妙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧，如果你执意要这么认为…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不管你怎么说，我都要先尝试一下…是你说过的，「总归要尝试所有的可能性」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "再一次将药喂给了丘丘人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "卡利贝尔…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "爸…爸…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "啊…卡利贝尔！天哪，这是真的，这是奇迹，我的卡利贝尔！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "居然…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不可思议。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "看到了吧，有效果了，卡利贝尔又能说话了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "妈妈呢…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "妈妈她…卡利贝尔，你先看着我，你认得出我吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "嗯，你是爸爸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "哈…哈哈哈…救赎，这就是被救赎的感觉吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你现在感觉还好吗，卡利贝尔，意识还清醒吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "嗯…我好像睡了很久，梦里我躲在一个小房间里，一直一直不敢出去，但也不想出去…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "我的身体！我的身体怎么了！这、这是我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "爸爸…这是怎么回事！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "…不要慌张，儿子，只是…只是在你睡着的时候，我们到了一个童话里的世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "这个世界不再有坎瑞亚，不再有我们的家园，但同样也没有了红色的天空和末日一样的灾难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你会像这样，作为一个小怪兽的模样，和爸爸永远在一起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "我…我是死了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "没有，说什么呢，卡利贝尔…你看你的胳膊上还有妈妈的丝巾，她也在祝福和保佑你呢，你怎么可能死去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "这样吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "嗯，刚醒来的你可能有些混乱，你就先在这里好好休息吧…一切都会好起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "哦对了…你一定要记得…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不要摘下面具。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "记住了吗？不要摘下面具…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "好的…好的爸爸，我知道了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "父子间的对话持续了很久，埃德仿佛得到了救赎一般…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "从那一天起，我就从来没有像现在这样开心过…这居然是真的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "的确不可思议。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "哼，我就知道什么七神根本不可能指望得上，呸…我居然还祭拜了七天神像，简直是我此生最大的耻辱…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "凶手，永远都会是凶手，想要他们拯救什么，我可真是太天真了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "反倒是，我们在洞穴里见到的那位不知名的神，那才是真正伟大的神明，和七神什么的不一样！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "那神秘的力量，令人痴迷…一定是我之前虔诚跪拜的缘故，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "哦这么说来，向神明许愿，愿望得以实现之后，是不是应该…应该那个叫什么「还愿」来着？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "反正求神的事我不太懂，但这次我觉得一定有必要去「还愿」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可是…那并不是神明，埃德。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那是…「罪人」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "「罪人」？喂，你在胡说什么，你对那位神明有什么了解，怎么敢如此出言亵渎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "他的神力你也已经看到了，七神怎么可能带来这样的奇迹？他只会是高于七神之上的神，「罪人」什么的简直莫名其妙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "算了…不管你如何看待，都影响不了我的虔诚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我现在就去还愿，你不跟着来也无所谓。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你这家伙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "随便你吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（埃德的心智好像受到了影响…虽说他本来就不太正常，但现在这种狂热实在有些…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（唉，还是追上去看看吧，记得那附近魔物不少，总不能眼睁睁看着他落在魔物手里…）",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不去祭拜七天神像了么？",
+     "options": [
+      "不去祭拜七天神像了么？",
+      "怎么直接回来了。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "简直莫名其妙…",
+     "options": [
+      "简直莫名其妙…",
+      "好吧，如果你执意要这么认为…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "居然…",
+     "options": [
+      "居然…",
+      "不可思议。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是啊…",
+     "options": [
+      "是啊…",
+      "的确不可思议。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "可是…那并不是神明，埃德。",
+     "options": [
+      "可是…那并不是神明，埃德。",
+      "那是…「罪人」。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你这家伙…",
+     "options": [
+      "你这家伙…",
+      "随便你吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801111,
+   "comment": "与埃德对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

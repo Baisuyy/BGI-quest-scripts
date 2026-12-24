@@ -291,10 +291,11 @@ public partial class AutoSkipTrigger : ITaskTrigger
             _dialogueOptionAudioWaiter.ReleaseDetector();
         }
 
-        // 找左上角剧情自动的按钮
-
+        // 找左上角剧情自动的按钮：优先认自动对话（双竖条/播放中文字），
+        // 部分对话没有隐藏界面（小眼睛）按钮，不能再只靠 DisabledUiButton。
         var isPlaying = content.CurrentGameUiCategory == GameUiCategory.Talk
-                        || Bv.IsInTalkUi(content.CaptureRectArea); // 播放中
+                        || Bv.IsInAutoTalkUi(content.CaptureRectArea)
+                        || Bv.IsInTalkUi(content.CaptureRectArea);
 
         if (IsChooseOptionWaiting())
         {

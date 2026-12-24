@@ -1,0 +1,229 @@
+{
+ "id": "aq1002-3",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 3,
+ "name": "为了没有眼泪的明天 · 那个绿色的家伙",
+ "desc": "正准备出发调查的你们，在骑士团总部的门外，见到了跟风魔龙对话的神秘家伙。",
+ "count": 3,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 37201,
+   "comment": "找到绿色的家伙",
+   "class": "move",
+   "hold": 0,
+   "evidence": "找到"
+  },
+  {
+   "type": "move",
+   "amber_id": 37202,
+   "comment": "聆听吟游诗人的弹奏",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 37203,
+   "comment": "与神秘的诗人对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "啊，你们是…",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "啊，你们是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "喔…呀！是那个时候，把特瓦林吓跑的人吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "特瓦林？谁啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是风魔龙的真名。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你忘了吗？丽莎说的那些话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…哦！我想起来了。可是一般人不都叫它「风魔龙」吗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么你要这样称呼它…难道你们很熟吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你猜~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#喂，，我感觉这个人怪怪的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你好，打扰了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你好，一面之缘的异乡人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请问你是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我是吟游诗人，温迪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "准确地说，是连续三届「蒙德城最受喜爱吟游诗人」的蝉联冠军。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你们找我有什么事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "既然你都认出我们了，那就不用多解释了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "当然是关于风魔龙的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯~~？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！不用这样突然装失忆吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，可以把那个拿出来给他看看吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "喔！这是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？结晶被净化了？什么时候的事情？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不知怎么就变成这样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "上一次看还是充满杂质的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这是特瓦林它…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这是风魔龙因为痛苦流出的眼泪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "眼…泪…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是风魔龙的真名。",
+     "options": [
+      "是风魔龙的真名。",
+      "你忘了吗？丽莎说的那些话…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你好，打扰了。",
+     "options": [
+      "你好，打扰了。",
+      "请问你是？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不知怎么就变成这样了。",
+     "options": [
+      "不知怎么就变成这样了。",
+      "上一次看还是充满杂质的。"
+     ]
+    }
+   ]
+  }
+ ]
+}

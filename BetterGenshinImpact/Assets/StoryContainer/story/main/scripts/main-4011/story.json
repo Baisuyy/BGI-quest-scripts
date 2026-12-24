@@ -1,0 +1,33 @@
+{
+ "id": "main-4011",
+ "name": "4011 锋芒难掩的茶会",
+ "desc": "第四章 第三幕·向深水中的晨星 · 3 段 13 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第三幕-向深水中的晨星/4011-锋芒难掩的茶会",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4011/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 回到枫丹廷的刺玫会据点 → 前往「咖啡厅·露泽」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4011/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 使用升降平台进入梅洛彼得堡 → 使用升降平台进入梅洛彼得堡",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4011/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 跟随迪肯前进 → 跟随迪肯前进",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

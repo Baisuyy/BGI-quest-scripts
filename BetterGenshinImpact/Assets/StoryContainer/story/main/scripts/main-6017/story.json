@@ -1,0 +1,33 @@
+{
+ "id": "main-6017",
+ "name": "6017 空月归乡",
+ "desc": "空月之歌 第八幕·真实之月 · 3 段 11 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第八幕-真实之月/6017-空月归乡",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6017/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 享受那夏镇的早晨 → 前往那夏镇中心广场",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6017/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与哥伦比娅会合 → 与哥伦比娅会合",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6017/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 给骑士团写信 → 给骑士团写信",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

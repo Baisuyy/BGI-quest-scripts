@@ -1,0 +1,228 @@
+{
+ "id": "aq1001-5",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 5,
+ "name": "捕风的异乡人 · 随风而来的骑士",
+ "desc": "在前往蒙德城的路上，你们意外打搅了巨龙与神秘人的相会。在带着疑惑继续前行的你面前，一位轻盈的少女突然出现，挡住了你的去路。",
+ "count": 5,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 35401,
+   "comment": "继续前往蒙德城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 35402,
+   "comment": "与轻盈的少女对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1574.31,
+   "y": 275.85,
+   "text": "愿风神护佑你，陌生人！",
+   "role": "安柏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "愿风神护佑你，陌生人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "我是西风骑士团侦察骑士，安柏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "你不是蒙德市民吧？那么，请说明自己的身份！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "冷静一下，我们不是可疑人员——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "可疑人员都会这么说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#你好，我是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "…听着不像是本地人的名字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "还有这只…吉祥物，又是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，虽然是认识才两个月的旅伴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但已经是最好的朋友了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是应急食品。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "完全不对！怎么还不如吉祥物啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "总而言之，是旅行者对吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "最近蒙德周围有巨龙出没，你们还是尽快进城比较好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "这里离蒙德不远，就由身为骑士的我来护送你们一程。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？你出城没有什么别的任务吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "当然有，不过放心，任务路上也会保证你们的安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "而且…我也不能放着可疑人士不管！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来你不是很信任我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这种称呼对客人不礼貌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "呼…失礼了，这不是一位优秀的骑士应有的言辞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "我向你们致歉，呃…陌生而可敬的旅人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好生硬的发言！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "你是对我们《骑士团指导手册》里的规范用语有什么不满吗？！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是朋友。",
+     "options": [
+      "是朋友。",
+      "是应急食品。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "看来你不是很信任我们。",
+     "options": [
+      "看来你不是很信任我们。",
+      "这种称呼对客人不礼貌。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 35403,
+   "comment": "前往安柏指示的地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "fight",
+   "amber_id": 35404,
+   "comment": "使用安柏消灭空中的史莱姆",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "消灭"
+  },
+  {
+   "type": "move",
+   "amber_id": 35405,
+   "comment": "出隐藏触发器开始开车",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1574.31,
+   "y": 275.85
+  }
+ ]
+}

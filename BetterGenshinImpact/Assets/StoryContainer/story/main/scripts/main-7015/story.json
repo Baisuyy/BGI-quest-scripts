@@ -1,0 +1,15 @@
+{
+ "id": "main-7015",
+ "name": "7015 溯见光影交织",
+ "desc": "第七章 第三幕·白夜似梦初醒 · 1 段 72 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第三幕-白夜似梦初醒/7015-溯见光影交织",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7015/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 寻找「公子」 → 前往军械宫",
+   "optional": true
+  }
+ ]
+}

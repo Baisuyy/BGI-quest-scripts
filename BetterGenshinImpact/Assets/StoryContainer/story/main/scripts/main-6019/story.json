@@ -1,0 +1,17 @@
+{
+ "id": "main-6019",
+ "name": "6019 蛇与蝎的亡命舞",
+ "desc": "空月之歌 第四幕·回望湮灭的月光 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第四幕-回望湮灭的月光/6019-蛇与蝎的亡命舞",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6019/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往阿如村 → 前往阿如村",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

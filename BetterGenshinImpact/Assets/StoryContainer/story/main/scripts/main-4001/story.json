@@ -1,0 +1,33 @@
+{
+ "id": "main-4001",
+ "name": "4001 真相流逝于雨后",
+ "desc": "第四章 第二幕·仿若无因飘落的轻雨 · 3 段 12 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第二幕-仿若无因飘落的轻雨/4001-真相流逝于雨后",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4001/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往沫芒宫 → 离开沫芒宫",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4001/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往白淞镇 → 前往白淞镇",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4001/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 与娜维娅整理线索 → 与娜维娅整理线索",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

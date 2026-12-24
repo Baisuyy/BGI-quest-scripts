@@ -1,0 +1,22 @@
+{
+ "id": "main-6020",
+ "name": "6020 命运的回声",
+ "desc": "空月之歌 第四幕·回望湮灭的月光 · 2 段 4 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第四幕-回望湮灭的月光/6020-命运的回声",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6020/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 击败「猎月人」雷利尔 → 击败「猎月人」雷利尔",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6020/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与「木偶」对话 → 寻找「木偶」",
+   "optional": true
+  }
+ ]
+}

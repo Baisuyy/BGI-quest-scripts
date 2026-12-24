@@ -1,0 +1,250 @@
+{
+ "id": "aq1002-2",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 2,
+ "name": "为了没有眼泪的明天 · 不期而遇",
+ "desc": "你们回到蒙德城，偶然遇到了琴与「愚人众」的冲突。此后你向琴展示了在森林中发现的风龙泪滴，在琴的请求下，你又一次参与到了对风魔龙特瓦林的调查之中。",
+ "count": 14,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 37101,
+   "comment": "离开骑士团",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37102,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "刚才…有一件事你没说吧。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "刚才…有一件事你没说吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那时我们看到的东西，除了龙和结晶，明明还有一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想自己先调查一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我觉得他看上去不是坏人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，你果然还记得他，那个绿色的家伙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——就和楼下那个路人穿得一样绿呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的是同一种色号呢，好巧啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是吧？是吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过…怎么总觉得那个人…越看越像…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "同一个人——？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那个…好像就是他本人啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咿——？！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我想自己先调查一下。",
+     "options": [
+      "我想自己先调查一下。",
+      "我觉得他看上去不是坏人。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "真的是同一种色号呢，好巧啊。",
+     "options": [
+      "真的是同一种色号呢，好巧啊。",
+      "那个…好像就是他本人啊…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 37103,
+   "comment": "寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37104,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "绿色的家伙，跑没影了呢。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "绿色的家伙，跑没影了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "用<color=#00E1FFFF>元素视野</color>来看看有什么线索吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 37105,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37106,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37107,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37108,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37109,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37110,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37111,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37112,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 37113,
+   "comment": "借助元素视野寻找可疑的人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37115,
+   "comment": "脚印在墙边消失了…是从这里<color=#00E",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "脚印在墙边消失了…是从这里<color=#00E1FFFF>爬上去</color>了吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "脚印在墙边消失了…是从这里<color=#00E1FFFF>爬上去</color>了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们也从这里追上去！",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

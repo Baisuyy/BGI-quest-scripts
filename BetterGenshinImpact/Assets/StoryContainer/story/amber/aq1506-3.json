@@ -1,0 +1,2693 @@
+{
+ "id": "aq1506-3",
+ "quest": "你存在的时空",
+ "quest_id": 1506,
+ "act": 3,
+ "name": "你存在的时空 · 你所不在的时空",
+ "desc": "你与名为蒂莱尔的少女之间发生了诸多奇怪的事，深渊教团与纳塔之间的争斗也尚未休止。在这样的情况下，改变战局的人正在准备登场…",
+ "count": 20,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 801801,
+   "comment": "前往「烟谜主」会合",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1612.21,
+   "y": 173.4,
+   "text": "伊安珊，我们回来了！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊安珊，我们回来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们前面遇到了很多深渊教团的家伙，前线怎么样了，有出什么事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "阵线已经崩溃了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么会！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是深渊教团的援军吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是深渊教团的秘密武器吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "不，别紧张，是对方的阵线崩溃了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉…你干嘛吓人呀，对方的阵线崩溃了不是好事吗？那你为什么一脸严肃？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是我们筹措完兵力出击了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是我们拿出了秘密武器火神吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "不是…兵力还在筹措中，我们也还没有采取任何行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "所以我一开始也不知道究竟发生了什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "直到刚刚我才接到哨兵的消息，说目击到了对方阵线崩溃的全过程…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他、他看到了什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "有一个人，仅仅一个人…如饥似渴地冲入敌阵，又如入无人之境一般到处穿梭…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "那人使用着闻所未闻的力量，舞着见所未见的剑术…等反应过来的时候，深渊教团就只剩下残兵败将了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好了好了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我大概已经知道了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "以上是我复述了哨兵的原话，我觉得明显有夸大的成分…但这不重要，重要的是对方的身份…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "如果是中立势力的话，这样的强者我们究竟应该用什么样的态度去接触…这才是我在纠结的问题…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那个…我觉得伊安珊可以不用苦恼了，光听你的描述，我们就知道对方是谁了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我之前就在想，深渊教团搞出这么大动静，那个男人怎么还没有出现…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只能是他了吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这种时候从没缺席过的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…戴因斯雷布！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是深渊教团的援军吗？",
+     "options": [
+      "是深渊教团的援军吗？",
+      "是深渊教团的秘密武器吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是我们筹措完兵力出击了吗？",
+     "options": [
+      "是我们筹措完兵力出击了吗？",
+      "是我们拿出了秘密武器火神吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好了好了…",
+     "options": [
+      "好了好了…",
+      "我大概已经知道了…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "只能是他了吧…",
+     "options": [
+      "只能是他了吧…",
+      "这种时候从没缺席过的…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 801815,
+   "comment": "等候戴因斯雷布的出现",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1705.9,
+   "y": 157.03,
+   "text": "嗯？你们…难道是在等我？",
+   "role": "戴因斯雷布",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嗯？你们…难道是在等我？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好久不见啦戴因。你搞出了这么大的动静，我们当然知道你来啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "尤其是这位，嗯…我们在纳塔的朋友代表，伊安珊，也特地要来当面感谢你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "非常荣幸，戴因斯雷布先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "谢谢你为我们的战事提前打破僵局，有你这样的强者站在同一方，实在是件幸运的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "不需要感谢我，我追剿深渊教团只为了我自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你不要见怪哦伊安珊，戴因这家伙的态度总是这样，但其实他心肠很好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "当然没关系，「乌威佐」的伊安珊尊重力量，我也看得出这位先生并无冒犯之意，我依旧很开心与他结识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "你们这次的相遇毕竟也算是旧友重逢，应该需要一些叙旧的空间吧，那我就先不打扰了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，战争没有结束，你应该还有很多自己的事要忙吧，我们回头见，伊安珊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂，戴因你这家伙，对我们的朋友态度好一点嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "伊安珊吗，我记住她的名字了。不要在与七神的子民来往的过程中投入太多感情，这是我的原则。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧，看在你确实帮了忙的份儿上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧，看在伊安珊不在乎的份儿上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真没办法…算了算了，戴因，你有带来什么情报吗？比如深渊教团这次的目的之类的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "迄今为止，我从未见过深渊教团如此大规模的行动…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "此举从表面上看可以说并不明智，战力的悬殊他们不可能意识不到，一定有某些隐藏的意图…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们也这么觉得，看来你也不了解真相呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我花了些时间调查，也抓过深渊教团的人进行审问…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "或许是他们这次的行动保密规格很高，迄今为止我几乎一无所获。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我有种很不好的预感，深渊教团愿意付出这么大的代价强攻纳塔，其背后的目的一定有促使他们这么做的价值。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那你觉得我们现在应该怎么办呀，戴因。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "情报不足的情况下，除了战斗暂时也没有更好的应对策略。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "不管他们在盘算什么，既然深渊教团为此愿意牺牲人手和兵力，那我就要把这份「牺牲」最大化，大到超出他们的预期。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果能够利用好这次机会，剿灭深渊教团绝大部分的兵力…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "让他们再也无法组织同样规模的行动的话，不管怎么说都应该是件划算的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "而且应该越快越好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嗯，如果能抢在他们的目的达成之前解决掉他们，就更完美了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我明白的，对戴因来说，应该没有什么比一口气把深渊教团的大部分家伙全都干掉更解气的事情了，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，很少见到戴因这么坦诚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "估计是之前袭击深渊教团阵线的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "让戴因现在心情很好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你们那边呢，有没有发现什么有用的线索。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#线索的话…我们发现了身上的飞船休眠仓钥匙掉在了「沃陆之邦」附近…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#本人也到纳塔来了么，毕竟是如此大规模的行动，倒也不奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦还有！我们还在那边遇到了一个奇奇怪怪的少女。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有一些魔物只有她看得到，我们看不到…但又有一些魔物我们看得到，她却看不到…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#然后，她还说自己要去找「救世主」，那个「救世主」和很像，八成就是的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#你说…那个少女管叫「救世主」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对呀，你想到什么了吗，戴因？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#最后一次听到这种叫法，还是在坎瑞亚灾变以前，而且…那的确是用来称呼你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "只是坎瑞亚灾变以后，应该不会有人还相信什么「救世主」的存在了吧…谁知道呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在坎瑞亚灾变之前…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就有这种称呼了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#可是，之前我听说的一直是被叫做殿下的呀？「救世主」这个称呼又是怎么来的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#在的血亲获封坎瑞亚身份的那个时期…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#黑王以及坎瑞亚宫廷上下一直在鼓吹将会为坎瑞亚带来的那份力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#似乎只要有在，一切苦难都能够得到救赎，无人知晓坎瑞亚将会迎来怎样光明的未来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#「救世主」的名号便是那个时期，相信这种论调的人对殿下的爱称。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "当然，结局你们也知道了，如今看来…它展现了黑王对力量的贪婪，只是一个充满讽刺的名号罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#那个时候的坎瑞亚人，真的那么寄希望于呀…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（所以说，是因为感觉自己辜负了坎瑞亚人的期待，所以才执着于复国坎瑞亚的？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（但总觉得仅仅是这种程度的理由的话，还并不足以解释这一切…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "对于那位少女的身份，我有个简单的猜想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "或许是某个身中不死诅咒的纯血坎瑞亚人的后代，在偏远的村庄定居。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#村庄内部还存在一些久远的论调，尚未被人们遗忘，所以依旧认为的血亲是「救世主」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦~我懂了！就像凯亚那样！只不过她生活的地方要更加闭塞一些？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…不过好像还是没办法解释能不能看到魔物的问题…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果这位少女也提供不了什么有效情报的话，还是先把注意力放回深渊教团的身上吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "戴因要不要也先留宿在「烟谜主」呀，今天像那样大闹了一番，应该也累了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "可以考虑，不过明早必须要商讨下一步行动了，不能留给深渊教团喘息之机。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好吧，看在你确实帮了忙的份儿上。",
+     "options": [
+      "好吧，看在你确实帮了忙的份儿上。",
+      "好吧，看在伊安珊不在乎的份儿上。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "估计是之前袭击深渊教团阵线的事…",
+     "options": [
+      "估计是之前袭击深渊教团阵线的事…",
+      "让戴因现在心情很好。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "在坎瑞亚灾变之前…",
+     "options": [
+      "在坎瑞亚灾变之前…",
+      "就有这种称呼了？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801816,
+   "comment": "等待到第二天早上（8-10点）",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1705.9,
+   "y": 157.03
+  },
+  {
+   "type": "talk",
+   "amber_id": 801817,
+   "comment": "与戴因斯雷布对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78,
+   "text": "…不行，不能留给深渊教团那么多时间…",
+   "role": "戴因斯雷布",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…不行，不能留给深渊教团那么多时间…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "戴因和伊安珊？他们难道是在商讨战略了？看上去已经很熟络了嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "早呀两位，你们在聊什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "你们来了，我正想通知你们这个好消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "「悬木人」的情报员发来消息，他们已经探查到了深渊教团设在纳塔的总部在哪里了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "他们的阵线崩溃以后，大部分兵力都退守在那边，指挥中枢似乎也在那里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "位置就在「烬城」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "确实像是深渊教团会选择的地方呢，这么说，这是把他们一锅端的好机会了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#说不定的也会在那里呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "嗯，兵力快要集结完毕了，我们也派人到玛薇卡那里去打招呼了，这么大规模的行动还是不能擅作主张…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "太慢了，没必要这么做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "既然情报已经到手，就应该立刻行动，耽误每一分钟都是在给深渊教团机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "我的理由刚刚已经说过了，我理解你的想法，但纳塔确实没有条件立即出击。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "没关系，我去就好了。谢谢你们的情报，伊安珊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你自己去？还是稍微等等更有把握吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "好啊，我支持你，戴因斯雷布。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？我还以为你会劝劝他呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "我欣赏戴因斯雷布先生的胆识，同时也认为以戴因斯雷布先生的实力，的确可以一试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "更何况就算有意外，只要拖延时间，我们就会以「援军」的身份抵达战场。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "那么，祝你旗开得胜，戴因斯雷布先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嗯，谢谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#嗯…，他看着你呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "让我也加入你吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧好吧，我也去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉…这个戴因，装酷也没有装得很彻底呢。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "让我也加入你吧。",
+     "options": [
+      "让我也加入你吧。",
+      "好吧好吧，我也去。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801802,
+   "comment": "与戴因斯雷布会合",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -599.39,
+   "y": 288.84
+  },
+  {
+   "type": "talk",
+   "amber_id": 801814,
+   "comment": "与戴因斯雷布对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78,
+   "text": "就是这里了吗？深渊教团在纳塔的老巢！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就是这里了吗？深渊教团在纳塔的老巢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "深渊教团一向擅长躲躲藏藏和阵地战，这也是这么多年我没办法大幅削弱他们战力的原因。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "对了，战斗中我不一定能时刻顾及到你那边…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果遇到什么深渊力量驱使的机关一类，可以寻求我的帮助，留给我来解决。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好久都没有跟戴因并肩作战了呢，我感觉伊安珊来之前，我们一定就能攻下这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#要是还能有机会见到的就更好了，走吧~！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801803,
+   "comment": "进攻深渊教团据点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78
+  },
+  {
+   "type": "move",
+   "amber_id": 801809,
+   "comment": "继续前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78
+  },
+  {
+   "type": "talk",
+   "amber_id": 801818,
+   "comment": "继续前进",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78,
+   "text": "原来是这么回事…这其中一定有「时之执政」伊斯塔露的影响吧…",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来是这么回事…这其中一定有「时之执政」伊斯塔露的影响吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…不然这场相遇应该是绝对不会成立的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这一切…你都知道？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只知道结果，并且也一直很想知道过程。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#五百年前坎瑞亚灾变刚开始的时候，我作为当时的坎瑞亚，正准备竭尽全力抵抗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可这位少女…蒂莱尔，找到了我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "讽刺的是，她迫切地请求我「拯救世界」，但同时也带来了关于你的消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她说你正在找我，我惊讶又怀疑…直到她拿出了属于你的那把休眠仓的钥匙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "居然…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她做到了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "明明我在提瓦特苏醒后就与你失散，后来在整个星球上都找不到你，可偏偏是在这种时候…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对于当时的我，这是个艰难的选择。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我是如此迫不及待想要见到你，而整个坎瑞亚又更加迫切地想要我的「拯救」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我知道不论如何选择，在此后的时光里，我都会后悔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "尽管心怀愧疚，但最终我还是坚定了自己的选择，我想要第一时间去见你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "然后呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可当我找到你的时候，你却甚至尚未苏醒，休眠仓的钥匙也好好地放在你的身上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也就是说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在那个时刻存在三把钥匙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "尽管我当时一头雾水，但我没有时间思考，立刻带着你逃离…我们的回忆就在此处交汇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "五百年来这个疑问都一直萦绕在我的脑海，没想到在这种机缘巧合之下能够得到解答。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "居然会是五百年后的我所做的事促成了这一切…是在讽刺我吗，伊斯塔露。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（蒂莱尔连接的…是五百年前的与五百年后的我…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（她原本希望来拯救坎瑞亚，拯救世界…但又因为带来了我的消息而导致了完全相反的结果…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（可恶，这就是蒂莱尔的命运和结局么…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "坎瑞亚真的已经复国了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你已经完成了想做的事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还没。但已经完成了重要的一步，到此刻为止，坎瑞亚的地脉已经编织完成了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "起初，我知道提瓦特的地脉是被天理所「固定」的，它无法增加也无法替换。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可纳塔的「夜神之国」似乎是个例外，我一直很感兴趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "于是我带领深渊教团佯攻纳塔，借机进入了夜神之国与夜神进行沟通和谈判。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可惜的是，夜神之国也有着其特殊的渊源，依旧无法承载新的地脉，最多只能为地脉的编织提供空间…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（夜神的确曾经说过，她最多只能做到「重构」地脉，或许是一样的原理…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "于是，我得到了夜神的准许，启动了命运的织机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "以一朵「因提瓦特」花为基底，创造并展开了一个关于五百年前的坎瑞亚的空间，叠加于现在纳塔的时空之上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "当然，也是因为这种时空叠加的情况，才致使你与蒂莱尔有了见面的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（这一幕我的确在梦中见到过，没有说谎。但令我惊讶的是，夜神居然会准许的行动？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "此后，在所有教众的冥想与回忆下，那个叠加于当前时空之上的坎瑞亚得以不断地丰富，逐渐变得完整和真实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "以记忆为原料，以叠加态空间为模板…命运的织机最终完成了它的工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "现在我手中的，正是「新世界的经纬图」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "由命运的织机所编织，其中交错盘结的…正是「新坎瑞亚」的地脉，曾经名为坎瑞亚的国度，将会藉由它而重生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "总有一天…我会找到能够承载它的空间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "为什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…如此执着于复国坎瑞亚呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我不理解…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…难道真的只是因为「愧疚」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "五百年前，刚刚来到坎瑞亚的时候…我的记忆一片空白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我作为坎瑞亚的，在王庭生活了很久…才逐渐开始想起一切，包括关于你的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（什么？记忆居然…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但我依旧不会否定在坎瑞亚最初的时光，我会将坎瑞亚作为我的「第二故乡」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这便是我的愧疚如此沉重的原因…然而，这份愧疚也只是我理由的一部分而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "更重要的是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "为了得到与天理对等进行对话的资格，我需要「一整个世界」与之对抗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "#…",
+     "options": [
+      "#…",
+      "这一切…你都知道？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "居然…",
+     "options": [
+      "居然…",
+      "她做到了？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": [
+      "……",
+      "然后呢？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "也就是说…",
+     "options": [
+      "也就是说…",
+      "在那个时刻存在三把钥匙。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "坎瑞亚真的已经复国了吗？",
+     "options": [
+      "坎瑞亚真的已经复国了吗？",
+      "你已经完成了想做的事吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "为什么…",
+     "options": [
+      "为什么…",
+      "…如此执着于复国坎瑞亚呢？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我不理解…",
+     "options": [
+      "我不理解…",
+      "…难道真的只是因为「愧疚」？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我不理解…",
+     "options": [
+      "我不理解…",
+      "…难道真的只是因为「愧疚」？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801819,
+   "comment": "继续前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78
+  },
+  {
+   "type": "move",
+   "amber_id": 801820,
+   "comment": "继续前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78
+  },
+  {
+   "type": "talk",
+   "amber_id": 801804,
+   "comment": "继续前进",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -586.93,
+   "y": 275.78,
+   "text": "「末光之剑」戴因斯雷布…这就是你想要的么？",
+   "role": "哈登",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "「末光之剑」戴因斯雷布…这就是你想要的么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "没错，我从没打算放弃任何一个可以将你们猎杀的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#的不在这里吗？这个人难道就是总部的领头人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "「猎杀」我们…我不由得有些同情你了，戴因斯雷布。对你来说，「被杀」都是一种奢求吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "而且，你追逐我们那么多年，如今终于做到了的事，在此时此刻却已经变得毫无意义了，你知道吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你这种故弄玄虚的语气令人厌烦，至少此刻「将军」的是我们，无论胜负如何，结果都应该揭晓了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你们究竟有什么后招，还是说有什么其他左右胜利的要素？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "#那我就直说了吧，从教团的视角…殿下已经用其他的方式取得了「胜利」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "#而且，绝不仅仅只是这场争斗的胜利，殿下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "…已经完成了我们深渊教团一直以来的夙愿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "深渊教团的「夙愿」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "该不会是说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嘁…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "殿下悄无声息地侵入了「夜神之国」，利用纳塔夜神之国曾经重建地脉的经验…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "使用「命运的织机」重新编织了坎瑞亚的地脉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#什么！使用了「命运的织机」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#难道深渊教团选择主攻「烟谜主」，也是为了扰乱视听，掩护的进入夜神之国吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "糟了，这么一看…他说的可能是真的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "没错。也就是说，坎瑞亚已经完成了复国…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "而戴因斯雷布，被你消灭的那些我的同僚们，都会忘却这五百年间的挣扎，在已经复活的坎瑞亚重获新生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "一派胡言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "无聊的家伙，你的谎话漏洞百出。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就算能够重新编织地脉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "坎瑞亚就可以复国了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对哦，中间好像缺了一些步骤，比如…哪里能够承载坎瑞亚的地脉呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "如果这件事能够这么简单地完成，玛薇卡和「队长」当初在深渊灾难来临的时候就不会面临那么多难题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "最简单的问题，你口中那个已经复活的坎瑞亚，现在在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "没想到你们竟如此愚妄，事到如今还不愿相信…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "仔细想想吧，从战争的开始到现在，你们真的没察觉到过什么端倪？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（端倪…那些可能被我忽略的线索…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "刚刚的梦中确实有些异样…尽管只是模糊不清的感觉，纳塔的地脉此时此刻似乎混入了某种「杂音」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "杂音？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "虽说这种杂音似乎对地脉和夜神之国没有任何实质性的影响…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "就好像…互不干扰的两个维度的东西，也感觉不到任何威胁，但总觉得有些事情正在发生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（后来也隐约记得，好像在梦里见过身处夜神之国，面对夜神的样子…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（等等…除了这些，还有一件事也很可能会成为佐证…）",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "深渊教团的「夙愿」…",
+     "options": [
+      "深渊教团的「夙愿」…",
+      "该不会是说…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "就算能够重新编织地脉…",
+     "options": [
+      "就算能够重新编织地脉…",
+      "坎瑞亚就可以复国了吗？"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如今结合对方所说的情报去联想的话，确实存在一种可能性…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我与蒂莱尔所处在的时空并不一样…再加上戴因的推断，蒂莱尔可能是坎瑞亚人，也就是说…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（难道被复活的坎瑞亚真的存在…而生活在「那个坎瑞亚」的蒂莱尔，通过某种方式与这个世界产生了联系？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#不管你此刻在想什么，，我劝你先不要相信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这种荒谬的事，除非我亲眼确认过，否则我绝不承认。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "现在最应该做的，是让面前的家伙永远闭嘴！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 801805,
+   "comment": "击败深渊浸礼者",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -586.93,
+   "y": 275.78
+  },
+  {
+   "type": "talk",
+   "amber_id": 801806,
+   "comment": "与戴因斯雷布对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -259.33,
+   "y": 289.31,
+   "text": "解决掉了吗？这下就算是攻下深渊教团在纳塔的总部了吧，但怎么感觉…好像没有很开心呢？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "解决掉了吗？这下就算是攻下深渊教团在纳塔的总部了吧，但怎么感觉…好像没有很开心呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，你还在想刚才那件事吗？看你忧心忡忡的样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "蒂莱尔是目前唯一能接触到的线索。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我觉得应该和她好好聊聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我懂你的意思了，你怀疑…她正身处那个刚刚复国的坎瑞亚？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我依旧不认为坎瑞亚的复国是如此容易达成的事，不过如果这样能够消除你的疑虑，我支持你再去确认一下你的想法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我就留在这里打扫战场，或许可以发现什么其他的线索。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "！！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…哼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "早就觉得你的声音和态度都有些熟悉…没好好确认你的死亡，是我的疏忽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你也受到了不死诅咒吧，哈登。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "五百年后的相逢，你还是选择了直呼我的名字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "即便你成为了高贵的「末光之剑」，即便以我如今的这副身体再也无法挥剑…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "…我也还是你曾经的剑术老师啊，戴因斯雷布。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你当年的傲慢与恶毒，早就让我失去了对你的一切尊敬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "好吧，事已至此，我们也没必要继续争斗了。反正你我都是身负不死诅咒之人，谁也无法彻底杀死谁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…话虽这么说，但我准备先杀你一百遍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "呼…呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "咳咳…终于停手了吗？你这家伙…来真的啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "一百次的濒死体验，我连噩梦都不敢这么做…咳咳。别把当年的那些仇恨，全都撒在我一个人身上啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这只是深渊教团的份，如果算上当年在坎瑞亚的那些，你绝对想象不到你的噩梦会有多长…以及多么黑暗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "好吧，我相信。你应该累了吧，坐下来我们聊聊天吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "怎么了，不喜欢叙旧？也是，过去对于你来说尽是些不好的回忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "真没想到你会站在深渊教团的那一边，哈登。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#明明可以说，你们的殿下曾经背叛过你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "#是啊，当初坎瑞亚灾变的时候，所有人都在祈求「救世主」的拯救，可到处都找不到的身影。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "#即便我们知道在那个时候，身上无比强大的深渊力量已经遭到了瓜分…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "#但我们还是会因为独自离开的选择而感到失望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "#可是，我相信现在所做的一切，包括的悔恨，都是发自真心的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "倒不如说，事到如今我们还能相信谁呢？身为坎瑞亚人，总不能…开始去依靠神明了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#哼，这五百年，你的性格倒是变了很多，我没想到你会选择原谅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果当初，我在骑士学院跟你学习黑蛇剑术的时候，你能有这样的心胸，我也不至于会一直恨你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "呵呵…是吗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我所行的那些善举，分明是顺应学院所宣扬的骑士精神的，却会因「心浮气躁」的理由而受到体罚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "还有，虽然我不想提及这个名字…但当时同级的苏尔特洛奇，也曾因为对骑士精神的践行而遭受迫害，肢体变得残缺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "尽管现在谈这些已经没什么意义了，可是…这一切都与你有关吧，哈登？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "为了维护自己的地位，维护自己虚伪的颜面，恶毒地打压新一代的骑士…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "怎么，不打算承认么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "对不起啊，戴因斯雷布。虽然想就这些事情认真和你道歉，但我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "…真的想不起来了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "看我现在的样子吧，凭借深渊力量我才能维持住这样的身体…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "而记忆、内心、精神、情感，早就已经磨损得残破不堪了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "即便那些是我不堪回首的过去，我曾经不想面对的过去…但，我也从心底里想要将它们想起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "我非常害怕…我会完全变成另一个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "所以，只要是我做的，我都愿意好好道歉…只要你再多说一点，关于那个时代的坎瑞亚的回忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "怪不得，连我都察觉到了你性格上的变化，回忆的确是构成人格的重要部分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那个时代…坎瑞亚的回忆…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "戴因斯雷布缓缓闭上了眼睛，无数关于坎瑞亚的回忆涌入脑海…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "曾经的所见、所闻、所感，烙印在心中与脑海中的一切，伴随着令人怀念的感觉不断涌现…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "以至于时间都似乎过去了很久很久…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "你好像回想起很多啊，能跟我讲讲吗，坎瑞亚那个黄金的时代。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "算了，我没那么多时间，也没那么好心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "是嘛…虽然有些遗憾，不过也已经够了。那些我听不到的故事，「命运的织机」能够听到就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "「命运的织机」…说吧，你们到底做了些什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "再次向你道歉，戴因斯雷布，之前我确实撒谎了，你的判断和认识都非常准确，我骗不倒你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "坎瑞亚还没有完成复国，甚至地脉的编织也没有完成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "地脉可以视为一切记忆的集合体，想要编织出曾经坎瑞亚的地脉，就需要关于那个时代坎瑞亚的几乎全部记忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "命运的织机无法在没有任何记忆作为「原料」的情况下进行编织…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "所以只能靠整个深渊教团的大家，将脑海中的记忆东拼西凑，尽量还原出当时坎瑞亚的模样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "直到此刻，命运的织机还在运转？之前那些深渊教团的人在做的「冥想」，就是在给它提供「原料」么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "没错，五百年后身为遗民的我们，共同编织那个梦中的国度，将它带回现实…啊，多么伟大而浪漫的工程！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "只可惜，五百年实在太久了，我们脑海中的记忆都磨损得所剩无几…仅靠这些原料，只会得到一个残缺的世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "于是，你们想到了我？想到了一直在追猎你们的敌人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "正确。你拥有你哥哥留给你的那枚「戒指」，会帮你不断重置身体的状态…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "尽管你也会有记忆的磨损，但在坎瑞亚的遗民中，一定会是磨损最少的那个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "不惜一切代价…就算拿教团的全部兵力作为诱饵，也要得到你脑海中的记忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "骗我到这里，引导我进入「冥想」的状态，才是你们真正的目的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "也罢，你们全部的兵力换我脑海中的一点回忆…我认可这笔交易，谢谢你们的款待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如此依赖命运的织机，孤注一掷地牺牲掉手中这么多棋子，我看未必是一步好棋。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "但至少殿下拥有参与棋局的资格，而且刚刚在你的帮助之下…已经依靠命运的织机完成了「新坎瑞亚」的地脉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "先别管你们仰慕的那位殿下的事了，你刚刚曾说「不惜一切代价」，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那么…你做好准备要为你欺骗我这件事再死一百次了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈登",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "蒂莱尔是目前唯一能接触到的线索。",
+     "options": [
+      "蒂莱尔是目前唯一能接触到的线索。",
+      "我觉得应该和她好好聊聊。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801807,
+   "comment": "离开深渊教团据点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开",
+   "x": -259.33,
+   "y": 289.31,
+   "text": "我会想办法联系你的！如果…如果你不会觉得太冒昧的话…",
+   "role": "蒂莱尔"
+  },
+  {
+   "type": "move",
+   "amber_id": 801808,
+   "comment": "回到先前的山洞查看",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  },
+  {
+   "type": "talk",
+   "amber_id": 801810,
+   "comment": "与蒂莱尔对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（眼前的景象…这难道是…「坎瑞亚灾变」？）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（眼前的景象…这难道是…「坎瑞亚灾变」？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这就是此时此刻…蒂莱尔所在的时空吗？所以蒂莱尔果然是…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "我们…不是一个世界的人吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，我生活在你的未来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "太好了，看来这并不是世界的末日。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "那坎瑞亚…我的国家后来怎么样了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "不，等等，我不问了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "未知的结果才会产生努力的动力，我相信如果是「救世主」的话，还有扭转这一切的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "#就算没有了你的保护，我也还是会去找的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "但是…但是啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "其实在我的眼里，你已经是「救世主」了，是能保护一切，改变一切的那个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "只可惜…你不在我的时空里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "#哦对了，我其实之前想过，如果你那么想要找到自己的，那对方会不会也很想要找到你呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "就是说…你身上有没有什么东西，可以作为我见过你的证据。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "#等我找到的时候，就能证明你也在找了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我身上的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（等等…！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "蒂莱尔",
+     "text": "嗯…？怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如果这就是蒂莱尔的未来…这就是蒂莱尔的命运…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "将钥匙<color=#FFCC33FF>交给蒂莱尔。</color>",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "将钥匙<color=#FFCC33FF>收回去。</color>",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "将钥匙<color=#FFCC33FF>交给蒂莱尔。</color>",
+     "options": [
+      "将钥匙<color=#FFCC33FF>交给蒂莱尔。</color>",
+      "将钥匙<color=#FFCC33FF>收回去。</color>"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我知道你总是试图改变命运，我们都一样，但这次我必须阻止你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不论如何，我也绝对不愿错过五百年前与你重逢的机会。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801811,
+   "comment": "回到现实空间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  },
+  {
+   "type": "move",
+   "amber_id": 801812,
+   "comment": "前往「烟谜主」，与伊安珊对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1705.9,
+   "y": 157.03,
+   "text": "我们的英雄回来了，我们都在等你呢。",
+   "role": "伊安珊",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "我们的英雄回来了，我们都在等你呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "主力部队还没到战场，深渊教团就已经全线撤退了…想必又是「杜麦尼」的功劳吧？哦，肯定还有那位戴因斯雷布先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "嗯？怎么了，看你有些愁眉苦脸的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#具体我也不知道，我只看到与蒂莱尔拉了一下手，然后就像进入了异世界一样…从我的面前消失了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#我在附近到处找呀找，后来发现，欸？又在原地出现了，一副闷闷不乐的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也没什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只是需要消化一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "哈欠——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "#我大概知道一点，应该是关于的事吧？我刚刚在梦里跟夜神交流了一下，听说了不少事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#欸？你见到你了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们聊了很多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然都没第一时间告诉我！好吧…我理解你是因为心情不好啦，等有空要跟我好好讲讲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "#你可真是做了不得了的事呢，我知道的时候也很惊讶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "不过我更惊讶的是，夜神居然会选择准许…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也是这么想的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也很惊讶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "后来夜神和我解释了，怎么说呢，理由还挺复杂的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "深渊灾害来临的那段时间，玛薇卡和「队长」曾经有过一次辩论…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "一方认为应该拼一拼，优先保护人们的文化和记忆，另一方认为应该优先保护地脉不被破坏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "而当夜神见到「命运的织机」并得知它创造地脉的能力之后，夜神非常感兴趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "#她认为你的做法会是第三种合理的选择…如果能够将整个国家以「经纬图」的方式保存下来呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "保存国家？我感觉自己已经完全跟不上你们在聊的话题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃…不止是你，我也一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "于是，夜神在确认过命运的织机并不会给当下的纳塔带来实质性的影响之后，准许了它的启动…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "只不过，好像夜神还提出了一个「附加条件」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "附加条件？夜神提出了什么要求吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "不知道哦，她不告诉我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "好啦，战争结束之后适合喝酒，不适合动脑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "我对夜神大人是绝对信任的，她已经主动为我们分担这些麻烦事了，我们又为什么要自寻烦恼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "#你说是吧，？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（感觉心情还是乱糟糟的…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "走吧，跟我一起回「沃陆之邦」，瓦雷莎应该也在，这次一定好好招待你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不好意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想先去个地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "欸？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "#先别管了，伊安珊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "可能像你这样的性格不是那么好理解…但人有的时候就是需要通过独处来「恢复能量」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "也没什么…",
+     "options": [
+      "也没什么…",
+      "我只是需要消化一下。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是的。",
+     "options": [
+      "是的。",
+      "我们聊了很多。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我也是这么想的。",
+     "options": [
+      "我也是这么想的。",
+      "我也很惊讶。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "也是。",
+     "options": [
+      "也是。",
+      "（感觉心情还是乱糟糟的…）"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不好意思…",
+     "options": [
+      "不好意思…",
+      "我想先去个地方…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801813,
+   "comment": "前往先前的山洞",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -2695.59,
+   "y": 282.6,
+   "text": "在繁杂的思绪中，你不知何时已经沉沉地睡去。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在繁杂的思绪中，你不知何时已经沉沉地睡去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "隐约中，似乎有谁握住了你的手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但这一次，那只手带来的是安稳而酣美的梦境。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

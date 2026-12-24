@@ -1,0 +1,257 @@
+{
+ "id": "aq1001-11",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 11,
+ "name": "捕风的异乡人 · 骑士的现场教习",
+ "desc": "北风之狼的庙宇由骑士凯亚与你们一道探索。",
+ "count": 8,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 30700,
+   "comment": "在庙宇门口跟凯亚见面",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 30701,
+   "comment": "与凯亚对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你来了。",
+   "role": "凯亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "你来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "喏，靠近点。闻到了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…没闻到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是火史莱姆烧焦的味道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "这个<color=#00E1FFFF>神庙</color>里发生了一些事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "史莱姆、丘丘人…还有…风魔龙留下的魔力联结。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哈哈，里面肯定很热闹吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "会很危险吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "嗯…热闹归热闹，却并不危险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是乌合之众罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "喔！很有气魄的发言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "真遗憾啊，「北风之狼」的庙宇，如今竟被这样打扰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "#我们走吧，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "虽然「四风守护」已经不再有人祭祀，但古老的风不会消散…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "现在，要去帮「四风守护」清理一下环境咯。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "…没闻到。",
+     "options": [
+      "…没闻到。",
+      "是火史莱姆烧焦的味道。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "会很危险吗？",
+     "options": [
+      "会很危险吗？",
+      "只是乌合之众罢了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 30702,
+   "comment": "进入庙宇",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 30703,
+   "comment": "探索庙宇深处",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 30704,
+   "comment": "退出秘境",
+   "class": "move",
+   "hold": 0,
+   "evidence": "退出"
+  },
+  {
+   "type": "talk",
+   "amber_id": 30710,
+   "comment": "与凯亚对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "那么，就让我来展示一下骑士团的战法。",
+   "role": "凯亚"
+  },
+  {
+   "type": "move",
+   "amber_id": 30713,
+   "comment": "(test)凯亚cutscene",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 30715,
+   "comment": "(test)与凯亚对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哦！真是精彩。",
+   "role": "凯亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哦！真是精彩。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "原来阁下是一位训练有素的战士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "刚才在庙宇里，一路上的那些战斗，实在令人大开眼界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "您过奖了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "夸得太肉麻了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哈哈哈。连骑士般的「谦虚」品德也已经具备了啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "阁下拯救蒙德的英姿，未来一定会传遍整座自由之城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "今后有空的话，还请到骑士团总部来聊聊天吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "嗯…或者，我也知道一家不错的酒馆哦？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "您过奖了…",
+     "options": [
+      "您过奖了…",
+      "夸得太肉麻了…"
+     ]
+    }
+   ]
+  }
+ ]
+}

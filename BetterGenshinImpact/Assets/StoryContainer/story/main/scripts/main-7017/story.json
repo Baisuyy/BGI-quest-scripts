@@ -1,0 +1,15 @@
+{
+ "id": "main-7017",
+ "name": "7017 仅此一着",
+ "desc": "第七章 第三幕·白夜似梦初醒 · 1 段 19 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第三幕-白夜似梦初醒/7017-仅此一着",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7017/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往车站 → 跟上接头人",
+   "optional": true
+  }
+ ]
+}

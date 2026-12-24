@@ -1,0 +1,1149 @@
+{
+ "id": "aq1704-1",
+ "quest": "坏灭肇始之时",
+ "quest_id": 1704,
+ "act": 1,
+ "name": "坏灭肇始之时 · 如同消融的积雪",
+ "desc": "判罚之钉出现异动，似乎在预示着新的危机到来…去找女皇商议对策吧。",
+ "count": 16,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 703001,
+   "comment": "前往至冬堡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9654.5,
+   "y": 395.01,
+   "text": "我已经拍摄了这里的画片，还写了具体报告。辛苦你们帮忙带回去，交给陛下。",
+   "role": "薇斯纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我已经拍摄了这里的画片，还写了具体报告。辛苦你们帮忙带回去，交给陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "放心吧，保证帮你带到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "好了，我先休息一会儿…感谢你们过来帮我，没有你们，今天我估计要累晕过去啦。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703002,
+   "comment": "前往至冬堡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "……",
+   "role": "安娜丝塔夏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不好了各位！听我说——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "各位，出现了新情况…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "判罚之钉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来你们也注意到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有什么情报可以分享吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "沉寂多年的它突然在这个时候亮起，看来有谁在背后推波助澜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "若娜瓦搞的鬼么？那时候，未能将她彻底杀死是我们的失职。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "不必自责，皮耶罗。立刻召集众卿，商议新对策。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "我们有过讨论，判罚之钉的异动多半与若娜瓦有关。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "判罚之钉，提瓦特许多地方都有它留下的痕迹，但这种形态可以说是闻所未闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我监测了那根钉子传来的能量波动，峰值还在不断上升。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "那东西——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔欸！钉子那边的光柱…好、好像变得更夸张了？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "得过去看看发生了什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有人在那边吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "薇斯纳小姐已经带着冬契军去查看情况了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "判罚之钉的光柱突然变了样子，肯定不是什么好事，我们也去看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "说起来，各位知道如何前往贝洛沃迪——也就是天钉所在的区域吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不知道耶，不过我猜还是坐火车去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "是的，前往贝洛沃迪需要从雪桦车站出发，你们可以动身了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "根据轨道设计，列车有时会在运输局总部进行补给，各位抵达后请多留意，祝你们一路顺风。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "看来你们也注意到了。",
+     "options": [
+      "看来你们也注意到了。",
+      "有什么情报可以分享吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "得过去看看发生了什么。",
+     "options": [
+      "得过去看看发生了什么。",
+      "还有人在那边吗？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703003,
+   "comment": "前往雪桦车站",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9329.25,
+   "y": 256.16
+  },
+  {
+   "type": "move",
+   "amber_id": 703017,
+   "comment": "前往新基捷城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9322.47,
+   "y": 260.13
+  },
+  {
+   "type": "move",
+   "amber_id": 703011,
+   "comment": "在运输局总部补给",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 9592.72,
+   "y": -327.29
+  },
+  {
+   "type": "move",
+   "amber_id": 703014,
+   "comment": "在运输局总部补给",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 9667.42,
+   "y": -318.85
+  },
+  {
+   "type": "move",
+   "amber_id": 703004,
+   "comment": "在运输局总部补给",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 9622.0,
+   "y": -322.36
+  },
+  {
+   "type": "move",
+   "amber_id": 703015,
+   "comment": "乘坐火车前往贝洛沃迪",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9647.06,
+   "y": -324.4
+  },
+  {
+   "type": "move",
+   "amber_id": 703006,
+   "comment": "乘坐火车前往贝洛沃迪",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9041.12,
+   "y": 211.77,
+   "text": "请止步，两位。前面的区域非常危险，暂时不允许外来者进入。",
+   "role": "温斯泽",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "请止步，两位。前面的区域非常危险，暂时不允许外来者进入。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "别担心，我们是薇斯纳的朋友，来帮忙的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "前线的情况怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "#嗯？等等。金发的旅者，以及…两位难道是和派蒙？司令官提起过你们，说你们身手不凡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "前线的情况还在可控范围内，在光柱下方出现了大量魔物，司令官正带队和它们交手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "除了魔物外，附近还出现了一片奇特的区域。在那里，一切都像要被蒸发，活的、死的，什么都不剩下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "丧气话先不说了！两位请走这边，我带你们过去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "德林娜",
+     "text": "你们看到了吗，那条光束上好像有几个符文？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拉佐夫",
+     "text": "真的欸，我在这里住了三十多年，还是第一次见到这种奇景…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥尔金",
+     "text": "喂，不会出什么事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "亚妮什佳",
+     "text": "大家不要紧张，薇斯纳司令官正带队解决你们担忧的问题，各位一切照常即可。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拉夫科夫",
+     "text": "有冬契军在，应该没事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格洛娃",
+     "text": "多亏有冬契军帮忙。唉，现在的日子真不太平…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里…真的安全吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "暂时。一切要看前线的形势，如果魔物突破防线，就只能组织撤离了。幸好车站离这里不远，几列火车正随时待命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们也赶快去帮忙吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温斯泽",
+     "text": "我先替同僚们表示感谢，走吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703005,
+   "comment": "到前线查看情况",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": 8787.42,
+   "y": 234.0,
+   "text": "吼——！！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "吼——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "保持阵型，预备队补充左侧缺口，那个大块头交给我来对付。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "施密克",
+     "text": "冲！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "薇斯纳，我们也来帮忙了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "#、派蒙，太好了…搭把手，拜托了！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703007,
+   "comment": "击败涌出的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 8789.17,
+   "y": 236.58
+  },
+  {
+   "type": "talk",
+   "amber_id": 703008,
+   "comment": "与薇斯纳对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 8789.61,
+   "y": 233.86,
+   "text": "呼…终于解决了。为什么会有这么多魔物？而且它们的样子看上去怪怪的。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…终于解决了。为什么会有这么多魔物？而且它们的样子看上去怪怪的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "唉~我也和你们一样，满脑袋都是想不明白的问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我奉陛下的命令到这里调查，开始时一切正常，除了判罚之钉发出的光束晚上看有点吓人外，没什么危险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "但就在不久前，光束突然变粗，上面出现了若干个符号，然后「那东西」就出现了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这就是冬契军士兵说的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「蒸发一切的区域」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "那片土地看上去很安静，对吧？我们可是亲眼目睹过它可怕的一面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "来不及逃开的动物，雪驼鹿也好，夜角鸮也好——一瞬间就消解得无影无踪，连骨头都没剩下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "然后，随着那片区域扩散，魔物就像变戏法一样冒出来，打完一拨又来一拨。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "天哪…到底是怎么回事？如果让这种区域扩散到别处…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "整个至冬——不，应该说整个世界，全部都会「蒸发」掉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "得想个办法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我已经呼叫了增援。只要灾害不扩大，就算再出现魔物的浪潮，也能压制住。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "至于怎么解决这种现象，大概只能交给陛下判断了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我已经拍摄了这里的画片，还写了具体报告。辛苦你们帮忙带回去，交给陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "放心吧，保证帮你带到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "好了，我先休息一会儿…感谢你们过来帮我，没有你们，今天我估计要累晕过去啦。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这就是冬契军士兵说的…",
+     "options": [
+      "这就是冬契军士兵说的…",
+      "「蒸发一切的区域」…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703010,
+   "comment": "将情报告知女皇",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我们回来啦。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们回来啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是薇斯纳托我们带回来的报告。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "「圣土化」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "圣土化，是这种现象的名字吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（奇怪，这个词好像在哪里听到过？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "据记载，那是天理对地面文明触犯禁忌后的最终惩戒，将一切重置到提瓦特原初的光界力状态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "一切可见之物都会在这个过程中湮灭，什么都不剩下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是判罚之钉引发的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "判罚之钉有很多种功能。它由天空岛降下，被用于惩戒僭越者，以及对抗深渊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "圣土化是它达成目标的最终手段，大部分时候这个惩戒机制并不会启动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "仅仅是天钉降下引起的气候异常，就足以消除大部分地上的生灵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "也就是说，分散在提瓦特各处的钉子，虽然常年保持沉寂，但仍然具备开启圣土化的能力…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在，它们被「激活」了…是这样吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "可以这么理解。有人激活了判罚之钉，想要让至冬、让世界一起走向毁灭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我们推测是若娜瓦在濒死时运用了某种手段，具体细节就无从得知了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "根据「丑角」大人的判断，权能被回收的若娜瓦大概率已经拥抱死亡，跟她有关的线索到此为止。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "如何才能令这危险的装置停下…或许按计划杀死高天上的那一位，事情会迎来转机？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "判罚之钉由天理创造，理论上确实存在这种可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "没有了若娜瓦的干扰，槲寄生计划可以继续实施了。问题只在于…时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "我们已经集中了所有的资源，全力推进实验。但是包含调试和应用在内，至少还需要两个月。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "…那就麻烦了。如果要将「停止圣土化」作为单独执行的任务，几乎找不到入手的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "壁炉之家有得到过「圣土化」相关的情报吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "有一些消息，但只是传闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "据说某些特殊生物能够吞噬光界力，将其重新转化为元素力，这样就能逆转圣土化的进程。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "那毕竟只是传说。与其将希望寄托于缥缈的神奇生物，还不如我们自己研发类似的装置。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "原理上可行，但「转化」本身也需要消耗大量的能源。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "以我们紧缺的能源储备，即使开发出这种装置，也难以逆转如此大规模的圣土化现象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哼…看来直接与「圣土化」对抗的思路，目前是无解的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "眼下还有个让我在意的东西，那就是伴随光柱变化，出现在天空中的那六个符号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "符号往往携带某种信息，就像文字、音符那样，如果…那些符号是打算向我们传达什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "可那是我们未曾见过的图案，想要准确猜出它的含义并不容易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "圣土化是判罚之钉引起的，如果我们直接「破坏」那根钉子呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "并非完全没有希望，但风险实在太高。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "我看过桑多涅小姐的报告…判罚之钉内部蕴藏着恐怖的力量，如果处理不好，可能引起更大的灾难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "不过，从判罚之钉入手，是正确的思路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "既然有开启圣土化的办法，应该也可以让它停下来。陛下…我想到了一个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "约安娜·伊万诺夫娜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米提亚",
+     "text": "咦，这位是…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "皇都评议会初任议长，普契涅拉的前辈。同时，也是那个「魔女会」的成员，代号为J。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "因为她，至冬与魔女会积累过一些情谊。也许，我们可以向魔女会打听有关圣土化的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "去信给艾莉丝。以我的名义，邀她来至冬一叙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "是，陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "艾莉丝！上次和她见面，还是在挪德卡莱呢，没想到能在至冬堡再会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她…应该知道怎么停下圣土化吧？一定要想想办法呀，这种现象实在太危险了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "让薇斯纳继续关注前线情况。潘塔罗涅，抽调北国银行的紧急能源储备，你和普契涅拉亲自调度，加快实验进程。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "会议就到这里，众卿去做该做的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "是。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703012,
+   "comment": "返回至冬宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703009,
+   "comment": "与众人交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "艾莉丝…咦，尼可，你也在呢，太好了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "艾莉丝…咦，尼可，你也在呢，太好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "又见面了，亲爱的小朋友们，你们好呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "另外…好久不见，娜丝塔夏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "自从约安娜离世后，这还是我们第一次碰面吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我们的关系，本就无需经常见面。听说你有女儿了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "是啊，那可是全世界最最可爱的女儿，我的骄傲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "…恭喜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "居然能从娜丝塔夏的口中听到这个词…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "不敢相信自己的耳朵…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "原以为有女儿会让你变得稳重，是我想多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "说回正题。艾莉丝，你知道我请你来的原因吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "当然。你的属官，皮耶罗写了很长的一封信说明情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "在他之前，莱茵也跟我讲了前因后果。没想到你们居然能击败若娜瓦，真让人意外。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "不过也正因如此…她最后的「报复」才来得如此猛烈呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "果然，这次的圣土化是若娜瓦引起的，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "咦，我还以为你们已经知道了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是想到有这种可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "这种规模的圣土化前所未有，连那些并未触碰禁忌的国家都卷了进来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "天理正在沉睡，不可能下达这样的命令，多半是若娜瓦自作主张。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "原因不重要，我想知道如何停下它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "这个嘛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可以透露吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "我可以告诉你们一些秘密，毕竟我也不希望圣土化继续扩散。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "放任不管，一切美好的事物都将不复存在，包括小可莉最喜欢的蒙德城与果酒湖。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "但我并不能在这里，以艾莉丝的身份跟你们讲，这太危险了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "危险…对你背后那位？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "维系世界边界、勘探宇宙生命与知识，这是我们作为「寻觅者」的权利与责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "为此，向我们予以支持的「时之执政」伊斯塔露，明令禁止我们卷入至冬与天理的冲突。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "可以理解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我不理解！「寻觅者」是什么，怎么还和伊斯塔露有关系？！艾莉丝你以前可一次都没提过啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "因为从不打算提啊，小派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "好奇心害死猫，知道关于天上的事，哪怕只是细枝末节，通常也要付出沉重的代价，这可不划算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "你就当我是伊斯塔露的小跟班，到处胡闹都是因为有恃无恐，怎么样，合理吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哎，谁信你啊。也行吧，反正我知道不是一两句话能说清楚的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "那就继续聊刚刚的话题，即便伊斯塔露不让我们管闲事，但这种命令有另一种更灵活的解读…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "「管闲事也行，但不要牵连到她。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "为此，可能要对不起阿斯莫代…我想她肯定不会介意，毕竟她不见了嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么意思…唔欸？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "小、小右！你怎么在这里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "空之神殿——那里是阿斯莫代的领地，正适合做会谈的场所。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "长途跋涉到那里要花不少时间，但是有这个小家伙帮忙，就容易多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "走吧？各位亲爱的小朋友与大朋友。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "wait",
+   "amber_id": 703013,
+   "comment": "与此同时，贝洛沃迪车站…",
+   "class": "wait",
+   "hold": 0,
+   "evidence": "",
+   "x": 9061.35,
+   "y": 212.15
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "main-6002",
+ "name": "6002 在夜的阴影中",
+ "desc": "空月之歌 第一幕·雪浪与苍林之舞 · 7 段 120 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第一幕-雪浪与苍林之舞/6002-在夜的阴影中",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 潜入愚人众试验设计局 → 继续潜入",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 靠近终端 → 获得高级权限卡",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 用高级权限卡开启终端 → 进入下层空间",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 与薇尔米娜对话 → 与薇尔米娜对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 与薇尔米娜对话 → 与薇尔米娜对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 尝试封印狂猎 → 寻找众人",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6002/pathing/07.json",
+   "map": "Teyvat",
+   "comment": "[7] 陪同菈乌玛回到希汐岛 → 陪同菈乌玛回到希汐岛",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

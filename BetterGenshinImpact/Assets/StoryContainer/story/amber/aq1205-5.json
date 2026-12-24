@@ -1,0 +1,22 @@
+{
+ "id": "aq1205-5",
+ "quest": "风起鹤归",
+ "quest_id": 1205,
+ "act": 5,
+ "name": "风起鹤归 · 第 5 幕",
+ "desc": "",
+ "count": 1,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 1101701,
+   "comment": "要去群玉阁吗？跟我来吧。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "要去群玉阁吗？跟我来吧。",
+   "role": "百闻"
+  }
+ ]
+}

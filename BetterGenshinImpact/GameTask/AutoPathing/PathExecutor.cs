@@ -1453,51 +1453,58 @@ public partial class PathExecutor
         }
     }
 
+    /// <summary>
+    /// 是否在剧情对话中：优先认「自动对话」按钮/文字，小眼睛（隐藏界面）只作兼容兜底；
+    /// 有些对话没有小眼睛按钮，只认它会直接跳过整段自动剧情。
+    /// </summary>
+    private static bool IsInAutoSkipTalk(ImageRegion region)
+        => Bv.IsInAutoTalkUi(region) || Bv.IsInTalkUi(region);
+
     private async Task AutoSkip()
     {
         using var ra = _runtime.CaptureToRectArea();
-        var disabledUiButtonRa = ra.Find(GetAutoSkipRecognitionObject("DisabledUiButton", ra));
-        if (disabledUiButtonRa.IsExist())
+        if (!IsInAutoSkipTalk(ra))
         {
-            Logger.LogWarning("进入剧情，自动点击剧情直到结束");
+            return;
+        }
 
-            if (_autoSkipTrigger == null)
+        Logger.LogWarning("进入剧情，自动点击剧情直到结束");
+
+        if (_autoSkipTrigger == null)
+        {
+            _autoSkipTrigger = new AutoSkipTrigger(_runtime, _config, new AutoSkipConfig
             {
-                _autoSkipTrigger = new AutoSkipTrigger(_runtime, _config, new AutoSkipConfig
+                Enabled = true,
+                QuicklySkipConversationsEnabled = true, // 快速点击过剧情
+                ClosePopupPagedEnabled = true,
+                ClickChatOption = "优先选择最后一个选项",
+            });
+            // 这个实例由路径追踪自己驱动，不经过调度器，需要手动进入启用状态
+            _autoSkipTrigger.OnEnabled(null);
+        }
+
+        int noTalkIconTimes = 0;
+
+        while (true)
+        {
+            using var captureContent = new CaptureContent(_runtime.CaptureToRectArea());
+            var currentCapture = captureContent.CaptureRectArea;
+            if (IsInAutoSkipTalk(currentCapture))
+            {
+                _autoSkipTrigger.OnCapture(captureContent);
+                noTalkIconTimes = 0;
+            }
+            else
+            {
+                noTalkIconTimes++;
+                if (noTalkIconTimes > 10)
                 {
-                    Enabled = true,
-                    QuicklySkipConversationsEnabled = true, // 快速点击过剧情
-                    ClosePopupPagedEnabled = true,
-                    ClickChatOption = "优先选择最后一个选项",
-                });
-                // 这个实例由路径追踪自己驱动，不经过调度器，需要手动进入启用状态
-                _autoSkipTrigger.OnEnabled(null);
+                    Logger.LogInformation("自动剧情结束");
+                    break;
+                }
             }
 
-            int noDisabledUiButtonTimes = 0;
-
-            while (true)
-            {
-                using var captureContent = new CaptureContent(_runtime.CaptureToRectArea());
-                var currentCapture = captureContent.CaptureRectArea;
-                disabledUiButtonRa = currentCapture.Find(GetAutoSkipRecognitionObject("DisabledUiButton", currentCapture));
-                if (disabledUiButtonRa.IsExist())
-                {
-                    _autoSkipTrigger.OnCapture(captureContent);
-                    noDisabledUiButtonTimes = 0;
-                }
-                else
-                {
-                    noDisabledUiButtonTimes++;
-                    if (noDisabledUiButtonTimes > 10)
-                    {
-                        Logger.LogInformation("自动剧情结束");
-                        break;
-                    }
-                }
-
-                await _runtime.Delay(210, ct);
-            }
+            await _runtime.Delay(210, ct);
         }
     }
 

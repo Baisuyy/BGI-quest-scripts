@@ -1,0 +1,22 @@
+{
+ "id": "main-4005",
+ "name": "4005 细雨眷恋之城",
+ "desc": "第四章 第一幕·白露与黑潮的序诗 · 2 段 101 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第一幕-白露与黑潮的序诗/4005-细雨眷恋之城",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4005/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往林尼所在的据点 → 乘坐「娜维娅线」前往伊黎耶岛",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4005/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 乘坐「娜维娅线」前往伊黎耶岛 → 前往歌剧院前的喷泉广场",
+   "optional": true
+  }
+ ]
+}

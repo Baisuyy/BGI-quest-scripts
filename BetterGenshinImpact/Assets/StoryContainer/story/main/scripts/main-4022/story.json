@@ -1,0 +1,15 @@
+{
+ "id": "main-4022",
+ "name": "4022 审判日",
+ "desc": "第四章 第五幕·罪人舞步旋 · 1 段 10 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第五幕-罪人舞步旋/4022-审判日",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4022/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 在白淞镇寻找芙宁娜 → 与芙宁娜对话",
+   "optional": true
+  }
+ ]
+}

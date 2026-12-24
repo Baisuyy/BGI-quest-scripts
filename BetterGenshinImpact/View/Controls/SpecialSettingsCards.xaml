@@ -375,7 +375,7 @@
                     <StackPanel Grid.Column="0">
                         <ui:TextBlock FontTypography="Body" Text="自由操作" />
                         <ui:TextBlock Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
-                                      Text="没有对应任务时，由大模型看画面自己点；右侧是一次最多几步"
+                                      Text="没有对应任务、或要 AI 接管屏幕操作时，由大模型看画面自己点；AI 助手面板与 QQ 远程共用；右侧是一次最多几步"
                                       TextWrapping="Wrap" />
                     </StackPanel>
                     <ui:ToggleSwitch Grid.Column="1"

@@ -1,0 +1,15 @@
+{
+ "id": "main-7005",
+ "name": "7005 白幕降下",
+ "desc": "第七章 第二幕·死魂灵的夜曲 · 1 段 25 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第二幕-死魂灵的夜曲/7005-白幕降下",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7005/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往科洛列夫茨基剧院 → 前往科洛列夫茨基剧院",
+   "optional": true
+  }
+ ]
+}

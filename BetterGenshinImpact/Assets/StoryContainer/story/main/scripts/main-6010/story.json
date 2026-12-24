@@ -1,0 +1,40 @@
+{
+ "id": "main-6010",
+ "name": "6010 灰白的秩序熊熊燃烧",
+ "desc": "空月之歌 第二幕·尘与灯的挽歌 · 4 段 180 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第二幕-尘与灯的挽歌/6010-灰白的秩序熊熊燃烧",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6010/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往终夜长茔见菲林斯 → 前往终夜长茔见菲林斯",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6010/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 赶往星砂滩，阻止「猎月人」 → 击败「重拳出击鸭」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6010/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 击败「重拳出击鸭」 → 与完整的「猎月人」交谈",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6010/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 与「少女」交谈 → 与「少女」交谈",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

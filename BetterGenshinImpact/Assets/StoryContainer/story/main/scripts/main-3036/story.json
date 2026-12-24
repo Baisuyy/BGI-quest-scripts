@@ -1,0 +1,24 @@
+{
+ "id": "main-3036",
+ "name": "3036 旧影重现",
+ "desc": "空月之歌 第九幕·身土坏空，五蕴识转 · 2 段 7 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第九幕-身土坏空，五蕴识转/3036-旧影重现",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-3036/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 进入缄默之殿 → 进入缄默之殿",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3036/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 深入衡准大厅 → 调查阿如的倒影",
+   "optional": true
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "id": "aq1002-7",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 7,
+ "name": "为了没有眼泪的明天 · 逃亡",
+ "desc": "你几乎完美地执行了温迪的计划，眼看天空之琴即将到手，一个陌生人突然出现拿走了天空之琴。而你们的动静也惊动了守卫，一行人只得仓皇逃出大教堂。",
+ "count": 7,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 37601,
+   "comment": "逃出大教堂",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 37602,
+   "comment": "通过风场，远离大教堂",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 37604,
+   "comment": "躲进酒馆",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 37605,
+   "comment": "回答迪卢克的质问",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "还不上二楼吗？看你们明明很急的样子。",
+   "role": "迪卢克",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "还不上二楼吗？看你们明明很急的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查尔斯",
+     "text": "迪卢克老爷，这周的账面就是这样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "这次风灾，对生意的影响果然很大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查尔斯",
+     "text": "希望这段时间早点过去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "老板，我们…想要一个，稍微隐蔽点的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "要说隐蔽的话，二楼人少。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "但你不是吟游诗人吗？不如选个热闹的位置吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊哈哈，收费演出就等下次吧。我们先上去了，一会见~！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "看好他们。那个诗人很可疑，我要去问问情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查尔斯",
+     "text": "呃…问谁？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "蒙德城的「保安」们。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 37606,
+   "comment": "躲到酒馆的楼上",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 37607,
+   "comment": "啊，迪卢克老爷，你看见那两个小偷了吗？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "啊，迪卢克老爷，你看见那两个小偷了吗？",
+   "role": "奥特",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奥特",
+     "text": "啊，迪卢克老爷，你看见那两个小偷了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "发生了什么，怎么出动了这么多人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "迪卢克老爷没听说吗？有两个小偷，居然打起了天空之琴的主意！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "哦？真是奇了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "是吧。天空之琴可是风神他老人家亲手弹过的宝物，这样珍贵的文化财产——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "居然有人会傻到偷一件卖不出去的东西，还不如偷我家酒窖划算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥特",
+     "text": "…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "啊，抱歉离题了。那一黄一绿的两个人，好像往那边去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "好的好的。谢谢迪卢克老爷！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 37608,
+   "comment": "与迪卢克对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "今天想喝…",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "今天想喝…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "把从柜子后面摸来的酒给我放下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "…想喝冰一点的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "好了，你们该好好回答一下我的问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "先让我喝完，我会付账的啦…嗯，用表演抵债。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不是钱的问题，你看起来还没到能买酒的年纪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这你可以放心，我喝酒的时候你还在——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不如先回答我的问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你想问「这是哪位」，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是哪位？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "想必这位就是<color=#00E1FFFF>迪卢克</color>老爷，酒馆老板背后的…大老板。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "是很有名的人呢。顺带一提，我很喜欢他家出品的蒲公英酒。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "虽然大部分时间我只买得起散装的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "我刚从卫兵那里听说小偷的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "先说明一下，你们居然敢去偷天空之琴，我很欣赏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "就算你们是傻子，那也是千年少见的傻子了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不是我们偷的啦！真犯人另有其人——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这位可是骑士团的当红新人，怎么会去偷蒙德的圣物呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "当红新人…？啊，原来就是你啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "怎么，你和那个吟游诗人是熟人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "其实也没那么熟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是听过一场演奏的关系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "嗯…身为旅行者，却愿意对危难中的蒙德伸出援手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "这样的人，加入骑士团太可惜了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "西风骑士团…在风魔龙问题上一直畏首畏尾，效率低下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "外交上对<color=#00E1FFFF>「愚人众」</color>也是弱势又保守。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "啧…算了，我也不想多提这个话题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "看来迪卢克老爷非常不喜欢西风骑士团呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "道路不同罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "我对蒙德这座城市，有我自己的期许…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "那么回答我的问题吧。你们为什么要偷走天空之琴？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你真的想知道吗？可能会卷入与骑士团有关的麻烦哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "…呵。我不怕麻烦，我本人就是骑士团的麻烦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那么，如果我来演奏真实的故事，你会相信我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "视情况而定，我会作出判断。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那么——你会付我演出的赏额吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "报酬从5摩拉到天空之琴，视你的故事而定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "很好。我就再追加一场吧——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "刚才的叙事诗，究竟是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "这是重要的秘密。为什么让我知道这些？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "为什么呢？嗯，也许是因为风的流向正在变化吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "——怎么样，迪卢克老爷？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "有趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "给我一些时间，我可以想办法牵线搭桥…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "异乡人，你似乎是因为骑士团的身份，没有遭到怀疑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "通缉令上写的特征只是金发，卫兵应该不会找上你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "但吟游诗人，你最好还是不要离开酒馆了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "没问题！我喜欢酒馆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "那么，晚上酒馆打烊以后，我们在这里再会。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不如先回答我的问题。",
+     "options": [
+      "不如先回答我的问题。",
+      "这是哪位？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "其实也没那么熟。",
+     "options": [
+      "其实也没那么熟。",
+      "只是听过一场演奏的关系。"
+     ]
+    }
+   ]
+  }
+ ]
+}

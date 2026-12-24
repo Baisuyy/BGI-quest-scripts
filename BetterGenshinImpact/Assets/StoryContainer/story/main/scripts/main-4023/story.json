@@ -1,0 +1,24 @@
+{
+ "id": "main-4023",
+ "name": "4023 怒涛之灾",
+ "desc": "第四章 第五幕·罪人舞步旋 · 2 段 47 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第五幕-罪人舞步旋/4023-怒涛之灾",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4023/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 回到监舍区 → 回到监舍区",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4023/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往白淞镇 → 前往墓园",
+   "optional": true
+  }
+ ]
+}

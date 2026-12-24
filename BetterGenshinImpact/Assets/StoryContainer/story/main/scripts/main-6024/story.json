@@ -1,0 +1,15 @@
+{
+ "id": "main-6024",
+ "name": "6024 名于何处？",
+ "desc": "空月之歌 第六幕·散于晨雾的月芒 · 1 段 105 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第六幕-散于晨雾的月芒/6024-名于何处？",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6024/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 准备妥当后进入尼可开启的门 → 带哥伦比娅去和同伴会合",
+   "optional": true
+  }
+ ]
+}

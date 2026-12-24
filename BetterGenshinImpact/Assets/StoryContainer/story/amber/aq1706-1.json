@@ -1,0 +1,4005 @@
+{
+ "id": "aq1706-1",
+ "quest": "致无垢的黎明",
+ "quest_id": 1706,
+ "act": 1,
+ "name": "致无垢的黎明 · 临别赠礼",
+ "desc": "你们在各国施援与收集情报，天理留下的时间飞速流逝。眼看42天的期限已近，你们决定返回至冬堡…",
+ "count": 58,
+ "holds": 15,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 703314,
+   "comment": "哎呀，这怎么打都打不完，感觉越来越多了。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哎呀，这怎么打都打不完，感觉越来越多了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哎呀，这怎么打都打不完，感觉越来越多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（兽潮这名字真是一点都不夸张…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "#，派蒙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，我记得你是在达达利亚身边的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "公子大人见旧基捷城出现了大型的兽潮侵入点，决定只身前往进行压制。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "但就在刚刚，侵入点数量陡然增多，我们和公子大人的联络被切断了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "直到现在他还没有返回，可否请您随我们的部队一起去支援呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然有这种事，怎么办…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "去帮忙吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，那快走！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703301,
+   "comment": "返回至冬堡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "x": 9613.54,
+   "y": 395.01,
+   "text": "原来你一个人站在这里啊，还以为你会很忙呢…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来你一个人站在这里啊，还以为你会很忙呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "已经和所有执行官谈过话，别的事情无需我干涉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "我的力量容易波及他人，不太适合在前线战斗中施展，目前还是镇守指挥中心为好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "也…也对啊…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703302,
+   "comment": "与达妮卡交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 9612.16,
+   "y": 395.01,
+   "text": "二位辛苦了，欢迎回到至冬堡。",
+   "role": "达妮卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "二位辛苦了，欢迎回到至冬堡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？是达妮卡，你为什么会在这里啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "原因很简单，女皇陛下想要召见二位前往至冬宫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "听闻你们的列车再次行驶于至冬的轨道之上，我便做好了迎接的准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原、原来我们的列车开到哪里你都知道啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "既然是女皇找我们有事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "直接联络就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "知晓二位在诸国间奔波，处理各种圣土化引起的危机，对于事态的轻重缓急一定自有判断。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "女皇陛下表示她所为之事并不急切，若是因此耽误了你们的救援施助，才会因小失大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那…感谢女皇的体谅，具体是找我们做什么呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "只是一些基于现状的尝试，请随我前往宫内，由女皇陛下亲口讲述吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "既然是女皇找我们有事…",
+     "options": [
+      "既然是女皇找我们有事…",
+      "直接联络就好。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703303,
+   "comment": "前往至冬宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "女皇陛下，客人已经带到。在下告退。",
+   "role": "达妮卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "女皇陛下，客人已经带到。在下告退。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "嗯，辛苦了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么是选在这里见面…难道说，你已经找到火神之心了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "很遗憾，它依然不知所踪。自我们造访神之座已经过去42天，天理的「宽恕」来到了尽头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "现在，被暂停的圣土化随时就有可能再次启动，我们的时间所剩无几。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "即便缺少最后的拼图，我也不愿坐以待毙。最近我都在寻找其他可能破除这种封印的办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "在向众卿征求建议时，桑多涅向我提到，你在踏入至冬某处洞穴时，意外获得了一把名为「星锋剑」的武器。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦，就是你第一次遇到奥黛塔的时候吧。我身体不舒服没跟你去，你是怎么拿到这把剑的，也没仔细讲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "因为我也不知道怎么回事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是看到有一个特殊的领域…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "后来我请桑多涅调取了彩冰镇的作业报告，其中的记录显示，这个领域在洞穴中已经存在了一段时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "目击者多为彩冰镇的工作或管理人员，数量大概在五十人以上，也有相当多的人尝试接触了领域的核心…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "——然而领域只回应了你。我想，这应该和你「降临者」的身份有关。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这把剑，和「降临者」有关…它确实亮闪闪的，剑柄还有星星，说不定真是从天外来的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "刚拿到这把剑的时候，我发现它能够感应到周围的七天神像并产生细微的震动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "随着我接触了更多至冬的神像，它的力量还在逐步变强。越是增强，其中那股不属于提瓦特的力量就越明显。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它和我的契合度越来越高，就像是为我量身定做的一般…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，听起来简直就是「降临者之剑」啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "所以试试看吧，这把诞生于至冬，又和降临者相关的武器，是否能破除眼前的封印？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#试试看吧…欸？！什么意思，你是想让直接挥剑去砍吗？砍坏了怎么办啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不会算我破坏国宝吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我曾让达妮卡尝试过，她的身手你们应当知晓。但即便她使出全力，这个封印依然连破损的痕迹都没有留下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我认为这无关力量与强度，它更像是门锁与钥匙的关系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#…只是开个玩笑啦。那事不宜迟，你快试试吧，别把「钥匙」拧断了哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来，配对失败了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#还真像你说的，这东西也太结实了吧。这两三剑放到外面，没几只魔物能接得住。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "即便是降临者的力量，也无法动摇这种封印吗…嗯，虽然也在预期之内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "火神之心，火神之心，没你真不行啊。即便时间所剩无几，我们还是得再去找找线索…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "女皇陛下，打扰了，有事禀报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "说吧。我们也刚告一段落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "莱茵多特阁下造访至冬宫，现正由达妮卡暂为接待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "莱、莱茵多特？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "…你们都随我同去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "#但愿我的到来没有打扰到你与的会面，安娜丝塔夏女皇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "寒暄就不必了，请问所为何事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "也对，毕竟我们都心知肚明，时间所剩无几。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "和上次见面不一样，这回我只是陪同，想要传达重要信息的人是纳贝小姐——不如就由你来接过话题？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳贝里士",
+     "text": "已经在考虑划清界限了吗？可惜，事情的本质并不会因为你少说几句话而改变。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "没必要现在就产生争执吧，这几位可都听得云里雾里呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "况且，上次你会面的意愿不高，我可是充分尊重了你的态度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "若是与自己无关，便马上是另一副面孔了…行吧。向你问好，至冬的女皇，我代表高天的王座传谕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "在时限之内，包括至冬在内的提瓦特诸国，均未定下最后一批「原神」的人选。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "我想，这昭示了抵抗到底的意志与决心。虽说「圣土化」的力量足以重置一切，文明的覆灭只是时间问题…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "可鉴于至冬此前一系列可被视作「威胁」的表现，四影理应降下某种惩戒，以加快这一进程。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "惩戒…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "通常来说，「惩戒」并不在生之执政的职责范畴，可现在四影内部动荡不安，似乎只有我能执行这一命令。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "生命创造之术若用于毁灭与屠戮，我想可以采取和五百年前相同的形式，那就是…「漆黑兽潮」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "…你打算故技重施？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "完全不一样，那时候是一场基于全新力量的试验，而现在只是枯燥的工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "要知道，我已经很久没有研究那些兽境的怪物了。既然要帮天理做事，世界之外的东西，还是暂时少碰为妙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "但这次是它设置的规则中存在的命令，我也只好照做了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳贝里士",
+     "text": "每句话都试图把自己描述成一位无辜者，莱茵多特，为何要在凡人面前表演这种无谓的开脱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "让我想想…呵呵，大概只是我不想被人提起的时候，觉得我只会这么一招。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "没想到这份「官方通告」还有几分挑衅的意味。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "即便本意并非如此，也很容易会被解读成这样，坎瑞亚还存在的时候，我和海洛塔帝就因此苦不堪言呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "当然我也想了点办法来弥补，可能只是一些微不足道的礼物，希望能表达我的友好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "拿上来吧，赛巴斯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛巴斯",
+     "text": "遵命，主人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么连赛巴斯都来了…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "这位是我的管家，在前来至冬宫的路上，我们特地去了一趟炉灰区的市场，采买了品相最好的冰醋栗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "（怪不得我收到了相关的目击情报。她会出现在市集，真是难以置信…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就算你已经说过微不足道…拿随手买来的土特产送给至冬的女皇，哪里看得到半点诚意啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛巴斯",
+     "text": "请不要为了一个荒唐的结论发问，显然是你的认知存在谬误。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "体谅下小派蒙吧。在这些冰醋栗之中，有一枚是我用生之执政的权能「创生」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳贝里士",
+     "text": "嗯？这我可没听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "临时起意，只有一颗而已，没关系吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "这枚冰醋栗从外形到味道，全都和真的一模一样，要是你们能找出来，就算是发现大奖了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "虽然它蕴含的权能微乎其微，但依然能让人延年益寿，神色焕发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "只要找到它，其他的也就没什么价值了。嗯，微不足道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就、就这？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "不喜欢的话，我收回去也可以。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "感谢你的礼物，我们收下了。希望下次我有回礼的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "下次吗…那太令人期待了。走吧，赛巴斯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "她到底想做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "先让我们检查一下这个冰醋栗吧，我总觉得她没说实话，里面肯定有鬼！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "达妮卡，把薇斯纳也叫来看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "遵命，女皇陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，结果好像没什么不同的，根本看不出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "完完全全感觉不到有什么生之执政的权能，就算真的有，肯定也非常微弱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "她不会只是拿我们寻开心吧？又或者是故意给一些干扰，拖延我们处理圣土化和兽潮的时间？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那也太坏了吧，居然做到这个程度…而且有这个必要吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "她的态度很是奇怪，之前见面的时候她虽也会自说自话，但没有今日这般虚与委蛇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "过去在谈及坎瑞亚之时，她愿意向我表以敬意，若只考虑她个人立场，现如今她没有主动加害至冬的理由。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "也就是说，她话语中的「被逼无奈」，确有几分属实？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "我并不赞同「罪人」的心中蕴含同情与善意。但她的考量，确实又和纳贝里士不尽相同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "或许眼前的冰醋栗，只是一种隐晦的比喻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是说，莱茵多特是想瞒着纳贝里士，给我们递话？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "听起来…嗯，我觉得这种分析比「寻开心」的猜想可靠多了，不愧是女皇陛下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "话虽如此，比起琢磨她这番言行的深意，我们有更多紧迫的事情要做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "在圣土化暂停的这段时间里，各国都获得了宝贵的部署人员，建设防线，调度资源的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我将贝洛沃迪附近的阵地交给了薇斯纳和桑多涅，令她们在那里建设正式的对圣土化指挥中心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "报告女皇陛下，建设非常顺利，现已接近尾声，部队也已经在营地集结。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "只是，原本将指挥中心选在那里，是因为它相对靠近判罚之钉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "可现在又有兽潮这种全新的威胁，不知会从何方袭来，我想应该重新进行一次部署。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "嗯，那冬契军就交给你了。皮耶罗，愚人众的调配也需再度考量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "不过既然部队已经集结完成，可以在指挥中心进行整备，再视情况调整编制。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "遵命，陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "漆黑兽潮…就是那个五百年前出现在提瓦特各地的灾难吧，许多凶暴的魔物如潮水般涌现，四处破坏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "圣土化本来就放出来很多魔物了，再加上兽潮，至冬真的吃得消吗？需不需要找别的国家来帮忙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "圣土化一旦重启，它的扩散速度和造成的影响都是未知的，没有哪个国家还有提供支援的余力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "所有战士都需要保护自己的家园，我们也只能靠自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "既然这样，我就留在至冬吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也算是多一个人帮忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "谢谢，降临者的支援足以比肩一支训练有素的战斗部队了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "另外还有个好消息，虽说各国无法提供军力援助，但在至冬分享了槲寄生的研究现状后，他们都愿意给予支持。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我相信这能加快许多研究进度，也能让米提亚减轻不少压力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那真是太好了，至少我们还有一张底牌在手…希望来得及，希望来得及。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "那就各自行动吧，我也会在至冬宫做好战斗准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "是的，女皇陛下！那我就先走了，等你们来指挥中心帮忙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好的，拜拜，薇斯纳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等下，我没太明白，什么叫「在至冬宫做好战斗准备」？魔物没办法一下子打到这里来吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "女皇陛下有特殊的作战场地，既然现在需要展开，你们也一同上去看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "由我引路，请随我来。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "因为我也不知道怎么回事…",
+     "options": [
+      "因为我也不知道怎么回事…",
+      "只是看到有一个特殊的领域…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "既然这样，我就留在至冬吧。",
+     "options": [
+      "既然这样，我就留在至冬吧。",
+      "也算是多一个人帮忙。"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "女皇陛下，客人已经带到。在下告退。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "嗯，辛苦了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么是选在这里见面…难道说，你已经找到火神之心了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "很遗憾，它依然不知所踪。自我们造访神之座已经过去42天，天理的「宽恕」来到了尽头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "现在，被暂停的圣土化随时就有可能再次启动，我们的时间所剩无几。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "即便缺少最后的拼图，我也不愿坐以待毙。最近我都在寻找其他可能破除这种封印的办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "在向众卿征求建议时，桑多涅向我提到，你在踏入至冬某处洞穴时，意外获得了一把名为「星锋剑」的武器。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦，就是你第一次遇到奥黛塔的时候吧。我身体不舒服没跟你去，你是怎么拿到这把剑的，也没仔细讲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "因为我也不知道怎么回事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是看到有一个特殊的领域…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "后来我请桑多涅调取了彩冰镇的作业报告，其中的记录显示，这个领域在洞穴中已经存在了一段时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "目击者多为彩冰镇的工作或管理人员，数量大概在五十人以上，也有相当多的人尝试接触了领域的核心…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "——然而领域只回应了你。我想，这应该和你「降临者」的身份有关。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这把剑，和「降临者」有关…它确实亮闪闪的，剑柄还有星星，说不定真是从天外来的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "刚拿到这把剑的时候，我发现它能够感应到周围的七天神像并产生细微的震动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "随着我接触了更多至冬的神像，它的力量还在逐步变强。越是增强，其中那股不属于提瓦特的力量就越明显。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它和我的契合度越来越高，就像是为我量身定做的一般…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，听起来简直就是「降临者之剑」啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "所以试试看吧，这把诞生于至冬，又和降临者相关的武器，是否能破除眼前的封印？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#试试看吧…欸？！什么意思，你是想让直接挥剑去砍吗？砍坏了怎么办啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不会算我破坏国宝吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我曾让达妮卡尝试过，她的身手你们应当知晓。但即便她使出全力，这个封印依然连破损的痕迹都没有留下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我认为这无关力量与强度，它更像是门锁与钥匙的关系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#…只是开个玩笑啦。那事不宜迟，你快试试吧，别把「钥匙」拧断了哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来，配对失败了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#还真像你说的，这东西也太结实了吧。这两三剑放到外面，没几只魔物能接得住。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "即便是降临者的力量，也无法动摇这种封印吗…嗯，虽然也在预期之内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "火神之心，火神之心，没你真不行啊。即便时间所剩无几，我们还是得再去找找线索…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "女皇陛下，打扰了，有事禀报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "说吧。我们也刚告一段落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "莱茵多特阁下造访至冬宫，现正由达妮卡暂为接待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "莱、莱茵多特？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "…你们都随我同去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "#但愿我的到来没有打扰到你与的会面，安娜丝塔夏女皇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "寒暄就不必了，请问所为何事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "也对，毕竟我们都心知肚明，时间所剩无几。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "和上次见面不一样，这回我只是陪同，想要传达重要信息的人是纳贝小姐——不如就由你来接过话题？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳贝里士",
+     "text": "已经在考虑划清界限了吗？可惜，事情的本质并不会因为你少说几句话而改变。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "没必要现在就产生争执吧，这几位可都听得云里雾里呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "况且，上次你会面的意愿不高，我可是充分尊重了你的态度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "若是与自己无关，便马上是另一副面孔了…行吧。向你问好，至冬的女皇，我代表高天的王座传谕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "在时限之内，包括至冬在内的提瓦特诸国，均未定下最后一批「原神」的人选。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "我想，这昭示了抵抗到底的意志与决心。虽说「圣土化」的力量足以重置一切，文明的覆灭只是时间问题…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "可鉴于至冬此前一系列可被视作「威胁」的表现，四影理应降下某种惩戒，以加快这一进程。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "惩戒…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "通常来说，「惩戒」并不在生之执政的职责范畴，可现在四影内部动荡不安，似乎只有我能执行这一命令。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "生命创造之术若用于毁灭与屠戮，我想可以采取和五百年前相同的形式，那就是…「漆黑兽潮」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "…你打算故技重施？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "完全不一样，那时候是一场基于全新力量的试验，而现在只是枯燥的工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "要知道，我已经很久没有研究那些兽境的怪物了。既然要帮天理做事，世界之外的东西，还是暂时少碰为妙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "但这次是它设置的规则中存在的命令，我也只好照做了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳贝里士",
+     "text": "每句话都试图把自己描述成一位无辜者，莱茵多特，为何要在凡人面前表演这种无谓的开脱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "让我想想…呵呵，大概只是我不想被人提起的时候，觉得我只会这么一招。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "没想到这份「官方通告」还有几分挑衅的意味。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "即便本意并非如此，也很容易会被解读成这样，坎瑞亚还存在的时候，我和海洛塔帝就因此苦不堪言呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "当然我也想了点办法来弥补，可能只是一些微不足道的礼物，希望能表达我的友好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "拿上来吧，赛巴斯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛巴斯",
+     "text": "遵命，主人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "这位是我的管家，在前来至冬宫的路上，我们特地去了一趟炉灰区的市场，采买了品相最好的冰醋栗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "（怪不得我收到了相关的目击情报。她会出现在市集，真是难以置信…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就算你已经说过微不足道…拿随手买来的土特产送给至冬的女皇，哪里看得到半点诚意啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛巴斯",
+     "text": "请不要为了一个荒唐的结论发问，显然是你的认知存在谬误。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "体谅下小派蒙吧。在这些冰醋栗之中，有一枚是我用生之执政的权能「创生」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳贝里士",
+     "text": "嗯？这我可没听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "临时起意，只有一颗而已，没关系吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "这枚冰醋栗从外形到味道，全都和真的一模一样，要是你们能找出来，就算是发现大奖了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "虽然它蕴含的权能微乎其微，但依然能让人延年益寿，神色焕发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "只要找到它，其他的也就没什么价值了。嗯，微不足道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就、就这？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "不喜欢的话，我收回去也可以。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "感谢你的礼物，我们收下了。希望下次我有回礼的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "下次吗…那太令人期待了。走吧，赛巴斯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "她到底想做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "先让我们检查一下这个冰醋栗吧，我总觉得她没说实话，里面肯定有鬼！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "达妮卡，把薇斯纳也叫来看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "遵命，女皇陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，结果好像没什么不同的，根本看不出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "完完全全感觉不到有什么生之执政的权能，就算真的有，肯定也非常微弱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "她不会只是拿我们寻开心吧？又或者是故意给一些干扰，拖延我们处理圣土化和兽潮的时间？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那也太坏了吧，居然做到这个程度…而且有这个必要吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "她的态度很是奇怪，之前见面的时候她虽也会自说自话，但没有今日这般虚与委蛇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "过去在谈及坎瑞亚之时，她愿意向我表以敬意，若只考虑她个人立场，现如今她没有主动加害至冬的理由。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "也就是说，她话语中的「被逼无奈」，确有几分属实？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "我并不赞同「罪人」的心中蕴含同情与善意。但她的考量，确实又和纳贝里士不尽相同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "或许眼前的冰醋栗，只是一种隐晦的比喻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是说，莱茵多特是想瞒着纳贝里士，给我们递话？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "听起来…嗯，我觉得这种分析比「寻开心」的猜想可靠多了，不愧是女皇陛下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "话虽如此，比起琢磨她这番言行的深意，我们有更多紧迫的事情要做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "在圣土化暂停的这段时间里，各国都获得了宝贵的部署人员，建设防线，调度资源的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我将贝洛沃迪附近的阵地交给了薇斯纳和桑多涅，令她们在那里建设正式的对圣土化指挥中心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "报告女皇陛下，建设非常顺利，现已接近尾声，部队也已经在营地集结。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "只是，原本将指挥中心选在那里，是因为它相对靠近判罚之钉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "可现在又有兽潮这种全新的威胁，不知会从何方袭来，我想应该重新进行一次部署。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "嗯，那冬契军就交给你了。皮耶罗，愚人众的调配也需再度考量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "不过既然部队已经集结完成，可以在指挥中心进行整备，再视情况调整编制。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "遵命，陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "漆黑兽潮…就是那个五百年前出现在提瓦特各地的灾难吧，许多凶暴的魔物如潮水般涌现，四处破坏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "圣土化本来就放出来很多魔物了，再加上兽潮，至冬真的吃得消吗？需不需要找别的国家来帮忙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "圣土化一旦重启，它的扩散速度和造成的影响都是未知的，没有哪个国家还有提供支援的余力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "所有战士都需要保护自己的家园，我们也只能靠自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "既然这样，我就留在至冬吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也算是多一个人帮忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "谢谢，降临者的支援足以比肩一支训练有素的战斗部队了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "另外还有个好消息，虽说各国无法提供军力援助，但在至冬分享了槲寄生的研究现状后，他们都愿意给予支持。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我相信这能加快许多研究进度，也能让米提亚减轻不少压力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那真是太好了，至少我们还有一张底牌在手…希望来得及，希望来得及。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "那就各自行动吧，我也会在至冬宫做好战斗准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "是的，女皇陛下！那我就先走了，等你们来指挥中心帮忙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好的，拜拜，薇斯纳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等下，我没太明白，什么叫「在至冬宫做好战斗准备」？魔物没办法一下子打到这里来吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "女皇陛下有特殊的作战场地，既然现在需要展开，你们也一同上去看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "由我引路，请随我来。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "因为我也不知道怎么回事…",
+     "options": [
+      "因为我也不知道怎么回事…",
+      "只是看到有一个特殊的领域…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "既然这样，我就留在至冬吧。",
+     "options": [
+      "既然这样，我就留在至冬吧。",
+      "也算是多一个人帮忙。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703306,
+   "comment": "前往「作战场地」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "呜哇，我被送到哪儿来了？！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇，我被送到哪儿来了？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "至冬宫的最高处？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还真是欸，好高好高，视野超级棒。可是我还是搞不懂要怎么样在这里作战…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "整个平台与中央的装置，皆由女皇陛下的神力铸造。装置在启动后，会变化成一把巨大的弓。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "它的射程，能够覆盖整个至冬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "整个至冬？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这么说的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "确实没必要出门作战了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "应对海量魔物的时候，运用箭矢应敌更加高效。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "但毕竟普通的箭矢在飞行的时候会折损一部分力量，在强敌出现时，我依然会亲自赶赴前线。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来如此，我记得我们刚来的时候你就去征讨魔物了，看来那家伙真是很强啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "嗯，经历了一番苦战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我想想，唔，最近至冬好像没有魔物泛滥的时候吧，你为什么要特地建一个这样的地方呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "这里并非是为了对抗魔物而建，它最重要的用途，是用来发射制造完成的槲寄生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "换句话说，我就会在这里，完成属于全提瓦特的超越。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？就在这里发射？用弓吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃，当时丑角给我们看过一眼槲寄生，那东西长得不像是箭矢，更像是枪啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但好像也能发射出去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "这本就是槲寄生计划中的使用方式，天空岛距离遥远，且一定防备坚固，我们要将这一击的威力做到极致。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "届时，槲寄生将会注入正由米提亚他们开发的能量，理想情况下，它能贯穿天空岛的防御。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "与此同时，女皇陛下也会用尽所有神力，确保这一箭的速度与力度，不会因为遥远的距离而衰减。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，听起来就觉得很帅。打天空岛的装置，收拾几只小小的兽境猎犬，还不是简简单单的事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这下放心多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "嗯，我会为所有人提供支援。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "小心别打到我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "相信我的准度。我也相信你的敏捷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "你有丰富的作战经验，我无需叮嘱太多，请遵照你的临场判断行动便可。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "愿我们都能保持求胜之心——苦寒之后，便是反击的时刻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，我们都要加油！达妮卡加油，皮耶罗也加油！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "请您放心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "和我告别还是稍早了些，我会与你们一起前往东边的指挥中心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，你要一起走吗？我以为统括官会坐镇至冬堡，统管大局什么的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "兽潮来袭，此前的部署必然需要调整。与其远程和指挥中心沟通，不如直接去一趟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有道理，那就走吧，坐我们的车！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这里是…",
+     "options": [
+      "这里是…",
+      "至冬宫的最高处？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这么说的话…",
+     "options": [
+      "这么说的话…",
+      "确实没必要出门作战了。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这下放心多了。",
+     "options": [
+      "这下放心多了。",
+      "小心别打到我。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703308,
+   "comment": "前往指挥中心",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "除了重新决定人力的调配，我们还需要建设几个新的军事阵地，确保士兵们的作战效率。",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "除了重新决定人力的调配，我们还需要建设几个新的军事阵地，确保士兵们的作战效率。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嗯，只是时间紧迫，新阵地肯定做不到这里的规格…这取决于建材的运输速度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "可以让轨道运输局的人协助，暂停一些列车班次，把运力让出来，这个我去吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "啊，是你们来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "统括官大人，没想到你会亲临现场。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "请简要汇报目前的准备情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "遵命，第一批返回的愚人众与冬契军士兵已经集结完毕，稍后就会出发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "指挥中心关于兽潮的情报并不多，只知道魔物的种类以兽境猎犬为主，数量众多，出现地点无法确定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "所以目前暂以至冬全境都会受到袭击为前提，规划了数个新的驻扎地点，确保军力能覆盖所有民众聚集区。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "倘若莱茵多特所言为真，即将到来的兽潮与五百年前在各国涌现的魔物潮一致…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "那么，不只是兽境猎犬这样的「兽」，还会出现一部分深渊系的魔物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，她现在可是生之执政啊，怎么能随随便便把深渊放进来？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "兽境是不属于提瓦特的异世界，当两者建立连接，「兽」与存在于兽境的深渊力量都会涌入，就像是一种次生灾害。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "当然和如潮水般出现的「兽」相比，这种程度的深渊渗透已经不值一提了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "而且对于「五大罪人」来说，哪怕深渊力量失控，她也有足够的能力善后。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可恶啊，要是天理醒着，不得狠狠打她两个耳光！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不如说它要是醒着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "莱茵多特不可能成为生之执政吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃，你说得对哦，哪还有这个空子给她钻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "所以，返回至冬的士兵，应该以有对抗兽，或是深渊魔物经验的人优先…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "可是，为防止被深渊力量污染，士兵在执行此类任务时通常都会重装防护。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这有什么影响吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "没事，只是需要使用另一套行军方案，同时调整投入战斗的确切距离…我稍后就去安排。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你说的是和我的机械协同行军的方案对吧，之前演练过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "嗯。此前，因为魔物出现地点无法预测，而至冬的气候与地形都很复杂，我们选择的都是敏捷的轻装小队。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "现在既然需要重装士兵，那就需要一些专门设计的机械来解决越野的问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来这些都有准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈哈，作战效率可和生命息息相关，有多少准备都不为过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "听上去，冬契军的重点也要放在侦察而不是作战上，毕竟魔物随处都有可能出现，情报至关重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "看来不需要我操心实际部署的问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "你虽然成为执行官已经有一段时间，但毕竟还很年轻，也没有多少指挥经验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "我之前会担心将愚人众部队的主力交给你，是不是还早了点…但从你的表现来看，这种担心是多余的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "感谢统括官大人夸奖，我自知经验尚浅，能得到此番重用，都要归功于你和卡皮塔诺先生的悉心栽培。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没想到会从达达利亚的嘴里听到这种官腔，呵呵，看来评议会真是个「栽培」人的好地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈哈，你懂我的，桑多涅，哪怕我掌握了一些社交辞令，虚情假意的话我可不会说，一直以来都是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "可以说，至冬「军人」的荣耀，都是由卡皮塔诺先生一砖一瓦砌筑而成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "我崇敬这样的强者，而他愿意将毕生的心血交到我的手上，我又怎么能辜负呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这点我也深深赞同。虽然他的离去令人无比惋惜，但另一方面这也激励了我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "他的强大并非与生俱来，而你们也踏上了相同的成长之路，我想他如果能看到这一幕，就很欣慰了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "缅怀的话就说到这里。抓紧去部署吧，留给我们的时间不多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们也去四处看看，或者稍作休息吧，接下来肯定是没完没了的战斗，哎。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不如说它要是醒着…",
+     "options": [
+      "不如说它要是醒着…",
+      "莱茵多特不可能成为生之执政吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703357,
+   "comment": "与众人谈谈，了解现状",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "否。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "否。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，是阿蕾奇诺…林尼他们也来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "#是和派蒙，没想到会在这里遇到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "你们好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "原来，是共同作战。安心多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "我听说了你们回到至冬帮忙。但收到兽潮的消息后，我认为你们会留在至冬堡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "因为大家都在这边集结嘛，能一起行动总归更有效率，正好皮耶罗他也要过来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「壁炉之家」有什么特殊任务吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "目前也只是协同愚人众部队进行战斗，抵抗魔物。但在大规模的战事中，总要有人负责处理突发状况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "我们的对手看上去是各种各样的魔物，但本质是天理与莱茵多特。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "谁也不能保证在战斗的中途，对方不会丢出什么新的杀招。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还、还有啊…呃，你的担心有道理，凡事就怕万一…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "我们当然不希望局势朝最坏的方向发展，但父亲大人习惯将所有可能性都考虑在内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "能够理解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "枫丹那边如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "安排妥当了。我们也留下了传递情报的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "安、安排妥当是指…之前因为畏惧圣土化而逃来枫丹的人，都安置得差不多了，城里也再度恢复了稳定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "因为枫丹没有判罚之钉，圣土化的影响暂时不会波及那边，所以我们都回来帮忙了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那就好，那就好，希望最后大家都没事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "嗯…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "这也是女皇陛下所愿。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "能够理解。",
+     "options": [
+      "能够理解。",
+      "枫丹那边如何？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703358,
+   "comment": "与众人谈谈，了解现状",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你居然也会到前线来？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你居然也会到前线来？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "呵，当你总是在评议会，北国银行的办公室，还有至冬宫打转的时候，你就会珍惜每一次「离岗」的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "而且，你眼前的这些都是北国银行最宝贵的资产，我有巡查其调度与使用情况的权限与职责。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这些…都是银行的财产？！我还以为是拨给你的军队呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "「分配」随时都会发生变动，我无法接受这种不确定性，与其背后隐藏的人身安全风险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "…难道说，你觉得我愚人众执行官第九席的位置，是靠摩拉买来的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "虽然我挺意外…但你的回答好像又在情理之中…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703359,
+   "comment": "与众人谈谈，了解现状",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这么说的话，机械部队的战斗主要会在城镇附近展开…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "桑多涅，看你愁眉苦脸的，在考虑什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没有啦，只是在考虑接下来我应该到哪里去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "圣土化会引发的魔物威胁之前我们已经见识过了，在它扩散开之前，威胁应该不如兽潮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "而应对兽潮又很依赖我的机械，所以最后有八成以上的部队都重新部署在了西方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "既然它们都回去了，那我也该回去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有道理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你是它们的大脑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嗯…重要性差不多，我想更恰当的比喻是「主治医师」，毕竟最需要我的是坏掉的那部分机械。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "根据我的经验，要是真打起来，我不认为只靠我的下属就能解决所有的修理工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "就算维修压力没那么大，我和法洁欧也能算是顶级的战力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我突然有个很好奇的问题…那么多机械，开过来又开回去的能源经费，不会是你来出吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "呵，放心好了，都在军费开支这笔账上，最后北国银行会处理的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "虽然目前是我垫付的状态，但…就算是潘塔罗涅，也不敢在这笔账上刁难我。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "有道理。",
+     "options": [
+      "有道理。",
+      "你是它们的大脑。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703360,
+   "comment": "与众人谈谈，了解现状",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703309,
+   "comment": "与众人谈谈，了解现状",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "是。",
+   "role": "旅人"
+  },
+  {
+   "type": "move",
+   "amber_id": 703361,
+   "comment": "前往公子所在地，参与战前部署",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 8953.52,
+   "y": 203.34,
+   "text": "否。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "否。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这样调整之后应该差不多，所有地方都能照顾到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "在临时营地建起来之前，就用各地的车站作为联络点吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "嗯，就这样吧。安排好之后，总算是能松口气了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听起来已经安排得差不多了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哦，伙伴，你们来啦。勉勉强强吧，临时改计划有点头疼，但有女皇陛下的直接授意，倒是没什么阻力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "看起来你比在评议会里呆着的时候自在很多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "那当然了，战斗才是我能发挥全力的领域。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "只是，怎么说呢…每一次从外面回来，冬妮娅和托克就长大一点点，打个奇怪的比方，他们就像是日历一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "他们在告诉我时间正飞快地流逝…关于家人，关于至冬，关于整个世界，我了解得越来越多…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "阅历积累得越多，能感受到的责任就越多。要保护好他们，远没有当初想得那么简单。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "但你的部署丝毫没有偏袒海屑镇呢…该说是你真的长进了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈哈，海屑镇有我的家人，彩冰镇有其他人的家人，仅此而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "真要是有什么特殊情况，嗯…在部署层面就要杜绝这种可能性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你怎么啦，达达利亚？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "其实还是会担心？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "没有没有，只是…不知为什么想起了师父的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "「如果有一天，你踏过覆灭的星辰。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "「你就能望见，我眼中的世界。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "虽然还是不理解这两句话的意思，但…我好像能看得清楚了一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "怎么回事？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "圣土化重新开始了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "报告公子大人，多处哨站传来消息，大量兽境猎犬出现，就、就像潮水一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "…是时候了，我们走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703335,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "怎么又有一堆魔物冒出来了！",
+   "role": "派蒙"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703310,
+   "comment": "对抗来袭的兽潮",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呼，总算可以松口气了。",
+   "role": "琳妮特",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "呼，总算可以松口气了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "趁这个时间大家都能休息下…正好这里有工作台，有人需要维修装备吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "您的面色有些沉重，父亲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "嗯，据说那边情况更紧急，调度还是晚了一步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "幸好还能借到这辆列车。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "…等等，不太对劲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "兽潮的侵入点出现在轨道的两侧，是冲我们来的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "菲米尼，停车。我们速战速决。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703337,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "嗯，是你们…列车已经恢复了？我可是硬闯过来的。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嗯，是你们…列车已经恢复了？我可是硬闯过来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "是的，我们和愚人众第二步兵团联手剿灭了曙光车站的魔物，打通了从至冬堡到这里的路线。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "我们还带了很多零件过来，听说这边战况激烈，很缺这东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "谢了，制造与维修都需要，帮大忙了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "来吧，赶紧收尾。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703311,
+   "comment": "剿灭面前的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "text": "获取战场情报。",
+   "role": "获取战场情报"
+  },
+  {
+   "type": "fight",
+   "amber_id": 703339,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "辛苦了，战况严峻，补给很重要。",
+   "role": "「富人」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "辛苦了，战况严峻，补给很重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "按照战前部署，我命人在这里建立了前线阵地。任何补给都可以按需取用。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703312,
+   "comment": "对抗魔物，护送仆人一行转移",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "text": "虽然解决了一个侵入点，但魔物完全没有变少的迹象…",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "虽然解决了一个侵入点，但魔物完全没有变少的迹象…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哎，至冬堡那边还等着支援，虽然阿蕾奇诺说可以带人过去，但现在已经没有列车了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "只能等伙伴的消息了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "#报告，那边传来联络，们愿意将私人列车暂时提供给军方调用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "太好了，赶紧把这个消息传达给阿蕾奇诺和薇斯纳，我们也全力保护列车！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "是！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703342,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "是女皇陛下的支援。",
+   "role": "瓦列里",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "瓦列里",
+     "text": "是女皇陛下的支援。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦列里",
+     "text": "振作起来，士兵们，我们与至冬同在！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703315,
+   "comment": "乘车前往至冬堡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "fight",
+   "amber_id": 703316,
+   "comment": "对抗阻拦的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物"
+  },
+  {
+   "type": "move",
+   "amber_id": 703317,
+   "comment": "继续乘车前往至冬堡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "哈啊…哈啊…",
+   "role": "菲米尼",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "哈啊…哈啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "看样子好像差不多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "没事吧，菲米尼？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "先上车再休息。列车还能进一步提速吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "应该没问题…我先看看引擎的型号，记录现有配置，毕竟是借来的车，之后还要恢复原样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "需要帮忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "这、这个还是老样子，交给菲米尼就好了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "哎…我是说记数据。我不会碰引擎的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703344,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31
+  },
+  {
+   "type": "talk",
+   "amber_id": 703318,
+   "comment": "支援凝露镇",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "啊啊啊啊——",
+   "role": "韦特洛娃",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "韦特洛娃",
+     "text": "啊啊啊啊——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥布连斯基",
+     "text": "救命啊——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "里亚布夫",
+     "text": "怎么…车怎么还不来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "所有人躲进车站，现场的魔物交给博西柯军团处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "韦特洛娃",
+     "text": "是木偶大人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥布连斯基",
+     "text": "太好了，终于来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "满足作战条件…部队听令，即刻开始镇压！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703319,
+   "comment": "射击来袭的兽潮",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "获取战场情报。",
+   "role": "获取战场情报"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703320,
+   "comment": "稳固胜果",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "魔物清剿得差不多了，先前派出去的近战部队也镇压了侵入点。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "魔物清剿得差不多了，先前派出去的近战部队也镇压了侵入点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "都出来吧，凝露镇暂时安全了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703345,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703321,
+   "comment": "稳固胜果，建立临时营地",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "虽说刚打了一场胜仗，但还不能掉以轻心。就在这附近建立临时营地吧。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "虽说刚打了一场胜仗，但还不能掉以轻心。就在这附近建立临时营地吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "除了传递情报，为士兵提供休整机会，还要有能组装与维修机械的条件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "需要有更多机械投入作战，才能确保凝露镇的安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "（<color=#FFCC33FF>临时营地</color>能够生产与维修机械，稳固此地的防守。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "（至于地点…嗯，就选<color=#FFCC33FF>这两处</color>吧。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703347,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703322,
+   "comment": "镇守城镇，掩护运输",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "统括官大人，我部已全体归来。情况如何？",
+   "role": "阿蕾奇诺",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "统括官大人，我部已全体归来。情况如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "各地的城镇都遭到了兽潮的进攻，虽此前就一直在进行<color=#FFCC33FF>居民向至冬堡撤离</color>的工作，但兽潮事发突然…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "桑多涅的博西柯军团已前往远方的凝露镇，第三步兵团在彩冰镇完成部署，现兵力最薄弱的位置是海屑镇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "我深知你们奔波劳顿，但还是要将此命令下达给你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "收到。无需在意，此乃愚人众的本分。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703352,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31
+  },
+  {
+   "type": "move",
+   "amber_id": 703324,
+   "comment": "前往旧基捷城支援公子",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "达达利亚！太好了，你没事…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "达达利亚！太好了，你没事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "这些魔物要威胁到我，还差得远呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "走吧，那个侵入点就在眼前。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "我也该亮出真本事了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703325,
+   "comment": "与公子协同对抗魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "text": "获取战场情报。",
+   "role": "获取战场情报"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703326,
+   "comment": "与公子交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "喝啊——",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "喝啊——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不愧是达达利亚啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "搞定。真是的，与其说是「魔物」，不如说是无穷无尽的害虫，杀多少都不尽兴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "侵入点还在增加，这样下去可不妙啊。我们要赶紧去下一个地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "果莎",
+     "text": "报告，公子大人，薇斯纳长官请求支援。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她也遇到危险了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "果莎",
+     "text": "不，长官她发现了兽潮背后的秘密，或许可以利用这个让兽潮停下来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "真的吗？那太好了，可不能像这样一直打下去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "既然这样，伙伴，能拜托你去帮助薇斯纳小姐吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好，你要谨慎行动啊，别再让手下的人担心了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈哈，派蒙你教训的是。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703354,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703327,
+   "comment": "与薇斯纳交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "薇斯纳，听说你发现了兽潮的秘密？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "薇斯纳，听说你发现了兽潮的秘密？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "嗯，你们还记得，莱茵多特曾送了一筐冰醋栗给女皇陛下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "记得记得…呃，可这有什么关系，难道这些魔物也喜欢吃冰醋栗吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "不是啦，女皇陛下说那是比喻！你仔细想想——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "一大堆冰醋栗中，混入了一个由权能创生的，外表全无区别的特殊果实…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "刚刚在和魔物交战的时候，我突然感觉到，有一丝非常熟悉的气息从我身边掠过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是混入其中的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "对，和我们在北国银行见到的那个魔物一样，我能感受到，绝对错不了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "只要找到它，其他的也就没什么价值了。嗯，微不足道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，我懂你在想什么了！干掉这只特殊的魔物，兽潮可能就会停下来，这是她给我们的提示！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我没有绝对的把握，但我更相信莱茵多特这样的人不会做无意义之事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "同感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这个情报我也立刻送回了至冬堡。那现在就行动吧，终结这场灾难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "跟我来，那家伙应该察觉到我发现它，往偏僻的地方跑了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": [
+      "难道说…",
+      "是混入其中的…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 703328,
+   "comment": "搜索「赝造的角骏」的痕迹",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 703329,
+   "comment": "继续追踪化形的造物",
+   "class": "move",
+   "hold": 0,
+   "evidence": "追踪"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703330,
+   "comment": "追逐化形的造物",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哇啊啊，这就是女皇的力量吗，太强了…",
+   "role": "派蒙"
+  },
+  {
+   "type": "move",
+   "amber_id": 703331,
+   "comment": "继续追踪化形的造物",
+   "class": "move",
+   "hold": 0,
+   "evidence": "追踪"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703332,
+   "comment": "躲避障碍，阻止造物逃走",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703333,
+   "comment": "将造物逼上绝境",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#没事吧，，派蒙。",
+   "role": "薇斯纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "#没事吧，，派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呸呸，又吃了一大口雪，来至冬第几次了这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们的目标呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "还没跑远，再加把劲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "你逼它往前，我在天上找机会。这次一定能抓到它。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 703355,
+   "comment": "获取战场情报，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 8950.04,
+   "y": 203.31,
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "fight",
+   "amber_id": 703334,
+   "comment": "剿灭剩余的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703313,
+   "comment": "与众人交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 8953.52,
+   "y": 203.34,
+   "text": "各地的士兵都传来了捷报，通往兽境的传送门尽数封闭，残留的兽也被悉数剿灭。",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "各地的士兵都传来了捷报，通往兽境的传送门尽数封闭，残留的兽也被悉数剿灭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "多亏了你们能找到停止兽潮的方法，否则，战线很快就要维持不住了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "还是女皇陛下高瞻远瞩啊，莱茵多特一定不会莫名其妙拿一筐冰醋栗来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "这种传达方式的确足够隐晦，不只是以创生的冰醋栗作比喻，还预想到薇斯纳能感受到属于生之执政的气息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "即便那位「纳贝小姐」同样是聪明人，也没能当场意识到莱茵多特隐藏的算计。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "又被摆了一道，她现在肯定气得不行吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还以为莱茵多特是来看热闹和炫耀力量的，没想到，竟然会站在我们这边…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想不能简单地把她视为帮手…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她的立场和考虑都更加复杂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "同感。听完你们的讲述后，我觉得她只是想加入某种「变数」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "说不定，她只是好奇女皇陛下是否能完成多年来的宏愿，不想让事情如此无趣地结束呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "嗯，事实是我们抓住了这份转机，又多出了一些时间，仅此而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "欸，不会吧，只有我稍微有点相信了她那套「被逼无奈」的说辞吗…哦，对对，还有派蒙，嘿嘿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#我想到什么说什么，你不能拉我下水。说什么我就信什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "总之，就像达妮卡所说，我们能喘口气了，大战后的休整非常重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "绝大多数的士兵都在进行休整和补给，我和少部分精锐留在这里，继续关注圣土化的进展。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "…和战争开始前相比，圣土化又扩散了不少。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "虽说安心了，但又不能安心，哎，果然天空岛上都是坏蛋。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你不也是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "划清界限！哼，要不然换件衣服好了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈，看到你们还有精神开玩笑，我也安心了，这场战斗对于每个人来说都很艰难，辛苦了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "这里就交给我，你们可以先行返回至冬堡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "好的，请您保重身体。本次战斗的情况，我都会向女皇陛下如实禀报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "你们先回去吧，我再去看看圣土化的进展，收集点新情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好，那你们都要小心！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我想不能简单地把她视为帮手…",
+     "options": [
+      "我想不能简单地把她视为帮手…",
+      "她的立场和考虑都更加复杂。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703353,
+   "comment": "(test)废弃",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703351,
+   "comment": "是否重返对抗兽潮的战斗？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703348,
+   "comment": "是否重返对抗兽潮的战斗？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703346,
+   "comment": "是否重返对抗兽潮的战斗？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703341,
+   "comment": "感谢轨道运输局的援助，这下可供调配的列车就更多了",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "感谢轨道运输局的援助，这下可供调配的列车就更多了。",
+   "role": "「公鸡」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「公鸡」",
+     "text": "感谢轨道运输局的援助，这下可供调配的列车就更多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "您自谦了，更多都归功于您能协调好各方需求，将各种需要运送的东西定下轻重缓急…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "为了让所有人都点头，想必您也费了很多心思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「公鸡」",
+     "text": "市长的工作而已，不足挂齿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「公鸡」",
+     "text": "希望前线的士兵们收到支援后能感受到，城市与工厂就是他们最坚实的后盾。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「公鸡」",
+     "text": "若无这世代基业，又谈何与天命抗争…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "您说的是。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703340,
+   "comment": "多亏有瓦列里先生现场指挥，平民的撤离很顺利。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "多亏有瓦列里先生现场指挥，平民的撤离很顺利。",
+   "role": "奥黛塔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "多亏有瓦列里先生现场指挥，平民的撤离很顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "平日你都随行在米提亚先生身边，他好像依然在进行槲寄生的研究，留他一个人没关系吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦列里",
+     "text": "「僭续试炼」期间你见过他的状态，现在他比那时要更认真。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦列里",
+     "text": "而且，现在能盯着他的人远远不止一个，所以不必担心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "是吗…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703336,
+   "comment": "报告，侦察范围内暂无魔物威胁，列车具备加速条件。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "报告，侦察范围内暂无魔物威胁，列车具备加速条件。",
+   "role": "杜霍宁",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "杜霍宁",
+     "text": "报告，侦察范围内暂无魔物威胁，列车具备加速条件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "#真是要谢谢们。提速吧，时刻保持警惕。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703338,
+   "comment": "不愧是木偶大人，仅靠自己就解决了凝露镇的危机，还",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "不愧是木偶大人，仅靠自己就解决了凝露镇的危机，还建立了前线阵地。",
+   "role": "沃雅妮莎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "不愧是木偶大人，仅靠自己就解决了凝露镇的危机，还建立了前线阵地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "呵，背靠至冬的运输线路，我自己就是一支军队。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这里就交给我吧，等更多机械组装完成，我会送到各条战线去的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "由衷向执行官大人表达感谢，谢谢你拯救了这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "应该做的而已，别觉得是什么人情。好了，快走吧，兽潮还没结束呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "木偶大人保重。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703350,
+   "comment": "是否重返对抗兽潮的战斗？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 703323,
+   "comment": "报告统括官大人，各地均已完成战略目标，但战况依旧",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "报告统括官大人，各地均已完成战略目标，但战况依旧未能好转，魔物的数量仍在持续增加。",
+   "role": "谢韦尔佐夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "谢韦尔佐夫",
+     "text": "报告统括官大人，各地均已完成战略目标，但战况依旧未能好转，魔物的数量仍在持续增加。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "谢韦尔佐夫",
+     "text": "在先前的联络中，兽潮侵入点又新增了十六处…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「丑角」",
+     "text": "…传令下去，坚守阵地。至冬堡将会继续提供支援。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703349,
+   "comment": "是否重返对抗兽潮的战斗？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是否重返对抗兽潮的战斗？",
+   "role": "继续战斗",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "继续战斗",
+     "text": "是否重返对抗兽潮的战斗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "否。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703304,
+   "comment": "公子大人，各部队已经前往预定战斗位置，可现在贝洛",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "公子大人，各部队已经前往预定战斗位置，可现在贝洛沃迪附近又有新的兽潮侵入点出现…",
+   "role": "利加切夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "利加切夫",
+     "text": "公子大人，各部队已经前往预定战斗位置，可现在贝洛沃迪附近又有新的兽潮侵入点出现…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "知道了，这里交给我去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "（需要迅速回防<color=#FFCC33FF>贝洛沃迪</color>…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "（有这么多碍事的魔物，哼，正好让我热热身。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 703305,
+   "comment": "获取战场情报。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "获取战场情报。",
+   "role": "获取战场情报"
+  }
+ ]
+}

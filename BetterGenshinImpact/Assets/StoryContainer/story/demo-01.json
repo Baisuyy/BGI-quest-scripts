@@ -1,0 +1,57 @@
+{
+  "id": "demo-01",
+  "name": "示例 01 · 林间环线",
+  "desc": "从锚点出发沿路走到三处观察点，中途穿插对话和等待，用来看 move / talk / wait 的混排。",
+  "tags": [
+    "示例",
+    "短"
+  ],
+  "anchor": {
+    "x": -165,
+    "y": 1182
+  },
+  "network": {
+    "component_nodes": 12949,
+    "reach_m": 1950
+  },
+  "steps": [
+    {
+      "type": "talk",
+      "comment": "与城门守卫交谈",
+      "wait_sec": 3,
+      "option": "关于「最近的风魔龙」"
+    },
+    {
+      "type": "move",
+      "x": -204,
+      "y": 956,
+      "comment": "途经点 1"
+    },
+    {
+      "type": "move",
+      "x": 73,
+      "y": 1466,
+      "comment": "沿大路向北"
+    },
+    {
+      "type": "move",
+      "x": 249,
+      "y": 1146,
+      "comment": "转上坡道"
+    },
+    {
+      "type": "wait",
+      "mode": "task",
+      "task_text": "",
+      "timeout_sec": 30,
+      "comment": "等待任务追踪刷新",
+      "optional": true
+    },
+    {
+      "type": "move",
+      "x": -935,
+      "y": 1992,
+      "comment": "途经点 4"
+    }
+  ]
+}

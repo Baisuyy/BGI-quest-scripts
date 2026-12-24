@@ -353,6 +353,71 @@ public static partial class Bv
     }
 
     /// <summary>
+    /// 左上角是否存在「自动对话」按钮（自动播放中为暂停双竖条图标）。
+    /// 只匹配模板，便宜；供自动剧情补充判断，不改 <see cref="IsInTalkUi"/> 的语义。
+    /// </summary>
+    public static bool HasAutoTalkButton(ImageRegion captureRa)
+    {
+        using var ra = captureRa.Find(RecognitionAssets.Get("AutoSkip", "StopAutoButton", captureRa.Width, captureRa.Height));
+        return ra.IsExist();
+    }
+
+    private static readonly object AutoTalkOcrGate = new();
+    private static long _autoTalkOcrStamp = long.MinValue;
+    private static bool _autoTalkOcrHit;
+
+    /// <summary>
+    /// 是否处于「自动对话」界面：左上角识别自动对话按钮（双竖条），
+    /// 或识别到「播放中 / 自动播放」文字。有些剧情没有隐藏界面（小眼睛）按钮，
+    /// 但自动对话按钮/文字仍在；只在自动剧情场景使用。
+    /// </summary>
+    /// <param name="captureRa">当前帧</param>
+    /// <param name="includeText">
+    /// 是否允许 OCR 文字兜底。OCR 按 700ms 节流缓存，避免每帧都跑；
+    /// 调度器判断是否要调用自动剧情时也走这里。
+    /// </param>
+    public static bool IsInAutoTalkUi(ImageRegion captureRa, bool includeText = true)
+    {
+        if (HasAutoTalkButton(captureRa))
+        {
+            return true;
+        }
+
+        if (!includeText)
+        {
+            return false;
+        }
+
+        var now = Environment.TickCount64;
+        lock (AutoTalkOcrGate)
+        {
+            if (now - _autoTalkOcrStamp < 700)
+            {
+                return _autoTalkOcrHit;
+            }
+        }
+
+        var hit = false;
+        try
+        {
+            using var ra = captureRa.Find(RecognitionAssets.Get("AutoSkip", "PlayingText", captureRa.Width, captureRa.Height));
+            hit = ra.IsExist();
+        }
+        catch (Exception)
+        {
+            // OCR 失败按未识别处理，不能打断触发器
+        }
+
+        lock (AutoTalkOcrGate)
+        {
+            _autoTalkOcrStamp = now;
+            _autoTalkOcrHit = hit;
+        }
+
+        return hit;
+    }
+
+    /// <summary>
     /// 等到对话界面加载完成
     /// </summary>
     /// <param name="runtime">运行环境</param>

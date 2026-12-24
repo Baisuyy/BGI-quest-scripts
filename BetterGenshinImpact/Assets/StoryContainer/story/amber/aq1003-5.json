@@ -1,0 +1,291 @@
+{
+ "id": "aq1003-5",
+ "quest": "巨龙与自由之歌",
+ "quest_id": 1003,
+ "act": 5,
+ "name": "巨龙与自由之歌 · 在终曲之前",
+ "desc": "三层封印一一被你解除，决战的道路已经打开。为了终结这一切，你们回到了废墟入口。",
+ "count": 2,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "puzzle",
+   "amber_id": 39301,
+   "comment": "激活入口的封印",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "激活",
+   "text": "我在想，一切结束以后，我要把这些都写进歌里…",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我在想，一切结束以后，我要把这些都写进歌里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这段时间还真是发生了很多事啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "和温迪也快变成老搭档了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯，这首歌也会像《温妮莎传奇》一样，被蒙德的人们传唱下去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我从小就很喜欢那首歌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#那么，…你今天状态如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我已经调整到了最佳状态，一定能成为各位的助力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "琴团长真可靠。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "放心，我也状态满满！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，迪卢克老爷也陪我们一路走到了最后呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "明明当初只是不小心被卷进来的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "的…呃…路人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "你们向我分享了秘密，我不过是报以相同的信任而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "迪卢克老爷的理由，是「信任」啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "然后，琴团长的理由，是「责任」吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那么，卖唱的呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "琴团长的理由，是「责任」啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，迪卢克老爷的理由，是「信任」吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那么，卖唱的呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那么温迪呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "是「自由」喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "自由…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你们来蒙德时，有没有人对你们说过，蒙德是「自由之都」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "安柏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊哈哈，那也是个自由自在的孩子呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "蒙德是一座没有「国王」统治的浪漫城邦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "而蒙德的国民，是七国中最自由的国民。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我希望，曾经守护蒙德的龙也一样——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "不该有人欺骗它，说「这座城市背叛了你」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "也不该有人告诉它，说「守护这座城市是你永恒的义务」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "它有选择自己生活方式的权利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "温迪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#那么，，蒙德的千年流风与你同在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "接下来我会像上次一样，为你引导「风」的元素力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你说「上次」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我就知道，那时的声音果然是你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#原来如此！怪不得说你的声音很熟悉呢。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这段时间还真是发生了很多事啊。",
+     "options": [
+      "这段时间还真是发生了很多事啊。",
+      "和温迪也快变成老搭档了。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "琴团长真可靠。",
+     "options": [
+      "琴团长真可靠。",
+      "放心，我也状态满满！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "迪卢克老爷的理由，是「信任」啊。",
+     "options": [
+      "迪卢克老爷的理由，是「信任」啊。",
+      "琴团长的理由，是「责任」啊。",
+      "那么温迪呢？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你说「上次」…",
+     "options": [
+      "你说「上次」…",
+      "我就知道，那时的声音果然是你。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 39302,
+   "comment": "回到塔顶",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  }
+ ]
+}

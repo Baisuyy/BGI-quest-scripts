@@ -1,0 +1,22 @@
+{
+ "id": "main-5016",
+ "name": "5016 向着迷烟飘往之处",
+ "desc": "第五章 第三幕·镜与谜烟的彼方 · 2 段 175 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第三幕-镜与谜烟的彼方/5016-向着迷烟飘往之处",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5016/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 调查线索 → 击败敌人",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5016/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往话事处 → 跟随茜特菈莉换个地方",
+   "optional": true
+  }
+ ]
+}

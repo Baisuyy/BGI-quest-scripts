@@ -1,0 +1,1707 @@
+{
+ "id": "aq1501-5",
+ "quest": "黑石湮落白石下",
+ "quest_id": 1501,
+ "act": 5,
+ "name": "黑石湮落白石下 · 过去与未来",
+ "desc": "千钧一发之际，玛薇卡的精神进入夜神之国，带着众人离开。她本人似乎还在「话事处」，去见一见她吧。",
+ "count": 8,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 500701,
+   "comment": "寻找玛薇卡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "咦，这里是不是少了很多东西…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦，这里是不是少了很多东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "很高兴看到你们能回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我知道你们有很多疑问，但还是让葵可先为你们检查一下，处理深渊力量可能留下的影响。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "你们能回来真的太好了！火神大人把这件事和我说了之后，我就马上过来待命了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "各位先坐下来，我来一个一个检查…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "虽然只在夜神之国停留了短暂的时间，玛拉妮等人体内都留下了深渊力量的污染。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "所幸葵可在治疗恰斯卡的过程中积累了丰富经验，这种污染并无大碍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "应急治疗之后，卡齐娜的症状也有明显的缓解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "好了，这样应该就没问题了，不过保险起见，几天后我还需要复查一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "不过这位旅行者的情况我也闻所未闻，似乎对深渊力量完全免疫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#以前在这方面就很特殊，擅长净化深渊力量。唔，这么一说，我好像也没感觉到深渊的影响…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但我们也不清楚原因。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "在眼下这种情况，你的这种特殊能力大有可为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "那我先走一步啦，还要去其他病人那里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "谢谢你，妹妹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "行啦，就算观念上有分歧，但谁都没有恶意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "就交给时间吧，总有一天会好起来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "嗯…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 500702,
+   "comment": "跟随玛薇卡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "text": "好了，有太多的话题，我们先从哪里说起呢？哦，你们也见到了吧，夜神之国的惨状。",
+   "role": "玛薇卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "好了，有太多的话题，我们先从哪里说起呢？哦，你们也见到了吧，夜神之国的惨状。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "——我就直说吧，纳塔马上就要毁灭了。它的「寿命」很可能不足一年。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "哇，不、不会吧？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "居然已经…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "没错，但这件事一直没有公开，只有在拯救纳塔计划中的少数几人知晓。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这个毁灭的倒计时并不是近期才开始的，而是从五百年前的深渊灾难延续至今。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "之前玛拉妮也和我们提到过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，那时候所有国家都遭到了深渊的入侵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "纳塔本就不存在像其他国家那样稳固坚实的地脉，所以受入侵的情况也是最严重的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "那是一场旷日持久而又无比惨烈的战斗，纳塔以牺牲生命与文明的代价，终于获得了胜利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们又花了几百年时间，解决深渊引起的灾难，获得了今日的和平。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "——但这些只是表面上的胜利，其实深渊的力量只是被重新赶回了地下而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "居、居然是这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "「夜神之国」的问题要复杂得多，因为那就相当于是纳塔的地脉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们推算出，距离「夜神之国」彻底深渊化，最多还有五百年的时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "但在那时，随处都是家破人亡的纳塔人，他们不再相信胜利，也不再相信未来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "文明几近断代，信仰也分崩离析，大灵的力量也无以为继…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "如果不能将纳塔重新凝聚到一起，击败深渊只是无稽之谈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "所以神明与各部族英雄商议许久，最终制定了长达五百年的拯救纳塔的大计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "原来是这样吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "在找到卡齐娜之后，我看到了一个陌生的人影，他给了我很多本来不属于我的记忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "其中提到的就是这个计划，我被选作了重要的一员。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "但我不理解的是，我在记忆中看到的火神，为什么就是你呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么？！等下，火神是人类对吧，人类怎么可能活这么长时间？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "没错，人类最难超越的，就是时间，或者说寿命这个概念。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "可能对于魔神来说，一些神力或者诅咒，就能做到延续人类的生命——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "但众所周知，纳塔并没有这样的存在，我们只能靠自己想办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "生命就像一团终将燃尽的火焰，我在五百年前就把生命存入了圣火。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "在过去提前死去，才能在现在再次醒来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "简单来说就是…第二次生命？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也是为了推进那个计划？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "是的，当年正是因为部族团结合一，才能击退深渊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "那么为了确保在五百年后纳塔与深渊能有一战之力，接下来的火神就必须复兴被摧毁的部族。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "复兴部族是为了把人们重新凝聚在一起，让那个部族的大灵重新恢复力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "而作为完全复兴的证明，大灵会选出一位「英雄」，表明部族已经做好战争的准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "——就像五百年前，那些伟大的英雄站在我身边那样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "所以，我就是那个英雄？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "是的，你所拥有的古名，和五百年前代表「流泉之众」的战士相同，意为「团结」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "相信在夜神之国的冒险之后，你已经完全领悟了古名所蕴含的意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "也就是说，你之前就知道大灵会选谁？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，按照计划，我苏醒的时候所有部族都已经完成了复兴，可是计划出了意外。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "六位英雄虽然获得了五百年前的六个古名，但有关计划的情报都没有传达给他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "原因还是夜神之国的恶化，圣火和大灵的沟通受阻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "就像还魂诗没办法把卡齐娜带回来一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，这也是深渊力量采取的手段之一，它虽然没有智慧，但从来都不好对付。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "想让信息重新连通，只靠我是不够的，古名的持有者也必须表现出和这个古名的契合度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "意识到这一点之后，我就一直在试图帮助他们六个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "在今天之前，「回声之子」的希诺宁，「悬木人」的基尼奇，以及「沃陆之邦」的伊安珊，都得到了承认。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "而在这次冒险后，你，玛拉妮，也顺利得到了大灵的承认，获取了古名中来自过去英雄的记忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还差两个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但是时间已经不足一年了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "是的，但是没办法，既然英雄还没有聚齐，计划就缺乏启动的条件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这就是为什么情况迫在眉睫，但我依然无法采取行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "既然火神大人知道的话，为什么不直接告诉我？这样不是快得多吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "或许吧，但那样也可能会出现反效果，由于提前知晓了使命，反而无法兑现自身的潜力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "就像你想要去救卡齐娜这件事，我希望它回应的是你强烈的意志，而不是被谁赋予的责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "所以，火神大人不打算告诉我们，剩下的两位英雄是谁吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，他们的「契机」尚未到来，提前把压力给他们只会是一种干扰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这样真的来得及吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我只能选择相信大灵的眼光。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "——我从来不认为我能独自解决这场危机，正因为我选择了信任与依靠，计划才推进到这一步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "能拯救纳塔的不是神，也不是任何一个人，是「我们」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "你真的很敏锐，我还以为我能趁机绕过这个话题呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？哦，对，这些东西去哪儿了，我还是很好奇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "为了保证你们一定能从夜神之国归来，就算我完全失去了力量，我也得有对策，是吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "毕竟，答应你们去冒这个险的人是我，玛拉妮也是关键的英雄之一。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这里的东西，从本质上来说，除了纪念品的价值之外，更重要的作用是「燃料」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "燃料？啊，所以那个时候的火神大人才…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，纪念品中承载的故事固然重要，但它们有更重要的共通点——都是英雄们身伴已久之物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这些东西也会在主人战斗的时候积累一些「角逐之焰」，当然，力量很有限。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "但积少成多的话，也可以在紧要关头发挥作用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我利用烧掉这些物品所产生的「角逐之焰」，打开了两个世界的边界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这是个相当粗暴的做法，所以如你们所见，力量一下子就用光了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但那些都是很珍贵的东西，每件都有故事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "唉，所以我才拉着你们到这里来，这是我无论如何都不想让火神大人动用的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "真的非常抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "没关系，幸亏你们拯救了大灵的图腾，不然夜神之国的那个区域，现在已经永久失守了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "那样一来，「回声之子」可能很快就会有灾难发生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "至于这里的物品，当英雄们把东西托付给我，或是以前的火神的时候，就是希望它们能为拯救纳塔做出贡献。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "如果他们知道这些东西最终拯救了纳塔的英雄，那他们也会欣慰的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "就算这么说，我还是觉得很对不起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "呵呵，大可不必，还记得我说过那个「时间」的话题吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们并没有失去什么，过去的人和事只是以另一种形式陪伴在我们的身边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "如果仍然怀有歉意的话，就带着这份歉意去为了纳塔战斗吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "你们的事迹会成为新的传说，催生出新的力量，就像曾经存在于这里的东西一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欠了人情，还是想有点表示…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "哈哈，既然这样，请我喝酒吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "既然卡齐娜回来了，我们要举办庆功宴，庆祝「巡夜者战争」的凯旋。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "不仅让你们休息休息，也能让质疑你们的人无话可说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "唉，总感觉得知了这么紧迫的事，已经没有什么心情了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "别这么想，要沉住气，着急除了影响自我的判断之外毫无意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "好了，快去吧，我随后就到。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": [
+      "……",
+      "难道说…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 500708,
+   "comment": "跟随玛薇卡",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随"
+  },
+  {
+   "type": "talk",
+   "amber_id": 500703,
+   "comment": "与玛薇卡对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "很小的时候，我就坐在温泉边，听战士们讲故事。",
+   "role": "阿伽娅",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "很小的时候，我就坐在温泉边，听战士们讲故事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "池子里的人来来去去，无论来自哪个部族，大家都成了好朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "温泉从来不是「流泉之众」的私有物，而是将「泉友」们联络起来的纽带。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "很高兴能看到部族中的孩子逐渐成长起来，我也逐渐理解温泉的真正意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "青春，活力，热情，多么富有朝气，多么令人向往…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "就算是他们闯了祸，心中的怒气也转瞬就会变成怜爱和包容，真是不可思议。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "玛拉妮长大以后肯定是个很了不起的战士，她的身上蕴含无限的可能性，我能看出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "等我以后打不动了，我也来这里给她讲故事，给更小更小的孩子们讲故事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿伽娅",
+     "text": "你也要当好你的火神啊，这样我才有更多谈资，哈哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "这天空漆黑一片，部族分崩离析，而你向我承诺，你将在遥远的未来取得胜利…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "若不是我几次三番和这狡猾的敌人交手，我绝对无法理解你的谨慎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "我的怒火永不平息，我的力量不再为你所用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "但你来找我，是因为你知道只需要一句话就能说服我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "我知道了，当今的英雄会用血与火铺下道路，你要连我们的份一起赢下来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "不然，新仇旧账一起算，我可不会放过你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特诺切",
+     "text": "…「为了纳塔。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "也就是说，姐姐需要前往五百年后的未来，履行火神的职责…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "那现在的你要怎么办呢，姐姐的人生就这么结束了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "夏芙米娅",
+     "text": "你这么问她也没法回答啊，既然已经决定了，我们就全力支持她吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "夏芙米娅",
+     "text": "放心，我们会为部族的重建献出全部的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "夏芙米娅",
+     "text": "我们都在为了纳塔的未来努力，只是所在的时间不一样罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "嗯，妈妈说得对，我们肯定是最支持你的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "真是的，这种时候爸爸怎么不在呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "夏芙米娅",
+     "text": "他应该不知道说什么吧，干脆就不来了。别管他了，他就是这样的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "夏芙米娅",
+     "text": "无论未来变成什么样，要记住我们都爱你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "我会去找你的——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "我没办法活到那个时候，但是我会想办法！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "总会有办法，能让我们在五百年后再见！我会找到这个答案！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊妮",
+     "text": "所以，不要忘了我啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恩古迪",
+     "text": "既然火神大人这么说，我会全力支持你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡伦雅",
+     "text": "愿孩子们也能看到如此美丽的太阳。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲耶蒂娜",
+     "text": "为了纳塔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼赞贝",
+     "text": "我们不会孤军奋战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "来自过去的声音",
+     "text": "规则是我的遗产，也是足以对抗下一次灾厄的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "来自过去的声音",
+     "text": "战争铸造了六大部族，教会了我们如何去战，如何去爱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "来自过去的声音",
+     "text": "究竟是谁会终结这一切呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们继承了记忆与传说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们和太阳与风一同成长。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们铸造了命运与未来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这些都是纳塔的火，纳塔的血液。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 500704,
+   "comment": "等待到晚上（18-22点）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 500707,
+   "comment": "前往酒店参加宴会",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1897.79,
+   "y": 53.69,
+   "text": "欸，这不是葵可吗！你好啊，你也是来参加宴会的吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，这不是葵可吗！你好啊，你也是来参加宴会的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "啊，你误会了，我只是知道姐姐在这里，给她送点日常用的药，现在准备离开了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "抱歉，我也由衷为卡齐娜的归来而开心，只是…气氛上还不太适合和姐姐待在一起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，既然吵架了也没什么办法，我理解你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "她这一路上很可靠吧？应该没有添麻烦，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "当然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对啊，太可靠了，她很了解深渊，给我们提供了很多信息呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "那就好，我知道这个就够了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "之前觉得你挺直爽的，怎么了？像是有话想说的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不用顾虑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "我知道在你们出发之前和姐姐吵架，显得有点胡搅蛮缠，但我选择那么做，其实是有原因的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "姐姐体内争斗的欲望格外强烈，就算她的精神力量再强，也会有控制不住的时候，而我也不知道你们即将面对什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你的意思是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "自愿成为情绪的宣泄口？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "有点…笨，对吧，但这确实是有效的办法，至少能让她在一段时间里保持冷静。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "总之，平安回来就好，这是我唯一的愿望，我真的很高兴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没、没必要用这种方式来承担吧？不如好好谈谈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "不不不，请千万别告诉她。她不会主动倾诉痛苦，尤其是向家人。所以她要是知道了，会让我更难帮到她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "尊重你的选择。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不然你也不会告诉我们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "感谢理解，也不用太担心，我会想办法帮她分担更多的。那我走了，你们好好庆祝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葵可",
+     "text": "啊，如果你们身体有什么不适的话，一定要及时联系我哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她走了，没想到真实的原因是这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她们应该都为彼此考虑了很多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说到底，还是怪深渊，大坏蛋，哼！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "尊重你的选择。",
+     "options": [
+      "尊重你的选择。",
+      "不然你也不会告诉我们了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 500705,
+   "comment": "进入酒店",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "让我们把最好的祝福与最热烈的掌声，献给年轻的部族勇士，卡齐娜！",
+   "role": "帕加尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "帕加尔",
+     "text": "让我们把最好的祝福与最热烈的掌声，献给年轻的部族勇士，卡齐娜！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特阿尤",
+     "text": "哦哦——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莎维娅",
+     "text": "好样的，卡齐娜！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "谢、谢谢大家，我也很开心，我终于做到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "万奎洛",
+     "text": "我就知道你可以，年纪轻轻就潜力不凡，以后一定大有可为！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "帕加尔",
+     "text": "说什么呢，别以为我不知道你当初是第一个退队的，你看我回去怎么收拾你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "万奎洛",
+     "text": "我、我那是朋友邀请我，盛情难却！盛情难却啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莎维娅",
+     "text": "居然不是因为想要占初赛的便宜吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "万奎洛",
+     "text": "真不是这回事，因为那个继承者之前在野外受伤，是我正好路过给他包扎的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "万奎洛",
+     "text": "他说什么都要还这个人情，那我怎么办，我当时想卡齐娜这边也不一定就缺我一个人啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "帕加尔",
+     "text": "但结果，从你开始，一个个都开始打起了换队伍的算盘。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特拉科",
+     "text": "卡齐娜，对不起，这件事我们真的非常抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "森珀娅",
+     "text": "没想到这次你直接去了「巡夜者战争」，拿下了最高的荣誉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "那、那你们呢，出成绩了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特拉科",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "森珀娅",
+     "text": "我们那个小队的队长，当天晚上喝太多，第二天迟到了…直接被取消了资格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "帕加尔",
+     "text": "哈哈哈哈，你们真的是一点都不值得同情！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "好啦好啦，帕加尔叔叔不要这么说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "那个，朋友们，我想说两句…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "我能回到这里，非常感谢我的朋友们，还有火神大人的帮助。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "#这位旅行者和的伙伴派蒙身手不凡，如果能参加「归火圣夜巡礼」一定是冠军的水平。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "#们已经答应我可以跟着们学习，我相信我可以取得更多进步！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "#而我的朋友们，玛拉妮，恰斯卡姐姐，基尼奇哥哥，伊安珊姐姐，也都想办法和们一起，把我从「夜神之国」带了回来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "他们也是值得我们赞赏的英雄，希望大家…也可以把掌声送给他们，谢谢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "特阿尤",
+     "text": "好！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莎维娅",
+     "text": "我先干为敬！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "嘿嘿，卡齐娜，做好了当英雄的准备了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "说实话，有点受宠若惊，这一切还很缺乏实感…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "都已经当英雄了，下一步就是常胜冠军了吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我就是常胜冠军教练。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "唔唔，不要拿我寻开心啊…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 500706,
+   "comment": "与玛薇卡对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哦，你来了，专门为你们两个准备了果汁。",
+   "role": "玛薇卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "哦，你来了，专门为你们两个准备了果汁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，你居然连这个爱好都知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "看起来你还有些问题想问，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "计划是不是有点大费周章？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "为什么不让英雄和你一起苏醒？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "因为他们还有他们的人生啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "和五百年前的人说，纳塔要毁灭了，所以放弃亲人与至爱，前往时间的终点，这是件残酷的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "你们想想，这个世界的万事万物皆有终点，但我们受限于寿命，对这个时间尺度缺乏实感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "比如「因为太阳还有几百万年会燃尽，所以我们现在要出发去拯救它」…很莫名其妙吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我不能强迫他们与我一同肩负这个责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "而且，每个时代都会有英雄，这个时代也不例外，所以也不是非他们不可。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "当然，也不是非我不可，只是毕竟是我带头制定的计划，我需要负责到底。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我想起来了，你房间里的画，难道那是…五百年前的家人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，没错，所以你当时问我妹妹后来怎么样，其实能查到的资料很有限。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "将过去的片段拼凑起来，勉强能知道她成为了一个建筑师和艺术家。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "在「悬木人」的部族复兴中，她负责设计并建造了很多房屋，当然，现在都已经不存在了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "不过这还是很了不起哦，我很为她骄傲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是你不得不放弃的人生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "看来你们很容易为了失去而遗憾…对于这个，我早就做好觉悟了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这是一场战争，战争注定会有失去，我和那些被深渊吞噬的普通人相比，已经幸福太多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我背负神明这个称呼，肩负了太多人的期望，我有必要前往命运的终点，无论那里是什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这也是我想说的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "既然你都知道「命运」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，很可能这场计划的结果已经写好了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我知道，那又怎么样？别忘了时间的形态，「过去」「现在」「未来」同时存在，也同等重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "假定未来的结局是毁灭，那也不意味着眼前的一切不值得拯救。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "而又正因为人类无法知晓命运，才会永远全力以赴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "现在才是紧要关头，我们还差两位英雄。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "不，准确来说，是三位，还有一位我无论如何都希望能求得的援手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不会是我吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "你对于深渊的抗性实在是令人印象深刻，在这场战斗中，肯定能发挥举足轻重的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "如果你答应的话，除了尽可能为你的旅途提供支持，我还会为你打造一枚全新的「古名」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「古名」居然是可以打造的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，条件比较苛刻，但如果完全不能造，那流传的「古名」注定会越来越少。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "等你们有了古名，你们在纳塔的冒险会被完整地记录下来，未来的纳塔人都会记住你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "虽然还魂诗的力量暂时失去了作用，但…这就当作我对你生命的「保证」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我会不惜代价履行这个诺言，就像把你们从夜神之国救回来那样。我们这里，永远不会亏待英雄。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我对好处没有兴趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只是想帮这里的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，已经没办法置之不理了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "太好了，那我稍后就会联络那位名叫希诺宁的工匠。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "虽然为外人打造古名这件事前所未有，但我相信她会有办法的。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "计划是不是有点大费周章？",
+     "options": [
+      "计划是不是有点大费周章？",
+      "为什么不让英雄和你一起苏醒？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这也是我想说的。",
+     "options": [
+      "这也是我想说的。",
+      "既然你都知道「命运」…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我对好处没有兴趣。",
+     "options": [
+      "我对好处没有兴趣。",
+      "我只是想帮这里的人。"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "列扎诺夫",
+     "text": "队长大人，我们的情报源发来消息，火神现在似乎失去了很多力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "列扎诺夫",
+     "text": "虽然知道您有伤在身，但现在是抢夺神之心的最好机会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "胜负是规则而不是结果，既然过去我没有做过趁火打劫的事，如今也不会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "倒是你，没想到你的障眼小把戏真的起到了作用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "无论再浓郁的雾气，只要有太阳在，白天就不会变成黑夜。她只是不想，而不是做不到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你的时间不多了，现在还受了伤，下一步打算怎么做呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "我开始认真考虑你的价值了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「队长」",
+     "text": "你是从这里，「听」到了什么吧？",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

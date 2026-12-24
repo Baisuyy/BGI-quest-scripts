@@ -1,0 +1,167 @@
+{
+ "id": "aq1001-3",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 3,
+ "name": "捕风的异乡人 · 异常的权柄",
+ "desc": "在你们前进的道路上，出现了一座奇特的「七天神像」。在派蒙的建议下，你上前查看。",
+ "count": 8,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 35301,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呀，是不是感受到这个世界的「元素」了？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呀，是不是感受到这个世界的「元素」了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "看起来，你只要触碰神像，就能获得「风」的元素力呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个世界的人想要获得力量，绝对不可能像你这样轻松…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这力量的来源…果然是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，因为你本来就不是这个世界的人嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是邪门。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「邪门」这种词对神灵真是太不尊重了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "从这里向西走，就可以抵达自由城邦「蒙德」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "能从神像获得力量的你，会不会在那里找到神的线索呢…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#而且，蒙德有很多吟游诗人，说不定能打听到你你的消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好，那就出发吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个世界的「元素」回应了祈愿，我觉得这算是一个好兆头哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "蒙德是「风」的城市，在七神中供奉的正是风神。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这力量的来源…果然是…",
+     "options": [
+      "这力量的来源…果然是…",
+      "真是邪门。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 35302,
+   "comment": "轻按元素战技",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35303,
+   "comment": "长按元素战技",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35304,
+   "comment": "使用元素爆发",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 35309,
+   "comment": "击败史莱姆",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 35310,
+   "comment": "击败史莱姆",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 35311,
+   "comment": "击败史莱姆",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "move",
+   "amber_id": 35312,
+   "comment": "离开区域失败回滚",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  }
+ ]
+}

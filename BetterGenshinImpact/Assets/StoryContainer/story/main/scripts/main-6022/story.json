@@ -1,0 +1,88 @@
+{
+ "id": "main-6022",
+ "name": "6022 你我交错的时空",
+ "desc": "空月之歌 第七幕·如果在冬夜，一个旅人 · 10 段 263 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第七幕-如果在冬夜，一个旅人/6022-你我交错的时空",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与大家交谈 → 与大家交谈",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 探索周围的空间 → 探索周围的空间",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 探索镜中的世界 → 继续探索这个空间",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 继续探索这个空间 → 继续探索这个空间",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 探索镜中的世界 → 与「博士」对话",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 跟随「博士」 → 跟随「博士」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/07.json",
+   "map": "Teyvat",
+   "comment": "[7] 跟随「博士」 → 跟随「博士」",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/08.json",
+   "map": "Teyvat",
+   "comment": "[8] 与同伴们对话 → 与同伴们对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/09.json",
+   "map": "Teyvat",
+   "comment": "[9] 前往与执灯人约定的地方 → 前往与执灯人约定的地方",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6022/pathing/10.json",
+   "map": "Teyvat",
+   "comment": "[10] 继续探索这个空间 → 进入镜中的世界",
+   "optional": true
+  }
+ ]
+}

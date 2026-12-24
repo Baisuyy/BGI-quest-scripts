@@ -1,0 +1,15 @@
+{
+ "id": "main-5014",
+ "name": "5014 名为「命运」的燃料",
+ "desc": "第五章 第四幕·命定将焚的虹光 · 1 段 49 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第四幕-命定将焚的虹光/5014-名为「命运」的燃料",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5014/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 去「话事处」找玛薇卡 → 离开「话事处」",
+   "optional": true
+  }
+ ]
+}

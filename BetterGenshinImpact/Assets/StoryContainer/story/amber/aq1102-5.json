@@ -1,0 +1,1082 @@
+{
+ "id": "aq1102-5",
+ "quest": "辞行久远之躯",
+ "quest_id": 1102,
+ "act": 5,
+ "name": "辞行久远之躯 · 市井",
+ "desc": "未曾想到的是，萍姥姥竟是一位仙人。离开她隐居的「壶中洞天」之后，你们前往吃虎岩的市井，继续办事。",
+ "count": 18,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 101301,
+   "comment": "前往购买风筝",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "客人，来啦？之前预定的七只风筝都已经扎好了，是现在要取么？",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "客人，来啦？之前预定的七只风筝都已经扎好了，是现在要取么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "是的，辛苦了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这年头，愿意买这式样风筝的客人，还真少见。要说早年间，倒是有些三教九流的朋友会用上…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，这位钟离先生是「往生堂」的客卿，所以他对三教九流的游戏规则也都能理解吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，这次旅途里跟钟离闲聊的东西，还远远不止这些…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他也懂衣冠日用、珠玉瓷器…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "路上谈过茶叶香料、花卉虫鸟…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…他好像也能接上璃月人最爱的金融和政治话题，但却更喜欢说那些比较「无用」的知识呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "哈哈…因为我更愿意把这些趣事分享给你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哎呀，孩子的玩具就是很有趣的东西嘛。不过…虽然我也挺喜欢看孩子笑，但毕竟，还有点别的念想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "精巧的玩意，总能讨孩子喜欢。但这份「精巧」也是千多年的积淀，背后都是有「意义」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我在璃月做了四十年风筝，对祖上传下的式样一清二楚。这位客人订的七只风筝，意义可不一般。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "没错。这是「送仙典仪」用的饰物，七只风筝…象征七神。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "呵呵呵…敬献风神的纹样，我特意把颜色「自由」地涂出了界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "至于敬献岩神的，就要好好按照「契约」来画咯。这种花纹是很古的，在「黄金屋」里也找得到呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，「黄金屋」，这个名字我最近听过——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嘘…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙，别往下说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "这只风筝的雷纹…嗯，旋回感把握得很好，正如雷神想要的「永恒」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "敬献「智慧」的草叶纹路、银木年轮…巧妙地融合在风筝的骨架里，令人赞叹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "水面般平衡的「正义」、如火炽烈的「战争」，还有冰神曾经的…嗯，细节做得都很到位啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嚯嚯嚯，偶尔能听懂行的客人多夸几句，也是赏心乐事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "那么阿山婆，我就先把这些预定的货取走了。余款的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "完了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「余款的话」！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "余款的话…我来付吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呀，是「公子」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们约好在这里见面吗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈，只是路过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你在埋伏我们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈，怎么会呢？只是恰好路过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "钟离先生还是老样子。付账…或者喊人付账的时候，从来不看价格，也不看荷包。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "不过话说回来，他其实既懂金钱的价值，也很明白人间疾苦。但他似乎不能理解「穷」也是一种可能出现在自己身上的境况…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "或者换句话说，只是根本不能想象一个没有钱的自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真是绝了，这种人怎么还没饿死。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "…「公子」先生还是这么爱开玩笑。好了，买风筝一切顺利，进行下一项准备之前，就不必休息了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "「送仙典仪」需要物资，也需要人。在码头附近，我们可以雇到一些不错的帮工。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "#，把这个钱袋拿去——我不说你也明白的吧？讨价还价的事，你自己来，可千万别让钟离插手喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "嗯…来晚一步，似乎错过了什么有趣的消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "…下次，想办法在更合适的时机出现吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "他也懂衣冠日用、珠玉瓷器…",
+     "options": [
+      "他也懂衣冠日用、珠玉瓷器…",
+      "路上谈过茶叶香料、花卉虫鸟…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "嘘…",
+     "options": [
+      "嘘…",
+      "派蒙，别往下说…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "完了！",
+     "options": [
+      "完了！",
+      "「余款的话」！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你们约好在这里见面吗。",
+     "options": [
+      "你们约好在这里见面吗。",
+      "你在埋伏我们？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101303,
+   "comment": "哦？帮工？可以啊，我阿大做事一向百分百出力。当然",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哦？帮工？可以啊，我阿大做事一向百分百出力。当然，要百分之一百二出力的话，价钱另算。",
+   "role": "阿大",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "哦？帮工？可以啊，我阿大做事一向百分百出力。当然，要百分之一百二出力的话，价钱另算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "说说看，你们要做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "我想想…玉京台那边，还缺些木制的用具。因为不是什么稀罕物件，我就没特地准备了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "勇士！50根树枝、20捆木材！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "没问题。跑一趟只收<color=#00E1FFFF>两万摩拉</color>，如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "好，成交。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不，还是谈谈价格吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好，成交。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不，还是谈谈价格吧…",
+     "options": [
+      "不，还是谈谈价格吧…",
+      "好，成交。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101304,
+   "comment": "与阿大沟通",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "算了算了！看来是我太好说话了！两万摩拉！一摩拉不少！不行的话就别雇老子了！",
+   "role": "阿大",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "算了算了！看来是我太好说话了！两万摩拉！一摩拉不少！不行的话就别雇老子了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#别，别动气呀…唉，，没办法，这下我们只能付全额了吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 101305,
+   "comment": "收集清心",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "收集",
+   "text": "哦？帮工？可以啊，我阿大做事一向百分百出力。当然，要百分之一百二出力的话，价钱另算。",
+   "role": "阿大",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "哦？帮工？可以啊，我阿大做事一向百分百出力。当然，要百分之一百二出力的话，价钱另算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "说说看，你们要做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "我想想…玉京台那边，还缺些木制的用具。因为不是什么稀罕物件，我就没特地准备了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "勇士！50根树枝、20捆木材！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "没问题。跑一趟只收<color=#00E1FFFF>两万摩拉</color>，如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "好，成交。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不…带的钱好像太少了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "就这点？那就没办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请你去找一个叫「公子」的人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "「公子」？不去不去。他要帮你报销？那也不去。本来跑一趟腿的，这不是要变成跑两趟了么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "这样吧，我们一码归一码。你剩的这些钱我都先收了，然后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "给我一朵<color=#00E1FFFF>清心</color>，我就当做抵了这段额外路费，再去找那个什么「公子」，怎样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…看来只能这样了吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101306,
+   "comment": "将清心带给阿大",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "东西带来了么？",
+   "role": "阿大",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "东西带来了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "东西带来了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "嘿，挺好。这玩意还挺少见的，我自己可不知道上哪采…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿大",
+     "text": "有这「清心」，晚上回家，小姑娘大概就不会那么闹了吧。嗯…回家以前，我就先为你走一遭。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101307,
+   "comment": "去玉京台做一天杂活是吧？我没问题。一天<colo",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "去玉京台做一天杂活是吧？我没问题。一天<color=#00E1FFFF>两万五</color>，公平交易。",
+   "role": "阿二",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "去玉京台做一天杂活是吧？我没问题。一天<color=#00E1FFFF>两万五</color>，公平交易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，这个出价有点贵耶…可不可以看在这位「拯救蒙德的英雄」的面子上，稍微便宜一点？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "拯救蒙德的英雄？没听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "英雄没听说过，没关系，摩拉总听说过吧？我全额付。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不，还是谈谈价格吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我全额付。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不，还是谈谈价格吧…",
+     "options": [
+      "不，还是谈谈价格吧…",
+      "我全额付。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101308,
+   "comment": "与阿二沟通",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "够了，没耐心了！两万五千摩拉！一摩拉不少！不行的话就再见吧！",
+   "role": "阿二",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "够了，没耐心了！两万五千摩拉！一摩拉不少！不行的话就再见吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#别，别动气呀…唉，，没办法，这下我们只能付全额了吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 101309,
+   "comment": "收集莲蓬",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "收集",
+   "text": "去玉京台做一天杂活是吧？我没问题。一天<color=#00E1FFFF>两万五</color>，公平交易。",
+   "role": "阿二",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "去玉京台做一天杂活是吧？我没问题。一天<color=#00E1FFFF>两万五</color>，公平交易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，这个出价有点贵耶…可不可以看在这位「拯救蒙德的英雄」的面子上，稍微便宜一点？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "拯救蒙德的英雄？没听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "英雄没听说过，没关系，摩拉总听说过吧？我全额付。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不…带的钱好像太少了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "就这点？那就没办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请你去找一个叫「公子」的人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "「公子」？不去不去。他要帮你报销？那也不去。本来跑一趟腿的，这不是要变成跑两趟了么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "这样吧，我们一码归一码。你剩的这些钱我都先收了，然后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "给我一株上好的<color=#00E1FFFF>莲蓬</color>，我就当做抵了这段额外路费，再去找那个什么「公子」，怎样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…看来只能这样了吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101310,
+   "comment": "将莲蓬带给阿二",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "东西带来了么？",
+   "role": "阿二",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "东西带来了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "东西带来了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "嘿，挺好。毕竟我自家开锅，用这么新鲜优质的食材，还挺难得…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿二",
+     "text": "好嘞，一会我就去玉京台，准时准点开工。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101311,
+   "comment": "帮工？行呀，但我可先说好，我阿三是冒险家协会的候",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "帮工？行呀，但我可先说好，我阿三是冒险家协会的候补成员，欢迎冒险委托，谢绝文书工作。",
+   "role": "阿三",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "帮工？行呀，但我可先说好，我阿三是冒险家协会的候补成员，欢迎冒险委托，谢绝文书工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "冒险…去深山里抓几只仪式上用的晶蝶，似乎是有那么些冒险意味。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "勇敢的冒险者啊，我要5只晶蝶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "哎？这活也不算难，有失我候补冒险家的身份…算了，那我就只收<color=#00E1FFFF>一万五千摩拉</color>吧，怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "很公道的价格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不，还是再谈谈吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很公道的价格。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不，还是再谈谈吧…",
+     "options": [
+      "不，还是再谈谈吧…",
+      "很公道的价格。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101312,
+   "comment": "与阿三沟通",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "一万五千摩拉！一摩拉不少！一万五已经很低了！这都不行？嗯？！",
+   "role": "阿三",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "一万五千摩拉！一摩拉不少！一万五已经很低了！这都不行？嗯？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#别，别动气呀…唉，，没办法，这下我们只能付全额了吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 101313,
+   "comment": "收集铁块",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "收集",
+   "text": "帮工？行呀，但我可先说好，我阿三是冒险家协会的候补成员，欢迎冒险委托，谢绝文书工作。",
+   "role": "阿三",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "帮工？行呀，但我可先说好，我阿三是冒险家协会的候补成员，欢迎冒险委托，谢绝文书工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "冒险…去深山里抓几只仪式上用的晶蝶，似乎是有那么些冒险意味。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "勇敢的冒险者啊，我要5只晶蝶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "哎？这活也不算难，有失我候补冒险家的身份…算了，那我就只收<color=#00E1FFFF>一万五千摩拉</color>吧，怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "很公道的价格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不…带的钱好像太少了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "就这点？那就没办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请你去找一个叫「公子」的人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "「公子」？不去不去。他要帮你报销？那也不去。本来跑一趟腿的，这不是要变成跑两趟了么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "这样吧，我们一码归一码。你剩的这些钱我都先收了，然后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "给我一块<color=#00E1FFFF>铁矿</color>，我就当做抵了这段额外路费，再去找那个什么「公子」，怎样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…看来只能这样了吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101314,
+   "comment": "将铁块带给阿三",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "东西带来了么？",
+   "role": "阿三",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "东西带来了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "东西带来了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "嗯，是块好矿。为了今后的冒险家生涯，我得为顺手的武器做好准备…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿三",
+     "text": "行吧，做完事以后，我会去拿我那份工资的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101317,
+   "comment": "哟？事办妥了？余下的钱就不用还了，自己拿去吧，替",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哟？事办妥了？余下的钱就不用还了，自己拿去吧，替愚人众办事的人是不会吃亏的。",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哟？事办妥了？余下的钱就不用还了，自己拿去吧，替愚人众办事的人是不会吃亏的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哼，这种嗟来之食，难道能收买我——下一笔资金你什么时候给？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈，有一个消息，只要你们能告诉我，我就把「北国银行」的金库，对你开放半小时。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么消息？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#咦？你知道他想要什么吗，？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「愚人众」还能想要什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还记得吗？在蒙德…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！在蒙德，愚人众的「女士」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "#好了好了，真是的，在说什么呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "我们这是怎么了？刚才的气氛好奇怪啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "接下来为了「永生香」，我们要去一趟「不卜庐」。那是璃月港里最有名的药庐——嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "你们怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "呵…没什么。我正在跟他们说余下的钱不用还了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "那么，我们就此别过吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "「愚人众」还能想要什么？",
+     "options": [
+      "「愚人众」还能想要什么？",
+      "还记得吗？在蒙德…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101320,
+   "comment": "与「公子」对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 101321,
+   "comment": "寻找三位工人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 101322,
+   "comment": "寻找三位工人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 101323,
+   "comment": "寻找三位工人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  }
+ ]
+}

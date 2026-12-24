@@ -1,0 +1,38 @@
+{
+ "id": "main-5011",
+ "name": "5011 席卷而来的暗潮",
+ "desc": "第五章 第四幕·命定将焚的虹光 · 4 段 432 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第四幕-命定将焚的虹光/5011-席卷而来的暗潮",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5011/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 离开「倦意之屋」，加入战斗 → 与驻守战士交谈",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5011/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 查看地图，选择支援地点 → 查看地图，选择支援地点",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5011/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往支援地点 → 前往支援地点",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5011/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 查看地图，选择支援地点 → 与基尼奇交谈",
+   "optional": true
+  }
+ ]
+}

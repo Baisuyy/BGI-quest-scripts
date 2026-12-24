@@ -1,0 +1,590 @@
+{
+ "id": "aq1101-4",
+ "quest": "浮世浮生千岩间",
+ "quest_id": 1101,
+ "act": 4,
+ "name": "浮世浮生千岩间 · 叠山",
+ "desc": "遵循着「削月筑阳真君」的指点，你们来到了「琥牢山」，想要面见「理水叠山真君」。",
+ "count": 6,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 100801,
+   "comment": "寻找「理水叠山真君」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "talk",
+   "amber_id": 100802,
+   "comment": "仙人饶命！仙人饶命…求仙人网开一面，放我们兄弟一",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "仙人饶命！仙人饶命…求仙人网开一面，放我们兄弟一条生路，仙人饶命，仙人饶命…",
+   "role": "李丁",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "仙人饶命！仙人饶命…求仙人网开一面，放我们兄弟一条生路，仙人饶命，仙人饶命…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "你，你…你是谁？怎么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "明明是我们在提问…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "啊！您能在这绝云间安全行走…我知道了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "您一定是…仙使吧！是仙人派您来解救我兄弟的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个人到底在说什么呀…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "仙使慈悲，求仙使搭救！我们两兄弟只因实在无钱供养家里，又听人说，琥牢山中的琥珀藏有宝物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "一时间犯了糊涂，只想从山中琥珀里寻得几件宝物，卖了钱，再回去接济家里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "我们<color=#00E1FFFF>顺着山路</color>一路往上，但不曾想，我兄弟李当就突然被琥珀给…给吃了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "我一路奔逃到了这里，细细想来，只怕是我们冲撞了仙家府邸，这是仙人下的惩诫…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "我不知道如何搭救我兄弟，只能在此求仙人开恩…恳求许久，才等来了二位仙使…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "仙使？我们不是什么仙使，我们也是来找仙人的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "不，不不不，你们肯定是仙使，你们肯定是仙使！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "李当被关在山里不知道哪个琥珀里面，求仙使慈悲，求仙使搭救…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧…我去看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "好，好！谢谢仙使慈悲，我等以后再也不敢了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "本仙知道了，此后莫再犯糊涂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇…你还真的入戏了，而且还挺有「仙使」气势的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "谢谢仙使，谢谢仙使，我等以后再也不敢了…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好吧…我去看看。",
+     "options": [
+      "好吧…我去看看。",
+      "本仙知道了，此后莫再犯糊涂。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100804,
+   "comment": "敲碎山路旁的琥珀救人",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100805,
+   "comment": "与李当对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 734.41,
+   "y": 385.23
+  },
+  {
+   "type": "talk",
+   "amber_id": 100806,
+   "comment": "与李丁、李当对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "谢谢仙使，谢谢仙使救我兄弟。",
+   "role": "李丁",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "谢谢仙使，谢谢仙使救我兄弟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们见过仙人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "啊？我们…我们也只是听说，这琥牢山是仙人府邸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "但我们这种凡夫俗子，自然是无缘得见仙人的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "不过您贵为仙使，肯定与我们不同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "啊，对了，可不能再叨扰仙府，我们这就下山，谢谢仙使…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李当",
+     "text": "谢谢仙使…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…要是我们真是什么「仙使」就好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "总感觉，这位仙人的脾气不太好呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过我们也没有做什么坏事，应该也不会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "擅扰山门，又私放受诫贼人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "无知凡众，还不速速前来领诫！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "擅扰山门，又私放受诫贼人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "无知凡众，还不速速前来领诫！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "我都听我兄弟说了，谢谢你们，谢谢你们搭救我兄弟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "唉，我们也是迫不得已，实在是无钱供养家庭，又听人说，琥牢山上的琥珀中藏有宝物…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李当",
+     "text": "我们就鬼迷心窍，偷偷上山，想从琥珀里寻得几件宝物，拿回去卖点钱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李当",
+     "text": "结果…您也看到了，仙人对我施以惩诫，我就被琥珀给吞了下去，如果没你们搭救，还不知道什么时候能出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "还好仙人慈悲，派下你们这两位仙使搭救…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "仙，仙使？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "是啊，我刚在山上祈祷，你们就搭救了我兄弟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李当",
+     "text": "你们一定是仙人派下来的仙使。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "本仙知道了，此后莫再犯糊涂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…呜哇，你怎么入戏这么快，不过…确实挺有「仙使」气势的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "是，是，我们兄弟受教了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "蒙仙使搭救，我们兄弟以后一定痛改前非，去寻个正路赚钱，哪怕是去码头卖点力气，也是个说法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李丁",
+     "text": "啊，对了，可不能再叨扰仙府，我们这就下山，谢谢仙使…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "李当",
+     "text": "谢谢仙使…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…要是我们真是什么「仙使」就好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "总感觉，这位仙人的脾气不太好呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过我们也没有做什么坏事，应该也不会…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "仙，仙使？",
+     "options": [
+      "仙，仙使？",
+      "本仙知道了，此后莫再犯糊涂。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 100807,
+   "comment": "面见「理水叠山真君」",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…不仅闯入「琥牢山」，毁坏山上琥珀，还擅放了正受诫的贼人。",
+   "role": "接笏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "…不仅闯入「琥牢山」，毁坏山上琥珀，还擅放了正受诫的贼人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "这帮贼人确是不晓仙威，但你们，也同样无礼至极。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜啊！我们，我们是有理由的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请看这个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "…「百无禁忌箓」，没想到世间还有此物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是削月筑阳真君让我们来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "削月筑阳真君…他托凡人带口信？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "哦？这是「百无禁忌箓」？世间居然还有此物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "昔日帝君铸此神箓，赐予凡人，本就数量稀少，千百年来也散失得差不多了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "你们先陈明详情吧，我会听你们说的，稍后我会查证。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "璃月港也并不远在天边，若有虚言，也骗不过我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "帝君…遇刺了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "还是在「请仙典仪」上？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "璃月…凡间…谁敢如此！不…这世上又有多少力量，能刺杀帝君？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "我等众仙遵帝君律令，护佑璃月。因人间兴盛，逐步退于山野，这本是对凡人的好意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "但如今…帝君…帝君…唉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "旅者，你述之事我已知晓。削月筑阳真君延请我等的意思，也已经很明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "待我将此山之事稍作处理，就去会见众仙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "话说，那些琥珀是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我知道！一定是这位仙人的仙力啦，就和小说里写的一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "羽毛就能化为草木，唾液也能化为瀑流。这些琥珀，一定也是类似的形成原理！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "类似「燕窝」的原理吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…呃，有点恶心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "…这又是什么说法。这些琥珀，来自于我植下的花，名叫「踱山葵」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "它本身大部分隐于地下，若被踩到，就会生出琥珀，将入侵者包裹在其中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "我归隐到此处后，为了山门清静，将它种植在四周，这些年为我挡了不少滋扰，不过，也关了许多莫名的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以，这些「琥珀」，其实都是…活的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "正是如此。所以，若我离开此山，只怕害了无辜性命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "接笏",
+     "text": "我稍作处理后，就会动身。你们自行速速离去吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "请看这个…",
+     "options": [
+      "请看这个…",
+      "是削月筑阳真君让我们来…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "类似「燕窝」的原理吗？",
+     "options": [
+      "类似「燕窝」的原理吗？",
+      "…呃，有点恶心。"
+     ]
+    }
+   ]
+  }
+ ]
+}

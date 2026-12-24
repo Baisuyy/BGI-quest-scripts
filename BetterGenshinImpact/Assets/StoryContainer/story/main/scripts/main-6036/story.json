@@ -1,0 +1,49 @@
+{
+ "id": "main-6036",
+ "name": "6036 虚空劫灰往世书",
+ "desc": "空月之歌 第十幕·道成千壑，因果异灭 · 5 段 94 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第十幕-道成千壑，因果异灭/6036-虚空劫灰往世书",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6036/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往赤王陵入口处 → 前往赤王陵入口处",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6036/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与众人对话 → 潜入净善宫",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6036/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] (test)废弃 → 潜入净善宫",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6036/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 与「富人」对话 → 与「富人」对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6036/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 前往喀万驿 → 前往喀万驿",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

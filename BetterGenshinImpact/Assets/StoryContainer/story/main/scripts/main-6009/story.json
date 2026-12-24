@@ -1,0 +1,22 @@
+{
+ "id": "main-6009",
+ "name": "6009 曾有人追猎月亮",
+ "desc": "空月之歌 第二幕·尘与灯的挽歌 · 2 段 168 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第二幕-尘与灯的挽歌/6009-曾有人追猎月亮",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6009/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前去查看「执灯人」的状况 → 借助灯光，穿过鬼影区域",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6009/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 帮助菲林斯 → 找辛查询问情况",
+   "optional": true
+  }
+ ]
+}

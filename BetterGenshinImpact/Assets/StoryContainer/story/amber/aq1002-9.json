@@ -1,0 +1,947 @@
+{
+ "id": "aq1002-9",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 9,
+ "name": "为了没有眼泪的明天 · 追逐暗影",
+ "desc": "迪卢克带来的人正是骑士团的琴，众人一番交谈，发觉窃取天空之琴的是「愚人众」。为了拯救特瓦林，你们必须取回天空之琴。",
+ "count": 61,
+ "holds": 12,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 2010102,
+   "comment": "盘问守卫以获得线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010103,
+   "comment": "盘问守卫以获得线索",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哇啊…不要吃我！——呃，你们…是人类？",
+   "role": "「愚人众」守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "哇啊…不要吃我！——呃，你们…是人类？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "一整层的防御…都被突破了…我还以为是「深渊教团」的怪物攻来了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们是来取天空之琴的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "你，你们怎么知道「天空之琴」在这里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们是来取你性命的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "咿——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "不要这样…！我有珍贵的情报要坦白！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "其实我们把蒙德的至宝，「天空之琴」，藏在这座遗迹深处。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "存放圣物的地方是上锁的，你们要找钥匙的话…往前走吧，不要找我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "钥匙不知道是在哪位先遣队员手里…但总之你可以去房间里找他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是个被吓破胆了的人呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "哼…你，你们好自为之吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "我们「愚人众」在蒙德…可是有「执行官」坐镇的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「愚人众」守卫",
+     "text": "「女士」大人会找到你们，把你们吊起来折磨——到那时可不要连累我啊！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们是来取天空之琴的。",
+     "options": [
+      "我们是来取天空之琴的。",
+      "我们是来取你性命的。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 2010104,
+   "comment": "(test)踩中1号触发器",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010105,
+   "comment": "(test)与1号房NPC对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你…你们是什么人，你们要干什么！啊啊啊！",
+   "role": "「胆小」的守卫"
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010111,
+   "comment": "(test)与NPC交涉破裂-战斗前触发",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "text": "呵呵……",
+   "role": "「胆小」的守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "呵呵……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "我受够了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "我也是至冬国光荣的一员，我是不会屈服的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010114,
+   "comment": "(test)踩中2号触发器",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "好吧！我也实在没办法…",
+   "role": "「胆小」的守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "好吧！我也实在没办法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "作为守卫，我放过你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "<color=#00E1FFFF>钥匙</color>在这里…从大厅继续往前走就是了，可别说是我给你的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010115,
+   "comment": "(test)与2号房NPC对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你…你们是什么人，怎么混进来的？！",
+   "role": "「贪婪」的守卫"
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010121,
+   "comment": "(test)与NPC2交涉破裂-战斗前触发",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010124,
+   "comment": "(test)踩中3号触发器",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "嗯……",
+   "role": "「贪婪」的守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "嗯……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "好吧！你们的好意我也不会拒绝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "钥匙在这里…从大厅继续往前走就是了，可别说是我给你的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010131,
+   "comment": "(test)与NPC3交涉破裂-战斗前触发",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010134,
+   "comment": "(test)踩中4号触发器",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010136,
+   "comment": "(test)踩中5号触发器",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010138,
+   "comment": "(test)踩中6号触发器",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010141,
+   "comment": "深入愚人众藏身地寻找钥匙",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010142,
+   "comment": "打开紧闭的大门",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010143,
+   "comment": "进入存放圣物的地方",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010145,
+   "comment": "(test)1号房间-交涉成功、获得钥匙任务标记",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010146,
+   "comment": "(test)1号房间-战斗成功、获得钥匙任务标记",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗成功"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010147,
+   "comment": "(test)2号房间-交涉成功、获得钥匙任务标记",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010148,
+   "comment": "(test)2号房间-战斗成功、获得钥匙任务标记",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗成功"
+  },
+  {
+   "type": "collect",
+   "amber_id": 2010152,
+   "comment": "取得天空之琴",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "取得"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010151,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "说起来，刚才那个人，消失不见了…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，刚才那个人，消失不见了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「女士」会制裁你们…蒙德的诗人会用你们的下场，编写令孩童无眠的梦魇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说得很凶狠但还是跑路了呢。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 2010100,
+   "comment": "(test)判断玩家回到大世界 把酒馆里得人搞出来",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010101,
+   "comment": "进入愚人众的藏身地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010106,
+   "comment": "(test)对NPC威胁",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "投降吧，没人会来帮你的。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "投降吧，没人会来帮你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "其他守卫都被打倒了吗？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 2010107,
+   "comment": "(test)对NPC贿赂",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010108,
+   "comment": "(test)对NPC宣战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "没什么可多说的，看招!",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没什么可多说的，看招!",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "哇…就这样开打了吗！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 2010109,
+   "comment": "(test)与NPC交涉成功-返回",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "唔……",
+   "role": "「胆小」的守卫"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010110,
+   "comment": "(test)与NPC交涉失败-返回",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "好吧！我也实在没办法…",
+   "role": "「胆小」的守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "好吧！我也实在没办法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "作为守卫，我放过你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "但可惜，钥匙不在我这里。你们还是去找下一个人看看吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010112,
+   "comment": "(test)与NPC交涉失败-战斗环",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010113,
+   "comment": "(test)一号房间-完成标记任务",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我也是至冬国光荣的一员，我是不会屈服的！",
+   "role": "「胆小」的守卫"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010116,
+   "comment": "(test)对NPC2威胁",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010117,
+   "comment": "(test)对NPC2贿赂",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我们是蒙冬友爱协会的亲善大使。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们是蒙冬友爱协会的亲善大使。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "你们来这里要做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "来借天空之琴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "…太可疑了吧，就不能用好一点的借口来骗我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "当然是来做一些…亲善的事了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "哦？呵呵，我们可以细谈一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "来调查你的贪污行为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "岂有此理！哪里冒出来的小鬼，把我当傻子吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "那么，你们打算怎么来「借」呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "这个…还有这种协会吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "你们是为了天空之琴来的吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "你们是为了天空之琴来的吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "来借天空之琴。",
+     "options": [
+      "来借天空之琴。",
+      "当然是来做一些…亲善的事了。",
+      "来调查你的贪污行为。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010118,
+   "comment": "(test)对NPC2宣战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "没什么可多说的，你投降吧。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没什么可多说的，你投降吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "哼…我可不吃这一套！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 2010119,
+   "comment": "(test)与NPC2交涉成功-返回",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "唔…",
+   "role": "「贪婪」的守卫"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010120,
+   "comment": "(test)与NPC2交涉失败-返回",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "嗯……",
+   "role": "「贪婪」的守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "嗯……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "好吧！你们的好意我也不会拒绝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "作为守卫，我放过你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "但可惜，钥匙不在我这里。你们还是去找下一个人看看吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010122,
+   "comment": "(test)与NPC2交涉失败-战斗环",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "text": "呵呵……",
+   "role": "「贪婪」的守卫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "呵呵……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "小鬼，真是把我看扁了啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「贪婪」的守卫",
+     "text": "至冬国的意志如冰一般坚硬，我是不会屈服的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010123,
+   "comment": "(test)2号房间-完成标记任务",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "至冬国的意志如冰一般坚硬，我是不会屈服的！",
+   "role": "「贪婪」的守卫"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010125,
+   "comment": "(test)与3号房NPC对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010126,
+   "comment": "(test)对NPC3威胁",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010127,
+   "comment": "(test)对NPC3贿赂",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010128,
+   "comment": "(test)对NPC3宣战",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010129,
+   "comment": "(test)与NPC3交涉成功-返回",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010130,
+   "comment": "(test)与NPC3交涉失败-返回",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回"
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010132,
+   "comment": "(test)与NPC3交涉失败-战斗环",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010133,
+   "comment": "(test)3号房间-完成标记任务",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010135,
+   "comment": "(test)4号房间-战斗环&标记任务",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010137,
+   "comment": "(test)5号房间-战斗环&标记任务",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010139,
+   "comment": "(test)6号房间-战斗环&标记任务",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗"
+  },
+  {
+   "type": "move",
+   "amber_id": 2010140,
+   "comment": "(test)进度记录-三次记录",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010144,
+   "comment": "(test)来自关卡的开门回调-销毁钥匙",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 2010149,
+   "comment": "(test)3号房间-交涉成功、获得钥匙任务标记",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 2010150,
+   "comment": "(test)3号房间-战斗成功、获得钥匙任务标记",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗成功"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010153,
+   "comment": "没错，都被我打倒了。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "没错，都被我打倒了。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没错，都被我打倒了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "什么？！我…我不怕，先遣队的「债务处理人」会来支援我的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010154,
+   "comment": "他们突然有急事回至冬国。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "他们突然有急事回至冬国。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们突然有急事回至冬国。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「胆小」的守卫",
+     "text": "什么？！我…我不怕，先遣队的「债务处理人」会来支援我的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010155,
+   "comment": "他也被我顺手解决了。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "他也被我顺手解决了。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010156,
+   "comment": "别指望了，根本没见这个人。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "别指望了，根本没见这个人。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010157,
+   "comment": "他在猫尾酒馆喝酒啊。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "他在猫尾酒馆喝酒啊。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010158,
+   "comment": "事成之后，五十万摩拉？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "事成之后，五十万摩拉？",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010159,
+   "comment": "我们会向蒙冬友爱协会引荐你。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我们会向蒙冬友爱协会引荐你。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 2010160,
+   "comment": "这个苹果给你吃？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这个苹果给你吃？",
+   "role": "旅人"
+  }
+ ]
+}

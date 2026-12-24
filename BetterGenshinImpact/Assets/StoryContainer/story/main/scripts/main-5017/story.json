@@ -1,0 +1,29 @@
+{
+ "id": "main-5017",
+ "name": "5017 摇曳灯火一分为二",
+ "desc": "第五章 第三幕·镜与谜烟的彼方 · 3 段 184 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第三幕-镜与谜烟的彼方/5017-摇曳灯火一分为二",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5017/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 去旅馆外看看 → 前往竞技场",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5017/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往「回声之子」 → 返回「回声之子」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5017/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 一段时间前的野外 → 与茜特菈莉对话",
+   "optional": true
+  }
+ ]
+}

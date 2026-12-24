@@ -1,0 +1,13 @@
+{
+  "info": {
+    "name": "示例：蒙德三站",
+    "region": "蒙德",
+    "note": "点位取自路网节点，只作格式示范。换成自己的剧情 JSON 即可：steps 里写 move / wait / talk，或者直接给一个 positions 数组。"
+  },
+  "steps": [
+    { "type": "move", "x": 2479.0, "y": -880.0, "comment": "蒙德城东" },
+    { "type": "wait", "task_text": "前往", "timeout_sec": 6, "optional": true },
+    { "type": "move", "x": 2865.0, "y": -684.0, "comment": "城北高地" },
+    { "type": "move", "x": 2414.0, "y": -421.0, "comment": "望风角" }
+  ]
+}

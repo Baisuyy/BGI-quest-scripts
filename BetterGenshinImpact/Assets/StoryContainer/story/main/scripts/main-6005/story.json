@@ -1,0 +1,22 @@
+{
+ "id": "main-6005",
+ "name": "6005 阴燃",
+ "desc": "空月之歌 序奏·归途 · 2 段 178 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/序奏-归途/6005-阴燃",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6005/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往花羽会 → 与伊涅芙对话",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6005/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 监视卓新 → 观察入口情况",
+   "optional": true
+  }
+ ]
+}

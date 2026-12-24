@@ -1,0 +1,2731 @@
+{
+ "id": "aq1702-3",
+ "quest": "白夜似梦初醒",
+ "quest_id": 1702,
+ "act": 3,
+ "name": "白夜似梦初醒 · 仅此一着",
+ "desc": "从彩冰镇收集生之印回来后，奥黛塔接到了一份秘密汇报…",
+ "count": 33,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 701701,
+   "comment": "前往剧院后台商议",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "原来老地方说的是这里呀。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来老地方说的是这里呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "出什么事了？奥黛塔女士，你的脸色看起来很不好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "我们不在的时候，至冬堡的暗处流传着一个传闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "据说在<color=#FFCC33>车站</color>里有一位神秘的「接头人」，自称能够提供延续生命的服务。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "该不会——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有人盗用了生之印？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "太过分了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "这件事目前还有不少疑点。比如生之印真的能用来延续生命吗？薇斯纳不在，我们也没法确认。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "但生之印面临被挪用的风险，这是确凿无疑的。我不想把话说得太难听，但有些人真是什么都敢做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "和严冬计划那时候一样，有一群比强盗更可恶的家伙。他们躲在暗处，吮吸着这个国家的血。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "生之印是民众自发捐献的。他们甚至不知道用在何处，出于单纯的信任，就将这么宝贵的东西交给了我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "如果…如果生之印最终被别有用心的人挪用，实在难以向大家交代。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "想办法把那家伙抓出来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "嗯，就像我们之前默契配合过的那样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "不过，按照我听到的情报，这次的对手很谨慎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "他几乎只接待那些风烛残年的老人——也就是确切需要延续生命的那些人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "可是我们当中并没有…嗯？等等，我有个办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "看我干什么，需要我把社里的人叫来帮忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "不不不，叫人肯定来不及了。这时候就相信我吧，过来过来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "噔噔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这、这是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是精妙的化妆术…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "这里要不要再改进一下？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "要不要换个胡子造型？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好像还是刚刚那个更好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "这样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可以，这样很不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "我说，这么做真的能骗到那家伙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "最初我也有点怀疑，但现在我觉得好像真的可以。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "这就是我能做到的极限了。阿罗夏，剩下的就要看你表演了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "好吧，我找找感觉。先说好，我可没有表演经验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "咳——现在的年轻人真是没礼貌，见到老人家也不知道问个好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "通过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "非常好。接下来，我们得商量一下怎么应对接头人的盘问…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "这样应该就准备万全了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "阿罗夏？快点跟上来啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "年轻人，你见过健步如飞的老人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "等会儿再演也没关系，走。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "喂…你们真的是在帮我挑胡子，不是在玩对吗？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "要不要换个胡子造型？",
+     "options": [
+      "要不要换个胡子造型？",
+      "可以，这样很不错。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701732,
+   "comment": "前往车站",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9304.43,
+   "y": 281.67,
+   "text": "您好，尊敬的客人。请走这边，注意当心脚下安全。",
+   "role": "古卢霍夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "古卢霍夫",
+     "text": "您好，尊敬的客人。请走这边，注意当心脚下安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "古卢霍夫",
+     "text": "乘上这辆列车，就能到达您存放物品的保险库。到站后，会有其他工作人员迎接您。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701719,
+   "comment": "前往车站",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 9304.43,
+   "y": 281.67,
+   "text": "#（应该就是这附近了。在周围警戒，我来完成接头。得尽快根据线索把对方找出来。）",
+   "role": "阿罗夏"
+  },
+  {
+   "type": "move",
+   "amber_id": 701702,
+   "comment": "寻找接头人",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "x": 9304.43,
+   "y": 281.67,
+   "text": "这位老人家，你在找什么？",
+   "role": "阿瓦扎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "这位老人家，你在找什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "咳…我想摆脱…死亡的阴影。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "这很正常。每个人都惧怕死亡，惧怕躺在冰冷的棺材里，惧怕再也无法感知温度的虚无。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "不过，死亡并非绝对，也许我有办法帮你摆脱这种恐惧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "我听说…你能延续生命？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "当然，只是需要一些小小的代价。我们这边聊。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701703,
+   "comment": "伪装顾客与接头人联络",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 9246.5,
+   "y": 280.09,
+   "text": "老人家，在我接待的客人里，你算是比较机敏的一位。没什么波折，就跟我顺利接上了头。",
+   "role": "阿瓦扎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "老人家，在我接待的客人里，你算是比较机敏的一位。没什么波折，就跟我顺利接上了头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "看来你是一位靠谱的合作者，我们可以聊聊接下来的话题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "老人家，我注意到你在向我搭话之前，询问过不少人…你真的有好好了解关于我的情况吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "算了，看你一把年纪，搞不清楚倒也正常。我们先聊聊接下来的话题吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我说过，我有办法帮你延续生命，但是需要一点代价。你以前是做什么工作的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "#（出发前，和我商量过如何应对接头人的询问。记得这里的方案是…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "打猎…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "咳咳…年轻的时候，我靠打猎来养活自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "（原来是个猎人，看来他身上不会有多少存款…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "经商。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "哦，商人？你穿得可不太像。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "穿得那么豪华，生怕自己不被壁炉之家盯上？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "也是。那群人最近跟疯狗似的到处抓人，谨慎点是对的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "接下来我们聊聊交易的事情吧，你也知道，我们要交易的东西是需要绝对保密的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "上头查得很严，万一要是被发现了，你有应对的办法吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "我上头有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "有人？哼…听着可不怎么靠谱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我和不少大人物打过交道，做事一样得谨小慎微，你的靠山能大到哪去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "过几天我就离开至冬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "离开至冬…不错，这是唯一安全的办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "看来你已经考虑过这个问题，不用我多说什么了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "最后一个问题。家里人知道你来这里吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "这取决于你的货是否有效。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "如果你的货有效果，我不会告诉他们我将积蓄给了你，不会有人找你的麻烦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "否则，我会带着他们一起追查你的下落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "（啧…看来是个很难缠的人。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "（不过大概这世界上的老头都一样倔，老爹临走前也非要我发誓不碰接手的钱，做个正直的人。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "（这么一看这家伙的胡子还有点像老爹…啧，我在想什么呢，我可没碰钱，我只是拿了点…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "孩子们已经不在了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "是吗？很抱歉听到这个，请节哀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "（很好，对付没孩子的老人能省不少麻烦。一个孤独的老头，没那么多精力追查我的下落。）",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "打猎…？",
+     "options": [
+      "打猎…？",
+      "经商。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我上头有人。",
+     "options": [
+      "我上头有人。",
+      "过几天我就离开至冬。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这取决于你的货是否有效。",
+     "options": [
+      "这取决于你的货是否有效。",
+      "孩子们已经不在了。"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "嗯，经过我的综合考量，你是个不错的交易对象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "跟我来，我们聊聊具体的交易细节。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701705,
+   "comment": "跟上接头人",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 9170.0,
+   "y": 242.0,
+   "text": "你也知道，这东西现在存在北国银行，想搞到并不容易。",
+   "role": "阿瓦扎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "你也知道，这东西现在存在北国银行，想搞到并不容易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "五百万摩拉。对你来说可能不是个小数字，但这是最低价了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "两千万摩拉。老人家，你既然当过商人，这点钱应该拿得出来吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "两天后我们在这里交易，你将摩拉带来，我会给你你想要的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "（差不多了。他看上去已经信任了我，这附近也没有逃跑的路线。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "嗯？你干什么？放开我——！！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701734,
+   "comment": "伪装顾客与接头人联络",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 9246.5,
+   "y": 280.09,
+   "text": "好大——地下居然有这么广阔的空间！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好大——地下居然有这么广阔的空间！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里有好多建筑欸，里面都是保险库吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "没错，不过我们的目标不在这儿。保险区域分为不同等级，这里只是初级区域。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我们要想办法进入最深处的保险库。那个地方安全级别最高，生之印肯定就存放在那里。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701716,
+   "comment": "伪装顾客与接头人联络",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 9246.5,
+   "y": 280.09,
+   "text": "聊天就先到这里吧。我突然想起来，还有个客户要见。",
+   "role": "阿瓦扎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "聊天就先到这里吧。我突然想起来，还有个客户要见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "明天我们再在这里碰面…咦，你怎么来了？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701704,
+   "comment": "追逐接头人",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 9318.61,
+   "y": 281.67,
+   "text": "站住！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "站住！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "看来逃无可逃了，犯人先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "居然早就在这里埋伏…太卑鄙了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "这并不卑鄙，先生。跟我们走吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701706,
+   "comment": "审问嫌犯",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "各位朋友，没必要闹得这么难看吧？",
+   "role": "阿瓦扎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "各位朋友，没必要闹得这么难看吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我看几位也都是有头有脸的人物。沃雅妮莎首席、奥黛塔女士…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我们各走各的路、各发各的财不好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "就是因为各走各路的人太多，有些事才总是没人去做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "说吧，从哪搞来的生之印？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "什么生之印？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我可没有那种东西，不要含血喷人。你们二话不说把我拐到这里，我是有权利向评议会提出抗议的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "看来还是死硬派。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "你们要干什么？刑讯逼供？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "我不是公职人员，只是一名普通的猎人。因此应该算不上刑讯逼供。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "把、把枪放下！杀人啦——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "嗯…刚刚我就觉得有些眼熟。这位先生，应该是在北国银行工作吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "我还挺擅长记别人长相的呢。虽然想不起确切的时间，但有一次我在北国银行寄存东西的时候，似乎是你接待的我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "有这回事吗？沃雅妮莎首席见过那么多人，应该是搞错了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "不会的。因为你刚刚呼救的时候，嗓音很嘹亮、很有特点。这更加印证了我的猜想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "隐瞒也没有意义，我们随时可以去北国银行查证。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "唉…我劝你们还是不要把事情捅到北国银行，这里面可是牵扯到一些大人物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "什么样的大人物？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "如果我说是执行官级别呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "北国银行的执行官…你是说「富人」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "这话听着没什么说服力。如果案件的规模真有这么大，他不会就这样单独行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "希望你配合，不会有下次了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我说，我说行了吧——这位朋友，把枪放下，我们有话好好说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "那天，我例行检查北国银行的出入库记录，发现保险库内的生之印数量和记录对不上，少了一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "那个保险库平时只有「富人」大人能够自由进出…我相信你们听到后也会得出和我相同的结论。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "既然连「富人」大人都将手伸向了生之印，我也想跟着捞一笔，所以才出来摸一摸销售渠道，没想到…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "这次看上去不像在说谎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "听上去他还没有正式开始贩售生之印，我们的损失还不算多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "不过没想到这件事关系到了「富人」…北国银行的行长，会私自挪用生之印吗？我想象不到他这么做的理由。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "或许真的有可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "很久以前，我曾经听罗莎琳提起过：「博士」做的实验五花八门，里面有不少关于生命的研究。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "许多人深受其害，但也有人从中受益，其中就包括「某位执行官同事」在内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你的意思是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "一种猜想。「博士」已经不在了，于是「那位执行官同事」将手伸向生之印，并不难理解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "的确是合理的推测。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "涉及到执行官，调查起来就没那么容易了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "是啊，至少需要得到陛下的同意。我们可以明天向她汇报，或者——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "女皇给过我自由出入至冬宫的权利，我去跟她说吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "嗯，既然这样，明天中午我们在老庭院餐厅碰面，再根据陛下的想法制定接下来的计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "这位犯人先由我们看管，以免打草惊蛇。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701707,
+   "comment": "向女皇说明情况",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这么晚来见我，遇到了什么重要的事情？",
+   "role": "安娜丝塔夏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "这么晚来见我，遇到了什么重要的事情？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "女皇、薇斯纳，听我说，生之印有危险——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "向冰之女皇与薇斯纳讲述了案犯的供述，特别是关于「富人」的部分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "一份有价值的汇报。你们抓到的犯人可以交给内务局处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "至于潘塔罗涅…以他的骄傲，不会参与这种事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "陛下这么说，肯定有她的理由。走吧走吧，我送你们出去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我们还没有正式和「富人」打过交道，因此确实没办法判断他的想法。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不过在评议会第一次见到「富人」的时候，我隐约感到有些熟悉…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "但这规则当真正确吗？居于高空的天理究竟是贤明还是昏聩？七神掌控了世界的大权，谁又来保证他们不会堕落？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那时候…那个人的气息…如果真的如我所想，潘塔罗涅恐怕对冰之女皇并没有太多忠诚和尊敬？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "还是放心不下吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有些担忧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没办法完全信任他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "嗯~看来你也有自己的理由。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "其实呢，我刚刚想起来，我有个东西寄存在北国银行，是时候去取了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "既然决定要过去，顺便看一眼放生之印的保险库，好像也不是什么大事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？你愿意帮我们一起调查吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "调查？我什么时候说要调查了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我懂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "只是「顺便」看一眼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，谢谢你啦薇斯纳，你人真好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "客气什么，生之印是我们一起带回来的，我也得确保它安然无恙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "走吧，去北国银行。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "有些担忧…",
+     "options": [
+      "有些担忧…",
+      "没办法完全信任他。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我懂。",
+     "options": [
+      "我懂。",
+      "只是「顺便」看一眼。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701708,
+   "comment": "前往北国银行",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 701709,
+   "comment": "与前台对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "好的，薇斯纳小姐，已收到您的取货申请。您看需要现在办理吗？",
+   "role": "兹梅伊娜",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "兹梅伊娜",
+     "text": "好的，薇斯纳小姐，已收到您的取货申请。您看需要现在办理吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "现在办理，我有急用。谢谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "兹梅伊娜",
+     "text": "了解。古卢霍夫，你过来一下——带薇斯纳小姐去保险库，取一下寄存的物品。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "古卢霍夫",
+     "text": "三位是一起的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "#这两位是我的朋友，还没在北国银行存过东西。我跟说你们这很安全，很想见识一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "古卢霍夫",
+     "text": "哈哈，那请两位务必随薇斯纳小姐一起，好好体验一下。我相信这次经历一定会成为你们将来选择北国银行的理由之一。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "古卢霍夫",
+     "text": "来，三位客人，这边请。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701717,
+   "comment": "前往保险库",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 701718,
+   "comment": "与薇斯纳对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 701720,
+   "comment": "乘坐银行地下火车",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 701721,
+   "comment": "乘坐银行地下火车",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（打开的盒子，里面似乎曾盛放过什么贵重的东西，但如今已空空如也。）",
+   "role": "奇怪的盒子与文件",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奇怪的盒子与文件",
+     "text": "（打开的盒子，里面似乎曾盛放过什么贵重的东西，但如今已空空如也。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇怪的盒子与文件",
+     "text": "■月■日，保管委托到期。未收到续费通知，已将保管物取出。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇怪的盒子与文件",
+     "text": "应潘塔罗涅先生要求，暂时将其存放在行长室中。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701722,
+   "comment": "跟随工作人员",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "text": "我说，能不能商量商量，放我一马？我还有不少积蓄…",
+   "role": "阿瓦扎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "我说，能不能商量商量，放我一马？我还有不少积蓄…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "商量商量？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "这样，二百万摩拉…不不，五百万摩拉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "嗯…就这么点…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "每人！每人五百万摩拉！再多我真的没有了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "每人五百万…原来这位先生这么富裕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "请您放心，我们肯定会如实上报的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿瓦扎",
+     "text": "别、不要啊——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡尔波夫",
+     "text": "请将您的权限卡放在这里。虽然您是大名人，但我们还是要按流程核实身份，不好意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "没事，严谨的流程正是我选择北国银行的理由。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "要刷两种卡耶，好严格…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡尔波夫",
+     "text": "权限审核通过，取出1074号保险箱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡尔波夫",
+     "text": "保险库管理员正在为您取出保管物，请几位在休息室内稍等一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "如果秘密通道还在，这附近应该能找到出口才对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我刚刚看了一圈，没发现什么可疑的地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "正所谓「没有不透风的墙」，我们再仔细找找看。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701724,
+   "comment": "寻找秘密通道",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 701725,
+   "comment": "寻找秘密通道",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "您好，薇斯纳小姐。您寄存在北国银行的物品送到了，我方便进来吗？",
+   "role": "卡尔波夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "卡尔波夫",
+     "text": "您好，薇斯纳小姐。您寄存在北国银行的物品送到了，我方便进来吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "请进。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡尔波夫",
+     "text": "感谢您信任并选择北国银行，请妥善保管您的物品，乘坐对应列车离——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好、好快！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "让我找找哦…有了！内部员工的权限卡和对讲机，拿着有备无患。走，我拉你们上秘密通道。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701736,
+   "comment": "潜入保险库",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 701726,
+   "comment": "潜入保险库",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "卡尔波夫，来交班了吗？",
+   "role": "拉多夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "拉多夫",
+     "text": "卡尔波夫，来交班了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "刚刚在和客户校对物品数量，正在赶来的路上，放心吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "遮掩过去了，继续前进吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701710,
+   "comment": "潜入保险库",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "接下来往这边走…咦，快躲起来，这里有人！",
+   "role": "薇斯纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "接下来往这边走…咦，快躲起来，这里有人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "马罗佐夫",
+     "text": "检查无误，可以离开了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "普斯托娃",
+     "text": "下班下班~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "接下来是把权限卡放在这里…权限不够？而且还需要两张高级权限卡？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "估计是接待我们的工作人员没有通过这里的资格，我们离最后的保险库一定很近了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "旁边的门开着，我们先进去找找看吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701727,
+   "comment": "潜入保险库",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 701735,
+   "comment": "潜入保险库",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 701728,
+   "comment": "潜入保险库",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "站住，你们是哪个部门的…不对！有入侵者！",
+   "role": "马罗佐夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "马罗佐夫",
+     "text": "站住，你们是哪个部门的…不对！有入侵者！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "动手！别给他呼叫援军的机会！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 701729,
+   "comment": "击败赶来的看守",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "text": "这样的事似乎没完没了。陛下明明刚刚惩处一批腐败官员，他们转头又继续…",
+   "role": "阿罗夏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "这样的事似乎没完没了。陛下明明刚刚惩处一批腐败官员，他们转头又继续…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "所以才需要由我们出面，有些人就得一直盯着。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 701711,
+   "comment": "潜入保险库",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这边这边。",
+   "role": "薇斯纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这边这边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "最后的保险库应该就在前面。我听潘塔罗涅说过，这附近有一间行长室，里面估计会有开启保险库的线索。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "在哪呢？哦哦，应该是这个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "记性不错啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "那么，薇斯纳小姐，你是否记得我说过的另一句话呢：来之前，最好向我打声招呼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸欸欸——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么巧，你也在这里呀？等等，你手里那个是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "生之印…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你、你真的在挪用生之印！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "不不，先等一下。他手里拿的并不能作为证据，那一枚属于他自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "抱歉，潘塔罗涅先生，我们收到了一些举报，说你有挪用生之印的嫌疑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "不奇怪。作为北国银行的掌舵人，我收过的举报可以堆满一间高级保管室。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "然而各位是否清楚，质疑声如此之多，为什么陛下还是会将收集生之印的工作交给北国银行？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "答案很简单，因为我们总是信守承诺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "在我成为执行官之前，至冬并不存在国有银行。经济命脉不在领导者手中，各方势力自行其是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "那时候人有人的规则，妖精有妖精的习惯。愚人众统一了这一切，建立了北国银行，于是我们有了更好的体系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "其后数百年，依靠这套体系积累下的信誉，我们度过了数次危机，包括今日要面对的窘迫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "我总是追寻更好的规则，又怎么会亲手背叛它呢？每个银行家都清楚，不付出本金，就不能享受回报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这份执念甚至高于生命…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "我认为你们理应比我更清楚这个道理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "人应当是财富与生命的主人。为此，需要将它们视作过程，而非结果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "说到底…活得不好看，比死更狼狈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "陛下认可你的骄傲，她也判定你会站在至冬这边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但是我们已经听说了，保险库里的生之印和入库数据对不上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "如果不是你，还有谁能挪用这些生之印呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "是啊，到底是谁能入侵被重重保护的北国银行不被发现？我守在这里，同样也想要一个答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "滴——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "看来我们很快就能知道真相了。嘘…小点声，不要打草惊蛇。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701712,
+   "comment": "跟随「富人」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "text": "这这这这是什么呀！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这这这这是什么呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它在吃生之印…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可恶，难道是死之执政派来干扰我们的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "不对。它身上的力量——这是生之执政的气息！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这家伙是生之执政派来的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "来源并不重要，各位。现在，我们有相同的麻烦了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 701713,
+   "comment": "击败神秘魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 701714,
+   "comment": "击败神秘魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "text": "真是奇怪——",
+   "role": "莱茵多特",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "真是奇怪——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "其他人都是一副可惜的表情，唯独你，安娜丝塔夏女皇，你似乎并没有什么波澜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "终于见面了，生之执政。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "还是叫你莱茵多特吧。见你一面，很不容易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "所以，潘塔罗涅，你想说什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "恕我直言，陛下。收集生之印对抗死亡——这看似美好的计划，恐怕存在着难以解决的矛盾。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "想要对抗死之执政，所需的生之印绝不会少。但如此大规模收集生之印，不可能不引起生之执政的警觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "这点在我的预料之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "哦？唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "好吧。我同意帮忙，若娜瓦女士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "不过嘛，和你不同，我在至冬还有很多熟人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "和以前一样，我就待在幕后，不主动露面，可以吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "…我明白了。生之印是明面上的计划，「生之执政」同样可以成为破局的关键。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "但想见到她并不容易，我们需要一个她无法回避的局面…既然如此，就让我为您的计划加把火吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "让「陛下在收集生之印」的消息借北国银行传到至冬各处，让或真或假的消息遍布街头巷尾，让她不得不出面解决。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "严冬计划的影响还未褪去。放出收集生之印的消息，民众也不会响应。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "如此也好，可以将影响降至最低。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "此事我无法断言，就像市场总有看不清的风向，也许他们比预想中更信任陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "话说回来，陛下有说服生之执政的筹码吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "不必担心。筹码早已备好，只等她现身了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "唉…我又何尝没有考虑到这种可能呢？若娜瓦和你们的矛盾越发激烈，你们肯定会想办法拉拢我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "所以我才放任失败的实验体销毁那些不该存在的东西，这样我就不必卷入其中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "你知道的，和你相见让我心情复杂，安娜丝塔夏女皇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "另外——现在我明白为什么若娜瓦不喜欢你了，你似乎总是在破坏我们的计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "既然没能避免和你们相见，那我也直说好了：无论你们开出多高的筹码，我都不可能帮你对抗若娜瓦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "这一点你我都心知肚明，我并没有准备把希望寄托在这种渺茫的事上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我所希望的…只是邀请你来至冬宫做客，我们聊聊，进行一些有限度的情报交换。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "单纯只是情报？感觉需要提防魔神瓦沙嘉另有所图…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "不过我有些好奇，瓦沙嘉能够给出什么样的情报呢？如果真的很有吸引力，答应她倒也不是不行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "有趣，你打算用什么情报来交换呢？无论是我，还是纳贝小姐，能引起我们兴趣的并不多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "我的手里有阿斯莫代的情报，我想你们会感兴趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "居然…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "…你见过阿斯莫代？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "没错，一个偶然的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "真是耐人寻味，亲爱的莱茵多特，她看上去不像在说谎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "难怪你这么有把握，安娜丝塔夏女皇，你确实说了一个我们很难拒绝的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "所以，你想从我们这里知道什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "既然你们对我的情报感兴趣，可以选择先答应我的邀约。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "机会难得，我必须再思考一下…什么问题能与我的情报价值对等。我们七天后见，如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "可以。不过…如果你的问题很不可理喻，我会拒绝回答。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "当然，如果这种情况发生，我们可以选择聊点别的，这是我最大的诚意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "看来条件的确不错，相当于她把主动权让给了我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "我也不希望这种情况发生，但愿我们能够对等交流，我不是个喜欢占便宜的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "那么，至冬国的女皇，我们七天后见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "看来交涉很顺利，陛下。向您道贺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…莱茵多特明确表示不会帮助女皇对抗若娜瓦，但女皇却执意邀约她到至冬宫做客，甚至主动提供情报…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（绕了一圈，似乎又回到了原点。难道莱茵多特手里真的有什么可以改变局势的关键情报？眼下似乎也只能相信女皇了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "众卿心中的诸多疑惑，就交给时间来解答吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜丝塔夏",
+     "text": "来自高天的傲慢将我等努力指为徒劳，但反抗绝非虚妄。起程，下一步计划要开始了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好些了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "嗯，也不知道是好事还是坏事啦，生之执政的力量被回收，但力量失控带来的痛苦也消失了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "比起这个——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "（当那个叫莱茵多特的女人将所有生之印归还时，我再次看到了陛下所有的那份。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "（是我的错觉吗？那份生之印中蕴藏的回忆，其实并非是一片空白…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "（在陛下的身后隐约可以见到一些光亮。难道说陛下偶尔也会停留，回望那些在暴雪中追随她的身影吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "没事啦，我们也回去吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 701731,
+   "comment": "离开北国银行",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  },
+  {
+   "type": "talk",
+   "amber_id": 701715,
+   "comment": "与众人聚餐",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#、派蒙，这里。",
+   "role": "阿罗夏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "#、派蒙，这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "大家都到齐啦——咦，达妮卡、薇斯纳，你们也在？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "来这里吃饭正好碰上了，你们聊，不用在意我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "人齐了，快和我们讲讲昨天晚上发生了什么吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "北国银行的地下传来了震耳欲聋的吼声，至冬堡像是地震了一样。随后生之印飘回了我们的身体里——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "今早评议会发出公告，说生之印已经完成了它的使命，于昨晚归还。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "损耗的部分，北国银行会协商怎么赔偿…看来不用我们再去一趟彩冰镇了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "出什么事了？你们没受伤吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "跟众人简单地讲述了昨晚发生的事情…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "没想到事情这么复杂，就连那位极其神秘的大人物都亲自现身了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "看来陛下早就知道收集生之印可能会引起她的警觉，所以才留了这样的后手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "不过薇斯纳小姐的力量被收走了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "叫我？不要紧啦，这力量本来也不属于我，就当是物归原主了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "薇斯纳小姐真洒脱，我要是也有这么好的心态就好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "是啊。接下来你们有什么计划？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "陛下既然说接下来还有安排，我会在愚人众那边待命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "我应该会回科洛列夫茨基剧团，事情告一段落，要好好准备接下来的演出了。阿罗夏，你呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "我也准备回凝露镇，雪停了，终于可以去打猎了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#我和暂时没什么事，可以在附近散散心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "唉…下次再见面又不知道是什么时候。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奥黛塔",
+     "text": "总会再见的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沃雅妮莎",
+     "text": "#这话可一点都安慰不到人！、派蒙，没什么事记得来看我的演出哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，放心吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿罗夏",
+     "text": "你们还住在旅馆吗？如果我碰到稀有的猎物，也给你们寄一点。至冬很冷，肉类能保存很久…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "看招！上当了吧达妮卡，你的烤肉排归我了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这些青菜是我送你的回礼，哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "有人跟你说过吗？你真胡闹和装胡闹的表情不太一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "失去力量不是什么好事吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "哼。追随陛下的人，会在意这点牺牲吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "在意是一码事，会不会因此难过是另一码事，再怎么说也是风仙一族传承上千年的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "…还好啦，亲爱的达妮卡，我没有那么脆弱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "似乎我来得正巧，没有错过这个话题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "潘塔罗涅先生，你怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "来归还你寄存在北国银行的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "我不是已经取走了吗？虽然过程有点曲折…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "不是指你通过正规渠道寄存的那些，而是这个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "这是…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "通过分离生之执政的力量制作的明灯，由北国银行代为保管，用来收集生之印。现在，我将它归还给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "我说过，我们总是信守承诺。当然，也要感谢那位不拘小节的生之执政。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "她似乎并不会细究力量是否完整回收，只要我们不再大规模收集生之印。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "真是一份意外之喜，多谢，潘塔罗涅先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "不必谢我，一切都是陛下的安排。她说虽然你并不喜欢使用这份力量，但还是留下一些当做陪伴吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "朝夕相处的事物一旦失去，难免会感到怅然。北国银行的委托就此告结，再见，各位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "不留下来一起吃点儿？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "不必了…这里的菜不合我的口味。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "好吧，不管怎么说，多谢你将它交给我，如果能把你们地下闲置的车借我开两天就更好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「富人」",
+     "text": "你的信誉不足以支持我们做这样的交易，在我活着的时候大概是没可能了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达妮卡",
+     "text": "可喜可贺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "没想到陛下连这种事都考虑到了。果然，陛下她…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇斯纳",
+     "text": "七天后，陛下就会和那个女人展开谈判，我相信陛下一定能够找到破局的办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "#、派蒙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这声音是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "林尼！还有琳妮特、菲米尼！好久不见啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "真的是你们啊。没想到这么巧，会在这里碰到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "你们好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "好久不见…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "来至冬以后，还没见过你们呢！你们最近还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "虽然很忙，但没什么大问题。这段时间我们与父亲大人，还有壁炉之家的其他同伴一起执行任务。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "要干的活儿不少，像是收集并整理各种情报、给想要叛逃的官员一点小惊喜等等。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "听上去就很辛苦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可以休息一下了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "嗯，父亲大人让我们休息几天，她去军械宫见「丑角」大人，商量接下来要做的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "你好，我要这个、这个、这个，还有这个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "菲米尼，你去盯一下她，不要让她点太多甜点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲米尼",
+     "text": "好的，我去看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琳妮特",
+     "text": "…哼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "你们呢，最近还顺利吗？适应至冬的气候了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "刚来的时候不太习惯，现在好多啦。你们呢？我记得你们大多数时间好像都在枫丹，那里可没有这么冷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "我的妹妹比较怕冷，我和菲米尼稍微好一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "你们吃过了吗？要不要一起吃点？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们刚吃完。嘿嘿，你们先吃，有机会再慢慢聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（连派蒙也能看出来林尼等人身上深深的疲惫。眼下确实不是叙旧的好时机，让他们先好好休息一下吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "也好，那我们先填饱肚子，下次再聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "林尼",
+     "text": "能在至冬再会是一件很开心的事，你们也多保重。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "听上去就很辛苦。",
+     "options": [
+      "听上去就很辛苦。",
+      "可以休息一下了吗？"
+     ]
+    }
+   ]
+  }
+ ]
+}

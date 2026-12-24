@@ -1,0 +1,15 @@
+{
+ "id": "main-6007",
+ "name": "6007 轰鸣与暗涌",
+ "desc": "空月之歌 第二幕·尘与灯的挽歌 · 1 段 24 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第二幕-尘与灯的挽歌/6007-轰鸣与暗涌",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6007/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往那夏镇 → 与奈芙尔分析已有情报",
+   "optional": true
+  }
+ ]
+}

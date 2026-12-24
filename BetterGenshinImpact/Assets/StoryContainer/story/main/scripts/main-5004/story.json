@@ -1,0 +1,15 @@
+{
+ "id": "main-5004",
+ "name": "5004 古名寻回之旅",
+ "desc": "第五章 第二幕·黑石湮落白石下 · 1 段 67 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第二幕-黑石湮落白石下/5004-古名寻回之旅",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5004/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「悬木人」部族 → 返回「悬木人」部族",
+   "optional": true
+  }
+ ]
+}

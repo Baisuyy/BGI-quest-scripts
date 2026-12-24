@@ -1,0 +1,22 @@
+{
+ "id": "main-8016",
+ "name": "8016 命运始动的钥匙",
+ "desc": "第五章 第六幕·你存在的时空 · 2 段 35 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-旅人章/第六幕-你存在的时空/8016-命运始动的钥匙",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-8016/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 在「沃陆之邦」附近巡逻 → 查看山洞的情况",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-8016/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往「烟谜主」进行支援 → 与茜特菈莉对话",
+   "optional": true
+  }
+ ]
+}

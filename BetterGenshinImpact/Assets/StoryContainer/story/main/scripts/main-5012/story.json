@@ -1,0 +1,66 @@
+{
+ "id": "main-5012",
+ "name": "5012 绝望高悬天之上",
+ "desc": "第五章 第四幕·命定将焚的虹光 · 8 段 588 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第四幕-命定将焚的虹光/5012-绝望高悬天之上",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 查看地图，选择支援地点 → 尝试寻找附近的幸存者",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往支援地点 → 前往支援地点",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 击败所有魔物 → 击败所有魔物",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 前往支援地点 → 查看地图，选择支援地点",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 前往支援地点 → 查看地图，选择支援地点",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 追逐深渊污染坠落的方向 → 查看地图，选择支援地点",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/07.json",
+   "map": "Teyvat",
+   "comment": "[7] 前往「回声之子」部族营地 → 与先行撤离的队伍会合",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5012/pathing/08.json",
+   "map": "Teyvat",
+   "comment": "[8] 前往「花羽会」 → 与朋友们交谈",
+   "optional": true
+  }
+ ]
+}

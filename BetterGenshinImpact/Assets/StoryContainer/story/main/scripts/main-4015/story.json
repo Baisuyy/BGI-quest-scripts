@@ -1,0 +1,29 @@
+{
+ "id": "main-4015",
+ "name": "4015 匿于日常之禁忌",
+ "desc": "第四章 第三幕·向深水中的晨星 · 3 段 274 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第三幕-向深水中的晨星/4015-匿于日常之禁忌",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4015/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 决定上午的安排 → 四处逛逛搜寻线索",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4015/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 四处逛逛搜寻线索 → 四处逛逛搜寻线索",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4015/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 四处逛逛搜寻线索 → 四处逛逛搜寻线索",
+   "optional": true
+  }
+ ]
+}

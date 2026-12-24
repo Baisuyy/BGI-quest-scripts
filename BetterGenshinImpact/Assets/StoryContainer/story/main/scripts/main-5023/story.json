@@ -1,0 +1,31 @@
+{
+ "id": "main-5023",
+ "name": "5023 正如日出日落",
+ "desc": "第五章 第五幕·炽烈的还魂诗 · 3 段 187 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第五幕-炽烈的还魂诗/5023-正如日出日落",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5023/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「流泉之众」 → 返回并继续参加宴会",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5023/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 沿路送卡齐娜回部族 → 去查看古名打造的情况",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5023/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 到营地外检查古名 → 到营地外检查古名",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

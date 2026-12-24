@@ -1,0 +1,447 @@
+{
+ "id": "aq1002-1",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 1,
+ "name": "为了没有眼泪的明天 · 阴影下的蒙德",
+ "desc": "在你们的努力下，蒙德的元素流动终于回归了正常，是时候回到蒙德，向琴回报你们的进展了。",
+ "count": 5,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 37001,
+   "comment": "回到蒙德城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37002,
+   "comment": "听听琴和神秘人的对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "咦？那不是琴团长吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？那不是琴团长吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她好像在和什么人说话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等她们说完，过去打个招呼吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "…所以，我们的态度就是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "若无法立刻剿灭作乱的魔龙，不如将蒙德的城防移交给「愚人众」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "蒙德的龙灾是可以处理的，只要让我们把那头野兽…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "「野兽」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "嗯？代理团长大人的意思是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "希望贵国的外交官能拿出更职业的态度来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "你们想「处理」蒙德的四风守护之一？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我不希望有人在西风骑士面前说这种疯话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "呵…呵呵呵…也没你说的那么疯吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "很好，今天的磋商到此为止。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "这次的成果就是「双方坦诚地交换了建设性的意见」，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安娜斯塔西娅",
+     "text": "我会…如实记录的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#啊，，你回来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "十分感谢你的协助，城市周围的元素循环终于安定了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "风魔龙上次袭击的余波，算是暂时告一段落了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "不过，使团那边施加的压力，也已经大到了很难无视的地步……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "使团？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是外交使团吗…来自璃月港吗？还是稻妻城？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是至冬国，在七神中信奉冰神的国家。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "他们的使者有个特殊的名字：愚人众——听说过么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，原来是「愚人众」。确实有听过！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，是那种不太好的名声呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我不认为直接杀死风魔龙是正确的行为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "而且，冰之神统率的「愚人众」，觊觎着风神眷属的力量…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "这件事本身就已经非常可疑了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "说到「力量」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#怎么了，？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有件东西想让骑士团看看…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "嗯？好，那我们就回骑士团总部吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "不要在…这种地方，谈论重要的事。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 37004,
+   "comment": "与琴一同回到骑士团总部",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37005,
+   "comment": "与琴对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是蕴含着某种力量的结晶…但，丽莎，你能分析它的构成吗？",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是蕴含着某种力量的结晶…但，丽莎，你能分析它的构成吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "嗯，我来看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "可以发现结晶内部有些污秽杂质，不过更进一步的研究就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "很抱歉，现在还得不出有用的结论。给我一点时间，我去禁书区找些资料吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "那么丽莎，之后的研究调查就交给你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "嗯，如果有什么进展，我会通知大家的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "不过嘛，不要太期待上古的文献能有什么帮助。而且——咿啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "呜…好痛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "结晶里的那种污秽杂质，稍稍靠近，就会让我感到刺痛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "是了，原来是这样啊…是与「神之眼」的互斥呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "那种污秽的力量，会和我们体内的元素之力相互排斥，纠缠相杀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "#不过，真是奇怪。明明也能使用元素之力，却不受影响呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "总之，这枚结晶还是让小可爱保管吧。放在我们手里也只是徒增疼痛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "小可爱？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "行，就这样办。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "…真是不可思议的现象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "你对这一切——对自己身上这些特殊的地方，有什么头绪吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……（主角摇头）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我想也是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#那么，。这是骑士团第二次的不情之请：",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "请接受西风骑士团荣誉骑士的爵位…与代理团长的谢意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……（主角微微惊讶）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "西风的…荣誉骑士？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……（琴点头）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "也请你再次帮助我们，寻找这些谜团的答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "魔龙的狂乱，与怪异的结晶…我想，这背后的答案一定关系着蒙德的和平。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "愿风擦拭你的双眼，让你看清真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "如果有什么最新发现，我们就在这里再会吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "小可爱？",
+     "options": [
+      "小可爱？",
+      "行，就这样办。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 37003,
+   "comment": "（过场演出）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

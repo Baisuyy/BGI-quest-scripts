@@ -1,0 +1,15 @@
+{
+ "id": "main-7014",
+ "name": "7014 唯沉默不受眷顾",
+ "desc": "第七章 第一幕·无神怜爱的雪国 · 1 段 49 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第一幕-无神怜爱的雪国/7014-唯沉默不受眷顾",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7014/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「科洛列夫茨基剧院」 → 前往「至冬皇都评议会」",
+   "optional": true
+  }
+ ]
+}

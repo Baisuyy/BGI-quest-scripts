@@ -1,0 +1,175 @@
+{
+ "id": "main-all-flow",
+ "name": "第六幕 全流程",
+ "desc": "第七章 第六幕·寄自彼岸的昨日 · 21 段 552 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第六幕-寄自彼岸的昨日/全流程-第六幕",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7023/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 回到至冬宫分享与更新情报 → 知晓女皇的权能",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7025/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往稻妻城 → 前往天守阁了解研究进展",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7025/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 出发前往清籁岛 → 暂时令原始雷元素力平静下来",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7025/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 返回天守阁 → 返回天守阁",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7026/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往须弥城 → 去净善宫见纳西妲",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7026/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与纳西妲同去判罚之钉的附近 → 与纳西妲同去判罚之钉的附近",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7026/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 将声音的线索带回须弥城 → 将声音的线索带回须弥城",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7026/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 前去使用「阿如」的力量 → 与纳西妲交谈",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往圣火竞技场 → 去拜访茜特菈莉",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往任意部族的曜石图腾柱 → 前往任意部族的曜石图腾柱",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往任意部族的曜石图腾柱 → 前往任意部族的曜石图腾柱",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 前往任意部族的曜石图腾柱 → 前往任意部族的曜石图腾柱",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 前往任意部族的曜石图腾柱 → 前往任意部族的曜石图腾柱",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 前往任意部族的曜石图腾柱 → 前往任意部族的曜石图腾柱",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/07.json",
+   "map": "Teyvat",
+   "comment": "[7] 准备启动驰轮车 → 准备启动驰轮车",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7027/08.json",
+   "map": "Teyvat",
+   "comment": "[8] 返回圣火竞技场 → 返回圣火竞技场",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7028/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往光芒汇聚之地 → 离开神之座，讨论现状",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7029/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往蒙德城 → 前往骑士团",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7029/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 赶赴龙脊雪山 → 观察丘丘人的行为，收集情报",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7029/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 返回骑士团分享侦察结果 → 返回骑士团分享侦察结果",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-all-flow/pathing/7029/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 前往龙脊雪山 → 完成「僭续试炼」",
+   "optional": true
+  }
+ ]
+}

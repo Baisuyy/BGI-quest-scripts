@@ -1,0 +1,24 @@
+{
+ "id": "main-6016",
+ "name": "6016 月之将坠",
+ "desc": "空月之歌 第八幕·真实之月 · 2 段 116 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第八幕-真实之月/6016-月之将坠",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6016/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与同伴们会合 → 返回战斗",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6016/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 击败「博士」 → 击败「博士」",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

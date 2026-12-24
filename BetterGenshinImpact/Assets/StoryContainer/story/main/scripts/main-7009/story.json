@@ -1,0 +1,22 @@
+{
+ "id": "main-7009",
+ "name": "7009 槲寄生",
+ "desc": "第七章 第二幕·死魂灵的夜曲 · 2 段 284 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第二幕-死魂灵的夜曲/7009-槲寄生",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7009/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 离开剧院 → 前往「女士」之墓",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7009/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 为「女士」表演舞蹈 → 与派蒙一起四处逛逛",
+   "optional": true
+  }
+ ]
+}

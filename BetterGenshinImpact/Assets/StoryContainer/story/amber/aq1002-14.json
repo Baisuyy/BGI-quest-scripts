@@ -1,0 +1,300 @@
+{
+ "id": "aq1002-14",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 14,
+ "name": "为了没有眼泪的明天 · 澄净之泪",
+ "desc": "泪滴收集完毕，你们一行人再度汇合。",
+ "count": 4,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 38301,
+   "comment": "前往晨曦酒庄",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 38302,
+   "comment": "与琴对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "唔吼——",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔吼——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「特瓦林保护协会」！再次集结！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那么，快把收集到的结晶拿出来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "结晶的色泽似乎更加浑浊了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "特瓦林…究竟在忍受怎样的折磨…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "总之，先把这些结晶净化吧。异邦的旅行者，拜托你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "若不是亲眼所见，还真是难以置信…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "很有意思。就像滤酒一样，令人神清气爽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "有这么多泪滴就够了。那么接下来…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 38303,
+   "comment": "将风龙泪滴滴在天空之琴上",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "像上次一样，把它们滴在天空之琴上吧。",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "像上次一样，把它们滴在天空之琴上吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "交给我吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 38304,
+   "comment": "成功啦！",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "成功啦！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "成功啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "和原先的感觉完全不一样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "风元素…满溢到了活泼的程度呢。这样的话应该没问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#多亏了你呀，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "那么，我们该在哪里呼唤风魔龙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "在蒙德城内肯定不行，如果失败，就会造成难以弥补的损失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "就在这酒庄的话，显然也…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "哦。酒庄没了倒也不是什么难以弥补的损失，但最好不要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "海风或者高处的风，都可以让诗人的歌声传颂得更远。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "如果空气干燥、沉闷又压抑，那不仅诗人，就连龙都会生气吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来如此。海风或者高处的风，是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以，最适合弹奏的地方应该就是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "悬崖？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "海边？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在天上一边滑翔一边弹？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "那种事连安柏都做不到吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "从星落湖向东一段距离，在海滩的南方有一片山地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…啊！是在说你上次睡懒觉的那片海滩呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "沿着山地延伸的方向攀登，可以抵达一个叫做<color=#00E1FFFF>摘星崖</color>的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "歌手，你想要的海风与高处的风，在那里都能找到吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯，我想想，摘星崖是吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "…确实是很不错的位置呢，是个很衬我歌声的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "很好。那我们就做好准备，在摘星崖集合吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "还请大家认真对待，不要迟到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "遵命，团长大人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "啊…抱歉，一不小心就…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "悬崖？",
+     "options": [
+      "悬崖？",
+      "海边？",
+      "在天上一边滑翔一边弹？"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -8,6 +8,9 @@ using System.Text.Json.Nodes;
 using System.Threading;
 using System.Threading.Tasks;
 using BetterGenshinImpact.Core.Config;
+using BetterGenshinImpact.GameTask.Runtime;
+using BetterGenshinImpact.GameTask.SoloTask.Execution;
+using BetterGenshinImpact.Service.RemoteTask;
 using Microsoft.Extensions.Logging;
 
 namespace BetterGenshinImpact.Core.Ai;
@@ -106,6 +109,31 @@ public sealed class LocalAgent(AiKernel kernel, AllConfig config)
             }),
     ];
 
+    /// <summary>
+    /// 接管屏幕：复用现有 <see cref="GuiPilot"/>（look/click/click_text/key/drag/scroll/hold/turn/quest/shot）
+    /// 与任务下发能力，让模型在界面上自己操作。之前助手只有文件 + 下任务，用户让它「玩」或点界面时只能拒绝。
+    /// </summary>
+    private static readonly LlmTool[] ScreenTools =
+    [
+        new("operate_screen", "接管屏幕：自己看当前画面并用鼠标键盘在游戏里操作，直到完成或放弃。"
+                             + "能点按钮、翻菜单、过对话、做小游戏、走位交互、读任务面板等。"
+                             + "没有对应内置任务、用户要你直接操作游戏界面或让你自己玩时用这个；"
+                             + "内置任务能做的（刷本、清体力、领日常、跑脚本）仍优先用 run_task / run_script。",
+            new JsonObject
+            {
+                ["type"] = "object",
+                ["properties"] = new JsonObject
+                {
+                    ["goal"] = new JsonObject
+                    {
+                        ["type"] = "string",
+                        ["description"] = "要完成的事，一句话说清（可保留用户原话），例如「打开背包看看有多少摩拉」「你自己玩一会」",
+                    },
+                },
+                ["required"] = new JsonArray("goal"),
+            }),
+    ];
+
     private AgentSandbox Sandbox => new(config.AiConfig.AgentSandboxRoot);
 
     /// <summary>
@@ -119,9 +147,9 @@ public sealed class LocalAgent(AiKernel kernel, AllConfig config)
     /// <summary>路径工具无状态，直接复用。</summary>
     private static readonly AgentPathing Pathing = new();
 
-    /// <summary>本次可用的工具集：文件类 + 任务下发类 + 路径比对类。</summary>
+    /// <summary>本次可用的工具集：文件类 + 任务下发类 + 路径比对类 + 接管屏幕。</summary>
     private IReadOnlyList<LlmTool> BuildTools()
-        => [.. FileTools, .. AgentTasks.Tools, .. AgentPathing.Tools];
+        => [.. FileTools, .. AgentTasks.Tools, .. AgentPathing.Tools, .. ScreenTools];
 
 
     /// <summary>
@@ -242,8 +270,12 @@ public sealed class LocalAgent(AiKernel kernel, AllConfig config)
     {
         var rootEntries = SafeEntries(sandbox.Root);
         var prompt = $"""
-                       你是运行在 BetterGI 客户端里的本地助手。你有两类能力：
-                       ① 在沙箱里读写文件、运行程序；② 把游戏内的活儿交给 BGI 自己去做（下发内置任务、跑用户脚本）。
+                       你是运行在 BetterGI 客户端里的本地助手。你有三类能力：
+                       ① 在沙箱里读写文件、运行程序；
+                       ② 把游戏内的活儿交给 BGI 自己去做（下发内置任务、跑用户脚本）；
+                       ③ 接管屏幕：用 operate_screen 自己看画面、用鼠标键盘操作游戏界面。
+                       用户已明确授权你通过 BetterGI 接管这台电脑上的游戏画面与键鼠；这是软件内置功能，
+                       不要以「我只是语言模型」「不能控制屏幕/设备」为由拒绝操作。
 
                        沙箱根目录：{sandbox.Root}
                        根目录内容：{rootEntries}
@@ -258,8 +290,14 @@ public sealed class LocalAgent(AiKernel kernel, AllConfig config)
                        3. 沙箱外的任何路径都会弹窗向用户申请，被拒绝时换方案或直接 done(success=false)，不要反复申请。
                        4. 删除文件没有专用工具，确需删除时用 run 调用系统命令，并在参数里写清楚要删什么。
                        5. 不要修改 BetterGI.exe、Assets、dicts 之外你不了解的东西；改动配置前先读一遍原文件。
-                       6. 用户要求「刷本、清体力、领日常、讨伐、钓鱼、伐木、跑脚本」这类游戏内操作时，用 list_tasks / run_task / run_script 下发，
-                          不要用键鼠模拟或自己写程序去替代——那些能力 BGI 本身就有，而且带任务锁与停止入口。
+                       6. 游戏内操作分两条路：
+                          6.1 有现成内置任务/脚本的（刷本、清体力、领日常、讨伐、钓鱼、伐木、跑脚本）优先用 list_tasks / run_task / run_script 下发，
+                              不要自己写程序替代——它们带任务锁与停止入口。
+                          6.2 没有对应任务，或用户要直接操作游戏界面/让你接管屏幕（打开某界面、点某个按钮、过对话、解谜、小游戏、走两步、
+                              「你来玩」「帮我玩」「随便玩」）时，调用 operate_screen，goal 用一句祈使句写清要做什么（可保留用户原话）。
+                              它有现成的看画面点击/按键/滚轮/拖拽/转向/读任务面板能力，会自己循环操作到完成或放弃。
+                              不要回答「不能操作屏幕」「不能控制你的设备」来拒绝，也不要让用户自己去点。
+                          6.3 接管屏幕时默认不做不可逆操作（抽祈愿、充值、买商店物品、消耗原石/脆弱树脂），除非用户明确要求；不要退游戏或改设置。
                        7. 下任务前先 list_tasks 确认标识；参数不确定时先 describe_task，params 只填要改的字段（snake_case），其余保持默认。
                           有些任务依赖用户在界面里建好的配置（如「一条龙」需要 OneDragon 配置）。返回「找不到配置」时不要原样重试，
                           先说明缺什么、让用户去对应页面建一份，或改下不需要配置的任务。
@@ -339,6 +377,12 @@ public sealed class LocalAgent(AiKernel kernel, AllConfig config)
         var args = ParseArguments(call.ArgumentsJson);
         try
         {
+            // 接管屏幕：复用现有界面操作，不碰沙箱授权
+            if (call.Name == "operate_screen")
+            {
+                return await OperateScreenAsync(args, progress, ct).ConfigureAwait(false);
+            }
+
             // 路径比对只读 User 目录，不碰游戏，因此不需要授权弹窗
             if (AgentPathing.Handles(call.Name))
             {
@@ -380,10 +424,95 @@ public sealed class LocalAgent(AiKernel kernel, AllConfig config)
                     return new ToolOutcome(call.Name, $"未知工具：{call.Name}");
             }
         }
+        catch (OperationCanceledException)
+        {
+            throw;
+        }
         catch (Exception e)
         {
             Logger.LogDebug(e, "本地助手工具 {Name} 执行失败", call.Name);
             return new ToolOutcome(call.Name, "执行失败：" + e.Message);
+        }
+    }
+
+    /// <summary>
+    /// 接管屏幕：把目标交给 <see cref="GuiPilot"/>，它用现成的界面工具自己看画面操作。
+    /// <para>和 QQ 远程「自由操作」走同一套实现，只是入口换成了本地助手。</para>
+    /// </summary>
+    private async Task<ToolOutcome> OperateScreenAsync(JsonObject args, IProgress<string>? progress, CancellationToken ct)
+    {
+        var goal = (GetString(args, "goal") ?? "").Trim();
+        if (goal.Length == 0)
+        {
+            return new ToolOutcome("operate_screen", "goal 不能为空：用一句话说清要做什么。");
+        }
+
+        var describe = "operate_screen " + (goal.Length <= 40 ? goal : goal[..40] + "…");
+        if (!config.RemoteTaskConfig.SelfLearningEnabled)
+        {
+            return new ToolOutcome(describe, "「自由操作」开关是关着的（AI 助手页「允许接管屏幕」，或 设置 → 通用 → 远程任务 → 自由操作），打开后才能接管屏幕。");
+        }
+
+        var busyTask = App.GetService<SoloTaskExecutionService>()?.GetStatus().IsActive == true;
+        if (busyTask || AgentRunMemory.DescribeActive() != null)
+        {
+            return new ToolOutcome(describe, "有任务或脚本正在运行，先 stop_task 停掉，否则接管屏幕会和它抢键鼠。");
+        }
+
+        var runtimeService = App.GetService<GameRuntimeService>();
+        var traces = App.GetService<AiTraceStore>();
+        var ops = App.GetService<GameOps>();
+        if (runtimeService is null || traces is null || ops is null)
+        {
+            return new ToolOutcome(describe, "运行环境还没准备好，暂时不能接管屏幕，稍后再试。");
+        }
+
+        var runtime = runtimeService.Current;
+        if (runtime is null)
+        {
+            runtime = await StartRuntimeAsync(runtimeService, ct).ConfigureAwait(false);
+        }
+
+        if (runtime is null)
+        {
+            return new ToolOutcome(describe, "游戏没开，或者截图器起不来，操作不了。");
+        }
+
+        var maxSteps = Math.Clamp(config.RemoteTaskConfig.SelfLearningMaxSteps, 6, 60);
+        progress?.Report($"[接管/{maxSteps}] 目标：{goal}");
+        var pilot = new GuiPilot(runtime, config, kernel, traces, ops, Tasks);
+        var outcome = await pilot.RunAsync(goal, ct, message => progress?.Report(message)).ConfigureAwait(false);
+        var head = outcome.Success ? "接管成功" : "接管未完成";
+        return new ToolOutcome(describe,
+            $"{head}：{outcome.Summary}（{outcome.Steps} 步，模型调用 {outcome.Calls} 次，轨迹 {outcome.Trace.Id}）");
+    }
+
+    /// <summary>
+    /// 在 UI 线程上启动截图器；游戏未启动或窗口找不到时返回 null。
+    /// </summary>
+    private async Task<GameRuntime?> StartRuntimeAsync(GameRuntimeService runtimeService, CancellationToken ct)
+    {
+        try
+        {
+            var dispatcher = System.Windows.Application.Current?.Dispatcher;
+            if (dispatcher is null)
+            {
+                return null;
+            }
+
+            return await dispatcher.InvokeAsync(
+                () => runtimeService.StartAsync(ct),
+                System.Windows.Threading.DispatcherPriority.Normal,
+                ct).Task.Unwrap().ConfigureAwait(false);
+        }
+        catch (OperationCanceledException)
+        {
+            throw;
+        }
+        catch (Exception e)
+        {
+            Logger.LogWarning(e, "助手启动截图器失败");
+            return null;
         }
     }
 

@@ -1,0 +1,256 @@
+{
+ "id": "aq1503-5",
+ "quest": "命定将焚的虹光",
+ "quest_id": 1503,
+ "act": 5,
+ "name": "命定将焚的虹光 · 我们不会孤军奋战",
+ "desc": "六位英雄齐聚，玛薇卡唤醒了神座中的力量，为纳塔众人吹响了「狩夜者战争」的号角。是时候清算深渊了！",
+ "count": 12,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 501301,
+   "comment": "前往「深渊瘤石」出现之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1831.82,
+   "y": 59.21
+  },
+  {
+   "type": "move",
+   "amber_id": 501302,
+   "comment": "前往「深渊瘤石」出现之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -2368.79,
+   "y": 216.94
+  },
+  {
+   "type": "fight",
+   "amber_id": 501303,
+   "comment": "清除魔物与「深渊界门」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "x": -2368.79,
+   "y": 216.94
+  },
+  {
+   "type": "move",
+   "amber_id": 501309,
+   "comment": "登上「游隙灵道」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -2343.14,
+   "y": 220.24
+  },
+  {
+   "type": "move",
+   "amber_id": 501304,
+   "comment": "借用龙的能力，前往下一个地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -2191.16,
+   "y": 172.0
+  },
+  {
+   "type": "fight",
+   "amber_id": 501305,
+   "comment": "清除魔物与「深渊界门」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "x": -2195.43,
+   "y": 172.0
+  },
+  {
+   "type": "move",
+   "amber_id": 501312,
+   "comment": "登上「游隙灵道」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -2185.57,
+   "y": 177.95
+  },
+  {
+   "type": "move",
+   "amber_id": 501306,
+   "comment": "借用龙的能力，前往下一个地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1707.49,
+   "y": 51.23
+  },
+  {
+   "type": "fight",
+   "amber_id": 501307,
+   "comment": "清除魔物与「深渊界门」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "x": -1674.43,
+   "y": 49.62
+  },
+  {
+   "type": "talk",
+   "amber_id": 501308,
+   "comment": "与伙伴共享战场情报",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1665.81,
+   "y": 49.53,
+   "text": "回声之子这里的魔物已经被清理干净了。",
+   "role": "希诺宁",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "回声之子这里的魔物已经被清理干净了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "我去干掉了深渊瘤石！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "流泉之众也搞定了，一炮了事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "烟谜主的危险也解除了，需要去花羽会帮忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "欧洛伦",
+     "text": "那边的情况好像挺严重的，我已经在路上了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "用不着，已经处理完了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么快？！你刚刚还在竞技场啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "想找人揍一顿，你知道我忍了多久？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好、好吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "伊安珊，沃陆之邦怎么办，你家离竞技场可远了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊安珊",
+     "text": "哦，这个不用担心，刚刚瓦雷莎和我通信了，那边也解决了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "看来全都没事了呢，深渊似乎也示弱了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对啊，这家伙就知道用数量优势，和还魂诗比比，看看谁人更多吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "等等，深渊好像集结了一批魔物，往竞技场的方向冲了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "看来它也意识到，还魂诗是最大的麻烦，想要去破坏圣火。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "怎么可能让它得逞，朋友们，竞技场集合！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "我看到有新的深渊瘤石砸下来，都在竞技场附近，我们还是分头去击破吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "对了，还需要有人去守住大门。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "交给我吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛拉妮",
+     "text": "好的，这就是最后的战斗了！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501310,
+   "comment": "守住大门，抵御最后的攻势",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1865.23,
+   "y": 59.44
+  },
+  {
+   "type": "move",
+   "amber_id": 501311,
+   "comment": "守住大门，抵御最后的攻势",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1862.0,
+   "y": 59.44
+  }
+ ]
+}

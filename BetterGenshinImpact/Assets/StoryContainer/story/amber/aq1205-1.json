@@ -1,0 +1,960 @@
+{
+ "id": "aq1205-1",
+ "quest": "风起鹤归",
+ "quest_id": 1205,
+ "act": 1,
+ "name": "风起鹤归 · 琼台玉阁",
+ "desc": "璃月港内最近流传着有关「重修群玉阁」的消息，到玉京台找凝光打听一下详情吧。",
+ "count": 7,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 1100901,
+   "comment": "前往玉京台听凝光演讲",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "今天召集诸位，是想宣布一件重要的事情。",
+   "role": "凝光",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "今天召集诸位，是想宣布一件重要的事情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "或许有人已听到过风声，最近我确实打算重修群玉阁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宏飞",
+     "text": "重修群玉阁？这可是个大工程…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昌贵",
+     "text": "坊间传闻确有其事啊，难怪前段时间建材价格飞涨…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "志成",
+     "text": "群玉阁对凝光大人意义非凡，如果能搭上这条线…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宏飞",
+     "text": "凝光大人，有什么需要我们帮忙的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "不必心急。前些日子消息传开后，有不少人通过各种渠道联系我，想要加入到这个工程中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "眼下我手里确实有几件事，想委托给诸位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "如今工程已经完成选址，各式建材准备妥当，但尚有三件至关重要的物品没有着落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "这三件物品，分别是「鸣霞浮生石」、「千奇核心」以及「仙家符箓」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昌贵",
+     "text": "这…恕我冒昧，除了浮生石外，后面两样我从未听说过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "规格够大的浮生石，才能冠以「鸣霞」之称，这是保证群玉阁能够升空的基础。千奇核心，则是群玉阁内机械结构的核心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "至于仙家符箓，它的效用是将机械装置与仙家术法有效结合，同样不可或缺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "虽是三样罕见之物，但以诸位的人脉和能力，找齐它们应该只是时间问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "兵贵神速，一切全看效率。我会以好价收购你们找来的材料。此外，前三位找齐材料的人，将得到一次向我提问的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "无论是什么问题，我都会回答。我相信，以此为报酬，必不会令各位失望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昌贵",
+     "text": "这东西虽然难找，但如果能问到璃月港明年的规划…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "志成",
+     "text": "那就是天价的生意了。谁从凝光大人那里问到消息，谁就掌握了先机…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宏飞",
+     "text": "哈哈，真是巧了！不久前我刚听说过有关浮生石的传闻。各位，恕不奉陪了，我先行一步！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昌贵",
+     "text": "可恶…我们也赶紧出发，不能被别人抢先了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "重修群玉阁…这么重要的事情，我们也去看看吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "方才我说的话，你们都听到了吧。如何？可有兴趣参与此事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的什么都可以问吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "只要是我知道的事，均可如实相告。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#（说不定可以问到关于你的事…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗？那我要问，凝光小姐是怎么经商的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样以后旅行，我们就再也不缺摩拉用啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "呵呵，当然可以。不过，传授多少心得，全看二位的表现了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "群玉阁重建一事占地较大，我将地址安排在黄金屋外的废弃矿场。收集到的材料，都送去那边吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "我另有要事，不能陪你们前往现场。你们到了那里，联系我的秘书就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凝光",
+     "text": "千万注意时间。难得的机会，可别被别人抢先了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "凝光小姐真是个大忙人呢…我们也快点出发吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#首先得先从玉京台离开…咦？你看，那边气氛好像有些微妙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "小姐，我看你风度翩翩、气质不凡，一看就是在这次重修群玉阁中独占鳌头的料。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "我们这里有关于那些材料的情报，来，咱们找个安静的地方说话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "不需要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "别这么说嘛。哎，别走啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "愣着干什么，还不快跟上！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿强",
+     "text": "是…是！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 1100905,
+   "comment": "跟随「情报商」打听消息",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "text": "重修群玉阁，这么重要的工作交给我们，我们也得上心才行。",
+   "role": "常丰"
+  },
+  {
+   "type": "talk",
+   "amber_id": 1100902,
+   "comment": "暗中观察情报商与陌生女子的争吵",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "嘿嘿，小姐，这次你终于没地方跑了吧。",
+   "role": "刀疤刘",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "嘿嘿，小姐，这次你终于没地方跑了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "放心，我们也不是什么坏人。出点钱就能换到宝贵的情报，大家谁都不亏嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿强",
+     "text": "老大，我总有种不好的感觉。你看她身上的气质明显和别人不同，头发也是白的，不像是普通人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "那又如何？好不容易遇见一只肥羊，不宰她一刀，咱们的赌债怎么还？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我说了，我不需要你们的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "如果你们刚刚没有听到，那我再重复最后一次。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "唉…小姐，你说你这么大一个人，怎么一点常识也没有啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "这不是你需不需要的问题，你只要乖乖地把钱拿出来，交给我们就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "别狡辩！你有钱，我看到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "你先去琉璃亭，点了满满一桌子菜，却只是稍微尝了尝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "然后又去新月轩、万民堂，把招牌菜全点了一遍，又是每样只吃一口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "如果不是富家千金小姐，哪来如此奢侈的习惯？既然你这么有钱，分我们一点怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "虽然师父叮嘱过，不要在璃月港里动手…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "算了。或许…这也是命吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿强",
+     "text": "老大，好像有点不太对劲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "怕什么，咱们卖情报又不犯法，她要是敢动手，咱们告她个倾家荡产！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就是他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这几个人在强买强卖。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "老郑",
+     "text": "哦？又是你们几个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "千岩军？千岩军怎么来了…是你干的？哼，多管闲事，信不信我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "老郑",
+     "text": "住口！还敢威胁别人是吧，跟我们走一趟！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "刀疤刘",
+     "text": "呵呵…大人别生气，您听我慢慢跟您解释…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "围住白发女子的流氓被千岩军带走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你没事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "放心，这样就没问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "…申鹤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "申鹤？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我的名字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#哦哦，原来你叫申鹤呀！我的名字是派蒙，这位是！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我听说过你们。刚刚，谢谢你们帮我解围。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "虽然我自己也能解决。据我判断，只要抓着那个人的脑袋敲三下地面，他应该就会服软。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇！不，不可以用那么暴力的办法啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里可是璃月港，要遵守璃月港的律法！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "律…法？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "申鹤没有听说过律法吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我确实没有听过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的假的，那你以前——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好像有什么声音…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "是我的肚子在响。因为没有吃饱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然这么坦率地承认了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，刚刚听那些人说，你到许多餐馆点菜，每样却只尝一口…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样肯定是吃不饱的吧！你有什么想吃的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "清心、琉璃百合、琉璃袋…这些是我平时吃的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这些都是药材…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "药材？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好像解释不通…不卜庐就在这附近吧，我们不如带申鹤去饱餐一顿好了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "毕竟吃饱了才有力气干活嘛！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "就是他们。",
+     "options": [
+      "就是他们。",
+      "这几个人在强买强卖。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你没事吧？",
+     "options": [
+      "你没事吧？",
+      "放心，这样就没问题了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 1100903,
+   "comment": "带申鹤前往不卜庐购买药材",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "两位是来抓药的吗？可还记得药方？",
+   "role": "阿桂",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿桂",
+     "text": "两位是来抓药的吗？可还记得药方？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "清心、琉璃百合、琉璃袋，各要半斤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿桂",
+     "text": "这是什么药方？简直是拿药当饭吃…给，这就是本店全部的存货了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "多谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真，真的在吃欸…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在众人震惊的目光中，申鹤将眼前的药材扫荡一空。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "不饿了，多谢款待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "味道如何…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的好吃吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "不好吃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "其味虽略带清香，但吃多了就只剩下苦、酸、涩。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那申鹤为什么宁愿吃这些，也不吃饭馆里的菜呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "要是我有很多摩拉的话，我肯定要去最高档的餐馆，点好多好多好吃的，一口气全部吃掉！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "因为我也不确定，以后自己会不会留在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "人间的饭菜固然美味，但若是我将来回归山野，对美食的回味反而会成为修炼的阻碍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "所以浅尝辄止，明白个中滋味便好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#回归山野…，不会错，这个人绝对是仙人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我的事暂且不提，两位接下来有什么打算？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对哦！差点忘了，我们可是来参加重修群玉阁比赛的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "耽、耽误太多时间，事情可就做不完了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "原来如此。那个比赛，我刚刚路过的时候也有所耳闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿…毕竟赢了的话，不管什么事情都可以问呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "申鹤也是来参赛的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "我确实是为重修群玉阁而来，不过此前并没有参赛的想法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "如今承蒙你们照顾，我也想助你们一臂之力。放心，并不需要什么回报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇…这怎么好意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过有仙人帮忙的话，事情应该会好办许多…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那我们就一起行动吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "随时欢迎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "那事不宜迟，眼下我有一个作战方案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好欸！申鹤提出来的方案，一定很厉害！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "厉不厉害我不太清楚，不过应该很有效。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "只要把排名比我们靠前的人全部干掉，我们就会成为第一名。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…不可以！怎么想都不可以吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "申鹤",
+     "text": "是吗？但我听说竞争本身就是相互倾轧、相互算计…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们可是要堂堂正正地拿下第一名！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「鸣霞浮生石」、「千奇核心」，还有「仙家符箓」…我们就按顺序找好了，首先是浮生石…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "我说怎么店外就能听到争论的声音，原来是你们来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "白术！你怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "凝光小姐要采购一批伤药，店里的药材不一定够用，所以我亲自过来筹备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦，凝光小姐要这么多伤药做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "我也不清楚，听说她要重建群玉阁，可能是工地上要用吧？总之是客人的隐私，我不便多问。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "她还从我这里借走了七七，不卜庐现在非常缺人，几位要不要留下来做份兼职？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不了不了，我们还有别的事情…说起来，白术见多识广，有没有听说过「鸣霞浮生石」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "是说群玉阁要用的那种吗？我记得《七臧山经》里提到过，鸣霞浮生石激活后可直上云霄，非常稀有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "有明文记载的鸣霞浮生石基本已经被开采完毕，皆是有主之物。比起我，飞云商会应该对此更为了解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来如此，那我们去飞云商会问问吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "谢谢你啦，白术！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "不客气，祝你们顺利。有什么需要的话，来不卜庐找我就好。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "味道如何…",
+     "options": [
+      "味道如何…",
+      "真的好吃吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那我们就一起行动吧。",
+     "options": [
+      "那我们就一起行动吧。",
+      "随时欢迎。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 1100907,
+   "comment": "眼下第一步，是修建群玉阁的底座。等浮生石到了，就",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "眼下第一步，是修建群玉阁的底座。等浮生石到了，就可以将浮生石安放在底座中…",
+   "role": "乐明"
+  },
+  {
+   "type": "talk",
+   "amber_id": 1100906,
+   "comment": "按照惯例，应该是玉衡星刻晴大人监工，不过刻晴大人",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "按照惯例，应该是玉衡星刻晴大人监工，不过刻晴大人最近似乎在忙别的事情…",
+   "role": "安顺"
+  },
+  {
+   "type": "talk",
+   "amber_id": 1100904,
+   "comment": "凝光小姐需要的伤药，未免有点太多了。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "凝光小姐需要的伤药，未免有点太多了。",
+   "role": "白术",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "凝光小姐需要的伤药，未免有点太多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "重修群玉阁原来是这么危险的事情吗？奇怪…",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "main-6035",
+ "name": "6035 妄念与真知的通天塔",
+ "desc": "空月之歌 第十幕·道成千壑，因果异灭 · 4 段 96 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第十幕-道成千壑，因果异灭/6035-妄念与真知的通天塔",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6035/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 在赤王陵内搜集所需材料 → 通过第二关挑战",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6035/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 通过第二关挑战 → 复盘棋局",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6035/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往国境线 → 前往国境线",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6035/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 及时休息，备战次日 → 及时休息，备战次日",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

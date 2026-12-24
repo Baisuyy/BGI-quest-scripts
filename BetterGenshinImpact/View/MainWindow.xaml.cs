@@ -13,6 +13,7 @@ using BetterGenshinImpact.Helpers.Ui;
 using BetterGenshinImpact.Service.Search;
 using BetterGenshinImpact.View.Behavior;
 using BetterGenshinImpact.View.Pages;
+using BetterGenshinImpact.View.Windows;
 using Wpf.Ui;
 using Wpf.Ui.Abstractions;
 using Wpf.Ui.Controls;
@@ -39,6 +40,13 @@ public partial class MainWindow : FluentWindow, INavigationWindow
     private const double TargetFps = 60.0;
 
     public MainWindowViewModel ViewModel { get; }
+
+    /// <summary>导航里的「剧情容器」是独立窗口，不开主窗口内的页面。</summary>
+    private void StoryContainerNavItem_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+    {
+        StoryContainerWindow.ShowOrActivate();
+        e.Handled = true;
+    }
 
     public MainWindow(MainWindowViewModel viewModel, INavigationService navigationService, ISnackbarService snackbarService)
     {

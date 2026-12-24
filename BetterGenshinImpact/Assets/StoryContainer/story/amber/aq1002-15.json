@@ -1,0 +1,271 @@
+{
+ "id": "aq1002-15",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 15,
+ "name": "为了没有眼泪的明天 · 与巨龙重逢",
+ "desc": "借助风龙泪滴的力量，天空之琴完全恢复了力量。净化风魔龙的准备已经完成。",
+ "count": 4,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 38402,
+   "comment": "前往摘星崖",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "哦，这下人都到齐了。",
+   "role": "迪卢克",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "哦，这下人都到齐了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个地方，风景真漂亮啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "和「命运的再会」这个主题很配吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那么，该准备开始了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "嗯，不论结果如何，至少已经看到了转机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "这段时间，整座蒙德城都背负了太多…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "只是到头来，解决问题的却是旅行者和一个歌手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "呵。骑士团勉强算是有些苦劳吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "好啦好啦。大家都站开一些——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "尘世间最好的吟游诗人，要开始拨动他的琴弦了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 38403,
+   "comment": "与温迪对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 38404,
+   "comment": "巴——温迪阁下，请注意保护好自己。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "巴——温迪阁下，请注意保护好自己。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "巴——温迪阁下，请注意保护好自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "哈哈…其实你不是现在才猜出那个身份的吧，琴？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "不过，谢谢你继续用这个名字叫我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "天空之琴怎么样了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "还能弹奏吗？…或者，还能用龙的泪滴修复吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "坏成这副样子的话…可能就没办法了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不能就这样放过深渊法师。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "没错，如果不能击败腐蚀的源头，就无法减轻特瓦林所受的痛苦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "特瓦林的情况很危险…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "但首先要让罪魁祸首付出代价。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "如果不能击败腐蚀的源头，就无法减轻特瓦林所受的痛苦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "那么，我召集侦察骑士来追踪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不必了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不久前我在四风守护的神庙遗迹，亲手斩杀过它的一只同类。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？！是什么时候…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "想要追踪那些怪物的话，可以借助我的情报网和手段。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "迪卢克…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "虽然讨厌骑士团，但会用自己的方式来守护蒙德呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "小派蒙的语气，突然变得溺爱了起来…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "哼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "总之，等我消息吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "我要让它们明白，不论深渊教团再怎么无法无天…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "在蒙德，有些事也是不可以做的。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不能就这样放过深渊法师。",
+     "options": [
+      "不能就这样放过深渊法师。",
+      "特瓦林的情况很危险…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 38406,
+   "comment": "（过场演出）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

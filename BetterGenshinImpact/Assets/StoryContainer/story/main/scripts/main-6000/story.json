@@ -1,0 +1,22 @@
+{
+ "id": "main-6000",
+ "name": "6000 月亮升起的地方",
+ "desc": "空月之歌 第一幕·雪浪与苍林之舞 · 2 段 229 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第一幕-雪浪与苍林之舞/6000-月亮升起的地方",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6000/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往挪德卡莱 → 前往「叮铃哐啷蛋卷工坊」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6000/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 离开「叮铃哐啷蛋卷工坊」 → 跟随菈乌玛",
+   "optional": true
+  }
+ ]
+}

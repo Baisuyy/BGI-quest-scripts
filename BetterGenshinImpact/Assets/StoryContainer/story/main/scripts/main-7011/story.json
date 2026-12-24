@@ -1,0 +1,56 @@
+{
+ "id": "main-7011",
+ "name": "7011 逆风向苦寒之北",
+ "desc": "第七章 第一幕·无神怜爱的雪国 · 6 段 251 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第一幕-无神怜爱的雪国/7011-逆风向苦寒之北",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7011/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与派蒙交谈 → 与派蒙交谈",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7011/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与派蒙交谈 → 与派蒙交谈",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7011/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 抵达至冬 → 寻找暂避风雪的场所",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7011/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 通过眼前的桥梁 → 寻找出去的道路",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7011/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 寻找出去的道路 → 与派蒙和「灰眸」交谈",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7011/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 与派蒙和「灰眸」交谈 → 与派蒙和「灰眸」交谈",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

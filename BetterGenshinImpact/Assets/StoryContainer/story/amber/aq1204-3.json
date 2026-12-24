@@ -1,0 +1,573 @@
+{
+ "id": "aq1204-3",
+ "quest": "千手百眼，天下人间",
+ "quest_id": 1204,
+ "act": 3,
+ "name": "千手百眼，天下人间 · 邪眼",
+ "desc": "作为反抗军救命稻草的「秘密武器」竟是邪眼，战友哲平的死使你难以抑制对愚人众的怒火…",
+ "count": 5,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 201501,
+   "comment": "与珊瑚宫心海对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#，哲平的情况还好吗？",
+   "role": "珊瑚宫心海",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "#，哲平的情况还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们都没有注意到…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "情况是突然恶化的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "…我已经下令，在军队中收缴所有邪眼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "绝大部分的人，虽然出现了生命力流失的现象，但情况还不严重。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "但也有少部分人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "五郎",
+     "text": "珊瑚宫大人，我打算单独开一个伤兵营，观察他们的情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "五郎",
+     "text": "将士们闹得很厉害，明知是邪眼，他们也打算用下去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "此事交给你来负责，我必须要去一趟前线。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "出了这么大的事情，军心一定会有所动摇。如果幕府军趁乱进攻，就功亏一篑了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "#，你有什么打算吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "去阻止愚人众的计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不行，太危险了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "锁国令还在继续，他们的邪眼应该是在稻妻生产的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "能够调动如此庞大的人力物力，背后必有本土势力支持。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "想要阻止他们，就只能捣毁他们生产邪眼的工厂。但那里一定有重兵把守…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不能让你冒这样的风险，至少带着军队一起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没时间了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "五郎",
+     "text": "珊瑚宫大人，我们收缴邪眼的时候很匆忙，应该瞒不过愚人众的眼线。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "五郎",
+     "text": "如果我们再花时间整顿军队，他们听到风声，一定会提前逃走。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "我知道…让我想想…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "在收缴邪眼的时候，我确实想过。工厂既要庞大，又必须隐蔽，还要邻近交通要道，保证原材料供应…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "符合这些条件的地方不多，再结合士兵们收到邪眼的地点推断，工厂很可能是在<color=#00E1FFFF>八酝岛</color>西南部的临海山崖。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "我不会阻止你，但你一定要小心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "我们失去了很多曾并肩作战的人，不想再失去你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们也走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？要去那个<color=#00E1FFFF>邪眼工厂</color>吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗？真的不再考虑一下吗？好吧…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们都没有注意到…",
+     "options": [
+      "我们都没有注意到…",
+      "情况是突然恶化的。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201502,
+   "comment": "寻找邪眼的制造地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 201503,
+   "comment": "进入邪眼生产工厂",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 201504,
+   "comment": "找出工厂内的幕后黑手",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 201505,
+   "comment": "找出工厂内的幕后黑手",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "没想到你们能找到这里来，做得不错嘛。",
+   "role": "「散兵」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "没想到你们能找到这里来，做得不错嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "有趣。才见面，就是一副要找我拼命的样子了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们制造邪眼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们把邪眼分发给反抗军…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "噢，原来是说这件事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "你们似乎搞错了一点。我虽然站在这里，但也只是代为执行计划而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "主谋当然另有其人了。不是很能干吗？尽情去找吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "才这点「小事」就被激怒了？你好像变了嘛…变得不堪一击。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你竟然说这是小事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "难道不是吗？在这浮世之中，人命如同草芥一般。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "没有邪眼，他们也一样会死。至少，邪眼还给了他们实现「愿望」的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "眼狩令的价值，你们真的了解吗？当初促成这件事花了不小的力气，自然是因为它有利于我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "不过现在看来，一切都很值得。制造纷争，为推广邪眼铺路，让力量自行吸引追寻它的弱者…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "只需要一点点代价，就能得到掌握世界的感觉。用性命换取无上之力，挺划算的不是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "眼狩令是你们促成的？难道说，你们从一开始就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "稻妻的外侧看起来十分稳固，但内侧…充满了留给我们的机会。稍加力气，就能从内部攻破。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "永恒可以把时间拉得很长，然而，其间每一个节点都会变得无比脆弱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "就像你在反抗军的朋友一样，无论怎么努力，都不过是徒劳。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "如同水中泡影，绚烂的同时，便会迎来毁灭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "越是失去就越想得到，越是无能就越要挣扎！哈哈哈，这种闹剧真让人开心啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哲平他…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他才不是无能之人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#喂！，快冷静下来——",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你们制造邪眼…",
+     "options": [
+      "你们制造邪眼…",
+      "你们把邪眼分发给反抗军…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "哲平他…",
+     "options": [
+      "哲平他…",
+      "他才不是无能之人！"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "没想到你们能找到这里来，做得不错嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是愚人众的执行官…跟「女士」「公子」他们一样吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "「女士」？「公子」？哦…没想到你已经见过我们最不可靠的两位同事了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "愚人众执行官第六席，「散兵」。很高兴见到你，大名鼎鼎的旅行者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "这么狼狈地过来找我，有何贵干？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们制造邪眼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们把邪眼分发给反抗军…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "噢，原来是说这件事啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "你们似乎搞错了一点。我虽然站在这里，但也只是代为执行计划而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "主谋当然另有其人了。不是很能干吗？尽情去找吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "才这点「小事」就被激怒了？没想到你这么不堪一击啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你竟然说这是小事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "难道不是吗？在这浮世之中，人命如同草芥一般。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "没有邪眼，他们也一样会死。至少，邪眼还给了他们实现「愿望」的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "眼狩令的价值，你们真的了解吗？当初促成这件事花了不小的力气，自然是因为它有利于我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "不过现在看来，一切都很值得。制造纷争，为推广邪眼铺路，让力量自行吸引追寻它的弱者…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "只需要一点点代价，就能得到掌握世界的感觉。用性命换取无上之力，挺划算的不是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "眼狩令是你们促成的？难道说，你们从一开始就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "稻妻的外侧看起来十分稳固，但内侧…充满了留给我们的机会。稍加力气，就能从内部攻破。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "永恒可以把时间拉得很长，然而，其间每一个节点都会变得无比脆弱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "就像你在反抗军的朋友一样，无论怎么努力，都不过是徒劳。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "如同水中泡影，绚烂的同时，便会迎来毁灭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "越是失去就越想得到，越是无能就越要挣扎！哈哈哈，这种闹剧真让人开心啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哲平他…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他才不是无能之人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#喂！，快冷静下来——",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你们制造邪眼…",
+     "options": [
+      "你们制造邪眼…",
+      "你们把邪眼分发给反抗军…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "哲平他…",
+     "options": [
+      "哲平他…",
+      "他才不是无能之人！"
+     ]
+    }
+   ]
+  }
+ ]
+}

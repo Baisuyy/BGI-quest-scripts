@@ -1,0 +1,1171 @@
+{
+ "id": "aq1608-2",
+ "quest": "真实之月",
+ "quest_id": 1608,
+ "act": 2,
+ "name": "真实之月 · 月之将坠",
+ "desc": "长夜漫漫，「博士」的阴谋步步紧逼…",
+ "count": 28,
+ "holds": 12,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 601601,
+   "comment": "与同伴们会合",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1631.07,
+   "y": 242.0,
+   "text": "还请好好休息。我衷心希望，能在决战中见到精神抖擞的你们。",
+   "role": "菲林斯"
+  },
+  {
+   "type": "talk",
+   "amber_id": 601602,
+   "comment": "与「木偶」对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1677.13,
+   "y": 236.03,
+   "text": "喔，你们来了。",
+   "role": "「木偶」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "喔，你们来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "桑多涅！进度怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "你们将成为第一第二个见到我得意之作的人…或者飘浮灵？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "不管了。来，都不许眨眼，仔细地看清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，是个从来没见过的东西！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看上去很不得了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "这个计程仪直观表现了「术式」的进展。目前，它还在构建最重要的联结。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "进程完成时，我会将它送到你身边。这样才能迎回哥伦比娅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "送到身边？如果只是计算结果的话，直接用通讯仪告诉我们不就行了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "…啧。你这小东西还真是没见过世面。这不是简简单单的「算式」，而是能够构建某种规则的「术式」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "…算了，说多了你们也不明白，总之只要知道它是哥伦比娅回来所需的必要条件就行了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "我把这些数据分享给你。尼可同意我使用她构建的信息通道，所以可以通过嘟嘟通讯仪，像这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "好了。现在你也可以查看进程了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的有欸！你好厉害！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "废话，我一直很厉害，哈哈哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "嗯，我需要交代给你的就这些。接下来要是有空，也去看看其他人，监督一下他们，别让任何人掉链子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "在愚人众，这类监督不属于苛责的范畴。我只是希望一切顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "目前术式还在运转，我不方便移动。你就作为我的第二双眼睛，去完成使命吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601603,
+   "comment": "与同伴们对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1648.84,
+   "y": 227.69,
+   "text": "#，派蒙，很高兴见到你们。",
+   "role": "菲林斯",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "#，派蒙，很高兴见到你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "菲林斯！你这边准备得怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "还不错。我已经做好正面迎战多托雷的准备了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦哦，这一次看起来比平时还认真些呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "说真的，我平时不怎么喜欢全力以赴。那不利于隐藏身份，对吧？再说，一个人应当有选择地展露实力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "养精蓄锐，更好地赢下关键之战。目前我正处于这个状态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#能看到你认真，心里都踏实了几分。对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "感觉很安心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "能得到两位的信任，我很荣幸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "还请好好休息。我衷心希望，能在决战中见到精神抖擞的你们。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "是的。",
+     "options": [
+      "是的。",
+      "感觉很安心。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601604,
+   "comment": "与同伴们对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1637.05,
+   "y": 227.87,
+   "text": "看什么呢？咏月使小姐。",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "看什么呢？咏月使小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "你对我的称呼还真奇怪。咏月使小姐、咏月使女士…都叫过了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "是啊，不行吗？这不都是你吗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "但我已经想好直接叫你奈芙尔了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我本来就叫这个，有什么奇怪的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "意思是不加任何称谓，直呼其名。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "也许可以证明我们的关系变融洽了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "多么美丽的错觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "奈芙尔！菈乌玛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "#派蒙，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们来看看你们的情况！准备得还顺利吗？有好好休息吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "放心吧，不会拖大家后腿的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我也会全力帮助大家取得胜利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "对了，请允许我给你们稍微检查一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…好了。两位的状态都不错，真是再好不过了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "托大家的福。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "非常感谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "不用客气。你不比我们任何人轻松，所以你也要好好休息，直到迎战多托雷的那一刻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#放心吧，我会监督的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "那就好。派蒙自己也要注意休息哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，我记住啦！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "托大家的福。",
+     "options": [
+      "托大家的福。",
+      "非常感谢。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601605,
+   "comment": "与同伴们对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1661.8,
+   "y": 227.93,
+   "text": "尼可小姐送来了支援，那夏镇附近现在已经构筑起完整的防御工事了！",
+   "role": "杜林",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "尼可小姐送来了支援，那夏镇附近现在已经构筑起完整的防御工事了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "泛着金色的火光…是尼可女士的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "加上刚才法尔伽团长送来的信息…嗯，他们果然商量好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "有她帮忙，情况应该会稳定一些。至少大家可以得到最基本的保障。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "阿贝多，杜林！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "#是和派蒙！你们好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "休息得还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢关心，还不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "那我们就放心了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "按照计划，那夏镇交给我和阿贝多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "虽说多托雷的能量界域一直在不断向这里拓张…我们会竭尽全力守住阵地的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我们并肩作战过很多次，每一次都取得了好的结果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这次一定也是如此，所以，尽管去战斗吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601606,
+   "comment": "与同伴们对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1661.8,
+   "y": 227.93,
+   "text": "放心吧，不会拖大家后腿的。",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "放心吧，不会拖大家后腿的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我也会全力帮助大家取得胜利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "对了，请允许我给你们稍微检查一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "…好了。两位的状态都不错，真是再好不过了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "托大家的福。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "非常感谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "不用客气。你不比我们任何人轻松，所以你也要好好休息，直到迎战多托雷的那一刻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#放心吧，我会监督的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "那就好。派蒙自己也要注意休息哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，我记住啦！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "托大家的福。",
+     "options": [
+      "托大家的福。",
+      "非常感谢。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 601607,
+   "comment": "击败眼前的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 1648.84,
+   "y": 227.69,
+   "text": "（……！！）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（……！！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（有什么东西过来了…是「博士」的爪牙吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "来了，数量还不少。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "和预期一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "各位！准备好！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "到指定地点迎战！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "开始吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "随时可以行动！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601608,
+   "comment": "守护那夏镇",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1485.86,
+   "y": 204.07,
+   "text": "虽说多托雷的能量界域一直在不断向这里拓张…我们会竭尽全力守住阵地的。",
+   "role": "杜林",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "虽说多托雷的能量界域一直在不断向这里拓张…我们会竭尽全力守住阵地的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我们并肩作战过很多次，每一次都取得了好的结果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这次一定也是如此，所以，尽管去战斗吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "wait",
+   "amber_id": 601609,
+   "comment": "守护那夏镇",
+   "class": "wait",
+   "hold": 0,
+   "evidence": "",
+   "x": 1485.86,
+   "y": 204.07
+  },
+  {
+   "type": "move",
+   "amber_id": 601610,
+   "comment": "守护那夏镇",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1744.15,
+   "y": 225.83
+  },
+  {
+   "type": "wait",
+   "amber_id": 601611,
+   "comment": "守护那夏镇",
+   "class": "wait",
+   "hold": 0,
+   "evidence": "",
+   "x": 1744.15,
+   "y": 225.83
+  },
+  {
+   "type": "move",
+   "amber_id": 601612,
+   "comment": "守护那夏镇",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1650.08,
+   "y": 273.56
+  },
+  {
+   "type": "wait",
+   "amber_id": 601613,
+   "comment": "守护那夏镇",
+   "class": "wait",
+   "hold": 0,
+   "evidence": "",
+   "x": 1650.08,
+   "y": 273.56
+  },
+  {
+   "type": "move",
+   "amber_id": 601614,
+   "comment": "守护那夏镇",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1649.32,
+   "y": 227.69
+  },
+  {
+   "type": "talk",
+   "amber_id": 601615,
+   "comment": "守护那夏镇",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1648.84,
+   "y": 227.69,
+   "text": "看起来，你们这两天过得还不错。",
+   "role": "「博士」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "看起来，你们这两天过得还不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多托雷！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "从我的角度，这绝对是件好事。实验对象若是过早死亡，我的期待自然只能落空。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "因此，我要感谢你们的顽强。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "虽说我们双方早已不在一个层级，但该有的敬意我仍会给到。造物主应有仁慈与礼貌，我明白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "而在终结你们之前，世界应当被告知，我已降临。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 601616,
+   "comment": "返回战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "fight",
+   "amber_id": 601617,
+   "comment": "与「博士」战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "fight",
+   "amber_id": 601618,
+   "comment": "与「博士」战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "talk",
+   "amber_id": 601628,
+   "comment": "我知道你们在搞些自以为挣扎的小花招，不过看起来，",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1638.43,
+   "y": 307.53,
+   "text": "我知道你们在搞些自以为挣扎的小花招，不过看起来，似乎没能坚持到进程的最后一步啊。",
+   "role": "「博士」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我知道你们在搞些自以为挣扎的小花招，不过看起来，似乎没能坚持到进程的最后一步啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "让我猜猜，你们是想让哥伦比娅回来吧，那怎么没见到桑多涅？难道你们在为她争取时间？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "有趣…这两位的性格可不常规，居然也与你们建立了如此深厚的联系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "说到哥伦比娅，我也曾将她视作妹妹。她在愚人众那些年，我们一度关系良好，相处愉快。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "只是后来突然有一天，她不再愿意参与任何实验。我至今都不明白，是什么事让她不高兴？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "多令人惋惜啊，我本可以有一个妹妹，一个家人的。她竟然不怎么喜欢我了，唉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你不配成为她的家人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "这我倒不否认。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "那么多人热衷于扮演这陈旧的戏码，世界真是太迂腐了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "还有你，本来也可以走向正确答案的。想到要这样杀了你…呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "但我向来具备诚意，再给你一次机会吧。要不要与我合作？在我数到十之前，做出决定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "一，二，三…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（别开玩笑了！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "桑多涅？真难得，你居然也跑到这么高的地方来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "做事风格依然那么倒胃口呢。可别以为人人都要感谢你给的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "#来得真巧。我原本在和谈合作，看见你，我必须得说，真是太浪费了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "浪费？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我说过，会平等地给所有人一次机会。但你主动送上门来…那就是浪费了一次机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「木偶」",
+     "text": "哈！骗谁呢，以为我会信吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "原本还想着解决完上面的事再慢慢处理你那个术式，也好，辛苦你特地上来，帮我省了不少力气呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "CS",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "桑多涅——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你看。机械造物是如此脆弱，轻轻一弄…就碎掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "不论桑多涅再怎么醉心发明，她一死，存在于她体内的术式也会停止。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "当然，能坚持到现在也值得夸奖了。同事一场，我有能力欣赏她顽固的态度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你，到这里来。在我身旁找个位置吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "刚才，计数被打断了。但我破例给出的第二次机会还在，你依然可以趁现在加入我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你分明已经理解这力量与权能，为什么不愿意迈向更完美的可能性？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "不想跟我说话？好吧，今天的你和平时不太一样，话变少了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "那聊点实在的吧。就以桑多涅作为话题好了，她以前就这样，从不真正相信别人，也很不喜欢分享研究成果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "严格来说，她并非毫无长处，能从无数的信息中提炼并优化出如今这个世界式，当真不可思议。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "但她总是不愿给出信任。要是能将术式交给别人来看护或执行，你们说不定还有一丝胜算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "击败顽固而笨拙的人，真令人痛心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…多托雷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你大概从没想过，人是会变的吧。哥伦比娅逃离那次也是，桑多涅这次也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "变？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "任你摆出何种姿态，我都能感觉到，你才是信不过别人的那种人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "在你看来，我是那样的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "现在的你，还能做什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（桑多涅？可现在术式的进度还没完成...）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601619,
+   "comment": "与「博士」对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 601620,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 601629,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 601621,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 601626,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "fight",
+   "amber_id": 601627,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "fight",
+   "amber_id": 601630,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "fight",
+   "amber_id": 601631,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 1638.43,
+   "y": 307.53
+  },
+  {
+   "type": "fight",
+   "amber_id": 601622,
+   "comment": "击败「博士」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": 1638.43,
+   "y": 307.53
+  }
+ ]
+}

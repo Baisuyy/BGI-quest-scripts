@@ -350,6 +350,10 @@ public partial class App : Application
                 services.AddView<CommonSettingsPage, CommonSettingsPageViewModel>();
                 services.AddView<ResinPlannerPage, ResinPlannerPageViewModel>();
                 services.AddView<AiSettingsPage, AiSettingsPageViewModel>();
+                // 剧情容器：原生内置模块，路网/剧情数据随客户端发布
+                services.AddView<StoryContainerPage, StoryContainerPageViewModel>();
+                services.AddTransient<StoryContainerWindowViewModel>();
+                services.AddTransient<StoryContainerWindow>();
                 services.AddView<TaskSettingsPage, TaskSettingsPageViewModel>();
                 services.AddView<HotKeyPage, HotKeyPageViewModel>();
                 services.AddView<NotificationSettingsPage, NotificationSettingsPageViewModel>();

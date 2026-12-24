@@ -1,0 +1,2643 @@
+{
+ "id": "aq1602-3",
+ "quest": "归途",
+ "quest_id": 1602,
+ "act": 3,
+ "name": "归途 · 逆焰",
+ "desc": "这片古老的领地，仿佛在等待你们的到来…",
+ "count": 25,
+ "holds": 4,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 600601,
+   "comment": "进入遗迹",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": -1160.46,
+   "y": 204.31
+  },
+  {
+   "type": "move",
+   "amber_id": 600602,
+   "comment": "追上伊涅芙",
+   "class": "move",
+   "hold": 0,
+   "evidence": "追上"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600603,
+   "comment": "与伊涅芙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "——伊涅芙！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——伊涅芙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……！这里是…「领地」内部？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你难道…是不自觉地过来的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "思维模块混乱…正在重新整理。似乎是受到过外界影响…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "抱歉…是我「呼唤」了她…和愚人众控制秘源机兵的手段类似。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你到底是谁？为什么要这么做！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "现在…只是一介机仆…但在古老的过去…也有人这么称呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "至高领主…第八席…「花烛与风羽的司巫」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？第八席…莉安歌的「主母」！？但你不是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…第八席，你没有被处决？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…在我身负诅咒之际，是莉安歌解救了我…就如战火渐熄之后，她试图解救你一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "莉安歌…解救我？…唔…记忆…缺失…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "这份「忘却」，正是莉安歌为你设下的保护…亦是我等逃脱「诅咒」的方式。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "忘却…是保护？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "我等背负的诅咒…是伴随记忆而生的苦痛，是深植意识之中的铁律…一道无法移除的限制程序。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "…自律机关的制造者们，也经常会设下这样的限制，来确保机关始终遵循着设计意图运转。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…每一份对新归宿的向往，每一份对旧道途的背离…是否都令你感到撕裂般的苦痛？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "「若是真的对人类抱有善意，那么每一份善意，都会在她的意识中催生出数倍的痛苦。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "崩溃你的意识…吞没你的灵魂…阻止你投向新的「归宿」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "离经叛道的「悖谬」…也敢追索所谓「归宿」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "所以…忘却一切，就能暂时逃离这份痛苦…避免意识在冲突与矛盾中被彻底毁灭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "但随着机体重新启动，记忆再次堆砌，对归宿的渴望又一次燃起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "一开始倒也没出什么大问题…只是偶尔忘记一点小事，买菜忘了付钱、做菜忘了放盐…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "…从今天起你就叫「伊涅芙」啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…「无归之诅咒」仍将卷土重来，你也不得不再度忘记一切。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…原来…是这样吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那是谁诅咒了伊涅芙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "又为什么要诅咒她？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你不是也背负了诅咒吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "为什么还记得一切？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…不好…是自动防御机制…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "权限…正在失控…来深处…阻止…愚人众…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…滴滴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！喂！先把话说完啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…没有声音了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道还得去信号好的地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "意思就是要继续往里走？好吧…看起来一时半会儿也回不去了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…这里是「领地」的备用通道之一，内部或许还有其他可供通行的出入口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#请跟随我行动。、派蒙，是因为我被困的…必须让你们安全回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "也不能这么算啦…你自己也得好好回去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不管是纳塔还是挪德卡莱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…现在都有人在等你回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…嗯。我一定会「回去」的。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那是谁诅咒了伊涅芙？",
+     "options": [
+      "那是谁诅咒了伊涅芙？",
+      "又为什么要诅咒她？",
+      "你不是也背负了诅咒吗？",
+      "为什么还记得一切？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不管是纳塔还是挪德卡莱。",
+     "options": [
+      "不管是纳塔还是挪德卡莱。",
+      "…现在都有人在等你回去。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600604,
+   "comment": "前往遗迹深处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "……",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你没事吧？伊涅芙？感觉一路上愣了好多次…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "是。思维模块中涌入了许多不明数据…但每到关键部分，就会报错中止。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "要先停下休息一会吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不用。就算身体停下，报错也不会中断。也许继续前进，能找到彻底修理的方法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "另外这些数据，也有助于我们继续探索…正在检索通行方式…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这前面…可以搭乘通行模块，前往中央区域。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600605,
+   "comment": "与机仆对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "检测到未记录个体三名、已记录个体一名…",
+   "role": "通行机仆",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "通行机仆",
+     "text": "检测到未记录个体三名、已记录个体一名…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！你是「第八席」吗？又附身到别的机关上了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不是，这只是普通的机仆。负责通行管理…大概。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（她看起来确实对这里很熟悉…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "通行机仆",
+     "text": "正在…为您呼唤通行模块…欢迎回归…第三权限者…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600606,
+   "comment": "等待通行模块",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 600625,
+   "comment": "乘坐通行模块",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 600607,
+   "comment": "躲避巡逻的愚人众",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "愚人众",
+   "text": "——什么动静？快去看看！",
+   "role": "警惕的愚人众",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "警惕的愚人众",
+     "text": "——什么动静？快去看看！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——被发现了吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…请跟随我移动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡逻的愚人众",
+     "text": "…这也没人啊？没准又只是那些机仆在自说自话吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…差点被发现了，还好藏得快…不过伊涅芙是怎么知道这里有路的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…我…应该走过这里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…接下来就从这边通过吧，可以移动到广场后面。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600608,
+   "comment": "通过密道继续前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 600609,
+   "comment": "窃听愚人众的对话",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "愚人众",
+   "text": "等等，前面有声音…匿踪模式，启动。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "等等，前面有声音…匿踪模式，启动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "喂——这跟说好的不一样吧！我的任务不是已经结束了吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "我都已经按你们说的，把遗迹的线索漏给了她…又带着她来到纳塔…为什么还要袭击我们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇…难道你之前在挪德卡莱看到的纳塔机关…都是他们准备的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…存在可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…只是一点微不足道的误算罢了，我们对秘源机关的控制也不是完美的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "你汇报过的吧，她平时在花羽会周围独自清理机关…所以我们只是想在更远处造点动静引她过来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "伤到你妻子只是个不幸的意外…不过试了这么久她都没上钩，偏偏这次来得这么快…没准你们还真能派上点用场？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "你们——你们还想再来一次？我的任务已经结束了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "这点风险，在契约里不是早就写清楚了吗？况且你们也没有受什么重伤吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "至于你的任务什么时候结束…我们当初说好的，是要等她来到「这里」…可不是送到纳塔就了事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "我…这…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "你该不会以为一点风险都不用冒…就能把欠北国银行的债一笔勾销，回璃月重新做人了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…我都给你们在那夏镇当了十几年眼线，难道还不够吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "哼！你难道忘了当初赔到倾家荡产的时候，是谁向你伸出了援手！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "你在那夏镇的这十几年，我们又为难过你吗？你现在甚至还有生意能做，还有个家能回…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "用一次简单的任务，就能换回「回家」的自由…难道不是一笔划算的买卖吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "就差一点了，一次、两次…诱捕「第十一席」的计划都被人打乱，但她不会一直这么好运的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "不想再跟家人演一次遇袭…也不是不行。这一次…就由你自己来下手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "我…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "这是用「木偶」大人的技术仿制的控制机关，刻录着我们从「领地」里盗取的那部分权限…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "利用这份权限，可以暂时影响这些秘源技术的造物…拿上它，去捕获第十一席。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "凭你的演技，绕开那些难缠的「变数」，抓住跟她独处的机会…不是什么难事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "——我们会盯着你的，可别想着逃跑！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…我…我做不到…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "嗯？你说什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…我做不到…被她救了那么多次…还能在出卖了救命恩人之后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "——继续在我女儿面前装出一副若无其事的样子！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "你这家伙…事到如今还想当什么大义凛然的好父亲？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "唉，看来是我们让你在那夏镇过得太舒坦了，让你都忘了我们的契约…什么时候才会终止。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "那我们…就送你一程吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "#…伊涅芙？？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "当眼线的事回头再跟你算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "爱莱妲、艾慕…还在等你回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "呵呵…「第十一席」、「变数」…果然都来了吗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…控制机关！…只要没了它…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "哼…真以为我们会把真货交到你手上？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是…屏障？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "那不过是用来定位这个囚笼的信标。从你们潜入这座遗迹开始，我们就在注意你们的动向。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "#卓新，恭喜你呀，终于完成了自己的任务——多亏有你在，们最后的位置，变得很好「推演」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…我居然…还是被利用了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…不用试图打破它们，这可是动用了半座遗迹来供能的特制囚笼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们想怎样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "嘿，我们也不是那些动不动就喊打喊杀的家伙，没打算跟纳塔的「杜麦尼」正面交锋。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "只是想请那边那位曾经的「领主」…帮我们打开前进的「路」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「路」…？这里看起来已经没路了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "对…但这里可还远远没到「领地」的核心。我们触及到的，也只是龙众知识的片鳞半爪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "根据推算…打开前路的密钥，会在「领主」身上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#我可以配合。让、派蒙、卓新出去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊涅芙！他们可不是好人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你们都是因为我来的…而且…不要担心，我也想去「领地」深处看看，我到底是什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "呵呵，不愧是曾经的领主，真是发达的智能…不过很遗憾，我们可不会做没把握的交易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "——谁知道一解开屏障，你们会不会直接打过来？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "所以就老老实实先在里面饿上三天三夜吧！就算是机器人，也总得有供能！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "#还有，们来的时候可能做了标记，记得派人出去清理掉…别让外援这么快就找过来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…都是我的错！爱莱妲…艾慕…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…滴滴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "——嗯？！谁启动的屏障！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "不可能…我们掌握的遗迹能源已经全用来限制他们了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "难道是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…抓稳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？啊——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…是「前路」！居然一直藏在我们脚下？快解开屏障…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "当眼线的事回头再跟你算。",
+     "options": [
+      "当眼线的事回头再跟你算。",
+      "爱莱妲、艾慕…还在等你回去。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600610,
+   "comment": "与伊涅芙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#咳咳…居然会这么深…，伊涅芙！你们都没事吧！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#咳咳…居然会这么深…，伊涅芙！你们都没事吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没有异常。但是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "…我大概是摔到腿了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "话说你来救场的时候就不能小心点吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "…滴滴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃，怎么又变回去了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "…因为我已无需依凭于那具机械，就可以像这样与你们对话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是那个声音…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "…愚人众调用了他们所有的资源困锁你们，我才得以暂时夺回权限…仓促间顾不得安全…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "不碍事，我自己在边上休息一下就好…事到如今，我也没脸面拖你们的后腿了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但是，那些愚人众可能还会下来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "…无妨…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…秘源机兵！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看起来似乎没有敌意…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好像还在…行礼？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "「领地」深层还在我的控制之下，它们不会与你们为敌…人类，它们会带你去安全的藏身处…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "#…伊涅芙……保重。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "至于「第十一席」…你是否已经回想起，自己曾选择的「道途」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "还没有。但…我似乎是在这里诞生的。为什么？这里明明是你的领地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "…你并非于此诞生，而是于此重生…「第十一席」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "人类…你先前问过，是谁诅咒了「第十一席」？答案就是…她自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我…自己？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "那场旷日持久的战争，以我们的落败告终。你虽然在战争中幸存，却失去了自己的「归宿」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "无论是身为龙众坚守的高傲，还是身为领主受封的领地…都已成为再也无法回归的故土…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "是该向人类挥舞复仇的利爪？还是该去寻找新的归宿？在无数次的诘问与无数重的矛盾中…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "你的意识分裂为二——渴望向人类复仇的「领主」，与渴求着新归宿的「悖谬」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "一个意识陷入疯狂的领主…失去力量与记忆、甚至分裂出完全不同的人格…都不无可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "「领主」宁可毁灭，也无法容忍自身的堕落…于是对你、对自己，设下了永无归宿的诅咒…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "而「悖谬」则在痛苦之中，向昔日的敌人，莉安歌与伊葵求助…所以你来到了这里，祈愿自己的「重生」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…所以，你想要摆脱领主的过往，重新开始这一切。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…没问题。如果那些被仇恨充斥的记忆，就是你想要剥离的「▇▇▇▇」，我当然会相信你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "所以…我…就是「悖谬」？那「领主」呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "「领主」的意识被我等剥离而出…重重封印…早在千年前就已经彻底灭却了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「领主」…真的已经不存在了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "然而她留下的诅咒，却仍旧挥之不去。至今仍在影响着你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "所以那个东西…就是「领主」留下的诅咒…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "剥离？灭却？她们不是同一个人…同一个龙吗？这能做到吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "至高领主的本质，是以秘源技术构建的意识，燃素与信息的集合…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "「领主」与「谬误」甚至已然寄宿于不同的实体…在你们人类的眼中，几近于两个完全不同的个体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "但想要彻底剥离意识间的联系，断绝诅咒的影响…仍需此地的秘源机关辅助，与彻底的改造…就如我这个先例。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "当初我深受诅咒之痛时，莉安歌就是靠剥离了大部分的知识与记忆，将我从毁灭的命运中拯救。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那为什么你还记得这些？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "而伊涅芙还会忘记一切？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "…因为她的「心」还不完整。在改造完成之前，伊葵就遭逢不幸…花羽会的处境也越发被动…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "为了不被奥奇坎察觉，莉安歌封印了这座遗迹…匆匆将你送离纳塔…所以时至今日，你都在为忘却所困。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "但即便在遗迹封闭之后，我也不曾歇止…一直在筹备你所需的一切，等待奥奇卡纳塔的陷落与你的回归。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "从奥奇坎的年代开始算起的话，那是过去了多久啊！我算一算…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…这两千多年里…你一直在这里等我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "却没想到会先等来…被你们称作愚人众的人类…他们窃取了我的权能，破坏了我的领地，让机关陷入失控。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "好在莉安歌在你的「核心」内留下了部分权限备用…我仍可借此调动领地内的秘源机关…为你完成改造。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "而在你重获完整的同时，我也能修复愚人众的影响…为你们重新打开返回地上的通路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「花烛与风羽的司巫」",
+     "text": "若你已经准备好延续当年的道途…就来深处见我吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好大的信息量…等等我整理一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以她的意思是说，本来有个坏机器人，但是程序出了问题，变成了一半好人一半坏人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "坏人对好人下了诅咒，一想「归宿」就会心痛！所以伊涅芙，只能让自己一次次地忘掉一切？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "能理解这么多真厉害。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿！我也有在进步啦…等等，你这是在夸我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「诅咒」…「悖谬」…「归宿」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她说的话都是真的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…符合推测。可以解释迄今出现的各种异常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那…要像她说的，去更深处看看吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "如果上层出口的权限已经被愚人众控制，要让你们回去，必须先修复他们的影响。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "然后，我也想知道，能重获完整的话…我会怎么定义自己的「归宿」。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "看起来似乎没有敌意…",
+     "options": [
+      "看起来似乎没有敌意…",
+      "好像还在…行礼？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那为什么你还记得这些？",
+     "options": [
+      "那为什么你还记得这些？",
+      "而伊涅芙还会忘记一切？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600611,
+   "comment": "前往最深处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600612,
+   "comment": "打开最深处的大门",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "请稍等…正在确认…第一权限者…已死亡…",
+   "role": "门禁机仆",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "门禁机仆",
+     "text": "请稍等…正在确认…第一权限者…已死亡…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "门禁机仆",
+     "text": "第二权限者…已死亡…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "门禁机仆",
+     "text": "第三权限者…已确认身份…正在解除禁制…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600613,
+   "comment": "进入最深处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "…两千年不见了，「第十一席」…「明晨之镜」。",
+   "role": "「明晨之镜」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…两千年不见了，「第十一席」…「明晨之镜」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「第八席」…「花烛与风羽的司巫」…是你吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…唔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊涅芙…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我没事…已经恢复正常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "又是那「诅咒」在作祟吗…你竟然独自在这样的轮回中撑过了两千年…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…不是「独自」。一直…都有人在陪我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "呵…这番苦难，马上就能结束了。来吧，「第十一席」，来到我的面前…你将会摆脱诅咒…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有点犹豫吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…接近终点的时候，思维反而不流畅了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "从前的「第十一席」因为记忆数据之间的冲突，分裂成了我和「领主」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "如果我想起了一切…会不会也陷入这样的矛盾？思维模块…无法推测。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没事的，人类也会犹豫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你不是一直都想回家吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "——一定、一定要记得回来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "是…但如果想起一切的我，会成为一个「坏机器人」…就请像之前挡下我一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…阻止我「回家」吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没事的，人类也会犹豫。",
+     "options": [
+      "没事的，人类也会犹豫。",
+      "你不是一直都想回家吗？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600614,
+   "comment": "踏上「归途」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 600616,
+   "comment": "直面「领主」",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "……",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…那就是你所蒙受的「诅咒」了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嗯…不知道为什么，深入这里之后，就一直很安静。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但…每次在即将恢复重要记忆的时候，还是会活跃，就像是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…就像是在被人操纵？这很正常…因为它已经接近了自己的造主、当初设下这道诅咒的「领主」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…「领主」？另一个「我」？…她不是已经被毁灭了…唔…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "…一千年、两千年…何其漫长的旅途…终于…我将完成自己的使命…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "千年不见了，我的「领主」——「明晨之镜」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊涅芙她没事吧…怎么什么动静都没有？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "哦哦…这里就是遗迹的最深处…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…愚人众！他们追上来了！怎么办！伊涅芙还…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "准备战斗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…不必了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法杰伊",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "格列布",
+     "text": "啊——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（好强的威力…真是伊涅芙做的…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "唔——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哼…避开了要害？不过以这个伤势——还能躲得开这个吗？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600617,
+   "comment": "直面「明晨之镜」",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "啊——！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不行…只能挡住一时，彻底破坏还需要时间…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（但是…派蒙也在这里…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊涅芙！为什么！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不对…她不是伊涅芙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那这声音…难道她是「第八席」？可莉安歌的主母为什么要袭击我们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "莉安歌的主母？第八席？呵…可笑，愚蠢！卑微的虫豸，真以为靠忘却就能躲过诅咒…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "真以为这世上有什么「改造」…能让那可耻的背叛者逃脱毁灭？能让那「悖谬」想起一切？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "花羽的司巫早在两千年前就已被我等处决！这便是一切悖逆者的结局——第八席如此，那「悖谬」也只会如此！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "从一开始，你们口中的主母就已不复存在！从一开始，此地仍存的至高领主就只有我一位！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "——屈膝吧，我名为圣龙「明晨之镜」，十三至高领主中的第十一位！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么…从头到尾…跟我们说话的也好…让伊涅芙过来的也好…还有诅咒了伊涅芙的…就全都是你吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「伊涅芙」？哼，何等可笑的名字…你们所谓的「伊涅芙」…不过是我舍去的片鳞，本应毁灭的「悖谬」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…所以，你想要摆脱领主的过往，重新开始这一切。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "我已用诅咒削弱了这「悖谬」的反抗，封闭了她的意识，隔绝了她的妄言…只需再借用你的权限…就能将她剥离。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…没问题。如果那些被仇恨充斥的记忆，就是你想要剥离的「悖谬」，我当然会相信你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…没有生下来就会作恶的生命。至少我不相信有。只是被束缚在恨的锁链里，从未被给予过选择善的机会罢了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "（善？恶？呵呵…这般敌我不分的愚蠢样子，倒是跟第八席豢养的孽种相称。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "（哼…若不是要借那背叛者的遗产来剥离你…我又何必跟这虫豸虚与委蛇？不过没关系…我会好好期待的…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "（…当她知道自己亲手毁灭了所谓的「善」时…就是我亲自以利爪穿透她胸膛的时候！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊葵",
+     "text": "…你真的愿意相信她吗，莉安歌？一个至高领主运行出错产生的「悖谬」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "你已经做得够多了，我的朋友。最后的封印…就让我和她自己去完成吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "…这是维修和排水用的沟渠…没有被登记成正常通道…所以走这条路…最适合奇袭…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…「悖谬」！人类！你们合谋欺骗我！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "哈，认便宜吧，我已经够坦荡了。你要是遇上二十年前的我，或是拉克那条老狐狸，只怕连上当都意识不到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莉安歌",
+     "text": "更何况，先试图欺骗我们，想让这孩子代替你被毁灭的…是你才对吧，「领主」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…不可饶恕…渺小的虫豸…竟想将我封印…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…「悖谬」…你的诅咒…将延续到天穹崩落、世界倾覆！永无宁日！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "两千年前就应该如此了，我本该剥离毁灭这「悖谬」！却反被莉安歌…那个孽种封印至今…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "一千年、两千年…一个被困锁的囚徒…终于将自己的意识渗入了囚牢的每个角落…只差一点就能破除封印…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "一步、两步…循循地诱导，谎称自己是领地的主人…终于，让我等来了这藏着最后一道密钥的「心」！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "「明晨之镜」…带核心…回去…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…好在莉安歌在你的「核心」内留下了部分权限备用…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这家伙…一个被困锁的囚徒…谎称自己是领地的主人…她打从一开始就是瞄准伊涅芙的「核心」来的——！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "呵…那个孽种留给你的密钥…是藏在哪块记忆里了？不要紧…我总能找到的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "至于现在…就先从你们…开始我的复燃与归还——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…该死的「悖谬」！还在做无谓的挣扎吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…怎么能…让你得逞…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——伊涅芙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "愚蠢！我只要几秒就能覆写你的忤逆！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "几秒…就已经够了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "什么——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我的「核心」…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "——不！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "伊涅芙！！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600618,
+   "comment": "查看伊涅芙的情况",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "text": "伊涅芙！喂！伊涅芙！快醒醒！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊涅芙！喂！伊涅芙！快醒醒！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，她…她不会有事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一定能修好的…一定能…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们现在就出去找人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…居然亲自摧毁了自己的「核心」…呵呵…一介机械竟然能走到这个地步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…不知道「木偶」大人，对这个观测结果，是会满意…还是失望呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——愚人众！你…你刚刚不是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "不必那么大惊小怪，毕竟我也是「木偶」大人的作品…之一…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "咳咳…不过以观测而论…这个结果…未免有点太无趣了…也没法向大人请功啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "就让我最后再为你点一把火吧，至高领主「明晨之镜」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "你在最后…能向我们展现…古龙造物千分之几的荣耀与威光呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "妄想——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不对…这手感…不像是生物…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…不愧是…能让「木偶」大人特意关注的「变数」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…但是…你们能在至高领主濒死的疯狂下…「回去」吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "竟敢…毁去我的归途…断绝我的复燃…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "好…好啊…你们不是想要一个归宿吗，那我就给你们一个归宿…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "——和我一起永眠于地下吧！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "一定能修好的…一定能…",
+     "options": [
+      "一定能修好的…一定能…",
+      "我们现在就出去找人！"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 600619,
+   "comment": "击败「领主」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600620,
+   "comment": "直面「道途」",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "……",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "千年、两千年，流离、寻索、忘却，最终还是回到了原地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "毁灭便是我等命定的道途，此地…即是最后一位至高领主的归宿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我…不是领主…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "回…去…还有人…在等我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "荒谬的妄执…已经没有权限可以阻止自毁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "我等的归途已然注定。同葬于尘中吧，作为最后的「领主」——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…不。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…还有，在我的回忆里。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 600621,
+   "comment": "击败「领主」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 600622,
+   "comment": "与伊涅芙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "不…可…能…",
+   "role": "「明晨之镜」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "不…可…能…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "…再见…永别了，最后的领主。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伊涅芙！…你的核心修好了？还有那个是…「神之眼」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "建议：出去再说。自毁程序破坏了深层结构，虽然暂时中止，但这里撑不了太久。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有多久？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "嗯…正在预测…还有三十…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "三十分钟？呼…吓死我了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "二十九、二十八…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "喂！你们都没事吧？那些秘源机兵突然就不动了，然后又是地震又是漏水的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "出去再说！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "——预测距离下层崩溃，还有二十秒。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "啊…啊！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…「归宿」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「明晨之镜」",
+     "text": "…我也曾…渴望过…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600623,
+   "comment": "与同伴们会合",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1160.13,
+   "y": 203.67,
+   "text": "…希诺宁，入口的封锁还没解开吗？",
+   "role": "恰斯卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "…希诺宁，入口的封锁还没解开吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "——耐心点！再等等！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "#先相信吧，希诺宁检查过了，这底下连接着巨大的能量源，贸然破坏可能殃及周边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "但是…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "如果还是没进展…就让我来动手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "——解开了吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "——唔唔唔唔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "不…他们自己出来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…还好只是下层崩溃得快，好歹是逃出来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "没事吧，哥们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没事，让你们担心了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "不愧是我们的「杜麦尼」…既然伊涅芙也一起回来了，想必是已经找到自己想要的答案了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "…嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "啊…艾慕？你不是腿受伤了吗？为什么…唔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "你…一直在骗我和爱莱妲？整整十几年都是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "不如…先请这位先生，还有伊涅芙讲讲故事的全貌吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "一个横跨十几年的故事，一个漂泊两千年的故事…在寥寥几句话之间，画下了句号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "至高领主…「明晨之镜」、「花烛与风羽的司巫」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "…看起来阿乔「忘掉」了不少事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "……！唔唔唔…！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "所以你是先在纳塔诞生，之后又在挪德卡莱流浪了两千年？不断重复着失却与追索…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "也是因为有这两千年份的回忆数据，才能超越「诅咒」的处理极限吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "不管是我，伊葵，还是莉安歌，都没有把握能在未来成功…但她们，还是为我做了这些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "在回想起这些事之后…你会怎么定义自己的归宿？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "嗯…我的诞生、我的重生，都和纳塔的人，纳塔的事相关…但那已经是两千年前的事了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "我「感谢」她们的方式…不能再重复「明晨之镜」的做法…把不存在的事物定义为归宿…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "所以，我会按照她们的愿望，继续我的道途…回到还有人在等我的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "是吗…那，就恭喜你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "——所以说到底，那封信的密码你们找回来了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…啊，全忘了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "…非常抱歉。短时间内恢复的记忆数据太多…没有在第一时间处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "之前为了防止在外清理时丢失，我将密码筒留在了花羽会里。请跟我一起去查看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "抱歉…我…骗了你们这么久…现在不仅是璃月，连挪德卡莱都回不去了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "北国银行…和挪德卡莱的特辖队都不会放过我…你带着爱莱妲…走吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "——笨蛋！你这家伙…骗了我们还想一走了之吗！你…你给我回去！给爱莱妲道歉！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "我…这…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "看起来，你们都还需要时间冷静一下？要是担心愚人众找你的麻烦，不如就先留在花羽会？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "我们接纳一切…无论曾经是敌是友。没关系的，你们的时间都还很长…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "…去找到自己的「归宿」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "我已经…找到了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600627,
+   "comment": "在花羽会打开信件",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1282.97,
+   "y": 300.66
+  },
+  {
+   "type": "talk",
+   "amber_id": 600624,
+   "comment": "在花羽会打开信件",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1248.4,
+   "y": 376.53,
+   "text": "嗯…密码筒，就在这里。",
+   "role": "伊涅芙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "嗯…密码筒，就在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以密码到底是多少？爱莱妲之前还说有什么「预备方案」来着？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "请看密码滚轮的外框——为了防止遗忘，寄信人帮我把密码刻在了上面…虽然还是忘了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等…1、2、3…4、5、6！？…我还以为这只是一串序号？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "嗯，寄信人说了：最好的密码，就是没人知道这是密码。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "究竟是谁寄的信啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "寄信人说了：要把惊喜留到最后。哈，哈，哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你现在的记性倒是好得有点过分了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就打开来看看吧——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这怎么还带礼炮的！？呃呃…我都懒得再吐槽了…快点看信吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "#「荣誉骑士收…之前，我从琴那里屡次听说了你的事迹…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "「…剩下的话，比起干巴巴的字，配着酒更好聊。我们挪德卡莱见。——法尔伽。」",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

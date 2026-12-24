@@ -1,0 +1,15 @@
+{
+ "id": "main-5024",
+ "name": "5024 星与火的征途",
+ "desc": "第五章 第五幕·炽烈的还魂诗 · 1 段 12 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第五幕-炽烈的还魂诗/5024-星与火的征途",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5024/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往圣火竞技场 → 聆听玛薇卡的发言",
+   "optional": true
+  }
+ ]
+}

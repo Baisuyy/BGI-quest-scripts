@@ -1,0 +1,15 @@
+{
+ "id": "main-6011",
+ "name": "6011 遥不可及的安息",
+ "desc": "空月之歌 第二幕·尘与灯的挽歌 · 1 段 185 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第二幕-尘与灯的挽歌/6011-遥不可及的安息",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6011/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 返回那夏镇与同伴会合 → 尾声",
+   "optional": true
+  }
+ ]
+}

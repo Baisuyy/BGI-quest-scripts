@@ -55,6 +55,7 @@ public sealed class GlobalSearchService
         ("全自动", "全自动 配置组 脚本组 调度 脚本 script group", typeof(ScriptControlPage)),
         ("JS 脚本", "js 脚本 javascript 自定义", typeof(JsListPage)),
         ("地图追踪", "地图追踪 路径 寻路 路线 pathing route", typeof(MapPathingPage)),
+        ("剧情容器", "剧情 容器 剧情容器 主线 任务 自动剧情 story quest amber", typeof(StoryContainerPage)),
         ("录制回放", "录制 回放 键鼠 操作记录 record replay", typeof(KeyMouseRecordPage)),
         ("AI 助手", "ai 助手 模型 对话 大模型 gpt llm", typeof(AiSettingsPage)),
         ("更多功能", "更多 功能 杂项 工具箱", typeof(MacroSettingsPage)),

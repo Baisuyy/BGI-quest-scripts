@@ -1,0 +1,2572 @@
+{
+ "id": "aq1207-4",
+ "quest": "危途疑踪",
+ "quest_id": 1207,
+ "act": 4,
+ "name": "危途疑踪 · 穷途末路",
+ "desc": "与魈成功会合后，众人怀着担忧，就地下种种怪事展开讨论…",
+ "count": 25,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 103001,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "唔…",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "啊…这里是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们还在地下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙，你好点了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "嗯，好多了！应该是没见过这么夸张的地方，被吓到了吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "没想到我身为提瓦特最佳向导，还会有这么狼狈的时候…啊哈哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "疲劳，恐惧…都是正常的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我会一直陪着派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "嘿嘿…嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "对了，我刚才睡了一觉，但梦里好像一直听到牛的声音…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿丑",
+     "text": "哞！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "就是这个声音！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "阿丑，是你在照顾我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿丑",
+     "text": "哞哞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "旅行者，降魔大圣好像醒了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你感觉如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…无碍，不必担心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜叉身上的业障对普通人有害，你们别靠太近。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我有仙人血统，可别小看我呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…难说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我睡觉的时候发生什么事了吗？魈竟然跑到我们这里来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "受人指点，就想办法过来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多亏烟绯聪明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "降魔大圣，能不能跟我们说说你之前遇到了什么事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不必如此郑重，叫魈便好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "啊，好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "一些无谓的争斗而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我来这里是为了找一个人，却没想到…那个人似乎与我想的大不相同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "萍姥姥提过你一般都待在望舒客栈，是守着荻花洲要道吧。没想到还有人能劳动你亲自出来找…难道是仙人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我在找一个名叫浮舍的夜叉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（似乎隐约听见过这个名字…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "浮舍…是与你同为五大夜叉的那个浮舍？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可是，除你之外其他四名夜叉，不都已经不在人世了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可以这么说。但众人之中，唯独浮舍的尸身一直未被找到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜叉常年处理魔神残骸，身上染有业障，久而久之难免陷入疯狂…我最后一次见到浮舍，便是他发疯那日。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "他离开了。没人知道他去了哪里，我也没再听说过他的消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但浮舍是我们五人中的大哥。他曾说过，夜叉战事繁多，不论是死是活，彼此都要有个关照，要知道下落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "难道他是因为疯狂而忘记了约定吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不无可能。但他是他，我是我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我是活下来的那个，有义务查清所有人的下落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "那为什么来层岩？难道这里有浮舍的消息？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "五百年前坎瑞亚魔兽入侵层岩巨渊，你们可知此事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有所耳闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "那场战役持续了很久，据传，有人在阵中见到一名骁勇善战的夜叉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "然而，没人知道那个夜叉叫什么名字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜叉并不止五个，所以也不一定就是浮舍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这样啊…但魈是认为那个夜叉就是浮舍，才到这里来调查的吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "并非断定，而是除此以外，我没有任何线索。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但浮舍有他的骄傲，若是参与战斗，一定会报上自己的名号。我原想着，无名夜叉…不应该是他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…难道，你找到浮舍了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "等等，跟你战斗的人难道是浮舍？是他打伤你的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "怎么会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "坎瑞亚魔兽入侵，层岩恶战，还有夜兰的祖先…我总觉得，冥冥之中一切似乎都有关联。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "世事多巧合，却也不会那么巧。这些事跟遗嘱中说到的那件法宝太威仪盘，会有什么关系吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "遗嘱？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "啊，对，我是因为一份遗嘱来到这里的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你应该不太接触这些，对吧？其实，人和仙都会把愿望与心事写进遗嘱，交由他人执行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这个…是随时能办的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "喂喂，你这个表情看起来像是现在要立遗嘱了啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "那天你们见到我的幻影，并非偶然。这片空间利用你们寻找同伴的心理，制造契机，逼你们主动走入陷阱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但单纯的骗局容易露出马脚，真相，稍加一点谎言，才最为可怕。它给你们送去的，确实都是我说过的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "它让你们听到真实的声音，以此制造恐慌。单向的信息传递，只是诱饵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "若不是双方靠着空间裂隙取得联络，或许已经有人掉队了。比起凶狠的杀戮，这片空间似乎更倾向于消耗灵魂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "怎么这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "对手很聪明。此地不宜久留。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "诸位，不论事情办成与否，都该想办法送你们出去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我过来这边，是为了警告你们，这里非常危险，如若久留…或许会被空间吞噬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可你是怎么知道的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "被空间吞噬，会变成什么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "有可能…变成游魂一样徘徊在地下的影子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "看来，你也见到了那些东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜兰，你回来了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "回来一会儿了，在听你们谈话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我也见过地下有异象。不该出现在这里的物品，奇怪的一闪而过的人影…我认为，这些都不是真实存在的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "幻影吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "起先我也这么认为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但…绝非如此简单。或许某一天，这些幻影就会化为实体，前来攻击你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "听你刚才所说，难道你知道怎么出去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不能说是知道…只是猜想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "如烟绯所说，这里的空间混乱不定，但有瑕疵。我尝试攻击两处空间的衔接点，成功制造出裂隙来到这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "所以…我若竭尽全力，或许能在混沌的空间里撕出一条通道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "是吗…强力的攻击能影响空间，我也想过这种可能性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你说的竭尽全力是什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…就是，倾我所能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "等一下，你说送我们出去的意思难道是…难道是你要留在这里吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "难道你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我在地下见到浮舍了。因此，才更明白这里的可怕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "爆发式攻击只能撕开很小一道口子，若要将你们送回外界，恐怕需要持续注入力量以维持通道不毁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…我知道如何搏命，能做到这件事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这样使用力量，你岂不是…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不行…不行，就算你说的是实话我也不同意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我也不同意！留一个人才能出去，这叫什么好办法！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们应该一起离开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "有计可施才能论方法好坏。眼下不是这种局面。想来你们也没有更好的主意，否则不会至今还困在此地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可是，你的方法难道就一定能成功？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不一定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你傻了吗？就为了这种不确定的事拼命，根本不值得啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "总而言之，我不同意这个计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "如果我说这是「遗嘱」呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这就是你的战略吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "恕我直言，你提出的只是一个无法保证成功率与安全性的方案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "何况如你所说，夜叉对人有一定危险性。贸然说出这种自以为是的计划，我们就一定要接受吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "凶险的战场向来如此。凡是机会，难免需要以命相搏。若害怕付出和失败，根本不会有胜算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "凶险的战斗我也体验过。像这类极端手段，不到最后关头绝不应说出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你说这些话是希望大家理解并接受。但在自我牺牲未必有用的情况下，说这种话只会杀士气。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "何况你若真舍得断绝一切，就不会询问他人意见。你根本没有自以为的那么冷酷无情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "再说，假如失去谁才能逃离，那我们也称不上成功。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜兰…别这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "总之，现在没到最终拼命的时刻。说不定还有我们没调查到的暗道，里面就藏着出路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "假如没有，或是最终也没能找到，而我们已经虚弱不堪，连牺牲自己的力量都失去了…你又想怎么做？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "现阶段牺牲你与寻找未知出路的成功率根本没有区别。两种战略难分高下，更不能立刻行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（夜兰是认真的不爽了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（气氛好糟糕…怎么办？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "全力一击可以突破空间？哈哈，不巧被本大爷听到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "什么留一个走一个的，我不爱听！说了那么多，要的不就是…这个嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "来啊，让本大爷看看是什么鬼东西能把人困死在里面！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "慢着…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "疲劳，恐惧…都是正常的。",
+     "options": [
+      "疲劳，恐惧…都是正常的。",
+      "我会一直陪着派蒙。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "（夜兰是认真的不爽了…）",
+     "options": [
+      "（夜兰是认真的不爽了…）",
+      "（气氛好糟糕…怎么办？）"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 103002,
+   "comment": "与久岐忍对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "一斗！",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "一斗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "哈…哈…怎么样？这条路，看到…吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…唉，总是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "阿忍…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "一斗，一斗他怎么了？昏过去了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿丑",
+     "text": "哞——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "刚才老大那一拳，用尽了他所有力量。或许是因为这点…才能撕开那个通道吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…我去看看有没有办法稳定住那个通道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "他是因为听到我们的争论，才选择这么做的吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "老大他啊，从来都很讨厌同伴之间内讧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "以前荒泷派的大家要是吵起来，他也会做一件惊天动地的事，镇住所有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "今天，老大也这么做了。与你们相识还没多久，但他说把你们当同伴，就是真心这么认为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿丑",
+     "text": "哞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "说起来，老大讨厌别人做出牺牲，自己却会在不知不觉中下意识做出类似的事…不过有一点，他和别人不同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "他做这些事，不是要放弃自己，而是相信自己能够克服所有困难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "也太自信了…而且，其实跟魈说的没有区别吧？他也是个笨蛋啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不会想阻止他吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "老大可不是听劝的人。再说，他一向是先行动再思考，刚刚一定也认为，自己可以轻易解决所有问题吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不只是他，荒泷派其他人也多少有点这样的毛病。正因如此，才会有我这样负责为大家善后的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "反正一样是拦不住，不如让他行动。再说，笨蛋的第六感往往很准，那一拳也不是没有收获。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "呜…一斗…你不会有事吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "没什么，请不要道歉。你和夜兰小姐说的那些话都很对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但如果今天是在荒泷派，如果你也是我们的一员，那我会站在夜兰小姐那一边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "老大做这些事绝不是为了牺牲。他是坚信我们能顺着他开辟的道路找到办法，也坚信我们能带着他一起离开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "每个人都很重要，我们要互相扶持着逃出这里。你能活下来，一定对某些人…不，对许多人意义非凡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…阿忍…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "各位，尽自身所能寻找生路吧。还有机会…一定能出去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "老大就交给我了，请放心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "各位，这条看起来不是通往外界，而是通往更深处的路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "怎么这样…那一斗干的事，不就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不，可以一探。我先去看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…原来是这个意思！我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "还记得吗？现阶段我在找的东西还没出现，那件法宝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "如果这片秘境会把我们想象或追寻的事物投射为现实中存在的东西…我们就有可能借助这一特性找到那个东西哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "原来是这样！怪不得她一直让我们再坚持一下…既然是法宝，肯定很厉害吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "唔，不能说一定如此，但可以尝试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我会想办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "等等…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "#让他们去吧，。不过如果你也打算去那片秘境，还是跟我一起行动吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我可没那么擅长打斗，嘿嘿，咱俩一起会安全些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "对了，嗯…你和魈关系挺好的对吧？夜兰刚才说的话有些重了，我替她道个歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但看刚才的情况，不说到这个份上，魈恐怕听不进去。加上夜兰她…本就在意这种事，肯定会全力阻止。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "据我所知，她在以前的工作中失去过战友。她是被救下来的幸存者，也许是因为这样，才格外不想面对他人的牺牲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "被救下来的生命，就能毫无负担地活下去吗？承受恩惠可不是那么简单的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…如果我是她，也未必能做得更好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "对了！等我一下，我马上来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…起！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "嗯，这样就安全了。现在一斗不能战斗，我留个术法保护你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "谢了，师姐。你也千万小心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "嗯嗯，你也要多加小心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "好啦，旅行者，我们走吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103003,
+   "comment": "进入新的秘境",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103007,
+   "comment": "与烟绯对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这是…",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "奇妙又诡异的景象…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "时空已经乱得不成样子了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "远处那个巨大的圆盘…等等，难道这就是太威仪盘吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "比做饭的锅还大…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "比我们所有人的脑袋加起来还大…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "喂！你的形容根本不够大，这个大多了啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "唉，看来我们的想法一点没错。身为律法咨询师的第六感告诉我，这很可能就是我在找的法宝，它还真出现了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可是，假如这是太威仪盘…太大了啊——！要我怎么带回去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "#…嗯嗯不对，不能泄气。，我们先在附近调查一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "喂！那是…那是盗宝团吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里怎么会有盗宝团？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "总觉得好眼熟…啊对，不就是我前几天遇到的打手嘛。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "奇妙又诡异的景象…",
+     "options": [
+      "奇妙又诡异的景象…",
+      "时空已经乱得不成样子了…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "比做饭的锅还大…",
+     "options": [
+      "比做饭的锅还大…",
+      "比我们所有人的脑袋加起来还大…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 103004,
+   "comment": "尝尝这招！",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "尝尝这招！",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "尝尝这招！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哞——！哞！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…哈…哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哈…看起来没能一拳打烂这个破地方",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但不还是有新的路嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "英雄什么的，我来做…就行…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "一斗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…早该想到的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 103008,
+   "comment": "击败敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103009,
+   "comment": "与烟绯对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呼，像上次一样轻松收拾掉了。",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "呼，像上次一样轻松收拾掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "其实啊，我之前帮着处理了一起商业大案，犯事的人为了报复我，特地找了盗宝团当打手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "律法咨询师也太难做了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "常有的事，幸好我勤于练功，武艺傍身，几下就把他们解决啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不过这些人出现在这里，连人员配置都跟那次一模一样…莫非，这片空间在重现我记忆的一些片段？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "恐怕这也是消耗我们的手段之一，真有它的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103011,
+   "comment": "在空间内寻找更多线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103012,
+   "comment": "与夜兰对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "本以为会在这里遇到其他人，却没见到他们…",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "本以为会在这里遇到其他人，却没见到他们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "烟绯，似乎有什么声音。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "愚人众？莫非也是谁的记忆吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "啊啊，注意安全呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "哼，果然和我想的一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜兰，原来你在啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不管来几次，我都会解决你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "大家一起的时候，就不要说这种话了嘛。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 103013,
+   "comment": "击败敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103014,
+   "comment": "与夜兰对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "雕虫小技，也敢跟踪我。",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "雕虫小技，也敢跟踪我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "身手还是这么好啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "刚才那些声音…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "记得吗？我在别处见到了一些幻影。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我当时听见的，就是这些话。这段回忆似乎被这个空间重现了出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…也好，这样你们就知道当时的情况了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "那个人提到了太威…会是太威仪盘吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "烟绯，看到地上那个东西了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "嗯，我们就是调整了这个才能跟你会合。我猜它就是远处那个大太威仪盘的缩小版…与整个空间息息相关。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "唔，这个东西有些眼熟，让我想想…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103016,
+   "comment": "进入新的空间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103017,
+   "comment": "与魈对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…新的空间。",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…新的空间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "假如空间遵循同一规律，那这里某个地方肯定也有小太威仪盘吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…浮舍，你这样的人，竟然会成为地下亡灵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "魈！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "没有敌人？不对…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "敌人…敌人隐藏了身形吗？不行，得快去帮忙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "别过来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这是我一个人的战斗…不要靠近我。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 103018,
+   "comment": "击败敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103019,
+   "comment": "与魈对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "唔…咳！",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "唔…咳！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "够了…毁灭吧，虚无的幻影！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "浮舍",
+     "text": "呃！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "魈，你怎么样了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "伤还没好，又在战斗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "本该如此，别在意我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "刚刚那个看不见的对手，就是传说中的腾蛇太元帅浮舍？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "是他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "别怪我一意孤行。浮舍失踪数百年，刚才那一场，说不定就是最后见他的机会了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "他刚才喊着死守战线什么的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "他在这里战斗了。传说中的那个无名夜叉…就是他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你不是说他一定会报上名号吗？那为什么不留下名字…他怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我不知道。也许是因为，他也忘了自己是谁吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "因为业障吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "浮舍消失前已陷入癫狂。无人能确保他记忆完好无损。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "疯了，却还能参与发生在层岩巨渊的战争？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜叉从不是能在和平时代好好生存的种族，很可能被争斗厮杀的气息吸引。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我们精通杀戮…或许，也只懂得杀戮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "经此一战，我验证了心中所想。依照先前推测，这片空间会映射人心中的部分信息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "换言之，哪怕已经疯狂，浮舍也来过此地。方才那个幻影，就是他留下的印记。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这片空间，还原了他战斗的身姿。如此自毁的打法…他不可能还活着。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他跟魔兽战斗了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "刚才浮舍的幻影说到，他发现了魔兽的弱点，将它们引入地下空间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这片空间究竟是什么？竟然能克制坎瑞亚的魔兽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "应该不是错觉…身体的疲惫加重了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "空间在干扰我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "浮舍应是留在了地下。地下却只有幻影，没有他本人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "若不离开，我们或许也是这种下场。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "该前进了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这一战打得很好。再见，浮舍。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103024,
+   "comment": "废弃",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 103005,
+   "comment": "进入新的空间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "……",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我过来这边，是为了警告你们，这里非常危险，如若久留…或许会被空间吞噬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可你是怎么知道的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "被空间吞噬，会变成什么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "有可能…变成游魂一样徘徊在地下的影子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "看来，你也见到了那些东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜兰，你回来了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "回来一会儿了，在听你们谈话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我也见过地下有异象。不该出现在这里的物品，奇怪的一闪而过的人影…我认为，这些都不是真实存在的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "幻影吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "起先我也这么认为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "但…绝非如此简单。或许某一天，这些幻影就会化为实体，前来攻击你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "听你刚才所说，难道你知道怎么出去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不能说是知道…只是猜想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "如烟绯所说，这里的空间混乱不定，但有瑕疵。我尝试攻击两处空间的衔接点，成功制造出裂隙来到这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "所以…我若竭尽全力，或许能在混沌的空间里撕出一条通道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "是吗…强力的攻击能影响空间，我也想过这种可能性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你说的竭尽全力是什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…就是，倾我所能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "等一下，你说送我们出去的意思难道是…难道是你要留在这里吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "难道你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我在地下见到浮舍了。因此，才更明白这里的可怕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "爆发式攻击只能撕开很小一道口子，若要将你们送回外界，恐怕需要持续注入力量以维持通道不毁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…我知道如何搏命，能做到这件事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这样使用力量，你岂不是…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不行…不行，就算你说的是实话我也不同意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我也不同意！留一个人才能出去，这叫什么好办法！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们应该一起离开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "有计可施才能论方法好坏。眼下不是这种局面。想来你们也没有更好的主意，否则不会至今还困在此地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可是，你的方法难道就一定能成功？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "不一定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你傻了吗？就为了这种不确定的事拼命，根本不值得啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "总而言之，我不同意这个计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "如果我说这是「遗嘱」呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这就是你的战略吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "恕我直言，你提出的只是一个无法保证成功率与安全性的方案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "何况如你所说，夜叉对人有一定危险性。贸然说出这种自以为是的计划，我们就一定要接受吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "凶险的战场向来如此。凡是机会，难免需要以命相搏。若害怕付出和失败，根本不会有胜算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "凶险的战斗我也体验过。像这类极端手段，不到最后关头绝不应说出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你说这些话是希望大家理解并接受。但在自我牺牲未必有用的情况下，说这种话只会杀士气。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "何况你若真舍得断绝一切，就不会询问他人意见。你根本没有自以为的那么冷酷无情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "再说，假如失去谁才能逃离，那我们也称不上成功。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "夜兰…别这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "总之，现在没到最终拼命的时刻。说不定还有我们没调查到的暗道，里面就藏着出路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "假如没有，或是最终也没能找到，而我们已经虚弱不堪，连牺牲自己的力量都失去了…你又想怎么做？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "现阶段牺牲你与寻找未知出路的成功率根本没有区别。两种战略难分高下，更不能立刻行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（夜兰是认真的不爽了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（气氛好糟糕…怎么办？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "全力一击可以突破空间？哈哈，不巧被本大爷听到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "什么留一个走一个的，我不爱听！说了那么多，要的不就是…这个嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "来啊，让本大爷看看是什么鬼东西能把人困死在里面！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "慢着…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "（夜兰是认真的不爽了…）",
+     "options": [
+      "（夜兰是认真的不爽了…）",
+      "（气氛好糟糕…怎么办？）"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 103006,
+   "comment": "与众人对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "没事的，老大这边我和阿丑会照顾好的。",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "没事的，老大这边我和阿丑会照顾好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这样的工作，反正也不是第一次接手了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿丑",
+     "text": "哞哞！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "别在这里逗留了。去吧，务必小心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这里好像有信息，要看吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "看一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "看起来，写这些信件的人都是留在这片空间里的千岩军将士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "信里这个名叫「伯阳」的人是谁啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这个伯阳…就是我的祖先之一，当年没能回来的那个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "也就是说，伯阳是跟浮舍一起行动的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "应该是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这些千岩军，应该也是他们的战友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…当年没能找到的人，多半都在这里了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "呜…好可怕，发生了什么事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "走吧。不要停在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "我有种预感…线索都串起来了，我们迟早会知道真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "只是，不知道这片空间打算用哪一种形式来给出答案。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103020,
+   "comment": "进入新的空间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103021,
+   "comment": "与众人对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这、这里什么都没有了呀！",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这、这里什么都没有了呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "好怪异的空间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "有深渊的气息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "可是…没有对手？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来，是我的记忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你的记忆？什么记忆？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这些虚无，是深渊之力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "深渊？唔，空间…空间是读取了你的记忆，才创造出这个地方吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "恐怕是。因为我永远记得…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…深渊夺走了我的亲人。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "恐怕是。因为我永远记得…",
+     "options": [
+      "恐怕是。因为我永远记得…",
+      "…深渊夺走了我的亲人。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103022,
+   "comment": "穿过深渊",
+   "class": "move",
+   "hold": 0,
+   "evidence": "穿过"
+  },
+  {
+   "type": "move",
+   "amber_id": 103023,
+   "comment": "跟上「被寻找之人」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "啊！那是…是…",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "啊！那是…是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#！等等！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103025,
+   "comment": "#追上「」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "追上"
+  },
+  {
+   "type": "talk",
+   "amber_id": 103026,
+   "comment": "与众人对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "咦？地上那个发光的东西…圆圆的？",
+   "role": "NPC",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "咦？地上那个发光的东西…圆圆的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这是…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…太威仪盘？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "刚才那些空间里，太威仪盘都有一部分藏在地面下。现在倒是完好地躺在地面上…像是被人遗落在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "#，刚才的只是你心中的想象吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "#一瞬间的幻影，是因为你很想吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我能感觉到，不在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但至少，我们找到了这个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "呜…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "烟绯，你确定这个就是你说的法宝太威仪盘？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "应该是。遗嘱中没有图画，但看文字描述，跟它八九不离十。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "你发现什么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "这个太威仪盘，无论结构或布局，都跟我的家族所用的法器非常相似。只要像这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "…嗯，太威仪盘被人刻意操控过，可能是藏有某种信息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "NPC",
+     "text": "先出去，换个安全的地方。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 103027,
+   "comment": "离开所在空间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  }
+ ]
+}

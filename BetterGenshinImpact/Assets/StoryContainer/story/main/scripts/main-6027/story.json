@@ -1,0 +1,15 @@
+{
+ "id": "main-6027",
+ "name": "6027 月亮回家的夜晚",
+ "desc": "空月之歌 第六幕·散于晨雾的月芒 · 1 段 7 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第六幕-散于晨雾的月芒/6027-月亮回家的夜晚",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6027/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往那夏镇 → 继续享受「祈月之夜」，或与派蒙对话",
+   "optional": true
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "main-4025",
+ "name": "4025 终幕礼",
+ "desc": "第四章 第五幕·罪人舞步旋 · 4 段 4 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第五幕-罪人舞步旋/4025-终幕礼",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4025/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与夏洛蒂对话 → 与夏洛蒂对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4025/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往梅洛彼得堡 → 前往梅洛彼得堡",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4025/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往海露港港口 → 前往海露港港口",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4025/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 与那维莱特对话 → 与那维莱特对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

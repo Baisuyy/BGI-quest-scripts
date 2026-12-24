@@ -1,0 +1,806 @@
+{
+ "id": "aq1206-3",
+ "quest": "回响渊底的安魂曲",
+ "quest_id": 1206,
+ "act": 3,
+ "name": "回响渊底的安魂曲 · 因提瓦特的记忆",
+ "desc": "此地的黑蛇骑士其实对你们并无恶意，只是残留的意志驱使它们保护那些丘丘人而已。在发现了这座诡异城市中的一些秘密后，黑蛇骑士哈夫丹似乎有什么东西想要给你们看…",
+ "count": 12,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 800601,
+   "comment": "跟随哈夫丹指引的方向进行探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "text": "哈夫丹的身影，好像消失在这条路的尽头了…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哈夫丹的身影，好像消失在这条路的尽头了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "前面可能有他想让我们看到的东西。跟上去吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800602,
+   "comment": "沿道路向前方探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "沿"
+  },
+  {
+   "type": "move",
+   "amber_id": 800603,
+   "comment": "沿道路向前方探索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "沿"
+  },
+  {
+   "type": "talk",
+   "amber_id": 800612,
+   "comment": "一处有些简陋的丘丘人营地…",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "一处有些简陋的丘丘人营地…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "一处有些简陋的丘丘人营地…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里也有看起来很可怜的丘丘人呢，有些已经…失去了生命气息…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哈夫丹想带我们看的就是这里吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "无论是或不是，这里都有仔细探查的价值。四处调查一番，别漏掉任何细节。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800604,
+   "comment": "前往丘丘人营地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 800605,
+   "comment": "调查丘丘人营地中的线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "这么深的地底，怎么会有这样的花？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么深的地底，怎么会有这样的花？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是献给这些死去的丘丘人的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我知道这是什么花…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我见过这种花。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，你这么一说，我也觉得有些眼熟…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "是坎瑞亚的国花——「因提瓦特」。曾盛放在坎瑞亚大地的每一个角落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这种花的花期原本只有两周。可若被人折下、带离坎瑞亚的土地，花瓣便不再生长，而且变得十分坚硬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "直至回到故土之中，花瓣才会重新变得柔软，最终泯于尘土…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "所以，因提瓦特也象征「游子」，寓意着「故乡的温柔」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！那这种花出现在这里，也就是说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "#殿下，您终于同意了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "过分专注地投入对抗「天理」之大业，反而淡忘了「复国」的使命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "的确，我不该如此优柔寡断。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "「装置」即将完备，等待殿下您的吩咐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有多少把握？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "理论上的可行性，大概…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "算了，哪怕只有百分之一的希望…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们不也是一样么，早已身处深渊了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对「他们」而言，与其活得毫无尊严，还不如早日回到「循环」之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不要让「他们」继续背负…那些莫须有的罪孽了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "您的决断，是教团的幸运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你似乎看到了什么。能说给我听听么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，你好像愣神了好久。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "将刚刚看到的画面告诉了戴因斯雷布…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这是仅属于「双子」的奇妙连接么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "听起来，他们试图利用某些装置净化诅咒，可能就是之前我们看到过的那件物品。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#而且…还提到了「复国」，对么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#说这是使命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这个顽固的家伙，果然还没有放弃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "看来，教团计划借这一地点净化丘丘人身上的诅咒，想令他们复原…从而作为坎瑞亚复国的根基。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "毕竟，没有「国民」，便谈不上「国家」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你怎么看？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有机会实现么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "哼，愚昧至极。连百分之一的可能性都没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我应该说过，作为与诅咒共处了五百年的人，没有人比我更明白…绝不存在什么救赎。诅咒是不可逆的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "强行祛除诅咒的话，除了痛苦，什么都不会得到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "所以，要保持清醒，要反复告诫自己——那些已经不是人类了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "执着于此，投入过多感情，只会越陷越深…最终像它们一样，陷入名为伪善的污泥之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "还是把心思放在更值得拯救的东西上吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我凭什么相信你？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#哈哈…也对。我们之间不过是雇佣关系，而是你的血亲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#你选择站在身边，于情于理，确实没有问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "不论你做出何种选择，都不会撼动我的本心。阻止深渊是我所认定的路，如果无法达成共识，那不妨就此…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我这次选择相信你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但不代表我完全信任你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#只是因为我不认同的做法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这样吗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "百分之一的机会得到救赎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "百分之九十九的可能痛苦死去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没有任何人有资格…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "代替其他生命做出这样的选择。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "更何况那些丘丘人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原本已经选择好了自己的归宿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "看来，我当初问你的三个问题不是没有意义的。你已经找到独属于你的，看待这个世界的方法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "既然你吐露了真实想法，我也不打算继续隐瞒。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "目前，比起单纯地阻止深渊，我更加在乎的是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "绝不能允许深渊以如此独断的行为，来践踏哈夫丹他们的「遗愿」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我能理解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "继续联手吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "深渊随时可能出现，保持警惕，继续前进。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我知道这是什么花…",
+     "options": [
+      "我知道这是什么花…",
+      "我见过这种花。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没错。",
+     "options": [
+      "没错。",
+      "#说这是使命。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你怎么看？",
+     "options": [
+      "你怎么看？",
+      "有机会实现么？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "但不代表我完全信任你。",
+     "options": [
+      "但不代表我完全信任你。",
+      "#只是因为我不认同的做法。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "百分之一的机会得到救赎。",
+     "options": [
+      "百分之一的机会得到救赎。",
+      "百分之九十九的可能痛苦死去。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没有任何人有资格…",
+     "options": [
+      "没有任何人有资格…",
+      "代替其他生命做出这样的选择。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没有任何人有资格…",
+     "options": [
+      "没有任何人有资格…",
+      "代替其他生命做出这样的选择。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "更何况那些丘丘人…",
+     "options": [
+      "更何况那些丘丘人…",
+      "原本已经选择好了自己的归宿。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "更何况那些丘丘人…",
+     "options": [
+      "更何况那些丘丘人…",
+      "原本已经选择好了自己的归宿。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我能理解。",
+     "options": [
+      "我能理解。",
+      "继续联手吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800609,
+   "comment": "调查丘丘人营地中的线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "和普通的丘丘人一样，这边也有篝火呢。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "和普通的丘丘人一样，这边也有篝火呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是戴因明明说，丘丘人在生命的最后阶段会变得畏光…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "莫非是在最后的最后，还是想要感受一下光明和温暖？啊，我只是瞎猜哦…也有可能是别的原因啦！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800610,
+   "comment": "调查丘丘人营地中的线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "这些箱子，一般来说是丘丘人们存放食物的地方吧？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这些箱子，一般来说是丘丘人们存放食物的地方吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好像…基本上是空空如也的。似乎丘丘人的生命到了最后是不需要吃东西的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "如果是我的话，至少…肯定还是会想念食物的味道的…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800611,
+   "comment": "调查丘丘人营地中的线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "这些丘丘人…完全没有生命的气息了呢，就快要和黑暗融为一体了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这些丘丘人…完全没有生命的气息了呢，就快要和黑暗融为一体了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "总是吵吵闹闹的丘丘人原来是以这样的方式老去的，想想还真是不可思议。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "尽管和丘丘人之间没有太多好的回忆，但，还是希望它们在最后的时刻得到了安宁吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800606,
+   "comment": "离开丘丘人营地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开",
+   "text": "从这里也能看到那座倒立的城市呀。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "从这里也能看到那座倒立的城市呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "不对…小心！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么、怎么回事！是之前那个正中央的房间发出的光吗？眼睛好痛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "异变还在继续，深渊已经动手了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "戴因斯雷布…如此纠缠不休，居然还再一次联合了殿下的血亲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "之前没来得及确认传送网络，结果误将你传送到这里…真是致命的失误。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "哼！只懂得逃跑的懦夫，是谁给了你直面我的勇气？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "殿下的意志必须被落实，应当不惜一切代价清除干扰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "这次一定要彻底地…将折磨着人民的诅咒清除掉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "折磨它们的只会是你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那些丘丘人身上，除了诅咒，本就已经什么都没有留下了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊使徒",
+     "text": "我不会逃了，来吧，戴因斯雷布。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如此可笑的意志，值得你用生命来拖延时间吗？你想坚持，那就如你所愿！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 800607,
+   "comment": "击败深渊使徒",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 800608,
+   "comment": "与戴因斯雷布对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呼！你追了这么久的深渊使徒，总算是干掉了！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼！你追了这么久的深渊使徒，总算是干掉了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "没空闲聊了。看来深渊教团的装置正在启动，现在赶去摧毁它还来得及。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯！我们赶快过去看看！",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

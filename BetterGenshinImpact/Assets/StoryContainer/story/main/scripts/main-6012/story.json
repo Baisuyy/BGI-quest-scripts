@@ -1,0 +1,24 @@
+{
+ "id": "main-6012",
+ "name": "6012 匿于阴影",
+ "desc": "空月之歌 第三幕·不存在的国土 · 2 段 26 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第三幕-不存在的国土/6012-匿于阴影",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6012/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往那夏镇 → 到采石场与菲林斯会合",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6012/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与众人交流现况 → 与众人交流现况",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

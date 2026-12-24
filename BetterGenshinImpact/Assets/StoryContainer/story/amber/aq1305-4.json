@@ -1,0 +1,2483 @@
+{
+ "id": "aq1305-4",
+ "quest": "虚空鼓动，劫火高扬",
+ "quest_id": 1305,
+ "act": 4,
+ "name": "虚空鼓动，劫火高扬 · 意识之舟所至之处",
+ "desc": "尽管已经成功救下小吉祥草王纳西妲，但没有时间欢喜或是喘息。阻止新神的诞生，拯救世界树…这一刻，提瓦特的命运似乎都背负在了你们身上。",
+ "count": 19,
+ "holds": 2,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 302801,
+   "comment": "等到16点，去净善宫找纳西妲",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302822,
+   "comment": "准备完成后，与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "进展如何啦，纳西妲？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "进展如何啦，纳西妲？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "需要操作的部分都已经完成了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "虽然是第一次这样操作虚空，但虚空内部的结构和操作流程对我来说都非常好理解，大慈树王的设计真是巧妙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "哦对了，这个送给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？这个…漂浮着的小小的东西是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是我刚才抽空制造的小东西，你可以理解为升级版的虚空终端。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "目前可能你还用不到，但某些情况下应该可以帮得上忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等！这个东西和我的属性重叠了呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "一眼看上去，都是漂浮着，个头很小的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉…我的特点要被抢走了，以后在旅行者身边，人们会记不住我的，我再也不是独一无二的那个了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你是真的伤心了吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看上去差别明明很大啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "没关系，它取代不了你的，派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#它只是一个飞行道具而已，可你是不可替代的朋友呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#呜哇，纳西妲真的好会安慰人，要是有你这么聪明就好了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "欸？我只是在讲我认为的事实而已，并不是在安慰你啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是安慰人的天才吗纳西妲，你这么说，我好像更开心了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "对了，还有一件我必须承认的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "尽管如今我已经是在使用自己作为神明的身体，可在战斗方面我有些不擅长…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你们或许听说过，神明依靠民众的信仰来获得力量，但我并不像大慈树王那般受众人爱戴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#所以如果有迫不得已需要战斗的情况，就要拜托了，我会全力辅助你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "放心吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是我擅长的范畴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "真是可靠呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…智慧之神不擅长战斗吗，听起来好像还挺合理的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我已经弄清楚「伪神」的所在地了，那么事不宜迟，我们抓紧出发吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你是真的伤心了吗…",
+     "options": [
+      "你是真的伤心了吗…",
+      "看上去差别明明很大啊！"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "放心吧。",
+     "options": [
+      "放心吧。",
+      "这是我擅长的范畴。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302802,
+   "comment": "穿过通道，前往散兵所在地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302805,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这里是…是要穿过这个地方吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里是…是要穿过这个地方吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "想不到就在城内，还会藏着这种地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "贤者们想要实现造神计划，又不想被发觉，最安全也最方便的办法的确是直接在教令院内部开工。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…是呀，既然藏得住一个神，那应该也藏得住「两个神」吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "看这里的构造，的确是大工程呢，贤者们看来真的把造神计划视为了终极目标。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "但这里看上去并不是单单教令院就能完成的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "「博士」为首的那些愚人众还真是毫不吝啬自己手上的技术，帮了很多忙呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "毕竟是帮助自己的执行官「成神」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，不然他们怎么可能会那么好心呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "只是这样吗，我总感觉那个「博士」和教令院的贤者们不同，不像是带着某种迫切的目的在做事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "就好比他对实验的结果没什么兴趣，只是在享受过程一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…愚人众的执行官净是些奇怪的家伙，不如说「博士」的这种「奇怪」，是完全「不奇怪」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "反倒是…那个「伪神」的本体，是叫「散兵」对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "之前和你们一起接触过他的意识，他的身上很明显有着非常强烈的执念…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "一种是原本作为「神之心的容器」而诞生，对神之心本能的渴求…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "而另一种执念应该和他过往的经历有关，我也说不清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我知道他在成为愚人众执行官之前，曾经是雷电将军的「原型机」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这就是他渴望神之心的根源吧。不然以那个家伙的脾气和自尊心，怎么会甘愿来当个「实验品」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "听上去你们和散兵很熟吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有过几次照面…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但都是些不好的回忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这样啊，那你们给我详细讲讲吧，他是一个怎么样的家伙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "为了应对后面发生的各种情况，了解的情报越多，越能更加针对性地处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "和纳西妲讲述了关于散兵的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "唔…我了解了，真是令人感兴趣呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "那我们走吧？穿过这里，当面去见见他。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "有过几次照面…",
+     "options": [
+      "有过几次照面…",
+      "但都是些不好的回忆。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302803,
+   "comment": "穿过通道，前往散兵所在地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302804,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "从这里运转的状况来看，要做好最坏的打算了，他们想造的神…很可能接近完成或者已经完成了。",
+   "role": "纳西妲",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "从这里运转的状况来看，要做好最坏的打算了，他们想造的神…很可能接近完成或者已经完成了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不奇怪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我已经见识过他操控天气的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那可怎么办…一个拥有着神之心力量的愚人众执行官，难以想象有多难对付…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "紧张么，派蒙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你这么问的话…当然是紧张啦，难道纳西妲不紧张吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我也很紧张，这应该是我作为神明降生以来第一次直面这种程度的灾难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "但紧张之余，我也感到很好奇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好奇…？好奇什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "好奇我们的命运啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "在我看来，世上可以感受到的一切，可以认知的一切，在人们身上已经发生过的一切，都是知识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是知识，就一定可以被了解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "但唯独命运，在人们身上还未发生的事，始终在牵动着我的好奇心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "所以在我眼中，「命运」才是终极的知识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "也正因为如此，我才那么喜欢观察人类，看着每一件事情在他们的身上发生，都会给我带来满足。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "而如今，我终于不再只是那个旁观者了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我会亲身去经历自己的命运…和你们一起。这是一件多么令人期待的事啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是这样，我好像能理解纳西妲的心情了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也很期待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们不会输的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯，那我们走吧？我已经感受到「他」的气息了…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不奇怪…",
+     "options": [
+      "不奇怪…",
+      "我已经见识过他操控天气的力量。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我也很期待。",
+     "options": [
+      "我也很期待。",
+      "我们不会输的。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302806,
+   "comment": "前往散兵所在地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302807,
+   "comment": "与散兵对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这种威压的感觉，确实是神明级的…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这种威压的感觉，确实是神明级的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "将散兵原本身为「机械人偶」的概念极致化的躯体，又有来自神之心源源不断的能量输送…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "不知教令院和贤者在其中贡献了多少力量…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "单单从技术的角度上讲，的确值得嘉奖，说是人类智慧的结晶也不为过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你还有心思说这个，纳西妲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "不过，从精神的角度上，我不认为他达到了神明的高度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "意识还是那个散兵吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也不知是好事还是坏事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "每个诞生于世的神明，每一颗神之心上，都应该镌刻着纷争二字吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "这种力量的鼓动，以及心底为此而产生的雀跃，你难道感受不到么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "纳西妲才不会跟你有什么同样的感受呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "你知道…你是在打断神明间的对话么？渺小之物，给我有点自知之明！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "果然还是那个散兵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "神之心上镌刻的争斗，难道…你想说的是魔神战争么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "如今提瓦特平稳的局面，得来并不容易。我没有亲身参与过魔神战争，但在我看来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "那不过是在「法则」驱使下，毫无价值的损耗，再度提起它又有什么意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "呵呵…是么，我可是因为自己无缘参加真正的魔神战争而深感遗憾呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "这世上原来真的有不渴求力量的神明，我还是第一次亲眼见到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "司掌智慧的神，怪不得就连你的人民都会将你背弃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但从今以后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纳西妲的追随者只会越来越多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "#哼，，你的判断就和你的存在一般，毫无分量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "到此为止吧，智慧之神「布耶尔」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "你应该知道，智慧并不能解决一切问题，就像现在，你唯有与我战斗这一个选择。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "来吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「散兵」",
+     "text": "此刻，重现魔神战争的一角，来为我作为神明的诞生而「正名」吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "意识还是那个散兵吗…",
+     "options": [
+      "意识还是那个散兵吗…",
+      "也不知是好事还是坏事…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "但从今以后…",
+     "options": [
+      "但从今以后…",
+      "纳西妲的追随者只会越来越多。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 302808,
+   "comment": "击败「七叶寂照秘密主」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "fight",
+   "amber_id": 302810,
+   "comment": "击败「七叶寂照秘密主」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "move",
+   "amber_id": 302814,
+   "comment": "进入大慈树王最后的记忆中",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302813,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这里怎么和我想象的不一样…不是应该进到那个有着世界树存在的意识空间吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里怎么和我想象的不一样…不是应该进到那个有着世界树存在的意识空间吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "那的确是我们此行的终点，但我也没想到，原来大慈树王残留的意识受到了如此严重的污染。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "污染…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是禁忌知识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "禁忌知识？你们居然知道连我都不是很清楚的概念…可以详细说说么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "和纳西妲详细讲述了在沙漠中的见闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你们的推断不无道理…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "千年前的沙漠出现过一次禁忌知识的污染，依靠赤王的自我牺牲与大慈树王的透支力量才成功驱逐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "不难相信是五百年前的坎瑞亚灾变中，又出现了第二次禁忌知识污染。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "而这次恐怕更严重，已经危及到了世界树。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那既然这里作为大慈树王残留的意识，也受到了禁忌知识的污染，那是不是说大慈树王的死…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯，她很有可能是在与禁忌知识的对抗中献出了生命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "尽管这次禁忌知识未能根除，但如果不是她做了些什么，这五百年来不可能只有那么少的污染征兆出现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "包括我在内，大家对禁忌知识这一概念的忘却，应该也是她修复世界树的影响。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你在伤心吗，纳西妲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…我在感受她的痛苦。这里意识的污染如此严重，到处都透露着疯狂、混乱、苦痛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "她就是在这样的情况下，坚持与禁忌知识的污染对抗，直到死去的吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "甚至还用最后残留的一丝清醒意识，为我们留下了线索…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你说的线索是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那句「…世界…遗忘我…」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "没错，这句话依旧受到了禁忌知识的干扰，导致我们只能听到这些关键词。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "不过现在我们有机会找到这个谜题的答案了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "穿过这些受到污染的意识，寻到正确的方向，直到与她的清醒意识相见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "到时候…就让大慈树王亲口告诉我们真相吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但愿那个答案，可以拯救大家。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "现在需要注意的是，我们在这里也都是意识体的状态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "尽管有神之心的加护，但也务必时刻保持清醒，不然随时有着发疯的可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "噫！这么可怕！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "没关系，我觉得单纯的你应该不会有事，我们出发吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": [
+      "难道说…",
+      "是禁忌知识。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你说的线索是…",
+     "options": [
+      "你说的线索是…",
+      "那句「…世界…遗忘我…」？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302815,
+   "comment": "依靠意识之舟离开此地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302816,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "航向转变了，现在方向对了吗，纳西妲？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "航向转变了，现在方向对了吗，纳西妲？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯，按照现在的航线，「意识之舟」很快就会带我们离开这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "目的地就快到了，大家都还清醒吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "偶尔会有些奇怪的想法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "现在应该已经没事了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，我怎么觉得一切正常呀…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "希望不再会有变数了，这次应该能见到大慈树王了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "话说，纳西妲也从来没见过大慈树王吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "没有哦，我的诞生与她的死去似乎是同时的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "若非如此，我想她一定会给我更多的指引，我也能比现在做得更好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你已经做得很好啦…我们走吧，快点离开这个让人不舒服的地方，去见她！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "偶尔会有些奇怪的想法…",
+     "options": [
+      "偶尔会有些奇怪的想法…",
+      "现在应该已经没事了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302817,
+   "comment": "前往曾经的世界树下",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 302818,
+   "comment": "找到大慈树王残留的意识",
+   "class": "move",
+   "hold": 0,
+   "evidence": "找到",
+   "text": "就是这里了。",
+   "role": "纳西妲",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "就是这里了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没错…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "和记忆里相同的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们…我们是来找大慈树王的…对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可站在那里的是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我…？和我一模一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你就是…大慈树王？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "嗯，就是我。这副样子…让你很惊讶么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "奇妙的画面…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "几乎完全一样的两个人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "这里重现了当年的世界树与大地的模样，但也终究是意识空间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "由于你我的「本质」相同，所以我们也显现出了完全相同的模样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "为什么…会「本质」相同呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "因为你就是我，我就是你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "你是我的「轮回」呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "「轮回」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "作为大慈树王，我是世界树的化身，而你则是世界树上折下的最纯净的枝杈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "就好比…即便树木死去，枝杈亦有一天会生根然后长大，以另一种形式延续生命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "在你们面前的我，只是身为大慈树王的我残留的一丝意识，真正的我想必已经死去很久了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "唔…通过你现在的模样来推断时间的话，我大概已经死去五百年左右了么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "你终于还是来了，「轮回」后的我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "小吉祥草王和大慈树王…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "居然是这样的关系…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这样说的话，难道…有一天我也会变成像你一样伟大的神明吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "你我的本质虽然相同，但命运一定会有所不同，万物都有着自己的命运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "就像枝杈长成了新的大树以后，和原来的那棵不可能是一模一样的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "所以命运才是终极的知识，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "真是不错的想法，我很认可。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "也正因如此，你不会再成为我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "但你或许，会成为比我更加伟大的神明，呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "我已经从你身上看到了当年的我并不具备的意志，它所导向的未来，才是只属于你的命运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "而那些，也是你过往所经历的一切带来的恩赐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "放心吧，智慧的成长其实也如同草木一般，你只需要静静地等待花朵绽放。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也相信纳西妲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一定会成为非常伟大的神明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在想想教令院贤者们的眼光可真是没救啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "谢谢你…这真是一件令人无比开心的事，自己一直仰慕的目标，其实是不同命运的自己…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "能和你说话真好，大慈树王，我一直都好想见你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "我又何尝不是呢，从折下世界树的枝，创造你的一刻起，我也一直期待着能这样与你对话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "能和我讲讲…关于为何要创造我的事吗？还有你死去的时候，究竟发生了什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "嗯，我知道，你们是来寻求「答案」的吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "事情发生的那天，连天空都变成了这样的颜色…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "果然是「坎瑞亚灾变」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "当初除我以外的七神都被召集前往名为坎瑞亚的国度，而我却有另一项更加重要的任务。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "那就是——保护世界树。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "灾难的降临是伴随着禁忌知识的污染而出现的，几乎同一时刻，意识与世界树相连的我也察觉了异样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "精神上的痛苦开始折磨着我，当我赶到世界树下的时候，它已经在被禁忌知识侵蚀了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "若非千年以前，我与赤王一同治理过禁忌知识的污染，那时候的我恐怕只会手足无措。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "禁忌的知识…到底是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "是不属于这个世界的知识，也是无法被了解的「真相」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "它从深渊之底而来，连我也无法将它理解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "世界不断地在「排异」它，但也因此使得世界产生了种种不好的「症状」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "如果放任禁忌知识继续污染世界树，恐怕整个提瓦特都会分崩离析。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然真的会有连智慧之神都无法理解的知识存在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "那时的我知道，单靠我自己的力量，根本无法将禁忌知识驱逐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "于是我创造了统合人类智慧的装置，并将其命名为「虚空」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "那真是世间最了不起的发明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "呵呵…谢谢你。长久以来，我都认为梦境是人类智慧的结晶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "虽然这样做有些自私，但我还是利用虚空借走了人们的梦境。我将人们的智慧统合，再贡献出我全部的力量…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "结果怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "多亏了须弥子民的智慧，禁忌知识几乎全部从世界树中被清除掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "可是…事情并没有我预想得那么顺利。一阵头痛给我带来了不好的预感…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "我才想起，我的意识与世界树是连通的，世界树带给我知识与智慧，但污染也同样找上了我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "从一开始…我的存在就已经被禁忌知识污染了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…怎么会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我在你的意识中见识过那种痛苦了，那是很可怕的体验吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "嗯，不过相比而言，我的感受并不重要，重要的是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "即便我死去，我的存在，和我相关的一切依旧会作为回忆与知识保存在世界树中，那么禁忌知识便永远无法根除。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "而我…永远也无法「消除」我自己，这是一种悖论。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "所以，我折下世界树最纯净的枝杈，作为我的轮回转世，并留下线索…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "只为了你能够来到这里，将被污染的我从世界树中彻底抹除…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…等等，不对…不…这样不对…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "呵呵，你明白那意味着什么了么？看来你果然很聪明呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "正如你想到的那样，世界树中存在着这个世界的一切知识与记忆…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "将我从世界树中抹去的话…也就相当于我从来没有在这个世界上存在过一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "但…这又是真正拯救世界树的唯一办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "人们是那么的爱戴你，大家一直一直都在怀念你，我…我也…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "怎么能…就这样忘记你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "真的没有别的办法了么？没有别的我可以做到的事了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "你是智慧之神啊，布耶尔，你应该知道的。除此之外，没有别的办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "可是…可是…这太残酷了，我不想忘记你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "不要这么伤心了，布耶尔。作为智者，此刻应该享受找到答案的喜悦才对呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "这就是你们一直在寻找的答案，想要知道全貌的那句话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大慈树王",
+     "text": "「让世界，彻底遗忘我。」",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没错…",
+     "options": [
+      "没错…",
+      "和记忆里相同的地方。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "奇妙的画面…",
+     "options": [
+      "奇妙的画面…",
+      "几乎完全一样的两个人…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "小吉祥草王和大慈树王…",
+     "options": [
+      "小吉祥草王和大慈树王…",
+      "居然是这样的关系…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我也相信纳西妲…",
+     "options": [
+      "我也相信纳西妲…",
+      "一定会成为非常伟大的神明。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302820,
+   "comment": "与纳西妲对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302821,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "……",
+   "role": "纳西妲",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纳西妲？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#啊，。我…还好，只是稍微有点不明白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不明白什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我们刚刚拯救了世界对么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "可是为什么…我好像在哭呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "此刻内心的这种感情，我不知道来源，但是…总觉得好难过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你还记得…刚刚发生了什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "刚刚的事？我们刚刚使用了两颗神之心的力量，成功与五百年前的世界树意识建立了连接…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "然后将世界树中残留的污染抹除了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（果然遗忘了关于「她」的事…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我还记得，因为我不属于这里？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#是呀，怎么了么？你刚才不是也在的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（派蒙也不记得了，所有人真的都忘记了大慈树王吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那我是不是应该…告诉大家实情呢…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "「嗡——」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…什么声音…感觉好…困…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#这种声音…？派蒙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "在这里等了这么久，终于找到与你独处的机会了。耗费的那些宝贵时间，也还算有点价值。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "愚人众的执行官…你刚刚做了什么！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "只是一种能让毫无防备的人快速进入梦境的声波罢了，果然…对神明无效。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "那些贤者研究的东西，也就这个还有点意思，我随手拿来试试而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "#放心，我知道如果我真的杀了们，你肯定不会原谅我的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我来找你谈判，自然不能做那些破坏双方关系的危险事情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "与我谈判？我听说你之前已经离开须弥了，为何现在会出现在这里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "离开须弥的是「我」，留在须弥的也是「我」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "连智慧之神都会被「认知」的惯性所束缚，实在令人失望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是说…世上同时有很多个不同的「你」么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "还不错的猜测。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "即便是同一个体，不同年龄也会有不同的认知。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "很久之前，我做了一个重大决定，希望可以保留自己观察世界的全部视角。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "「观察」是「实验」的第一步，只在当下观察世界并不能让我满足，还缺少了「时间」这一重要维度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "于是我将自己各个年龄的「切片」保存了下来，并运作成独立的个体…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "就是这样。我很想知道…智慧之神会如何评价我这种以求知为目的的做法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你在侮辱生命这一概念。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "生命本身具有的诸多规则和限制，都有其存在意义与理由，并不是仅靠自负就可以随便打破的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "呵呵…很好，了不起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "的确，对人类来说…与自己和解，本就是一件困难的事，更何况是不同时期的自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "既然你在教令院，为什么现在才出现？你本来有能力阻拦我们，帮助那个「伪神」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "这个问题就再简单不过了，会有工作人员在实验中出手帮助被试者么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我进行了这场实验，又为何要自己出手来干扰实验的结果？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…教令院将「造神计划」视为终极目标，而你却只将它看做是再普通不过的一场实验么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "疯狂的家伙…如果实验成功，你将创造出另一个神明。到那时，你又要如何面对你所效忠之人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你还会选择现在的位置吗？到那时，你觉得自己又会是什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我是学者，这些结果应该留给面对那种可能性的我去判断。不过你说得很对，正因如此，这次实验才让我有些失望啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你作为个体，不怎么具有归属感…相比一般学者，显得更无信仰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "噢不不，我当然拥有信仰，只是不符合你的一贯定义罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "好了，就聊到这里吧。实验已经结束，是时候整理用具，回收有用材料了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "比如…神之心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "小吉祥草王，你是聪明的神，应该知道此刻的战力差距…那颗雷神之心，你并没有办法在战斗中应用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你不是说，你是来与我谈判的么，为何现在看上去又像是要武力抢夺？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "哈哈哈…只是陈述现实罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "怎么说我也是一名学者，对智慧之神…当然是希望给予足够的尊重与体面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…你的这种虚伪，是建立在绝对的自信上么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我已经明白你的心思了，然而…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…如果我现在直接把神之心毁掉，唤醒「天理」的话呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "唤醒…「天理」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你认为那可能吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "「天理」已经沉寂了这么多年，但神之心作为「天理」掌控提瓦特大陆与一切「法则」的象征…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "它的毁损是否会重新引来「天理」的目光？届时…愚人众所做的一切又该如何收场呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你…敢和我赌这种「可能性」么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "哼。「赌」？真令人惊讶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "本来以为你会拿出证据，或是进行严密的推理论证…没想到我竟会从智慧之神口中听到「赌」字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "不过…真是巧妙的一步棋啊，难道当初在我捕捉你意识的同时，也被你看穿了么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "身为学者，要尊重一切「可能性」。这向来是我的原则，也是实验者必备的品格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "的确，我无法忽视这种可能性。说吧，你的条件是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "异国的神之心，就算留在须弥也只会徒生祸端…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "但这颗雷神之心，是我击败你们一位执行官后，得到的「战利品」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "如今想要拿走我手上的战利品，始作俑者的你应该要付出些相应的代价才对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "代价？有趣，你想要我付出什么样的代价？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…抹消掉你所有其他的「切片」，如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "哈哈哈…用这种方法来限制我这个最能威胁「智慧之国」的对手么？你的做法，无异于夺去了我投放到时间维度的「眼睛」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "「切片」非常难制作，需要极罕见的资源与大量精力时间。要我在这里全部毁掉……你的选择非常巧妙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "真有意思。我是否能认为，你早已对我有所防备？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "在所有的「我」之中，你所见到的这个「切片」最为自私。如果不是我…哈，你的想法可行不通。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "你被囚禁时都看到了什么？你在观察我…所以才知道我早就受够了「他们」对我的质疑，知道我烦透了那些喋喋不休的争论。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是你说的，与自己和解…本就是一件困难的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "聪明的你，做到这一点了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "原来如此。假如你认为那么多个「我」比得上一颗神之心的价值…成交。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你好像没那么介意呢。难道「你们」之间关系真的那么差吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我可不觉得这是该介意的事。多余的自我能被用来交换神之心——你认为，还有人能把自己开出更高的价格吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "何况凭我的能力，迟早会找到更好的「视角」。倒不如说…你是暂时领先。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "但我想知道，你如何确定我真的抹消了「他们」呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我会看到的，你仅存的诚实…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "…哼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "如何，确认了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…拿去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "未来的学城会由我完全接管。我将关闭虚空，重新让人们的求知欲和好奇心支配学术领域…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…不会再有让你趁虚而入的空隙了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "我的学术成果在故土从来都得不到赏识，真令人难过啊。当然了，我也没兴趣被这座城市拒绝第三次。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "一颗棋子。…你的草神之心呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…不要贪得无厌，至冬的执行官。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "不不，这是另一宗交易。反正你打算关闭虚空，那须弥的神之心留在这里也发挥不了重要作用吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "将被渴求的事物送到寻觅者手中，不正是神的职责吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "哦？看表情，你似乎不太乐意。那么换个思路…既然你是智慧之神，我就用知识与你交换，如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "世间从来只流传着人们从智慧之神手中换取知识的传说，如今你却要用知识交换智慧之神的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "虽然狂妄，但的确令我好奇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "拥有全部知识的你，有没有听过这一传闻呢？似乎是这么说的…「提瓦特的星空是虚假的」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "那是被世界树所藏匿起来的，有关整个世界「真相」的秘密…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "当我说完接下来的事，就该与你告别了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「博士」",
+     "text": "谈判之后，我们都得到了想要的东西。能与你像这样见上一面，我很高兴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "狂妄者，信仰对你或许毫无意义，但我依然会听取你的话语。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "秘密与漆黑的真相一同流往贤明之人的头脑。随后…一切沉默下去。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "纳西妲？",
+     "options": [
+      "纳西妲？",
+      "你还好吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": [
+      "……",
+      "难道说…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "（果然遗忘了关于「她」的事…）",
+     "options": [
+      "（果然遗忘了关于「她」的事…）",
+      "（我还记得，因为我不属于这里？）"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302812,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…醒来…好的！我会…嗯！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…醒来…好的！我会…嗯！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（唔…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你醒啦？刚好柯莱喊我们吃早餐，快起来吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "早啊，派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "早上好！今天感觉怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还不错哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那就好，看来我们已经恢复得很不错了，就算是提纳里也不会阻止我们出门了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那一天，我们在战斗中失去了意识…醒来之后发现自己身处化城郭，提纳里和柯莱负责照看我们。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（听说是赛诺送我们来的。提纳里虽然抱怨赛诺总是往他这里送人，对我们却非常关照。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（消耗过度的我们在这里得到了充分休息。几天过去，也算是恢复到了可以出门的水平。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（听提纳里和柯莱说，虚空主机彻底关闭，须弥人将不再依赖它。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如此大的变化，一定会对很多人生活造成影响吧…但，肯定会是好事。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们赶快出去吧！",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

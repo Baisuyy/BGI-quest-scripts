@@ -109,7 +109,7 @@
                         <TextBlock Style="{StaticResource RowTitle}" Text="本地助手（Agent）" />
                         <TextBlock Grid.Row="1"
                                    Style="{StaticResource RowDesc}"
-                                   Text="下一句自然语言任务，由模型自己读写文件、运行程序；软件目录内按配置放行，目录外逐次弹窗授权" />
+                                   Text="下一句自然语言任务，由模型自己读写文件、运行程序，或接管屏幕在游戏里点界面；软件目录内按配置放行，目录外逐次弹窗授权" />
                     </Grid>
                 </ui:CardExpander.Header>
 
@@ -127,6 +127,23 @@
                         <ui:ToggleSwitch Grid.Column="1"
                                          VerticalAlignment="Center"
                                          IsChecked="{Binding Config.AiConfig.AgentEnabled, Mode=TwoWay}" />
+                    </Grid>
+
+                    <Border Style="{StaticResource RowSeparator}" />
+
+                    <!-- 接管屏幕：复用远程任务里的「自由操作」，这里给同一个开关一个显眼入口 -->
+                    <Grid Margin="0,12,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0" Margin="0,0,16,0">
+                            <TextBlock Style="{StaticResource RowTitle}" Text="允许接管屏幕（自由操作）" />
+                            <TextBlock Style="{StaticResource RowDesc}" Text="没有对应内置任务、或让你自己玩时，模型看画面点击/按键/走位；与 QQ 远程共用，步数在 设置 → 通用 → 远程任务 里调" />
+                        </StackPanel>
+                        <ui:ToggleSwitch Grid.Column="1"
+                                         VerticalAlignment="Center"
+                                         IsChecked="{Binding Config.RemoteTaskConfig.SelfLearningEnabled, Mode=TwoWay}" />
                     </Grid>
 
                     <Border Style="{StaticResource RowSeparator}" />
@@ -258,7 +275,7 @@
                                        FontSize="12.5"
                                        Foreground="{ui:ThemeResource TextFillColorTertiaryBrush}"
                                        IsHitTestVisible="False"
-                                       Text="例如：读一下 User 目录里最新的配置文件，再列出所有 Cost 字段。"
+                                       Text="例如：读一下 User 目录里最新的配置文件，再列出所有 Cost 字段；也可以说「打开背包看看有多少摩拉」「你来玩一会」。"
                                        TextWrapping="Wrap">
                                 <TextBlock.Style>
                                     <Style TargetType="TextBlock">

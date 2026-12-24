@@ -1,0 +1,216 @@
+{
+ "id": "aq1504-4",
+ "quest": "炽烈的还魂诗",
+ "quest_id": 1504,
+ "act": 4,
+ "name": "炽烈的还魂诗 · 众望所归",
+ "desc": "在伙伴的帮助下，你和玛薇卡终于有机会面对「古斯托特」。为了终结纳塔的战争，竭尽所能夺取胜利吧。",
+ "count": 15,
+ "holds": 6,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 502821,
+   "comment": "前往「古斯托特」所在之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "move",
+   "amber_id": 502822,
+   "comment": "前往「古斯托特」所在之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "move",
+   "amber_id": 502801,
+   "comment": "前往「古斯托特」所在之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "move",
+   "amber_id": 502802,
+   "comment": "前往「古斯托特」所在之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "move",
+   "amber_id": 502803,
+   "comment": "前往「古斯托特」所在之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "fight",
+   "amber_id": 502812,
+   "comment": "击败「古斯托特」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "fight",
+   "amber_id": 502804,
+   "comment": "击败「古斯托特」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "fight",
+   "amber_id": 502823,
+   "comment": "击败「古斯托特」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1906.58,
+   "y": 54.63,
+   "text": "我将夺取，侵吞，最后毁灭一切！",
+   "role": "希巴拉克"
+  },
+  {
+   "type": "talk",
+   "amber_id": 502805,
+   "comment": "继续「你」的旅途",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1906.58,
+   "y": 54.63,
+   "text": "降临者的生命比你想象中更有价值。",
+   "role": "希巴拉克",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "希巴拉克",
+     "text": "降临者的生命比你想象中更有价值。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希巴拉克",
+     "text": "你亲手捏碎了世界的希望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "若我注定失败，你又为何恐惧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希巴拉克",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "（为了愿望，我们步上巡礼。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "（为了最强之名，我们云聚斗争。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "（为了梦，我们在劫火中燃尽。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "（如此轮回，循环往复…）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 502806,
+   "comment": "继续「你」的旅途",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "wait",
+   "amber_id": 502807,
+   "comment": "继续「你」的旅途",
+   "class": "wait",
+   "hold": 0,
+   "evidence": "",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "fight",
+   "amber_id": 502808,
+   "comment": "击败「古斯托特」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "fight",
+   "amber_id": 502809,
+   "comment": "击败「古斯托特」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "fight",
+   "amber_id": 502810,
+   "comment": "击败「古斯托特」",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1906.58,
+   "y": 54.63
+  },
+  {
+   "type": "move",
+   "amber_id": 502811,
+   "comment": "与伙伴们交谈",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1906.58,
+   "y": 52.87
+  }
+ ]
+}

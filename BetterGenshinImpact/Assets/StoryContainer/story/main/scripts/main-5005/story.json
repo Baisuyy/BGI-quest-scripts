@@ -1,0 +1,17 @@
+{
+ "id": "main-5005",
+ "name": "5005 生命的回响",
+ "desc": "第五章 第二幕·黑石湮落白石下 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第二幕-黑石湮落白石下/5005-生命的回响",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5005/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 进入地下遗迹 → 进入地下遗迹",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

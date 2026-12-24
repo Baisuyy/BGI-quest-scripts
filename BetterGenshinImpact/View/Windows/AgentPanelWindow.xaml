@@ -218,7 +218,7 @@
                                    HorizontalAlignment="Center"
                                    Foreground="#4DFFFFFF"
                                    FontSize="11"
-                                   Text="试试「清一下体力」「打开地图追踪」" />
+                                   Text="试试「清一下体力」「打开背包看看」「你来玩一会」" />
                     </StackPanel>
                 </Grid>
             </Border>

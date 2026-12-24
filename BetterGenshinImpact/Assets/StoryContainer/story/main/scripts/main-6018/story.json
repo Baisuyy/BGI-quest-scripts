@@ -1,0 +1,17 @@
+{
+ "id": "main-6018",
+ "name": "6018 皆为预言",
+ "desc": "空月之歌 第四幕·回望湮灭的月光 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第四幕-回望湮灭的月光/6018-皆为预言",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6018/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 返回基地 → 返回基地",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

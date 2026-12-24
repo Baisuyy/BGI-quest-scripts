@@ -1,0 +1,75 @@
+{
+ "id": "main-6023",
+ "name": "6023 循着过往的足迹",
+ "desc": "空月之歌 第七幕·如果在冬夜，一个旅人 · 9 段 222 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第七幕-如果在冬夜，一个旅人/6023-循着过往的足迹",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与同伴们对话 → 将资料交给「木偶」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 茶点时间 → 将茶递给「木偶」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 与「公子」会合 → 与「公子」对话",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 调查能量界域 → 调查能量界域",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 离开能量界域 → 与杜林对话",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 与「博士」周旋 → 与「博士」周旋",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/07.json",
+   "map": "Teyvat",
+   "comment": "[7] 进入镜中的世界 → 继续探索这个空间",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/08.json",
+   "map": "Teyvat",
+   "comment": "[8] 进入镜中的世界 → 与「博士」周旋",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6023/pathing/09.json",
+   "map": "Teyvat",
+   "comment": "[9] 与流浪者对话 → 与流浪者对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

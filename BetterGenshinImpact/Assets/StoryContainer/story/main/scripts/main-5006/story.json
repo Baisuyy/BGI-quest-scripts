@@ -1,0 +1,15 @@
+{
+ "id": "main-5006",
+ "name": "5006 坠入永夜",
+ "desc": "第五章 第二幕·黑石湮落白石下 · 1 段 3 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第二幕-黑石湮落白石下/5006-坠入永夜",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5006/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 抵达夜神之国 → 与卡齐娜对话",
+   "optional": true
+  }
+ ]
+}

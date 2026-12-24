@@ -1,0 +1,17 @@
+{
+ "id": "main-6003",
+ "name": "6003 无月之夜",
+ "desc": "空月之歌 第七幕·如果在冬夜，一个旅人 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第七幕-如果在冬夜，一个旅人/6003-无月之夜",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6003/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 进入「博士」的研究所 → 进入「博士」的研究所",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

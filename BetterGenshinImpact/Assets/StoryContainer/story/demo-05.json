@@ -1,0 +1,45 @@
+{
+  "id": "demo-05",
+  "name": "示例 05 · 开阔直线",
+  "desc": "开阔地形，路径几乎是直线，适合跟弯道多的那条做对照。",
+  "tags": [
+    "示例",
+    "短"
+  ],
+  "anchor": {
+    "x": 3068,
+    "y": -714
+  },
+  "network": {
+    "component_nodes": 4357,
+    "reach_m": 2197
+  },
+  "steps": [
+    {
+      "type": "move",
+      "x": 3163,
+      "y": -438,
+      "comment": "朝绿洲方向"
+    },
+    {
+      "type": "wait",
+      "mode": "task",
+      "task_text": "",
+      "timeout_sec": 30,
+      "comment": "等待体力恢复",
+      "optional": true
+    },
+    {
+      "type": "move",
+      "x": 3460,
+      "y": -132,
+      "comment": "途经点 2"
+    },
+    {
+      "type": "move",
+      "x": 4266,
+      "y": -170,
+      "comment": "抵达绿洲"
+    }
+  ]
+}

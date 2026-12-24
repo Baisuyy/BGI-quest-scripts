@@ -1,0 +1,15 @@
+{
+ "id": "main-4020",
+ "name": "4020 相见亦是离别",
+ "desc": "第四章 第五幕·罪人舞步旋 · 1 段 126 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第五幕-罪人舞步旋/4020-相见亦是离别",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4020/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往遗迹 → 离开遗迹",
+   "optional": true
+  }
+ ]
+}

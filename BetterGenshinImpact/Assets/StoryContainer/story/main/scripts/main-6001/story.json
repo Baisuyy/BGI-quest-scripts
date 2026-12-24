@@ -1,0 +1,38 @@
+{
+ "id": "main-6001",
+ "name": "6001 于月光下重逢",
+ "desc": "空月之歌 第一幕·雪浪与苍林之舞 · 4 段 147 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第一幕-雪浪与苍林之舞/6001-于月光下重逢",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6001/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 在月下散步 → #寻找{M#荧}{F#哥哥}",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6001/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 离开「秘闻馆」 → 离开「秘闻馆」",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6001/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 与菈乌玛会合 → 离开霜月之坊",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6001/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 离开霜月之坊 → 与「少女」见面",
+   "optional": true
+  }
+ ]
+}

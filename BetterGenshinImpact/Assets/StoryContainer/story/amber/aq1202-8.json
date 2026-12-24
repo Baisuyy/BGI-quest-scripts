@@ -1,0 +1,1911 @@
+{
+ "id": "aq1202-8",
+ "quest": "不动鸣神，恒常乐土",
+ "quest_id": 1202,
+ "act": 8,
+ "name": "不动鸣神，恒常乐土 · 于狱中绽放之花",
+ "desc": "在实现了神里绫华的三个心愿后，你成功获得了她的信任，那么下一步行动是…",
+ "count": 11,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 200701,
+   "comment": "回到社奉行所，面见神里绫华",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到",
+   "text": "这样见面还是第一次，旅行者和派蒙，呵呵。",
+   "role": "神里绫华",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "这样见面还是第一次，旅行者和派蒙，呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "你们帮助那几位「朋友」的事，我都已经听说了，真是辛苦你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "其实没帮上什么忙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "失去神之眼的伤害，无法彻底弥补。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，只要没法拿回神之眼，感觉做什么也无济于事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，话说绫华，你这次怎么可以出来见人啦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "呵呵，因为那三件事之后，我已经把你们当做我的朋友了，就像我也不会隔着屏风和托马说话一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "嗯嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等一下，托马不是你的那个…仆人吗，我才不要当家仆嘞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "噗…哈哈，小派蒙可真是风趣，托马作为我的近仆之前，更优先是我的朋友哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…感觉从屏风后面出来的绫华小姐，气场也不同了。好吧，那就做你的朋友吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就做你的朋友吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "呵呵，多谢二位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "回到正题上来，在看到那些失去神之眼的人的苦痛之后，你们作何感想呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "希望他们可以得到解脱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "或许有比死亡更难过的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "在作为神明的将军大人眼里，众生也许只是一个个「生命」而已…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "雷鸣、凄光、狂风、骤雨…它们的到来也永远不会顾及凡人的感受。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "但如果是你的话，一定能体会得到吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "看来，你们能理解我的心情了，既然这样，不知能否再考虑一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我愿意帮你，对抗眼狩令。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "啊，是真的吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不过，之前你的诺言，也要兑现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "嗯，那是自然，呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "好吧，真有你的，小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "#我就说不会置之不理的，我果然没有相信错人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "那么，至于那些…秘密的事，我们还是移步木漏茶室再做讨论吧？以免牵连社奉行里的一般人。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "其实没帮上什么忙…",
+     "options": [
+      "其实没帮上什么忙…",
+      "失去神之眼的伤害，无法彻底弥补。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好吧。",
+     "options": [
+      "好吧。",
+      "那就做你的朋友吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "希望他们可以得到解脱。",
+     "options": [
+      "希望他们可以得到解脱。",
+      "或许有比死亡更难过的事。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200710,
+   "comment": "前往木漏茶室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "没有什么问题了。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没有什么问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我还有个问题！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "嗯？派蒙想问什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你们想好要怎么对抗眼狩令了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "老实说…没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "毕竟，要对抗眼狩令，就相当于要对抗神明啊。光是做好这样的觉悟，就已经很难了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那、那要怎么办？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "所以目前为止，我们能做的只是想办法减少眼狩令的损失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "比如藏匿神之眼的持有者，或者制造假的神之眼来应急。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "神之眼，居然还能造假！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "可别小瞧花见坂那些手艺人的工艺，他们可以打造出肉眼难辨的神之眼仿品。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "莫非温迪的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也想弄一个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "可现在的问题就是，一直帮助我们伪造神之眼的正胜师傅，在前些天被天领奉行的人给逮捕了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还是被发现了吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "嗯，我们也知道这不是长久之计，暴露是没办法的事…但我们绝对不能放弃正胜师傅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他救过很多人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "所以一定要救他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "我也是这样想的，但劫狱的事…碍于我和托马社奉行的身份，一旦暴露便会牵连整个神里家，恐怕此后的行动也再难有庇护。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就把这件事抛给我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "呵呵，我们当然也不会把这件事完全甩给你一个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "做好准备的话，就到花见坂去吧，那里有一家叫做「长野原」的烟花店，你会找到可以帮你的人的。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "莫非温迪的…",
+     "options": [
+      "莫非温迪的…",
+      "我也想弄一个…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "他救过很多人。",
+     "options": [
+      "他救过很多人。",
+      "所以一定要救他。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200702,
+   "comment": "前往「长野原烟花店」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "乖乖交出来吧，别等我动手。",
+   "role": "大河原五右卫门",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "大河原五右卫门",
+     "text": "乖乖交出来吧，别等我动手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大河原五右卫门",
+     "text": "如果你以为你能用元素力反抗眼狩令，那最好还是脑子放清醒一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大河原五右卫门",
+     "text": "你知道以前这样做过的人…都没什么好下场吧？不过是自讨苦吃而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "半四郎",
+     "text": "放我一马吧，这神之眼我刚得到不久，我发誓不会用好不好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然碰上了收缴神之眼的现场，不能坐视不理吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们上！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "喂~等等、等等…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？那边有个人在叫我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "这边这边！过来过来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么了？情况紧急，我们准备…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嘘…看戏就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！你这个人怎么这样，不要因为自己没有神之眼，就这样看别人的热闹…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…欸！不对，你身上好像有啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嘘！小点声小点声，一会儿连我的也要被他发现了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "半四郎",
+     "text": "好吧好吧，我认了，武士大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大河原五右卫门",
+     "text": "哼，很好。走吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么办，他已经把神之眼交上去了，莫非他不知道这样做的后果…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜…都怪你一副事不关己的样子，耽误了时机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "半四郎",
+     "text": "宵宫小姐，多谢多谢！好在有你刚才塞给我的假货，不然可就真栽了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "没事~！你自己演得也挺精彩的嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来是假的神之眼？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也被骗到了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…居然是这样，我刚才还对这位宵宫小姐发火…唔…真是对不起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "哈哈，这算什么，看你们刚才的反应，大家都是站在同一阵线的人嘛，相互谅解是必须的，对吧对吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "哦，忘了自我介绍了，我，宵宫，是这家「长野原烟花店」的现任店长，平时靠做一些小手艺维生，多多关照多多关照！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "半四郎",
+     "text": "整个花见坂应该没有人不认识宵宫小姐了吧，「夏祭的女王」说得就是她！没有她和她的烟花，鸣神岛就像没有夏天一样！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好厉害的人，我也喜欢烟花！很高兴认识你！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嘿嘿，说得我怪不好意思的，半四郎。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "说起来…你比起谢我，还是更应该感谢正胜师傅。多亏他还留了一些神之眼的赝品在我这里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "想当初，就连我的神之眼也是靠正胜师傅的假货才保下来的，不然我连做生意都不方便了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "半四郎",
+     "text": "唉，正胜师傅真是个好人，可惜好人没好报…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "正胜师傅！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "欸？怎么，同伴们，你们也认识正胜师傅吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们听神里小姐说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "现在正准备去救他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "真的吗！原来是「白鹭公主」安排的啊！太好了，其实这几天我一直盘算着想要去劫狱…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "但又觉得自己突然这样莽莽撞撞去了的话，会不会给神里小姐她们添麻烦，哈哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "所以，我可以加入你们吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "当然！没问题！绫华也说要我们来「长野原烟花店」找帮手，看来就是宵宫啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "呵呵，看来我除了帮忙在店里隐藏神之眼的持有人以外，终于有机会派上别的用场了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "哦对了，正胜师傅被关在町奉行所里，那周边的环境我已经勘察过了，有一个非常好的潜入地点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "宵宫真是可靠，果然找对人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "对吧？嘿嘿，等准备好我们就出发！一定~一定要把正胜师傅给救出来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "救出来！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "原来是假的神之眼？",
+     "options": [
+      "原来是假的神之眼？",
+      "我也被骗到了…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们听神里小姐说过。",
+     "options": [
+      "我们听神里小姐说过。",
+      "现在正准备去救他。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200703,
+   "comment": "前往町奉行所救援正胜师傅",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200704,
+   "comment": "与宵宫对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "可算进来了，比想象得阴森好多啊…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可算进来了，比想象得阴森好多啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "我们从这边进来，果然没有引起他们的注意，机会不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "被关在这里一定很可怕吧？要赶快去救正胜师傅了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "我们分头行动吧，为了「迎接」正胜师傅，我要去做些准备…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸…那你当心一点，可别被抓到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嗯，你们也一样。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200706,
+   "comment": "寻找正胜师傅",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "嘘…快躲起来，看那边…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘘…快躲起来，看那边…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那个应该就是正胜师傅吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "…以为你们那点小心思就能骗得过我们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "前田",
+     "text": "呵呵，可别以为我们只是单单把你关起来就完事了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "正胜",
+     "text": "……咳咳、咳……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "可恶…这些天领奉行的家伙居然动用私刑…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，不想办法快点救出他的话…欸！宵宫，你什么时候…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "暂且忍耐吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不然我们也没法全身而退。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "啊啊啊——我看不下去了，正胜师傅如果出了事，我们来的意义就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "你们几个，在做什么！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "九条…九条裟罗大人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "前田",
+     "text": "我们只是…稍微、稍微给他一点点教训而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，那个人是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "是九条裟罗，天领奉行九条家的养子，也是幕府军的大将，居然会来这种地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好像听万叶提起过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也是眼狩令的执行者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "闪开，让我看看他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "动用私刑是将军明令禁止过的事吧，你们可知道？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "知、知道…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "如果你们不为自己所做的事感到耻辱，那便不配立于天领奉行的麾下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "前田",
+     "text": "属下知罪，大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好威严的人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "趁他们的注意力没在正胜师傅身上，或许现在是个好机会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！宵宫，是不是太心急了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "等等，谁在那边…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "你们过去看一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "是！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他们过来了，快藏好！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "…对不起对不起！是我不小心…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这下糟了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这样下去一定会被发现的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "还好，就给我个机会弥补我的冒失吧，就用刚才我准备的「好东西」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嘭——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，是烟花！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "啊？那边什么东西爆炸了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "前田",
+     "text": "难道是…烟花？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "快过去看看！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…像烟花这样的东西，用来吸引注意力真是再好不过了呢，尽管有些夸张…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "呵呵，烟花的功用可不该只限制在祭典上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真有你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "宵宫真是可靠。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嘿嘿，当然了，那可是我的得意之作——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "啪！嘭嘭嘭咚啪哗啦！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "木下",
+     "text": "啊啊啊啊啊啊——————",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃…宵宫，你这是要在监狱办烟火大会吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "嗯…毕竟我也是手艺人嘛，不知不觉…就想搞的精彩一点了，哈哈哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "已经不知道是要吸引注意力…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还是要报复那两个守卫了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那边好像已经没人了欸，不如我们趁现在？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "暂且忍耐吧…",
+     "options": [
+      "暂且忍耐吧…",
+      "不然我们也没法全身而退。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好像听万叶提起过…",
+     "options": [
+      "好像听万叶提起过…",
+      "也是眼狩令的执行者。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这下糟了。",
+     "options": [
+      "这下糟了。",
+      "这样下去一定会被发现的。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "已经不知道是要吸引注意力…",
+     "options": [
+      "已经不知道是要吸引注意力…",
+      "还是要报复那两个守卫了…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 200705,
+   "comment": "救出正胜师傅",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "原来如此，九条裟罗没有对你们出手，看来她也不是完全不讲道理。",
+   "role": "托马",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "原来如此，九条裟罗没有对你们出手，看来她也不是完全不讲道理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "不知道能不能试着和她接触，从她手上套到更多情报…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "我认为很难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "九条裟罗是眼狩令的执行者，她只听从雷电将军的命令。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "对她来说，正胜师傅并不能直接威胁到眼狩令，所以她才愿意放正胜师傅一马。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "但如果我们暴露身份的话，她对我们是不会客气的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "也是…不过正胜师傅得救，对我们来说也算扳回一城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "#这次多亏了宵宫和，我们距离最终的胜利又近了一步！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "总觉得你比我们想象的还要可靠呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢夸奖。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿…也没有那么厉害啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "#确实，如果没有的帮忙，这次的救援不可能那么顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "不过想要反抗眼狩令，现在我们所做的还远远不够。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "必须要开始准备今后的计划了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "不用这么紧张也没关系啦，小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "至少现在一切都在往好的方向发展。我们顺利把人从监狱里救了出来，同伴的数量也增加了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "对了对了，我还听说最近天领奉行似乎要筹备一个「庆典」…也好像是什么「仪式」来着？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "「仪式」…？为什么要交给天领奉行那边来办？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我也不知道，不过应该跟我们没关系吧。总之他们最近也很忙，应该没空给我们添麻烦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "唔…这么说也有道理…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "一直紧张下去也只是徒增疲惫，倒不如好好地休息一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "托马，你有什么提议吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "正好到了庆功宴的时间，那我们大家一起吃火锅怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "实不相瞒，我最近才学到了一种新的「火锅游戏」，非常有趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "火锅游戏，那是什么？听上去好像跟吃的有关…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "简单来说，就是每个人准备不同的食材，一起放到锅里煮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "然后闭上眼睛轮流从锅里捞食物，一边品尝，一边猜是谁放进去的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "猜对的人会触发「再来一次」，而最后得分最高的人，相传还会获得火锅之神的庇佑哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "听上去很有趣吧？我已经迫不及待了，不如说我已经把材料都准备好了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你到底有多想玩啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没办法…旅行者，我们也准备一些食材吧。你觉得放什么比较好呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "反正街上执行眼狩令的武士都变少了，现在正是和平时期！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "正胜",
+     "text": "宵宫！是宵宫吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "正胜师傅！让你久等了，那些可恶的家伙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "快走吧，万一一会儿他们回来了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "刚才你一直在一旁看着吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "仅此一次。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "他伤得很重，你们带他出去治伤吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "不过——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "等伤治好以后，我一定还会抓他回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "咳咳，啊，这个嘛…恐怕就不是那么容易了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多谢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们会保护正胜师傅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "九条裟罗",
+     "text": "哼，走吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "多谢…",
+     "options": [
+      "多谢…",
+      "我们会保护正胜师傅。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200709,
+   "comment": "离开町奉行所",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开",
+   "text": "又到这里了…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "又到这里了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "你们先聊，我去帮你们望望风吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里究竟是什么地方，为什么总要来这里集合呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "曾经这里是将军赐予社奉行的封地，唯社奉行的神里家才能规划、建设、修缮，甚至管理出入人员。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "这都是由于社奉行统管祭祀事务的特殊性，许多时候需要旁人回避。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我知道了，需要一点神秘感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "后来在城中的祭祀事宜变少了以后，先辈们就修建了这座仅社奉行相关人员才能自由进出的茶室。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，那确实很适合作为秘密基地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "终于从那个阴暗的地方出来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "正胜",
+     "text": "终于…终于…从那个阴暗的地方…出来了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "正胜师傅，你怎么样，还撑得住吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "正胜",
+     "text": "没关系，到医馆之前，我还不会死。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宵宫",
+     "text": "伙伴们，我先带正胜师傅去求医了，庆功酒等以后再一起喝！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好啦，快去吧，不用管我们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…总算是顺利把人救出来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "运气还不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "多亏了刚才那个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，那个九条裟罗，应该是为了弥补部下的过错，才放了我们一马吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "天领奉行里居然也有还不错的家伙…当然，这不代表我会认可她执行眼狩令的事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好了，我们也该去把这个好消息告诉绫华他们了吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "运气还不错。",
+     "options": [
+      "运气还不错。",
+      "多亏了刚才那个人。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200707,
+   "comment": "回到木漏茶室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到"
+  },
+  {
+   "type": "move",
+   "amber_id": 200711,
+   "comment": "回到木漏茶室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到",
+   "text": "正常食材组合。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "正常食材组合。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我看看…新鲜的鱼片、虾仁、竹笋…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯！感觉是很正常的火锅呢，我也很期待！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#没想到，最后只有放了正常的食材…你们两个，不许浪费食物！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这简直是我见过的最可怕的火锅了…好在绝大部分奇怪的东西都被托马吃掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "没错…得分最高的就是我。嘶…等一下，肚子好痛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "都怪托马放了很多奇怪的东西，让汤底的味道变得很古怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "#就算是放的正常食材，我尝起来都怪怪的，好几次都没猜对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#但是绫华也在火锅里放了小蛋糕呢…还被吃掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "火锅煮蛋糕…唔…想象一下那种口感…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "抱、抱歉…我还以为会很好吃的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "不行了，我得休息一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呼…有一种活过来了的感觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#其实托马…不用那么拼命也没关系的。只要故意猜错几个，就可以把球传给绫华或者了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈，其实我总觉得最近运气不太好，需要火锅之神的庇佑来转转运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "不知不觉就有点用力过猛了。不过也没关系，就当做是一种修行吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "能感觉到，经过这一番折腾，我的坏运气已经用光了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我宣布，今天的火锅游戏到此结束，胜利者就是我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦————",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呼…游戏结束了，工作也告一段落，接下来是不是就到了休假的时间了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "嗯，如果天领奉行那边真如托马所说在忙于筹备什么，那就这么办好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "能有些喘息时间的话，我也有一些想做的事情…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "那就各自休整一段时间吧。几天之后，我们再来木漏茶室集合，商量接下来的对策。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这可是罕见的假期哦，一定要好好利用起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我也要收拾收拾，去准备下一次「火锅游戏」的食材了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个游戏还有后续吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "一次怎么够！哈哈，那大家，回头再见啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，下次再见！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "旅行者，看来暂时不需要再来木漏茶室了，我们去其他地方看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "黑暗料理组合。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我看看…魔鬼级绝云椒椒、超级咸的火腿、冰雾花花朵…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "感、感觉会变成很恐怖的火锅呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "肚子好痛！胃里…好像在放烟花一样！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没想到得分最高的是托马…所有奇怪的食材几乎都被托马吃掉了。托马，你还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "盐渍青鱼…没熟的堇瓜…涮团子…还有吃了会冻住舌头的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我感觉眼前已经出现人生走马灯了，再见了，大家…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "还不是因为托马自己也放了很多奇怪的东西，一直在捞自己放进去的食材。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#但是绫华也在火锅里放了小蛋糕呢…还被吃掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "火锅煮蛋糕…唔…想象一下那种口感…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "抱、抱歉…我还以为会很好吃的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "不行了，我得先休息一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呼…活过来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#其实托马…不用那么拼命也没关系的。只要故意猜错几个，就可以把球传给绫华或者了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "哈哈，其实我总觉得最近运气不太好，需要火锅之神的庇佑来转转运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "不知不觉就有点用力过猛了。不过也没关系，就当做是一种修行吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "能感觉到，经过这一番折腾，我的坏运气已经用光了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我宣布，今天的火锅游戏到此结束，胜利者就是我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦————",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "呼…游戏结束了，工作也告一段落，接下来是不是就到了休假的时间了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "嗯，如果天领奉行那边真如托马所说在忙于筹备什么，那就这么办好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "神里绫华",
+     "text": "能有些喘息时间的话，我也有一些想做的事情…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "那就各自休整一段时间吧。几天之后，我们再来木漏茶室集合，商量接下来的对策。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "这可是罕见的假期哦，一定要好好利用起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "我也要收拾收拾，去准备下一次「火锅游戏」的食材了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个游戏还有后续吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "托马",
+     "text": "一次怎么够！哈哈，那大家，回头再见啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，下次再见！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "旅行者，看来暂时不需要再来木漏茶室了，我们去其他地方看看吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200708,
+   "comment": "离开木漏茶室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  }
+ ]
+}

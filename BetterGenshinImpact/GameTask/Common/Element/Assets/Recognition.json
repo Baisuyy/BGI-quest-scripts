@@ -111,6 +111,13 @@
       "threshold": 0.6,
       "draw": true
     },
+    "YellowTrackPoint": {
+      "type": "TemplateMatch",
+      "template": "yellow_track_point_28x.png",
+      "roi": "@blueTrack",
+      "threshold": 0.6,
+      "draw": true
+    },
     "UiLeftTopCookIcon": {
       "type": "TemplateMatch",
       "template": "ui_left_top_cook_icon.png",

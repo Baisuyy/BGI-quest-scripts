@@ -1,0 +1,2020 @@
+{
+ "id": "aq1602-1",
+ "quest": "归途",
+ "quest_id": 1602,
+ "act": 1,
+ "name": "归途 · 墟火",
+ "desc": "纳塔似乎迎来了一些意料之外的客人…",
+ "count": 11,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 600401,
+   "comment": "前往花羽会",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1240.67,
+   "y": 299.65
+  },
+  {
+   "type": "talk",
+   "amber_id": 600402,
+   "comment": "与恰斯卡对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1239.9,
+   "y": 299.65,
+   "text": "…伤口已经处理完了。所以你是在哪发现的它？怎么会伤成这样？",
+   "role": "伊法",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "…伤口已经处理完了。所以你是在哪发现的它？怎么会伤成这样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "就在附近的海滩上，还是那些家伙干的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——嘿！恰斯卡，你们围在这做什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "嗯，派蒙？还有我们的「杜麦尼」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "「杜麦尼」？派蒙？好久不见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "哦？是传说中的「杜麦尼」吗？幸会幸会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "幸会啊，哥们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——学舌怪怪龙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…龙说话了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "不用惊讶，只是在学舌罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "这位是我们部族的「医生」伊法…和他的助理咔库库。说来也巧，你来花羽会有不少次了吧，居然都错过了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "没准是因为我们都是大忙人？「杜麦尼」不用多说，我前阵子也是到处在出诊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "伊法刚才是在「看病」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "嗯，好在恰斯卡送医及时，现在已经没大碍了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "受伤的绒翼龙",
+     "text": "啁——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "她是被「秘源机兵」给袭击了。还好我就在附近巡逻，顺手收拾了那些古董。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "秘源机兵？又是那些古怪机关？还真是没完没了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "没完没了！没完没了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "秘源机兵…奇怪，我们旅行的时候也有见过，可是那些怪东西，平时不怎么出现在这附近吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "嗯，但它们最近活跃得反常，花羽会附近的龙、过往的行商，都有被袭击的记录。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "需要我们帮忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "不，托你的福，现在深渊的威胁已经解除，以花羽会的常备武力，应付这些古董还是足够的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "先祖们也说过，「自己的巢要靠自己来守」——总不能事事都依赖你啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不用那么见外啦，大家都是「自己人」！况且我们再过不久，就要出发去挪德卡莱了吧？临行之前…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "想再多陪陪朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "想打发一下时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "呵…这么一说，确实很久没跟你们一起作战了。那就当作去兜个风？海边怎么样，秘源机兵在那活动得挺频繁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好嘞！出发出发！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "唉，也就只有你们这样的好手，能把这当成消遣了…我也一块去吧，免得你们太上头，出现不必要的伤员。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "——不会吧！哥们！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "想再多陪陪朋友。",
+     "options": [
+      "想再多陪陪朋友。",
+      "想打发一下时间。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600403,
+   "comment": "前往附近的海岸",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -909.03,
+   "y": 200.08,
+   "text": "……",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…在哪里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#…要…找到…们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "滴…滴…嘟…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#……派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…然后…「回家」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "稍早之前…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 600404,
+   "comment": "击败秘源机兵",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -913.55,
+   "y": 200.14
+  },
+  {
+   "type": "move",
+   "amber_id": 600405,
+   "comment": "查看情况",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -913.55,
+   "y": 200.14,
+   "text": "呼…伊法，你那边怎么样？她受伤严重吗？",
+   "role": "恰斯卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "呼…伊法，你那边怎么样？她受伤严重吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "…很难说。你们自己来看吧，情急的时候让一个「兽医」救救「人」也就罢了…但这种情况…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "——这是人吗？哥们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…这是…机关？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "机关…拼成的人偶？是什么新型的秘源机兵吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…回…家…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——说话了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#…派蒙……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？！这…我没听错吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没听错，我也听到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "确实是我们的名字…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "…你们再看看这个，是从她身边捡到的——这上面…画的是不是你们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗！…金发人和白色气球？不对吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那还真是咱俩。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "对的！哥们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "上面还有密码盘，看起来应该是输入密码后才能打开的结构。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "真麻烦…不能直接来上一枪吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "我在悬木人见过类似的东西，是在护送重要信件的时候使用的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊法",
+     "text": "输入错误的密码、或是用暴力拆解，都会引动里面的机关，把信件销毁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里面…会是送给我的信吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "可能性很高…那么她就是你的「信使」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来不先救醒她…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "什么事都弄不清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "机关人偶和机关密码筒…全是她的专业领域了，那该上哪也不用多说了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，去回声之子——找万能的希诺宁！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "咔库库",
+     "text": "对的！哥们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维李米尔",
+     "text": "…哼。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没听错，我也听到了。",
+     "options": [
+      "没听错，我也听到了。",
+      "确实是我们的名字…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "看来不先救醒她…",
+     "options": [
+      "看来不先救醒她…",
+      "什么事都弄不清楚。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600406,
+   "comment": "前往希诺宁的工坊",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1377.8,
+   "y": 169.19,
+   "text": "希诺宁——哦？这个时间点，难得见你没在睡午觉。",
+   "role": "恰斯卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "希诺宁——哦？这个时间点，难得见你没在睡午觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "嘁，才走一个玛薇卡，又来一个恰斯卡…你是专程来挖苦我的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇…好乱…这是在翻什么东西吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "还不都是最近那些秘源机兵害的…玛薇卡要我找个解决方案出来，她是真拿我当什么万能工匠了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "托她的福，我已经翻了快一天的资料了…你们呢？找我又有什么事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸嘿嘿…这个么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "慢着…这是…机关？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "#是我们在花羽会的海边捡到的。还有这只密码筒，似乎是寄给的信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "密码筒？你居然没有直接给它来一枪…我看看，枫丹的密码盘、璃月的金属外壳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "看着是用各种废弃零件拼凑出来的…内里的门头倒是真不小…还好你们没有随便拆开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "能破解它吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "用到的技术太杂糅了，一时半会儿搞不定，拆解研究本身也有损伤内容物的风险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "这么郑重寄给你的信，应该是很重要的消息吧？最好不要冒这个险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "那就只能指望这位「信使」，能告诉我们「密码」了。怎么样？能唤醒她吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "…她胸口的那个东西，倒是有点像秘源机兵的「核心」，但其它部件却全没在纳塔见过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "我尽力试试吧，你们先等我一会儿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "…伊…涅…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "…一定…要回来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…啊！她真的醒了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "没想到刺激一下「核心」，还真能起效…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么样？你还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#白色…飞行物…金发旅行者……派蒙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！你能认出我们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "执行使命…给白色飞行物和金发旅行者送信…确认信件位置，已经送达。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好智能的人偶…那这封信的密码呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…密码…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃…好像也不是那么智能…就是打开这封信要用的数字？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…记忆…缺失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——啊？！失…失忆？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "#哈…果然没那么简单…除了们俩，你还能想起什么事情吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "比如你的名字？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "名字…记忆缺失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还真是…失忆了？机器人居然也会失忆吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "你之前还说过，要「回家」之类的…你的家在哪里？还有印象吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「回家」…执行使命…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…记忆缺失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…还以为终于有希望了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "不，从这个反应来看…记忆数据也许没有受损，倒像是被某种机制隔绝了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "能解释一下现状吗？用我们也能听懂的方式。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "她不是完全「失去」了记忆，而是因为什么原因「想不起来」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "就像是…越是去想一件事，就越觉得「头疼」？是这样吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「头疼」…检索近义词…「思维模块」「痛苦」。是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "机器人…也会「痛苦」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "婴儿也好，幼龙也罢，都是靠「痛觉」慢慢记住该做和不该做的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "我听说很多具有高度自主性的机关也是这样，是靠内置的负反馈机制来调整规范自己的行为…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等、等等…能不能换个我也能听懂的说法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "好吧，换成「诅咒」之类，是不是更好懂一点？假设你是一个烟谜主的大萨满，要派个学徒去花羽会跑腿…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "为了防止贪玩误事，就对他下了「偏离了正道就身心俱裂」的诅咒，保证他不走小道，快去快回。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇…听着像「黑曜石奶奶」在吓小孩的故事里会做的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "茜特菈莉才不会收学徒…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "茜特菈莉才不会这么做…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "总之自律机关的制造者们，也经常会设下这样的限制，来确保机关始终遵循着设计意图运转。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "可是什么样的诅咒，又出于什么目的，会让机关失忆？…现在看起来只是让她更难完成使命了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…使命失败，非常抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "不知道诅咒的具体内容，谁也没法判断…不过既然你对「回家」这个词有反应，要不要再猜几个词试试？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没关系吗？你刚才看起来很「痛苦」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没关系。经过评估，可以承受。使命必须完成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "#，你走过的地方多，有见过类似的机关人偶吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在枫丹也有人形的机关…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "嗯…她的一部分关节和零件，也挺像是枫丹制造的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "枫丹…好吃的甜点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇！有反应欸！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "虽然这反应不像人偶像派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！算了…先不计较这个——枫丹就是你的家吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "否认得倒是很干脆！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在蒙德有穿得有点像的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "你是说发饰之类的？好像是有听说过，在蒙德是叫…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "蒙德…可靠的女仆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对！就是女仆…不过蒙德有这样的机器人吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "女仆？那不少内部构造就好解释了…那么，你是从蒙德来的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "响应速度好快？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "纳塔的核心、枫丹的关节、蒙德的发饰…她看起来不属于任何一个国家。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "倒是跟这密码筒有点像…拼合了来自各地的工艺和零件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "这样么…那对你来说，「家」是什么呢？被制造的地方？平时活动的地方？还是可以回去的地方？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「家」…不就是「家」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃…好吧…感觉是没办法从这个角度找回记忆了…希诺宁，你还有办法吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "如果「意识」记不得，不如再问问「身体」？刚才检查的时候，我发现了不少有趣的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "你对这只小机器人有印象吗？听说是之前和你一起在海边被发现的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小机器人",
+     "text": "——滴滴滴！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "嗯…还记得怎么开机，不错。再试试用同样的感觉，激活你的右手？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这是…「扫把」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "——还真是女仆机器人吗！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "很好很好…那现在——就拜托你帮我收拾一下这片工坊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "你…是认真的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "既然是女仆机器人，那没准干干家务活，就能想起点什么了？啊呜…不用跑太远，收拾完这一片就行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！人家再怎么说也才刚醒过来，这样不太好吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "了解。开始执行使命。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "茜特菈莉才不会收学徒…",
+     "options": [
+      "茜特菈莉才不会收学徒…",
+      "茜特菈莉才不会这么做…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600407,
+   "comment": "整理箱子",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1375.02,
+   "y": 169.17
+  },
+  {
+   "type": "move",
+   "amber_id": 600408,
+   "comment": "拾起杂物并清理地面污渍",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1372.76,
+   "y": 169.17
+  },
+  {
+   "type": "talk",
+   "amber_id": 600409,
+   "comment": "收拾书籍",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1379.84,
+   "y": 169.17,
+   "text": "开始整理，小型物件。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "开始整理，小型物件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "蓝色的书籍",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "《异邦人喧哗旅~吹向金发武士的死亡之风》…动作描写清晰干练，没有故事情节。分类：武术技巧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "等等…那是茜特菈莉上次落在这的轻小说吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "红色的书籍",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "《转生成为丘丘人，只要吃日落果就可以一直变强》…从日落果中获取机体动力。分类：营养理论。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "唉…是不是该让妮佩卡少看些闲书了呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "绿色的书籍",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "《古典机关术概论》…文法精美，修辞精巧。作者有深厚的语言学造诣。分类：古典文学。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "除了「古典」就没一个字能对上吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "将桌上的书籍分类摆放好…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "蓝色的书籍",
+     "options": [
+      "蓝色的书籍",
+      "红色的书籍",
+      "绿色的书籍"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 600410,
+   "comment": "查看织物",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1371.99,
+   "y": 169.17,
+   "text": "总算理完了…咦？箱子下面还有幅织卷？好像有点脏了…能拜托你清洁一下吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "总算理完了…咦？箱子下面还有幅织卷？好像有点脏了…能拜托你清洁一下吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "了解。开始清洁，手工织物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇…简直像新的一样…欸？这个看着像回声之子的人…是希诺宁的亲戚吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "那可不是我亲戚…她是回声之子的先祖，纳塔最初的「六英杰」之一，「祝福」的伊葵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？我记得「祝福」也是希诺宁的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "没错，她就是「祝福」这个古名最初记述的英雄。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "她与伙伴们一同踏上了讨伐火龙王的旅途，拆解了无数古代龙众制造的机关，希望让它们为人类所用…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "可惜，这些研究大部分都已经失传了，否则人们的生活应该还会更方便一些吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么会这样呀？这么有用的东西，应该不会失传才对啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "因为在战争结束后不久，英雄们的旧友奥奇坎就成了纳塔的暴君。他仇视龙众的一切，也迫害保护龙众的人们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "就连他曾经的盟友伊葵…也在其列。最后伊葵以自己的死亡，为旧日的情义画下了句号…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "伊葵主动烧毁了自己的工坊，以免之后落入奥奇坎手中。她的大部分研究成果，也就这么失传了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…大部分？还有一部分呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "真是敏锐。还有一部分，被她的朋友保存了下来——也就是织卷上的另一位…为我留下「超越」古名的英杰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "传说中被龙的主母养育长大，创下花羽会，令弱小之人与被逐之龙都得享自由的无冕王女…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "——莉安歌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "——「悖谬」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "此非正途。此非归处。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "离经叛道的「悖谬」…也敢追索所谓「归宿」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "唔…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…你…你怎么了？没事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不要…过来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "小心——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「女仆机器人」…会有这么大的破坏力吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "哇——什么声音那么大！是打雷了吗？是打雷了吧！——怎么没劈在这家伙头上？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "…真打雷的话，我会先把你往天上扔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…基尼奇？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "我听伊法说，你们送了一个机关人偶来回声之子，根据描述，很像我的「委托目标」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "「女仆形象」、「机关人偶」、「破坏力巨大」…看来我找对「目标」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等、等等…基尼奇！先别动手！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "——有一支商队委托我寻找他们失散的「伙伴」。他们也快到附近了，能一起去见见吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…啊？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 600411,
+   "comment": "与商队成员会面",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1557.36,
+   "y": 76.89,
+   "text": "啊——伊涅芙姐姐！",
+   "role": "爱莱妲",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "爱莱妲",
+     "text": "啊——伊涅芙姐姐！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…伊涅芙…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "伊涅芙！总算找到你了…谢天谢地，你没出事就好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…请问你们是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "你这是…又失忆了吗？这次难道连名字也…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…又？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "璃月、枫丹、须弥…你们这支商队还真有趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "所以，你们就是她的制造者…或者「家人」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德恩",
+     "text": "不敢不敢！我们哪有那能耐，她是爱诺造出来的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…「爱诺」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "…从今天起你就叫「伊涅芙」啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱诺",
+     "text": "——一定、一定要记得回来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黑雾诅咒",
+     "text": "…「悖谬」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…唔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱莱妲",
+     "text": "啊！伊涅芙姐姐！你没事吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "难道情况真的恶化了…都是因为我们吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以这究竟是怎么回事？你们是从哪儿来的？她…伊涅芙又为什么会这样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "抱歉…忘了自我介绍——我叫卓新，是一名商人，这两位是我的妻女…还有这些朋友，我们都是从挪德卡莱来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "挪德卡莱！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "但看你们的装束，倒不像是一路人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "挪德卡莱…是一处流浪之地，汇集了来自各国的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿西木",
+     "text": "我们之前都是在挪德卡莱的「那夏镇」讨生活的商贩，只是发生了一些变故…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "变故？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "嗯…是从北边来的愚人众。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "他们最近在挪德卡莱做了不少大动作，和本地的教团起了许多摩擦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿西木",
+     "text": "岂止是摩擦！我还听说…他们把「月亮」都给拉下来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德恩",
+     "text": "「月亮」…还有那些「月神像」的事…「霜月之子」肯定不会善罢甘休吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "总之…我们只是想安安稳稳挣点钱，都害怕矛盾会进一步升级…所以打算回各自的老家，也就顺势结伴同行了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…我也是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "你的情况…呃…有点不同。不过确实也是跟我们一起坐船过来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿西木",
+     "text": "但没想到船只靠近岸边的时候，突然被一堆奇怪的机关袭击…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道是…秘源机兵？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱莱妲",
+     "text": "伊涅芙姐姐为了保护我们，一个人跳下了船…还让我们赶紧逃跑…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我…还做过这种事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "…我们另寻地方靠岸之后，就想赶紧找人帮忙…花多少钱都可以！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "#所以，价钱很快就谈妥了。不过保护了伊涅芙的人是们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "…叫醒伊涅芙的则是希诺宁。这笔报酬应该算在你们账上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "我也没做什么了不起的事，能醒过来大半是靠她自己——或者说…是靠「爱诺」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "她的「核心」超乎想象的坚韧，即使在纳塔的秘源机关之中也很少见，是那位爱诺改造的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——请那个爱诺过来，是不是就能治好…修好她的「失忆」了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "呃…恐怕不行。你们说的「核心」，多半是爱诺从哪个垃圾堆里捡来的，她只是凑出了剩下的部分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "至于「失忆」的事情…其实伊涅芙这趟跟我们出来，就是想在纳塔治好自己的「失忆」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…请详细说说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "唉…好吧，也不知道这是第几次了…这也全都是你跟我说的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "虽然爱诺制造了你，却始终没弄明白你的「核心」是从哪来，又是怎么运作的，看起来跟挪德卡莱也没关系…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "一开始倒也没出什么大问题…只是偶尔忘记一点小事，买菜忘了付钱、做菜忘了放盐…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "但是后来有一次…你拖地的时候忘了控制出力，差点把一面墙给直接推平！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…难道就像刚才那样吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "这还不是最重要的——伊涅芙…还忘了爱诺就在那面墙后面！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "爱诺倒是大大咧咧地没当回事…但从那以后，伊涅芙就一直在想办法，怎么修好自己了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是…成熟的机器人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "前阵子有些来自纳塔的机关零件流入了挪德卡莱…看着和你的「核心」像是来自一个地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "最近又刚好赶上我们返乡，准备途经纳塔…所以你就主动找过来了…怎么样？想起什么了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…没有…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "唉…我猜也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "她的「失忆」之前就这么严重了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "不，刚启程的时候，还只是偶尔忘掉几回事，很快也就想起来了，基本不会影响日常生活。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "要不然爱诺也不可能放心让她自己出来。但是随着我们的船越来越靠近纳塔，她的情况就像是突然恶化一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "她去对付那些古怪机关的时候，状况其实已经很差了…会不会就是那场架，害得她…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱莱妲",
+     "text": "呜…伊涅芙姐姐…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "各位！虽然我们才到纳塔不久…但已经听说你们都是纳塔的大名人了！你们…有办法治好她吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "结果，来到纳塔也不行吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "…现在下结论可有点早了。别忘了在被你们打断之前，我才刚开始研究秘源机兵的事情呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "我接下的委托也还不算结束。得让你们见到「原原本本」的伙伴才行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "呵…各位，要不要在纳塔再待上一段时间呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "你们刚刚遭遇了袭击，又经历了那么多风浪，休整一阵再走也不迟？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德恩",
+     "text": "啊！我们刚刚也在想这件事呢，不过…也不知道能在哪里落脚…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "——要不就先留在「花羽会」里？我们欢迎所有远道而来的客人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「花羽会」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "在这期间，我们也会尽力帮忙搜寻关于伊涅芙的消息。毕竟关乎交给「杜麦尼」的信件，你的事就是我们的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——对哦！都差点忘了还有这件事！你们知道那封信的密码吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卓新",
+     "text": "那只密码筒吗…抱歉，关于它的来历和密码…伊涅芙一直没跟我们透漏过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "寄信的人心也真够大的，居然让失忆机器人记密码…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾慕",
+     "text": "可能是因为启程的时候，也没想到会变得这么严重吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "爱莱妲",
+     "text": "不过伊涅芙姐姐跟我说过，为了不让自己忘记密码，特意做了「预备方案」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「预备方案」！难道还有希望？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「预备方案」…记忆缺失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…我就知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "哈，只要能把忘掉的事情全都想起来，就不成问题了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "你说得倒是轻巧…我可不保证能找出头绪哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "恰斯卡",
+     "text": "你每次找出头绪之前不都这么说？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "那我去联络其他能帮上忙的人了。「杜麦尼」，派蒙，再会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "再见！基尼奇——啊，还有阿乔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "奇怪…阿乔今天好像很安静啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "…你今天很奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "有、有吗？我不是一句怪话都没说？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "这就是奇怪的地方——不管是我说要转交报酬，还是延长委托的时候，你都没有跳出来反对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "我——我就是被你给蠢晕了！气懵了！懂了吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "哼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "（是我的记忆出问题了吗…那个家伙…难道说…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "（哼，管她呢，跟我才没有关系呢。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "转眼数天过去…",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1126 @@
+{
+ "id": "aq1201-2",
+ "quest": "振袖秋风问红叶",
+ "quest_id": 1201,
+ "act": 2,
+ "name": "振袖秋风问红叶 · 南十字武斗会",
+ "desc": "在了解了参赛者的状况之后，你预计这是一次很轻松的比赛。但比赛结果事关前往稻妻的船票，所以万不可掉以轻心。",
+ "count": 13,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 200101,
+   "comment": "与负责报名的珠函交谈",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -322.34,
+   "y": 200.26
+  },
+  {
+   "type": "move",
+   "amber_id": 200102,
+   "comment": "参赛并获胜",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -322.34,
+   "y": 200.26
+  },
+  {
+   "type": "talk",
+   "amber_id": 200103,
+   "comment": "与北斗和万叶交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哈哈哈，不愧是我看好的种子选手！",
+   "role": "北斗",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "哈哈哈，不愧是我看好的种子选手！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "#你也看到了吧，万叶！战斗的时候一点都不拖泥带水，赢得又干净又利落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "是啊，不过，感觉就像是收敛了些力量，不想让对方受伤一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "#大大小小的战斗，我也经历过无数次了，只看这一场，我也能清楚感觉到强劲的实力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "所以，不需要吝啬你的赞美之词哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "嗯，如果要夸奖的话，我想想…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "「打得不错」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "好吧，本来想让你说点诗词助助兴，但还是算了，果然不应该为难你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "其实刚刚有很多参赛者都来找我说，完全没想到璃月的大英雄会来参加这场比武。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "报名的人也一下子多了好多，其中不乏武艺高强之人，我觉得，很多人都是想要和你一分高下的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没想到我有这么强的号召力…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "倒是没什么所谓。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "哈哈，所以我在想，应该给你一个更符合夺冠热门选手的待遇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "一方面，不希望你在对抗普通选手的过程中消耗太多体力，另一方面，你应该也期待更热烈的对决吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "所以，我就直接让你晋级半决赛了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？刚刚那一场，还是预选吧，直接就到半决赛，也太随意了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "大姐头性格如此，你是劝不住她的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "而且就算凭实力，我觉得这位大英雄也能走到半决赛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这我倒是同意…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "那么，我们先看看其他人的比赛吧，看看有资格挑战你的人，究竟有怎么样的来头？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "终于来了，终于来了，今天的重头戏！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "呵呵，大姐头对这场比赛的期待颇高，我很久没见她如此兴奋了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "你的对手突破了重重考验闯入半决赛，已是身经百战之人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "可能他的实力仍不及你，但也切勿掉以轻心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "当然不会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我没有忘记我参赛的目的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那么就让我看看，你是否做好了突破那片雷暴的准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "话先说到这里吧，观众都等不及了。你还是去找场边负责报名的那位船员，她会带你上场的。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没想到我有这么强的号召力…",
+     "options": [
+      "没想到我有这么强的号召力…",
+      "倒是没什么所谓。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "当然不会。",
+     "options": [
+      "当然不会。",
+      "我没有忘记我参赛的目的。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200104,
+   "comment": "再次与珠函交谈并参赛",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -322.34,
+   "y": 200.26
+  },
+  {
+   "type": "move",
+   "amber_id": 200105,
+   "comment": "在半决赛中获胜",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -322.34,
+   "y": 200.26
+  },
+  {
+   "type": "talk",
+   "amber_id": 200106,
+   "comment": "与戎世交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "出了很多汗，很不错。",
+   "role": "戎世",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "出了很多汗，很不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "我承认，是你要更胜一筹，我还需要锻炼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你也很厉害。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你有成为冠军的潜力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，刚刚真的好险…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "如果你拥有神之眼的话，一定会特别厉害吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "小时候，我也想要神之眼，他们说只要够强，就有机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "但是，拿不到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "后来，我就没兴趣了，神之眼没有肌肉来得实在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "我也打赢过拿神之眼的人。那种力量，是神给的，我不羡慕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？那你不是冲着那个没有主人的神之眼来的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "不，我只是想比武，比比看，是谁更强。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "只有败北，才能感悟差距，才有机会成长。所以我很高兴，败北是很难得的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这才像真正有实力的人说出来的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "以后有机会，再来比武吧，我会继续成长的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对了，你知道谁会参加决赛吗？那个人是不是比你还厉害？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "有没有我厉害，我不知道，但我听说，他很「快」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戎世",
+     "text": "不要掉以轻心。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你也很厉害。",
+     "options": [
+      "你也很厉害。",
+      "你有成为冠军的潜力。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200107,
+   "comment": "打听决赛对手的信息",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -324.81,
+   "y": 200.0
+  },
+  {
+   "type": "move",
+   "amber_id": 200108,
+   "comment": "继续打听决赛对手的信息",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -335.53,
+   "y": 200.24
+  },
+  {
+   "type": "talk",
+   "amber_id": 200109,
+   "comment": "向北斗和万叶打听",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "精彩绝伦，实在值得盛赞。",
+   "role": "枫原万叶",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "精彩绝伦，实在值得盛赞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "我能感觉到你有点不习惯，这也一度让战斗陷入困局。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但你迅速调整了态势，取得了对决的胜利，这才是最难能可贵的实力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很敏锐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你的观察力很强。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "其实，是听出来的，有沙石和呼吸的声音。不过，不是什么值得一提的事，这种程度，大姐头也能看得出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "哈哈哈，的确是这样，不过我就是单纯靠经验了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "对你来说，这也是非常新鲜的体验，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "的确如此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "总算要结束了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们想打听一下，决赛的对手是怎么样的人，会比半决赛这个人更强吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "这倒不会。闯进决赛的人与其说「强」，不如说很有特点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "他很「快」，以身法见长，而且一看就有丰富的实战经验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "怎么了？担心在决赛上，会有点措手不及？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谨慎一点总没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "去稻妻这件事很重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "既然如此，我有一个好的提议，跟我去安静一点的地方吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "之前并没有介绍，其实在稻妻的时候，我是一名浪人武士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，这倒是能从你的衣服上看出来。但你一说起话来，又不像是舞刀弄枪的人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "文能掌书，武能横刀，漫漫流浪之路上，多一门技艺又有何不好？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "虽不敢自诩武艺超群，但也见过大陆各处形形色色的高手。你决赛的对手所擅长的技巧，我也略知一二。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "以你的天资，我只需稍加提示，你一定能想到破解之法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "喂喂，这是不是有点犯规了啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "情报收集也是对决的一部分，并无不妥之处。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "#们从蒙德一路走来经历了诸多恶战，能够连战连捷，靠的也并不只是勇武。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没错没错！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，等等，我们好像没说过我们去过蒙德吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "呵呵，所到之处，你们会在自然中留下足迹，而自然会回馈给你们特殊的气息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但这种气息能给我的提示，终究无法触及本质，我还有很多好奇的问题没有找到答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "跟我走吧，就当是赛后的余兴。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "很敏锐。",
+     "options": [
+      "很敏锐。",
+      "你的观察力很强。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "的确如此。",
+     "options": [
+      "的确如此。",
+      "总算要结束了…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "谨慎一点总没错。",
+     "options": [
+      "谨慎一点总没错。",
+      "去稻妻这件事很重要。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200110,
+   "comment": "随万叶前往静处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200111,
+   "comment": "与万叶交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "此处四下无人，我就开门见山问了——",
+   "role": "枫原万叶",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "此处四下无人，我就开门见山问了——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "其实你能够很熟练地运用元素力，而且，不止一种，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "果然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怪不得不在会场说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，从见面开始，你好像就话里有话，原来早就察觉到了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "嗯，不在会场提及，是考虑到如果被其他参赛者知道了你会使用元素力，会招来不必要的误解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "就算在比赛中战至险境，你也没有使用元素力，也是出于相同的考虑吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但你是怎么知道的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "呵呵，我所言之「见」与「闻」，并不只是出于诗性，而是确有其事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "我很小的时候就能够理解大自然的信息，我能听到风的呼吸，树叶的低语…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "从你的身上听到了相似的东西，仅此而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "虽然难以置信，但感觉不像是在说谎呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "和你们的难以置信相比，我的这点能力简直微不足道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "不依靠神之眼，就可以驱动多种元素力的人类…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "还有味道无比复杂，不知来自何方的神秘生物…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不要用「味道」来评价我啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "关于这种复合的元素力是如何获得的，可以讲给我听听吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我只是碰了碰七天神像。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "嗯…难以理解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那你，又是怎么学会运用元素力，将其用到战斗中的呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "全靠派蒙的知识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "全靠派蒙的陪伴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#嘿嘿，没有啦，我只是把我想到的事告诉了而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#漫长的旅途，各种各样的事，回顾与展望，有感而发，自然而然地就学会了元素的使用方法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "老实说，我也完全不知道其中的原理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "或许，这种不可理解，才是神明与神之眼的本质吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "不过，我还是想亲眼看看，你是如何使用元素力的，或许我能获得一些启发。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "我也会将我掌握的信息分享给你，这样也算合理的交换吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "终于可以正常战斗了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那么，就用一旁的这个挑战，小试身手吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "果然。",
+     "options": [
+      "果然。",
+      "怪不得不在会场说。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我也不知道。",
+     "options": [
+      "我也不知道。",
+      "我只是碰了碰七天神像。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "全靠派蒙的知识。",
+     "options": [
+      "全靠派蒙的知识。",
+      "全靠派蒙的陪伴。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好啊。",
+     "options": [
+      "好啊。",
+      "终于可以正常战斗了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 200112,
+   "comment": "击败魔物，向万叶展示元素力",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200113,
+   "comment": "与万叶交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "嗯，你的战斗能力着实无可挑剔，就算你的决赛对手灵动迅捷，应该也无法从你这里讨到便宜。",
+   "role": "枫原万叶",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "嗯，你的战斗能力着实无可挑剔，就算你的决赛对手灵动迅捷，应该也无法从你这里讨到便宜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "闯入决赛的那位参赛者，他非常擅长调整呼吸，保持平衡，能做出常人难以完成的动作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "他的胜利，几乎都是靠「奇袭」获取的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但换言之，只要格外留心他利用破绽的本领，他的攻击就不构成威胁了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢你，不会轻敌的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "不必道谢，见识到了违背常理的元素力运用方式，应该道谢的是我才对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "果然，这个世界是如此神秘，总会有完全未知的情况出现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "感觉你对神之眼有某种执着…但你不是已经有了吗？感觉不需要深究元素力和神之眼的关系了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "我想知道的是，神之眼对于神明来说，意味着什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "又是什么，让神明做出赐下神之眼的决定？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "抱歉，对你们来说应该是不知所谓的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "既然让我有幸见识到你们的神奇之处，作为报答，你们对稻妻有什么疑问，我会向你们解答。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "想知道「不知所谓」的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "居然是好奇这个吗？呵呵，那我再讲明白一点吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "你们也知道，稻妻正在施行「眼狩令」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "神之眼本就是来自神明的馈赠。人们接受了这份礼物，现在却又要莫名其妙地被收缴，有时还会引来杀身之祸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "如果当初七神心中各有标尺，将神之眼赐予众生，那如今的雷之神，是对这个行为产生了怀疑吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "许久都没有新的雷元素神之眼出现，或许也昭示了雷电将军的态度吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她听起来是一位很…霸道的神？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "据我了解，她是执着于追求「永恒」的神，会将自己的想法冷酷无情地贯彻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但璃月的「契约」，是为了璃月众生，而稻妻如今的「永恒」，又给民众带来了什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "——至少，被困于重锁之中的稻妻人民，现在过得并不算好吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听起来，很像是你们当初遇到的那个神会干出来的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "嗯？你们以前见过雷神？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不确定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就算是也是很久以前了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "被时间改变的只有可能是我们，绝不会是将军大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "如果你要找她，那她便永远在那里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "总有一天，我也要从她那里获得「永恒」的答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "好了，时间也差不多了，决赛应该要开始了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对哦，聊了好多稻妻的事，都忘记还有比赛了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "如果没有其他事要做，我们就一起回去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一起走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "好，那就即刻动身。我很想看看能获得神之眼的究竟是谁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "稍后我自己回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "也好，记得不要错过比赛的时间。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不确定。",
+     "options": [
+      "不确定。",
+      "就算是也是很久以前了。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "一起走吧。",
+     "options": [
+      "一起走吧。",
+      "稍后我自己回去。"
+     ]
+    }
+   ]
+  }
+ ]
+}

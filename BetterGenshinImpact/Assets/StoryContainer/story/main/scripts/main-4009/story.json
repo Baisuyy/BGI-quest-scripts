@@ -1,0 +1,17 @@
+{
+ "id": "main-4009",
+ "name": "4009 守秘者与禁区",
+ "desc": "第四章 第四幕·谕示胎动的终焉之刻 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第四幕-谕示胎动的终焉之刻/4009-守秘者与禁区",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4009/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与莱欧斯利对话 → 与莱欧斯利对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

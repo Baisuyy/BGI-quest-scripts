@@ -1,0 +1,264 @@
+{
+ "id": "aq1001-12",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 12,
+ "name": "捕风的异乡人 · 书页里的电火花",
+ "desc": "丽莎负责与你们共同扫查南风之狮的庙宇。",
+ "count": 7,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 30800,
+   "comment": "在庙宇门口跟丽莎见面",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 30801,
+   "comment": "与丽莎对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呀，小可爱。",
+   "role": "丽莎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "呀，小可爱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "这么危险的事你也来帮忙，真令人感动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "这段时间里有什么不明白的，都可以来问姐姐喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "图书管理员主要负责做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "嗯，这个问题问得不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "基本上，就是体力活和脑力活之外的事吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那究竟是还剩哪一种事啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "为什么图书管理员会来遗迹…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "嗯，这个问题问得不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "答案嘛，当然是因为琴信任我啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "所以，你们也可以多信任我一些喔。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "图书管理员主要负责做什么？",
+     "options": [
+      "图书管理员主要负责做什么？",
+      "为什么图书管理员会来遗迹…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 30802,
+   "comment": "进入庙宇",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 30803,
+   "comment": "探索庙宇深处",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 30804,
+   "comment": "退出秘境",
+   "class": "move",
+   "hold": 0,
+   "evidence": "退出"
+  },
+  {
+   "type": "talk",
+   "amber_id": 30810,
+   "comment": "与丽莎对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我也稍微认真一下吧。",
+   "role": "丽莎"
+  },
+  {
+   "type": "talk",
+   "amber_id": 30814,
+   "comment": "(test)与丽莎对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "东风之龙，南风之狮，北风之狼，西风之鹰…",
+   "role": "丽莎",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "东风之龙，南风之狮，北风之狼，西风之鹰…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "它们是蒙德四方之风的守护者，也是风神「巴巴托斯」的眷属。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "特瓦林——这就是风魔龙的名字。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "在被人们称作魔龙以前，它曾是「四风守护」中的「东风之龙」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "这就是，四方之风的力量中，特瓦林只能借用三方的原因了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "从一开始，它就已经在燃尽「自己」了呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它为什么要这样做？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它为什么要做到这种地步？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "我想…是因为「恨」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "恨…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "是对蒙德的憎恨啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "以恨意为驱动、将恨意作为比风更强的力量，化作魔龙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是，「四风守护」之一，为什么反而会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "憎恨它本该守护的那座城市呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "身为蒙德人，真难自己说出口呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "拿去看吧…这是百年前发生的故事了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "它为什么要这样做？",
+     "options": [
+      "它为什么要这样做？",
+      "它为什么要做到这种地步？"
+     ]
+    }
+   ]
+  }
+ ]
+}

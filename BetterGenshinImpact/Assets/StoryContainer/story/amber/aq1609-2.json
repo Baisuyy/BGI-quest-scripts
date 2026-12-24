@@ -1,0 +1,3639 @@
+{
+ "id": "aq1609-2",
+ "quest": "身土坏空，五蕴识转",
+ "quest_id": 1609,
+ "act": 2,
+ "name": "身土坏空，五蕴识转 · 通向自我的歧途",
+ "desc": "看来情况比想象中要严重不少，世界树出现异常，纳西妲也昏迷不醒…先跟随众人一同离开须弥城，前往喀万驿吧。",
+ "count": 34,
+ "holds": 4,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 303501,
+   "comment": "在喀万驿讨论对策",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1573.1,
+   "y": 261.31,
+   "text": "草神大人情况怎么样？",
+   "role": "赛诺",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "草神大人情况怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "气息还算平稳。我帮她调了点疗愈熏香，但效果很有限。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "她的生命体征依然很微弱。根据你带来的信息，我有一个猜想：这既是受世界树的影响，也源于力量快速衰减导致的身体失衡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "体内的元素力通常会以一种较为恒定的速度流转，身体也习惯了这种节奏。当平衡被打破，身体也会出现异样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "和地脉类似吧？过载与干涸都会直接影响到它的活性，甚至出现很多不可逆的损伤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "对，从生物的角度来说，透支力量的代价要用生命来偿还。草神大人现在不仅仅是力量衰弱，生命力也维持在一个较低的水准。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "有办法让她恢复健康吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "我知道地脉有很强的自愈能力，只要清除淤堵或污染，很快就能恢复活力。人…或者说神明的自愈极限是多少？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "在讨论极限问题之前，存在一个悖论：想让草神大人恢复力量需要修复世界树，但没有草神大人的力量我们又很难做到这一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…我已经有点跟不上了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（提纳里与赛诺不停探讨着现在的问题，得认真思考才能跟上他们的节奏。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "（提纳里师父和赛诺的表情好认真…很少见到师父的语气这么严肃。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "提纳里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "老师…还有各位贤者大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "好久不见喽，提纳里！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "…好像又长高了一点儿？还是耳朵长长了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "我希望是前者，拜拉祖里叔叔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "赛诺，你的老师没跟你待在一块？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "他说世界树的异常应该不久后就会影响现实世界，所以要去野外调查情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "一把老骨头还这么爱折腾。他往哪个方向走了？等会儿我去找他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那个…这几位是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "正好，借这个机会做个正式的介绍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "#和派蒙…这两位无需多言，曾经帮助须弥挫败阿扎尔的阴谋，是拯救这个国家的英雄。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "这几位，加上我，就是教令院现在的六位贤者。其中我和拜拉祖里算是老面孔，这四位是阿扎尔一党倒台后上任的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "悉般多摩学院的贤者阿尔肯迪，刹诃伐罗学院的贤者菲尔纳斯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "梨多梵谛学院的贤者沙基尔，以及室罗婆耽学院的贤者鲁西德。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你、你们好！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "幸会幸会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "要和各位携手应对危机了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁西德",
+     "text": "早就听说过你们的名字，今天终于见到真人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沙基尔",
+     "text": "哈哈，比想象中要年轻，却有命运也难以撼动的力量。谢谢你们愿意再次回到须弥，助我们一臂之力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "等事态平息后，能不能一起合个影？我女儿有个叫伊萨克的朋友，那孩子经常提到你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "当然可以啦，英雄才不会拒绝小孩子的愿望呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "咳，先聊正事吧。情况各位也都知道了，如今草神大人陷入昏迷，民众暂且栖身在喀万驿，但也不可能在此久居。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "我们需要尽快拿出一个方案。菲尔纳斯，你有什么想法吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "我和你们的观点一样。从数据报告来看，世界树不像是遭到了外部攻击，倒像是一台运算混乱、火花噼啪炸响的机械。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "在思考如何修复它之前，我们得先搞清楚里面到底出了什么问题。而且，这期间的调查还不能借助草神大人的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "我们没有直接访问世界树的权限。但或许可以通过地脉来收集信息，借助「支流」来调查「主干」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "（等等…居勒什该不会就是想到这一点，才跑去野外做研究了？可恶，又被他抢先了！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁西德",
+     "text": "我听说在净善宫，草神大人不得不将自己作为信息流转的中心，可见世界树内的情况可能比我们想象得更糟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁西德",
+     "text": "世界树不仅仅关系到须弥的安危，也影响整个提瓦特。我们得为这个世界负责…保险起见，我认为需要思考一些备用方案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "你是说，要考虑世界树彻底损坏的情况？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁西德",
+     "text": "我只是指出存在这种可能性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "确实有这种可能，但不到万不得已，我认为还是优先考虑如何解决世界树内的异常、帮助它恢复健康。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "沙基尔",
+     "text": "柯莱，听说是你最早预知了这次的问题？我想和你聊聊，可以吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "可以！不过我也不知道自己为什么会做这样的梦…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "如果没有从外部破坏的痕迹，有没有可能是「疲劳断裂」呢？金属用得久了会有这种问题，世界树毕竟存在了成百上千年…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "有这种可能，不过如果是这样，世界树更应该宕机而不是紊乱…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁克沙",
+     "text": "贤者大人、大风纪官大人，打扰各位，出了些状况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "发生什么事了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁克沙",
+     "text": "在搬迁的过程中，有些人并不相信须弥城真的会出问题，所以半路溜走，偷偷躲了起来，想要返回须弥城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "大概有多少人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁克沙",
+     "text": "十几位。塞库菈在侦查途中发现了他们，但他们的精神状态似乎很差…不知为何正在自相残杀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁克沙",
+     "text": "我们赶到的时候，只有两个人还活着，其中一个人已经重伤昏迷，另一个人试图攻击我们，被我们制服了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "在哪发现的他们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁克沙",
+     "text": "谒颂幽境附近。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "…离喀万驿不远啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "老师。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "我知道，世界树混乱的影响开始显现了。没想到已经到谒颂幽境…简直就像是追着我们不放，一点喘息的时间都没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁克沙",
+     "text": "居勒什先生也是这么说的，他让我先回来汇报，自己继续去调查了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "我过去看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们也去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "加上我吧。别看我上年纪了，自保的本事还是有的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "嗯，分头行动吧，我们继续商量接下来的对策。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "鲁西德",
+     "text": "快去快回。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "小心些，外面现在可不安全。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "幸会幸会。",
+     "options": [
+      "幸会幸会。",
+      "要和各位携手应对危机了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303502,
+   "comment": "查看异常状况",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1392.26,
+   "y": 249.97,
+   "text": "各位，请不要向前走了。根据我们的观察，继续靠近须弥城的方向，可能会遭遇到未知的危险。",
+   "role": "塞库菈",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "塞库菈",
+     "text": "各位，请不要向前走了。根据我们的观察，继续靠近须弥城的方向，可能会遭遇到未知的危险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这就是那个精神异常的家伙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "陶菲克",
+     "text": "我要杀了你们这群混蛋！哈哈哈——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "居勒什！你怎么连个护卫都不带，对自己的实力这么有信心？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没事没事，你们过来看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "地脉花？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没错，在地脉溢出口盛开的花朵，昭示着地脉的异样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "这种颜色，我可是从来没见过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "是在这附近发现的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塞库菈",
+     "text": "不光这里，远处…到处都是！越往那边越多！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嘶…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "刚刚你不是说，到这里就不能继续往前走了吗？那边的情况你们是怎么得知的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塞库菈",
+     "text": "目前这附近是较为安全的区域，继续向前走，意识会逐渐开始错乱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塞库菈",
+     "text": "但是有神之眼的佣兵能够一定程度地保持清醒，那边的消息是他们传回来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "赛诺，你还记得，我给你上过解剖地脉花的课程吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "记得老师，那门课我拿了满分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "时隔多年，再上一堂实践课吧。异常的地脉花里肯定也蕴藏着异常的信息，阿尔肯迪，你也来帮忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "咱们有段时间没一起做过课题了，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔肯迪",
+     "text": "行啊，那还等什么，开工吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有什么我们能帮上的忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（纳西妲说过，世界树里并没有我的信息…那么理论上，我应该不会受到世界树混乱产生的影响。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们到远处去看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "试试看能不能找到更多情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "需要帮手吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "应该没什么事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "别走太远，现在谁也不确定会发生些什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "等下回喀万驿会合吧。放心，如果你们没回来，我就去找你们。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们到远处去看看吧。",
+     "options": [
+      "我们到远处去看看吧。",
+      "试试看能不能找到更多情报。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303503,
+   "comment": "到更远处调查",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "x": -1299.14,
+   "y": 234.79,
+   "text": "（阴云在天空中汇聚，昭示着即将到来的狂风与暴雨。）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（阴云在天空中汇聚，昭示着即将到来的狂风与暴雨。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（异常的天气还在慢慢扩张，似乎是感应到了不祥的气息，栖居在雨林的生物也在逃离。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（留给我们的时间不多了。提纳里说，想要帮助草神恢复力量就需要修复世界树，但修复世界树又需要草神的力量…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（有没有什么办法能打破这个悖论呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这个应该就是「绿洲之心」，只要用「火种」点亮它，它就能为阿佩普补充元素力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "它体内损毁的部分也会逐渐复原，重获健康。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（对了…！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如果用阿佩普的「绿洲之心」，也许能在不借助世界树的情况下，直接帮纳西妲补充流失的草元素力！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#怎么了，，想到什么了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有办法救纳西妲了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗？那我们快点回去告诉大家吧！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 303504,
+   "comment": "讨论后续计划",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1573.1,
+   "y": 261.31,
+   "text": "看到你们平安回来，真是太好了。",
+   "role": "卡维",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "看到你们平安回来，真是太好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "再晚一点，我们可就要出发去找你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，人越来越多啦，真让人安心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "大家好久不见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "#事情有了一些进展，正好我们先做个总结，让和派蒙也听听。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "根据解剖地脉花得出的线索，世界树内虽然出现了变故，但是并没有完全拒绝外界的访问。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "除了草神大人的力量外，其实还有别的办法能连接世界树…你们应该还有印象吧，刚到须弥的时候，每个人都佩戴着一样东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我想想…啊！你说的难道是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「虚空」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对哦，差点忘了还有虚空这种东西，不过它不是被关停了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "这个嘛，虚空主机虽然已经停止运行，但虚空相关的技术并没有消失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "特别是有人因为上班时闲得无聊，还把虚空相关的所有说明文档全部看了一遍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我知道你说的是谁了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "假如夸奖他人令你很羞耻，可以不夸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "哼，我虽然不乐意说他什么好话，但这个人的脑袋还是挺聪明的，看过的东西很少忘记。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "须弥目前需要虚空。靠着现有的知识和我们这些对机械比较了解的学者，应该有可能将它复现至以前那种状态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我记得虚空需要靠神之心来运转，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "你问到了关键，神之心为虚空供能，这部分缺失得靠其他方式弥补。要攻克这个难题，就不得不提到我们接下来要去的地方了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "缄默之殿，各位还有印象吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "那是现今保留了最多赤王文明相关知识的机构。各位需要的答案，说不定就藏在里面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "嗯，可能性很大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "老师和其他贤者们讨论过了，世界树混乱带来的影响还在继续扩张，喀万驿很快也会变得不再安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "接下来我们要继续向沙漠搬迁，学者们会去缄默之殿，民众则到阿如村歇息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "镀金旅团会保护大家顺利抵达，阿如村还有坎蒂丝帮忙接应。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "需要烦恼的事情只剩下一件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "草神大人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "草神大人的状态很不好，得想点别的办法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#嘿嘿，其实刚刚我们在单独调查的时候，好像有主意了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "真的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "哦？不愧是你们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "跟众人讲述了曾经和纳西妲拯救阿佩普的事情…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "阿弥利多的专家怎么说？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "理论上是可行的。根据你们的描述，元素生命与元素力虽然不同，但草神大人曾明确表示她能够「模仿」那种力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "那么…如果阿佩普愿意，她应该也能反过来转化自己的力量为草神大人所用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "如果她同意帮忙，做到这件事并不难。问题只在于她的态度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我会想办法说服她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，上次见面的时候，她虽然算不上友好，但并不拒绝跟我们聊天。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在纳西妲遇到了危险，我觉得她应该不会见死不救。呃…应该不会吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "这确实是眼下为数不多的办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "有路总比没路好嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "我同意，如果说须弥有谁能够在不借助世界树的情况下帮草神大人恢复力量，可能也只有传说中的草龙王阿佩普了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "事不宜迟，我现在就去找老师说明情况。如果老师和其他贤者同意，我们就分成三队来行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "#学者们去缄默之殿寻找解决虚空问题的办法，镀金旅团保护民众撤往阿如村，和派蒙带草神大人去找阿佩普。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "很难说接下来会不会顺利，但至少都有方向，比刚开始一头雾水的状态强多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "大家都没意见的话，我们就开始行动。但是出发前，我还有几句话想说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "「无论相隔多远，看不见的丝线都将我们紧密相连；过往的牵绊将化作闪耀的明星，为我们开辟出新的道路。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "…这也是《召唤王》的台词吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "不是，它出自《召唤王》续集。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "有什么区别吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "更加帅气。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "确实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "引用得很是时候，为表感谢，等事情解决后，我给你们每人送一套《召唤王》和它的续集好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "走吧，开始行动。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 303505,
+   "comment": "将行动方案告知大贤者",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1599.87,
+   "y": 253.19,
+   "text": "提纳里已经把情况跟我说明了，我赞成你们商议的行动方案。",
+   "role": "纳菲斯",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "提纳里已经把情况跟我说明了，我赞成你们商议的行动方案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "不过这几件事不能同时开展。民众需要休整，很多人第一次去沙漠，我们也需要安排更多人手随行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "还请两位带着草神大人先行一步，之后我们在缄默之殿会合。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没问题，交给我们就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "感谢的话就不反复说了，希望我们都一切顺利。再会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们就出发吧，记得上次见到阿佩普是在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "#、派蒙，可以耽误你们一点时间吗？一小会儿就好！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "柯莱！发生什么事啦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "其实…这个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "师父曾经对我说，「提出问题后要思考如何去解决」。但是在做完那个梦后，我一直都没帮上什么忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "虽然我很努力想跟上大家的谈论，但里面有很多东西我都没有听说过。所以我想问问你们，有没有什么建议…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，我懂你的感受。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这时候就轮到「派蒙的笔记·须弥篇」出场了，锵锵！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "上面记了很多我们在冒险中看过和听过的事情，呃…虽然有些地方写得比较简单，不过应该能看懂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "什么时候有的这个好东西？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哼，为了成为全提瓦特最棒的向导，我也是付出了很多努力嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有时候我也听不懂你和别人在聊些什么，我就把理解不了的内容先记下来，回去再慢慢研究。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "太好了！可以借我看看吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "如果你需要的话，这份可以送给你，我还有一份。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#原本是想送给的，那时候总担心万一哪天不需要向导了，分开的时候要送点礼物…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在感觉不需要啦，我们还要一起去很多地方呢，所以看同一份笔记就可以了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "太感谢了！不过这毕竟是你的珍藏，等我抄写好了，还是把原先的笔记还给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "不耽误你们时间啦，祝你们一路顺风，下次见！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "再见！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "笔记能借我也看看吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可以呀，你需要的时候找我要就可以了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "出发，带纳西妲去见阿佩普…希望我们能顺利说服那个大家伙。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "派蒙…",
+     "options": [
+      "派蒙…",
+      "笔记能借我也看看吗？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303506,
+   "comment": "带纳西妲寻找阿佩普",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "x": -1574.78,
+   "y": 262.17,
+   "text": "别走太远，现在谁也不确定会发生些什么。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "别走太远，现在谁也不确定会发生些什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "等下回喀万驿会合吧。放心，如果你们没回来，我就去找你们。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 303508,
+   "comment": "尝试与阿佩普交涉",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -538.27,
+   "y": 217.28,
+   "text": "哈，我就知道会有人找上门。",
+   "role": "阿佩普",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "哈，我就知道会有人找上门。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "地脉糟透了，是世界树出问题了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "什么都瞒不过你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来不用我们说明情况了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "哪怕隔着遥远的距离，我也能感受到须弥正在走向毁灭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "夺走我们家园的人，如今也要亲眼看着自己的世界陷入危机。哈哈…历史真是个有趣的循环。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "先别笑了，阿佩普。纳西妲遇到危险了，你能不能帮帮她？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "哦？那你说说，我有什么理由帮助布耶尔？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这关乎须弥的安危。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "不要搞错了，须弥的安危和我并无关系。我既非此地的神明，也不是拯救此地的守护者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "我默许你们在这片土地上建立起自己的家园，一代又一代地繁衍不息，但这不代表我对须弥负有何种责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "小小的布耶尔，还有你们…在我眼中自始至终都是随天理而来的入侵者，我没有救你们的义务。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这涉及世界的存续。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "属于龙的时代早就结束了，取而代之的是天理治下的世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "当天理的规则开始松动…我没有帮助你们的敌人已是一种仁慈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "别忘了，你们深爱的这个世界，我对它毫无感情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这可以让你偿还人情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "阿佩普，如果你真的那么讨厌神明与人类…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那么洗刷曾被神明帮助的「耻辱」，对你来说不是一件好事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "这个理由还算像样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "当我被阿赫玛尔算计，被禁忌知识折磨时，是布耶尔将我从苦痛中解救出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "虽然我常将敌人的怜悯视作羞辱，但蒙受帮助却不知回报，同样有损龙王的尊严。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "小小的布耶尔，小小的人们啊。这次，我就破例为你们展现龙王的力量吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇——又是这个情况！要被吸走啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "抓紧我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这次没有「火种」的保护了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜啊啊啊啊啊——",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "什么都瞒不过你。",
+     "options": [
+      "什么都瞒不过你。",
+      "看来不用我们说明情况了…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这关乎须弥的安危。",
+     "options": [
+      "这关乎须弥的安危。",
+      "这涉及世界的存续。",
+      "这可以让你偿还人情。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "抓紧我！",
+     "options": [
+      "抓紧我！",
+      "这次没有「火种」的保护了！"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 303510,
+   "comment": "与阿佩普对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "……",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（尴尬的沉默…难道说沉默是与龙王见面的必备环节？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "好了。绿洲之心正源源不断地为她提供生命力，用不了多久就能让她恢复正常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "但丑话说在前头，她的存在与世界树高度相关，世界树的问题不解决，她的力量就不可能完全恢复。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "多、多谢啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "不需要无用的道谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "把力量给纳西妲对你有影响吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "也不需要虚假的关心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不行…！和上次一样，完全没办法正常交流！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "龙王的力量比你们想象中更加强大。绿洲之心枯竭时，我的确陷入虚弱；但如今，为小小的布耶尔供给生命力对我影响不大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那就好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "浮游水蕈兽·元素生命",
+     "text": "~♪",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "浮游风蕈兽·元素生命",
+     "text": "…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（就像阿佩普过去说的那样，曾经与它融为一体的元素生命，如今已经再次降生了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（那些旧的知识、记忆、情感都不在了…如今它们已经是全新的个体。但不知为何，它们看上去很亲近我和派蒙。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "很受欢迎啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哈、哈哈，这个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "这句是真心的夸奖，收下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（说起来…阿佩普在这么远的地方，就感受到了地脉的异常，并直接猜出是世界树出了问题。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（她会不会了解什么我们不知道的信息呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "阿佩普…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你了解世界树吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "…曾经。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "这棵树并非天理栽种的，在天理到来提瓦特之前，世界树就已经存在了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "那时候它属于提瓦特，属于我们龙族。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "它的样貌、它的作用都和现在大不相同，那时的地脉充盈着亲切的原始元素力…也就是你们口中的光界力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "是天理夺走了世界树，加以改造，使其为人类所用，并借此锚定世界的命运。哈哈…到头来，人类却没能守住它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "天理、天理，众神之神…令人作呕。我和你们有解不开的仇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "即使如此…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你还是出手帮助了我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "时至今日，怨恨你们也无作用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "但是，终有一天，当时机成熟的时候，我们将重新夺回这个世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "我已经感受到了——遥远的水龙王已经从僭越的神明手中取回了权柄。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "虽然尚未谋面，但我知道我们都在日夜不息地为复仇做准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我们跟那位水龙王关系很好的事情，还是先不要告诉阿佩普了吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "…从刚刚开始外面就很吵啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？发生什么事了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "沙暴来了…镇灵…原来如此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "又一场新的灾难到来了。看你们坐立难安的模样，就在这里分别吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "布耶尔在我这里很安全。等她康复，我会把她送去你们身边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "多谢，那就拜托你啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "我说过，不需要你们虚假的关心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（又来了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（继续留在这里也帮不上忙，先出去看看吧…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是…纳西妲？你醒了吗？你还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "别喊了。她刚刚确实醒了一刹，但现在已经失去了意识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿佩普",
+     "text": "东西收好。有什么话以后再聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「众神像倒悬于天幕，唯有一座与众不同。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「其坐落于——□□□□□□□。切记，勿对人言。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（在触碰纳西妲递过来的钥匙的瞬间，一串神秘信息浮现在脑海之中。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不知道它的含义，也不清楚要如何破译，但脑海却牢牢地记住了这段信息。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这似乎是极其重要的情报…虽然不清楚纳西妲为什么要对大家保密，但暂时不要说出来比较好。）",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "阿佩普…",
+     "options": [
+      "阿佩普…",
+      "你了解世界树吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "即使如此…",
+     "options": [
+      "即使如此…",
+      "你还是出手帮助了我们。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303535,
+   "comment": "返回缄默之殿",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "x": -2436.71,
+   "y": 256.42
+  },
+  {
+   "type": "move",
+   "amber_id": 303511,
+   "comment": "返回缄默之殿",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "x": -2427.55,
+   "y": 253.41,
+   "text": "不需要这么多人留守。我在这里保护贤者大人，其他人先回阿如村！",
+   "role": "赛诺",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "不需要这么多人留守。我在这里保护贤者大人，其他人先回阿如村！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿拉夫",
+     "text": "是，赛诺大人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "赛诺，出什么事了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你们回来了？草神大人还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在阿佩普那里接受治疗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "阿佩普将自己的生命力分给她了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "太好了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里的沙暴是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "是镇灵。数不清的镇灵在沙漠中形成了许多强烈的沙暴，通向缄默之殿的路也被封住了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "提纳里、柯莱他们回阿如村帮忙了，狂暴的镇灵表现出了很强的攻击性，阿如村和商队都需要保护。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "倒霉的事情一件接一件啊，这么多镇灵都是从哪跑出来的？以前来沙漠从没见过这种场面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "除了居尔城，我想不到第二种可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居尔城？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "如果拜拉祖里在这里，可以给出更具体的解释。我只是在沙漠考察时听到过传闻——据说居尔城下封印着大量无智识镇灵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（居尔城…镇灵…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（脑海中浮现出一个熟悉的身影。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "居尔城，是我的命运之地。我要返回这座城中，还有使命在等着我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "我的大人…很抱歉，没能多陪在您的身边一会儿，没能多熟悉您片刻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "利露帕尔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我和派蒙去一趟居尔城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯。我们曾经在那里送别过一位…呃…算是朋友吗？至少是旅途中的伙伴吧，是一个奇怪的瓶子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "如果能想办法唤醒她，也许能解决居尔城的危机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "最好也提防一下镇灵以外的事物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你觉得那里不只有镇灵？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "很容易想到吧。我们刚到喀万驿，世界树混乱的影响就蔓延到了附近。刚迁移至沙漠，周遭又立刻出现了镇灵与沙暴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "要说是巧合，未免太过牵强。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "放心，我们也变强了很多啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "吼——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "噫！这些家伙什么时候围上来的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "受镇灵的影响，沙漠内原本的魔物也进入活跃期了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "走吧，这里有我们在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "小心些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你们也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "别逞强——知道了吗——",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "在阿佩普那里接受治疗。",
+     "options": [
+      "在阿佩普那里接受治疗。",
+      "阿佩普将自己的生命力分给她了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303512,
+   "comment": "前往居尔城废墟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1550.67,
+   "y": 58.6
+  },
+  {
+   "type": "move",
+   "amber_id": 303513,
+   "comment": "突破镇灵封锁",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1550.67,
+   "y": 58.6
+  },
+  {
+   "type": "move",
+   "amber_id": 303514,
+   "comment": "进入居尔城内查看情况",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": -1649.22,
+   "y": 26.29
+  },
+  {
+   "type": "move",
+   "amber_id": 303530,
+   "comment": "想办法进入里侧房间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": -1761.54,
+   "y": 23.34
+  },
+  {
+   "type": "move",
+   "amber_id": 303515,
+   "comment": "进入里侧房间",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": -1779.03,
+   "y": 23.25
+  },
+  {
+   "type": "move",
+   "amber_id": 303509,
+   "comment": "深入居尔城废墟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1763.05,
+   "y": 21.7
+  },
+  {
+   "type": "talk",
+   "amber_id": 303507,
+   "comment": "深入居尔城废墟",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1801.9,
+   "y": 23.26,
+   "text": "风沙散去啦，又是个大晴天。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "风沙散去啦，又是个大晴天。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我说过，我们会相逢在一个阳光更好的日子，现在才符合我预期中的再会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，太好啦。不过就算是阳光没那么好的日子，我也想和你们多多见面呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…镇灵应该不会继续冒出来了吧？我们可以回去了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一起回缄默之殿吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "可以啊，也跟我们介绍一下你的朋友们吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "呵呵，又是一段新的冒险，真叫人愉快。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 303519,
+   "comment": "击退阻拦的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击退",
+   "x": -1801.9,
+   "y": 23.26
+  },
+  {
+   "type": "puzzle",
+   "amber_id": 303516,
+   "comment": "破坏影响镇灵的机关",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "机关",
+   "x": -1836.73,
+   "y": 26.37
+  },
+  {
+   "type": "move",
+   "amber_id": 303517,
+   "comment": "调查愚人众的行动",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "x": -1836.73,
+   "y": 26.37,
+   "text": "…看来我的部下没能阻止你们的脚步啊。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…看来我的部下没能阻止你们的脚步啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巴拉绍夫",
+     "text": "抱歉，长官。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不必道歉，你们已经做得很好了。面对如此强大的对手，你们能坚守到现在，这份勇气与毅力值得称赞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你就是他们的长官吗？居尔城的混乱，还有世界树的问题…是不是你们在背后捣鬼？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这个问题我没办法回答你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我想，你们应该也不会天真到想要从敌人的口中得到答案吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇…这个人说话好气人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不管怎么看，这次的事情都和你们脱不开干系。如果你不肯说，我们只好动手啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#我们上，…？怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（总感觉他的身上有种不同寻常的气息…刚刚他是在激怒我们？这附近有什么陷阱吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（从军帐和物资的数量来看，驻扎在这里的愚人众肯定不止我们来的路上见到的那些。其他人去哪了？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "很冷静啊，面对我这位独自前来的「罪魁祸首」，还能保持相当程度的镇定，哪怕作为敌人我也应该为你们鼓掌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你主动露面，只为了说这些话吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哦，想拿回谈话的主导权？可惜，我并没有什么想对你们说的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我出现在这里，只是为了满足自己的好奇心…你们的名字在愚人众流传很广，既然有机会，我当然想近距离观察一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这说法…听着就像我们是什么供人参观的奇怪生物一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "怎么会呢？这真是一个先入为主的误会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我很清楚站在那里的是两位声名显赫的英雄。解决过数个国家的危机，邂逅过各种各样的同伴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我很钦佩你们的冒险。唯一的遗憾，是你们走过的这段旅程，与我们的目标背道而驰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你说你钦佩我们？这话听起来怪怪的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "并不奇怪。我和你虽然站在彼此的对立面，但并无根深蒂固的仇怨，尊重敌人也是尊重自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "既然你说想要观察我们，那你看出什么了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我已尽我所能去观察、去理解，但依旧看不透你们的实力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "暴力也并非我擅长的领域…所以你看，我更愿意像这样用言语与你们交谈，而非一定要在刀剑下分出高低。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "听说三月凌空都遮挡不住你们的光辉，我也就不必自讨苦吃了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "三月？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们跟执行官「博士」有关？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "敏锐的判断。我们共同的长官，执行官多托雷先生死在了挪德卡莱。但有些事并不会随着他的离去就停止，我们要…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哦，差点说了不该说的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你们要干什么？帮多托雷报仇？还是有什么别的阴谋…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我说得已经够多了，再这样聊下去也没什么意义…我注意到你们似乎很了解这里的环境，以前来过居尔城吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "看来我猜对了，那么你们一定也听过居尔城的故事吧，「镇灵之母」利露帕尔与持续三代的复仇惨剧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "就是在这里，利露帕尔曾辅佐贤明之人登上王位。但在那之后，每一位坐在王座上的人都不可避免地在权力中堕落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "堕落的王失去了对国家的掌控，也就没有资格继续坐在那个位置上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你想说什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我曾称赞你们的冒险，这一点绝对发自真心。但在我看来，你们的旅程，始终是在维护这个世界的规则。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但这规则当真正确吗？居于高空的天理究竟是贤明还是昏聩？七神掌控了世界的大权，谁又来保证他们不会堕落？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你、你该不会是想说服我们吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "说服？哈哈，我的长官肯定做过这样的尝试，我又何必多此一举？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "如果一个人因为旁人的三言两语就完全改变立场，那只能说明他原本就没有坚定的意志。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我只是在阐述我的立场，让我们彼此之间多一些理解。此刻的敌人未必会是永远的敌人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "当然，如果说还有什么小小的「阴谋」，那就是再多争取一点时间…现在，我该告辞了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你们没有立刻攻上来是很聪明的判断，既然这样，我只好让埋伏的人主动现身了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "谢德娃",
+     "text": "这里就交给我们，长官。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#很好，我相信你们。拖住，我去执行下一步计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "须弥城、世界树…呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "站住！把话说清楚再走！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "科洛米耶茨",
+     "text": "#全员戒备，拦住！保护长官的安全！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 303531,
+   "comment": "击败拦截的愚人众",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1836.73,
+   "y": 26.37
+  },
+  {
+   "type": "move",
+   "amber_id": 303518,
+   "comment": "追上幕后疑犯",
+   "class": "move",
+   "hold": 0,
+   "evidence": "追上",
+   "text": "找到了，在这里！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "找到了，在这里！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "真是锲而不舍啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "别跑，你这家伙，把话说清楚。你们到底做了什么——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "别过去派蒙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这、这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "放心，我相信这小小的陷阱困不住你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "居尔城刮起的风沙很快也会平息吧，但这段时间足够我们开展下一步计划了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（原来埋伏不止一处…还是大意了！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "别灰心。你看，我早就知道有人会来这里，所以提前做了计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在哪里和你们聊天，走哪个门离开，在哪处机关等你们…我都想得一清二楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "而你们对我却一无所知。直到现在，你们也只是听过我的声音，就连声音也不保证真实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不过没关系，这是我们的初次见面，但肯定不会是最后一次。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我还有最后一个问题。为什么你们要继续追随多托雷？他做过许多残忍的实验…对自己的部下也并不例外。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "追随这个词并不恰当。你可以理解为，就算是你们眼中的恶徒，也会有自己的朋友，即使彼此之间没有多少真心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "规则一旦产生，就必然伴随着得益者与失意者。人们会想尽办法来粉饰得到的利益，或是宣泄承受的痛苦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我和他都不被世界的规则所容，也都在寻找着新的秩序…虽然我们描绘的蓝本未必相同，但也算是这段路上的同行者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#再见，和派蒙。希望你们尽快脱困…当然，也别那么快，让我再多一点准备时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂、回来——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等，这个黑墙该不会是…以前我们冒险的时候也遇到过，它会把人吞进去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#对不起，，我不该追那么快…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不怪派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先从这里出去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好！哼，这次被他算计了，下次我们绝对会赢回来的！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不怪派蒙。",
+     "options": [
+      "不怪派蒙。",
+      "先从这里出去吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 303520,
+   "comment": "准备守卫阿如村",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1992.47,
+   "y": 281.23,
+   "text": "赛诺他们在守北边，这里就交给我们了。",
+   "role": "提纳里",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "赛诺他们在守北边，这里就交给我们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "居然有这么多镇灵…绝对不能让它们进入阿如村。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "别担心，这种情况也在我的预料之内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "哦？你有什么办法？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "你们还不知道吧，我的好伙伴胖胖小紫也是镇灵。只要我派它去交涉，就能轻而易举地化解眼下的危机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "去吧，胖胖小紫！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "去呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "…五千摩拉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "两万摩拉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "十万摩拉，不能再多了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜噜！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "原来是雇来的伙伴啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "雇来的伙伴也是很可靠的。胖胖小紫的口才很好，等会儿它只需一席话语…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "胖胖小紫——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "你们这些镇灵也太不讲规矩了吧？它只是我派出去交涉的使者，你们居然下这么重的手！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "我、我跟你们拼啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "啊——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "看来还是只能我们先上了，小心点，柯莱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "是，师父！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 303521,
+   "comment": "击退骚乱的镇灵",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击退",
+   "x": -1992.47,
+   "y": 281.23
+  },
+  {
+   "type": "move",
+   "amber_id": 303522,
+   "comment": "跟随神秘声音的引导",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "x": -1992.47,
+   "y": 281.23,
+   "text": "越聚越多了！",
+   "role": "柯莱",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "越聚越多了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "刚刚战斗的时候我用掉了十二种不同的稀有道具，呜啊…完全不想看这个月的报表，一想到那明晃晃的亏损额我就心痛——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "提纳里，你们这边情况怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "勉强守住了。不过看样子它们马上就要发起新的攻势…出什么事了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "南边被打开了一个缺口，大量的镇灵冲进来了！我们正在安排村民向北边聚集。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "阵地被挤压，如果出现什么意外的话更难处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "是啊，所以我们来确认你们这边的情况，来考虑下一步计划…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "不好！又有防线被突破了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "柯莱，你跟大家去看看情况。我和多莉守在这边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "太勉强了，师父！刚刚我们三个人都…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "听话。放心，没事的，这个人明显还有很多后手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "把希望寄托在我身上？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "（糟糕…我的道具大部分都放在商队那边，身上的道具已经快用完了。虽然还能再支撑一阵…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "师父…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "需要帮助吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "欸？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "怎么了，柯莱？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "再这样下去，镇灵早晚会涌入阿如村，危险的沙暴也不知何时就会肆虐到这里。我倒是有个办法，不过不保证会成功。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "没关系。不管你是谁…请帮帮我们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "只有你能帮到大家，我只是引导你走上那条正确的路。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "「我是受造于原初的精灵，我是闪烁的虚像，我是创造者眼中流出的一缕微光。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "听不懂也没关系，我念一句，你念一句。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "小心，镇灵过来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "「我是受造于原初的精灵。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "呼…希望有用！「我是受造于原初的精灵」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "「我是闪烁的虚像。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "「我是闪烁的虚像」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胖胖小紫",
+     "text": "呜噜！！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "发生什么事了？胖胖小紫，我还是第一次看到你这么激动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "这是…你为什么会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "您知道柯莱念的是什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "「我是创造者眼中流出的一缕微光。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "「我是创造者眼中流出的一缕微光」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "吼嗷…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "这是花神曾创作的诗歌。但即便在历史上也没有留下过多的记载，只在一些残卷中偶有提及。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "柯莱对历史很有研究？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "据我所知没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "镇灵真的安静下来了。不，与其说安静…它们的表现更像是「臣服」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "很明显，花神留下的诗歌对它们有安抚作用，至少让它们冷静下来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "真的假的？我试试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "「我是受造于原初的精灵」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "吼嗷！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲尔纳斯",
+     "text": "咿呀！别过来，我再也不念了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拜拉祖里",
+     "text": "看来只有柯莱念诵这段祷文才会生效。这是为什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "柯莱…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 303524,
+   "comment": "尝试突破陷阱",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1779.03,
+   "y": 23.25,
+   "text": "嘿啊！",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嘿啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（想出去只能强行破坏这里。但如果力道过大，可能会导致整个遗迹全面崩塌。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（机关就在外面，有没有什么办法能…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "离得很远就听到了轰隆隆的声响，还以为是流沙冲开了哪里的宝库大门，原来是你们呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？这个声音是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这么久没见了，有没有想我啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哔哔、哔——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "婕德、奔奔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "叙旧的话等会儿再说！先把你们弄出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "应该是这个机关吧，奔奔，你能搞定吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这样就好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "走啦，我们先从这里出去。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303523,
+   "comment": "与婕德一起逃出居尔城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1550.67,
+   "y": 58.6
+  },
+  {
+   "type": "move",
+   "amber_id": 303532,
+   "comment": "与婕德一起逃出居尔城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1550.67,
+   "y": 58.6
+  },
+  {
+   "type": "talk",
+   "amber_id": 303525,
+   "comment": "与婕德一起逃出居尔城",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1550.67,
+   "y": 58.6,
+   "text": "哼，愚人众那群家伙，这时候跑得倒快，影子都看不见了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哼，愚人众那群家伙，这时候跑得倒快，影子都看不见了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "愚人众？他们又到沙漠来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，神秘兮兮的，不知道又准备干什么坏事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "婕德最近还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我吗？和你们分别后，我成立了自己的佣兵团，现在也有点名气了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "对了，换换心情，我有件好事告诉你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我把马塞拉处理掉了。过程没什么特别的，普普通通的一天，我找到他的藏身处，把他从毡毯上拖起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "他还是那么喜欢讲些似是而非的道理，但这次那些道理保不住他的命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "终于落下帷幕了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "记得擦干净手上的血。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你们呢？没把我和奔奔忘了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么会呢？我们可是超级超级好的朋友！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "跟婕德简单讲述了最近的旅行…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "看来我也得抽空去别的国家看看。对了，你们来居尔城做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，差点忘了，我们是来找利露帕尔的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "那个瓶子？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "那个瓶子？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，现在需要她的力量让镇灵和沙暴停下来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不知道能不能顺利见到她，居尔城出了这么大的事，她应该会醒过来吧？我们去找找看。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "终于落下帷幕了。",
+     "options": [
+      "终于落下帷幕了。",
+      "记得擦干净手上的血。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303526,
+   "comment": "操作神之棋盘",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1411.05,
+   "y": -28.53
+  },
+  {
+   "type": "move",
+   "amber_id": 303527,
+   "comment": "找到利露帕尔",
+   "class": "move",
+   "hold": 0,
+   "evidence": "找到",
+   "x": -1115.08,
+   "y": -37.15,
+   "text": "利露帕尔！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "利露帕尔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "做了一个漫长的梦啊。好久不见，我的大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "哦，还有你，小狞猫。又是我们四个，又是熟悉的气氛，哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "最近还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "把你吵醒了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "被一群强盗吵醒令人不悦，但能与我的大人您重逢，我可以不计较他们的愚行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "上次与您分别后，我的身躯融入居尔城的地下，压制那蠢蠢欲动的漆黑灾劫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "它令复仇之火重新在镇灵中燃烧，令居尔城永无宁日。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "我和它对抗了很久，周旋了很久。直至有一天，西方的异邦似乎有了什么变化，漆黑的深渊也陷入沉寂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（西方…异邦…难道是纳塔？我们在纳塔击败了古斯托特，所以靠近纳塔的居尔城下的深渊也陷入了暂时的沉寂吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "确认那漆黑的力量暂时无力蛊惑镇灵，我也陷入了沉睡，直至刚刚醒转。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "我的大人啊，您为何再次来到居尔城？为何被黄沙掩埋的故土又是一片狼藉？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…简单来说，须弥，还有我们的朋友遇到了一些危险。有些坏家伙先是搞乱了世界树，然后又放出了居尔城的镇灵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们刚刚把他们打跑，不过不知道要如何堵上缺口，也不知道该怎么让沙暴停下来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "些许小事而已，我会令镇灵之灾平息，也会让沙暴散去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢你，利露帕尔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "不必道谢，我的大人。这只是我实现的诸多愿望里，最不值一提的一个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "风沙散去啦，又是个大晴天。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我说过，我们会相逢在一个阳光更好的日子，现在才符合我预期中的再会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，太好啦。不过就算是阳光没那么好的日子，我也想和你们多多见面呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…镇灵应该不会继续冒出来了吧？我们可以回去了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一起回缄默之殿吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "可以啊，也跟我们介绍一下你的朋友们吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "利露帕尔",
+     "text": "呵呵，又是一段新的冒险，真叫人愉快。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "最近还好吗？",
+     "options": [
+      "最近还好吗？",
+      "把你吵醒了吗？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 303533,
+   "comment": "唤醒利露帕尔",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1125.7,
+   "y": -37.16
+  },
+  {
+   "type": "move",
+   "amber_id": 303528,
+   "comment": "平息镇灵引发的沙暴",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1419.68,
+   "y": -28.61
+  },
+  {
+   "type": "move",
+   "amber_id": 303529,
+   "comment": "平息镇灵引发的沙暴",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1419.68,
+   "y": -28.61
+  }
+ ]
+}

@@ -1,0 +1,3644 @@
+{
+ "id": "aq1305-3",
+ "quest": "虚空鼓动，劫火高扬",
+ "quest_id": 1305,
+ "act": 3,
+ "name": "虚空鼓动，劫火高扬 · 识藏日",
+ "desc": "终于到了「识藏日」的这天，一切计划安排与一切的准备，都只为了一个目标——「拯救神明」。",
+ "count": 34,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 302201,
+   "comment": "等到第二天8点-12点",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 302202,
+   "comment": "前往教令院外与艾尔海森汇合",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "你们来了，休息得怎么样？",
+   "role": "艾尔海森",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "你们来了，休息得怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我睡得不太好…想起今天要做的事情就紧张，快天亮了才睡着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你呢，艾尔海森？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "前夜的休息也可以视为计划的一部分，精力也是可利用的重要资源，我当然好好休息过了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你、你只是想炫耀自己很冷静吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "在正式执行计划之前缓解紧张气氛也是很重要的一环。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你只是在惹人生气，哪里有缓解紧张气氛啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "好了，关于我们一会儿要做的事，还需要我重复一遍么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "以防万一还是讲一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想再确认一遍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "我们的目标是大贤者阿扎尔的办公室，教令院内部的人都知道，他的办公室内有历代大贤者才有资格使用的操作台。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "许多机密指令和操作都是通过那个操作台来完成的，想必其中也会有释放小吉祥草王相关的命令。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，我一直想问，贤者他们究竟是用了什么样的技术，才能将神明囚禁的呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "光靠那些学者的水平自然不行。净善宫中其实原本就有大慈树王为了独自冥想而隔绝一切外物的装置…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "而五百年前的大贤者将那个装置改造，使其无法再从内部操控，也就相当于用神明的技术囚禁了神明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们要怎么才能接近大贤者的办公室呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "今天可是「识藏日」啊，说是教令院最重要的日子也不为过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "为了将教令院近期的研究成果和法令等内容以罐装知识的形式录入虚空，贤者们和教令院的核心成员都在忙着进行准备工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "各大学派的学者在其中忙忙碌碌，教令院内外人员格外繁杂，正是混进去的好时机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "等大贤者离开办公室，亲自去监督罐装知识的录入之时，到操作台释放草神的时机就会出现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么说呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "果然感觉还是有些简单粗暴啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "是啊，毕竟是「明面上的计划」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "按照以往的经验，这个时间教令院应该已经开始「识藏日」的准备了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "来拯救神明的大家应该也都已经各就各位了吧，就由我们来打头阵吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "出发吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃，那我们…就这么直接从正门走进去吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "不然呢？难道还鬼鬼祟祟不成？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…我竟然不知道该怎么反驳…好吧，反正要是出了情况，就交给艾尔海森应付了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "以防万一还是讲一下吧。",
+     "options": [
+      "以防万一还是讲一下吧。",
+      "我想再确认一遍。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "怎么说呢…",
+     "options": [
+      "怎么说呢…",
+      "果然感觉还是有些简单粗暴啊。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302203,
+   "comment": "与艾尔海森一起进入教令院",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "…书、书记官？",
+   "role": "维拉夫",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "…书、书记官？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "请等一下，是艾尔海森书记官吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "冷静点，派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "是我，有什么事，我赶时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "啊…不不、只是忽然在这里遇到你有些惊讶，因为我听说前一阵子贤者们在找你，也不知道是有什么事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "那个，还有…请不要带无关人士进入教令院。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不妙…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（还是被注意到了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "无关人士？你是如何得到这样的结论的，毫无根据的推理，真让你所在的知论派蒙羞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "你、你怎么可以这么说…我可是知论派最顶尖的学生，上次院内逻辑学的答辩也拿了学派的前三名，别看不起人了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "倒也不是看不起，只是身为知论派的前辈，我认为你应该具备一定的思考能力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#你看，根据你所了解的情报…我回来的目的，还有们在这里的理由，都应该是一目了然的啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "是、是吗…你等一下，让我想想，先别告诉我答案！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "贤者们在找你…金发的旅行者…无关人士…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "难道说…贤者们想找的并不是你，从一开始就是这位旅行者？而你离开教令院这么久也是因为…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "嘘——好了好了，不愧是知论派的尖子生，我想你猜的没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "果然嘛！我就说嘛，刚才只是一时脑子没转过弯来，见谅见谅，多谢前辈的激励。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "没什么，那我们就先走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维拉夫",
+     "text": "好的，辛苦您对教令院做出的贡献了，书记官。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "刚才那是什么跟什么呀…那个学者猜出什么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "我也不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你也不知道？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "是啊，不管他刚才想到了什么理由，反正他自己说服了自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "这就是所谓学者的自尊吧，一旦有人在学术上质疑他，立马就要摆出一副不懂装懂的样子来撑场面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "如今的教令院，这样的学者多得是。他们明明是想让自己显得很智慧，殊不知，那副样子看起来有多愚蠢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，看来对付聪明人也有专门的一套技巧呢，我们甚至都不需要自己编造理由…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "别耽误时间了，错过时机会很麻烦，先进去吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "（不妙…）",
+     "options": [
+      "（不妙…）",
+      "（还是被注意到了…）"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302204,
+   "comment": "进入智慧宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302205,
+   "comment": "与艾尔海森对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这里就是教令院的图书馆吧？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里就是教令院的图书馆吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "教令院的「智慧宫」，说是提瓦特最大的藏书库也不为过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里来来往往好像有不少学生，我们这样大摇大摆地进去真的没关系？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "教令院的日常节奏本来就快，更何况今天还是「识藏日」，他们都在忙自己的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "只要表现得自然一点就行了，快走吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302206,
+   "comment": "暂时躲藏起来，等待机会",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "前面这个平台…是做什么的呀？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "前面这个平台…是做什么的呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "这是教令院内部的升降机，通往高处的楼层。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "大贤者的办公室也在楼上吧？那我们要坐这个上去吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "不，现在还不能排除跟大贤者撞个正着的可能，先到旁边观察下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你觉得大贤者会从这个门里出来吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "然后…我们就偷偷溜过去？感觉好危险…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "谁知道呢，但如果我们有机会确定阿扎尔当下的位置的话，行动的安全性就会瞬间提高许多…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "…那我给你们个提示吧，想知道我的位置的话，不妨看看身后。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "被看穿了吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…你是，大贤者阿扎尔，怎么会在这里！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "啧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "该不会以为你消失了这么久，教令院还会完全信任你吧…书记官？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "你的行踪早有目击者向我汇报了，所以我特地来迎接你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "大贤者大人，想不到您会对我如此关心，实在有些受宠若惊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "呵呵，不过比起你，我更关心的…还是这两位，旅行者和派蒙…对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "两位须弥的贵客，可惜直到今天才有机会正式见面，真是招待不周。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们谈谈吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们现在还来得及收手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "不错，不准备兜圈子，而是直白地提出谈判…这说明你们很清楚现在的情况，没打算进行什么无谋的反抗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "好吧，这里人来人往，不适合谈事情。请你们随我来办公室一趟吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "里里外外都有好多卫兵，我们好像真的逃不掉了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "好了，旅行者，你想跟我谈什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "今天是「识藏日」，我身上还有许多工作要处理，在将你们关押之前，我没有太多时间闲聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "愚人众不可信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "愚人众另有所图。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "看来你对我们的工作内容已经了解不少了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "既然如此，你居然不来赞叹我们的「伟业」，而是提出那些鸡毛蒜皮的顾虑，妄图动摇我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "鸡毛蒜皮…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "那你说，愚人众想要从我这里得到些什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "神之心？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…可能是某些「利益」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "…不值一提。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "全都不值一提。利益、神权…你在用这些庸俗的字眼玷污我们的伟业。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "创造神明…我们可是在以人类的智慧创造神明！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "如果人类无法触及「全知全能」，那就创造神明来将它昭示！这就是人类所能达到的智慧的顶点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "我们终将重获神明的引导，再也不必在意识与智慧的黑暗中漫无边际地摸索…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "即便是世界树的危机，也终会迎刃而解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "这当是学城的最终梦想，为此，一切代价都是值得的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "说什么人类智慧的顶点…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "最终还不是在依靠神明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "你永远都体会不到，神明正在自己手中诞生的喜悦，以你的智慧…还不足以理解这种情感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那小吉祥草王呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们又不是没有神明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "我只说一点，神明当是远远高于人类的存在。小吉祥草王…她又能做到什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "抚恤民众？治理风沙？还有编造那些如无稽之谈般的童话故事？这些都是教令院也能轻松做到的事，难道我们也是神明么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "我们都是受过大慈树王大人眷顾过的子民，即便不是我亲眼所见，祖祖辈辈的学者们也曾经见识过「真正的智慧」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "而如今小吉祥草王身居神位，只会给学者们带来迷茫——「难道那就是真正的智慧么」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "既然如此，还不如就让她一直待在净善宫，学术环境才能更加稳定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真是歪理邪说，只有特别聪明的或者特别能打的才能算是好神明吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（束手无策了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这就是学者的自负吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#果然和大贤者您判断的一样，们的确是危险的存在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "想要反抗教令院不说，思想上也很容易把学者们带偏。看来我的任务的确是有价值的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "艾尔海森…？你是在说我们么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "总之，人我已经按照您的吩咐带到教令院里来了，尽管费了一番周折，花了不少时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "哦，对了，还有您要的调查报告…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#这里面有旅行者的各种详细情报，是我这段时间与相处的总结，请您过目下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "艾尔海森！你、难道说…你果然还是站在教令院那一边的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们好不容易才信任你的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是被摆了一道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "艾尔海森，你这家伙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "很好，信息很详细，内容也没什么问题…不愧是书记官，真是一份高水准的报告。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "既然今天是「识藏日」，那就一起将你的情报录入虚空好了…你知道那意味着什么吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…是会像赛诺那样么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "在虚空的运算能力下，你的一切行动都将会被「预判」，准确率至少在百分之九十八以上，信息还会根据目击情报来实时修正…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "相当于…不论走到哪里都会有无形的牢笼在笼罩着你，这可是须弥对不可信之人的最高待遇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不可信之人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…也包括你们的大风纪官？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "赋予权力的同时也要赋予等量的怀疑，连这样的道理都不理解么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "总之，你是须弥从外部引入的最大的「变量」，将你「锁定」的话，风险率会大大降低。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可真是卑鄙的手段！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "卑鄙？从你们的视角来看，或许是的，不过…你们也应该早就有心理准备了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这话是什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "在这里「牺牲」掉旅行者，难道不是你们的计划？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "…阿扎尔大人，我听出您的言外之意了。我可是一直在遵照您的计划行事，事到如今，您却又要怀疑我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "哼，非要我彻底揭穿你们的计划么？好吧，那我就试着说说看了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "首先，我收到目击情报，你和旅行者曾经在喀万驿现身过，只不过马上又进入了沙漠，脱离了监视。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "从时间上判断，你们应该刚好会在沙漠与叛逃的大风纪官赛诺汇合…我说的没错吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…怪我刚刚提到了赛诺的名字…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "这么长时间以来教令院都没收到你的消息，而你身边既有与小吉祥草王相交甚密的旅行者，又有与教令院为敌的大风纪官赛诺…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "在他们的煽动之下，你背叛教令院的概率究竟会有多大呢？理性地考虑…五成？七成？你认为呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "再怎么说，这也只是猜忌。可我把旅行者带到你面前，又如约提交了报告，这是摆在面前的事实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "是啊，这是你们唯一值得敬佩的地方。旅行者作为一个外人，却愿意为了你们的计划而作出牺牲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "没猜错的话，为了解救小吉祥草王，破坏我们的「伟业」…你们应该是做了两手准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "趁「识藏日」这天混进教令院，以艾尔海森书记官的身份，很有机会直接找到救出小吉祥草王的方法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "而一旦你们的意图被发现，艾尔海森便会「弃车保帅」，牺牲掉旅行者来自证清白，继续潜伏在教令院寻找办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "至于赛诺…根据虚空的计算，近期他将会回到教令院与我当面对峙，我想这也应该是你们未来计划的一部分吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "…嘁，看来现在不管我说什么，你都会认定我是叛徒了，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "反正就算冤枉了我，对你们来说也没有多大损失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "不不…失去了艾尔海森书记官，不论是对教令院的正常运转，还是对须弥未来的学术建设，都是不可挽回的损失…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "只是对于当下的情况，对于我们造神的「伟业」来说…的确不值一提。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "你说我背叛了教令院…可是你，阿扎尔，你是背叛了整个须弥，背叛了神明的家伙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "哼，放弃挣扎，露出獠牙了么。好了，卫兵们…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "！？",
+     "options": [
+      "！？",
+      "被看穿了吗…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们谈谈吧。",
+     "options": [
+      "我们谈谈吧。",
+      "你们现在还来得及收手。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "愚人众不可信任。",
+     "options": [
+      "愚人众不可信任。",
+      "愚人众另有所图。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "神之心？",
+     "options": [
+      "神之心？",
+      "…可能是某些「利益」吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "说什么人类智慧的顶点…",
+     "options": [
+      "说什么人类智慧的顶点…",
+      "最终还不是在依靠神明。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那小吉祥草王呢？",
+     "options": [
+      "那小吉祥草王呢？",
+      "你们又不是没有神明。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "（束手无策了。）",
+     "options": [
+      "（束手无策了。）",
+      "（这就是学者的自负吗…）"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "真是被摆了一道。",
+     "options": [
+      "真是被摆了一道。",
+      "艾尔海森，你这家伙…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不可信之人…",
+     "options": [
+      "不可信之人…",
+      "…也包括你们的大风纪官？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302233,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "时刻记得，你的安全最重要，要有「祖拜尔剧场」台柱的自觉啊。",
+   "role": "谢赫祖拜尔"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302208,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呜哇——不要把我们关起来啊，放我们出去！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇——不要把我们关起来啊，放我们出去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…好了好了，派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "卫兵应该已经听不见了哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，是吗，欸嘿嘿…我好像有点入戏了。我之前的表演是不是很精彩？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "精彩至极。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "比我差一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸嘿，到目前为止行动顺利呢。我们成功来到了禁闭室，艾尔海森刚才也把该做的事情搞定了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "算是有惊无险吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "暂时松了一口气。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "连那个大贤者阿扎尔都成功被误导了，艾尔海森的计划真是不得了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们接下来是要做什么来着？一紧张我有些记不得了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "回忆一下「作战会议」的内容吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯~！我记得当时好像是这样说的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#…除了这个目的以外，第一阶段的行动还有另一个目的，就是将送到禁闭室去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#欸！故意要让被关起来吗？这是为什么呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#一直是贤者最为警惕的对象，也是威胁到他们计划的最大的敌人，这一点他们非常清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#而一旦成功被关押，想必贤者们便会觉得一切都在掌控之中了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "他们降低了警惕性，那我们接下来行动的成功率就会大大提高。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你这么一说，我似乎已经看到他们得意的嘴脸了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是心理上的因素吗？可是总觉得不怎么划算…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "#当然不止如此，在禁闭室里，还有更加重要的任务。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "据拉赫曼手上的那些教令院学者所说，小吉祥草王自从意识在虚空中被博士捕捉以后，便将自己的意识封闭了起来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "…为的是避免博士他们从中获知更多情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "所以说，即使到时候我们想办法攻破了净善宫，唤醒小吉祥草王的意识也需要时间，这件事必须提前完成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是要我们负责叫醒纳西妲吗，这倒是非常值得一做的事呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "禁闭室位于教令院内部，与净善宫相距不远，又是一个完全封闭不会被人打扰的空间…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "我会临时跟拉赫曼手上的学者们合作，改造你的虚空终端，届时就由你尝试在较近的距离访问小吉祥草王的意识了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "不过…能否将她唤醒，就要看我们的运气了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦~怪不得看你今天一直戴着虚空终端，这个就是艾尔海森替你改造后的版本吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我还以为关我们进来的时候，会把虚空终端也收走呢，是他们大意了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不是大意，是学者的自负。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们觉得，虚空反正被自己所掌控。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那现在我们要怎么做呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先找到房间内信号最好的位置。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再尝试与纳西妲建立连接。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听起来不是很难呢。时隔这么久，终于又要能和纳西妲说上话了吗…我们抓紧吧！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "…好了好了，派蒙。",
+     "options": [
+      "…好了好了，派蒙。",
+      "卫兵应该已经听不见了哦。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "精彩至极。",
+     "options": [
+      "精彩至极。",
+      "比我差一点。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "算是有惊无险吧。",
+     "options": [
+      "算是有惊无险吧。",
+      "暂时松了一口气。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不是大意，是学者的自负。",
+     "options": [
+      "不是大意，是学者的自负。",
+      "他们觉得，虚空反正被自己所掌控。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "先找到房间内信号最好的位置。",
+     "options": [
+      "先找到房间内信号最好的位置。",
+      "再尝试与纳西妲建立连接。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302209,
+   "comment": "设法与纳西妲的意识进行连接",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302231,
+   "comment": "…你说我们在这里玩，会不会又被骂呀？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…你说我们在这里玩，会不会又被骂呀？",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…你说我们在这里玩，会不会又被骂呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哈比",
+     "text": "怕什么呀，谢赫祖拜尔先生都管不了我们，学院里的人更不用怕了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "可是，那个蓝帽子长胡子的老爷爷，看起来真的好凶…他今天不会出来吧？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302232,
+   "comment": "…没想到你对「识藏日」的仪式没什么兴趣啊，居然宁",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…没想到你对「识藏日」的仪式没什么兴趣啊，居然宁可出来闲晃…",
+   "role": "米尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "米尔",
+     "text": "…没想到你对「识藏日」的仪式没什么兴趣啊，居然宁可出来闲晃…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿孜米",
+     "text": "大家都很忙的时候，我们忙里偷闲，才更能衬托出这一刻的美好啊，你可真不懂浪漫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米尔",
+     "text": "呃…好吧，你能开心就好。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302210,
+   "comment": "与纳西妲的意识对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "欸，这回对了吗？怎么样怎么样？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，这回对了吗？怎么样怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好像隐约…可以捕捉到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "准备进行意识连接了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…一定要顺利呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这里是…意识的空间？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（纳西妲一动不动，果然已经封闭了自我么…要想办法唤醒她。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这是…什么？看不见的…屏障？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（纳西妲就是靠这个屏障来隔离外部的意识吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纳西妲！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "喂，纳西妲！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（可恶，没有反应，她似乎无法感知到我…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是从什么时候开始的呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…哦，对了，是从诞生的那一刻就开始了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我想要成为一个合格的神明。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好像隐约…可以捕捉到。",
+     "options": [
+      "好像隐约…可以捕捉到。",
+      "准备进行意识连接了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302235,
+   "comment": "哟，是你们啊，计划完成得怎么样了，是来找妮露么？",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哟，是你们啊，计划完成得怎么样了，是来找妮露么？",
+   "role": "毗伽尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "哟，是你们啊，计划完成得怎么样了，是来找妮露么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "计划非常顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "那就好，妮露已经回大巴扎去了，刚才一大群教令院的学生围上来想要妮露的签名，我看到她落荒而逃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "教令院还想禁止艺术演出…呵呵，我看他们的学生第一个不同意。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302226,
+   "comment": "与谢赫祖拜尔对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302211,
+   "comment": "与谢赫祖拜尔对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "妮露，你真打算那么干？为了他们而冒这种风险…",
+   "role": "谢赫祖拜尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "谢赫祖拜尔",
+     "text": "妮露，你真打算那么干？为了他们而冒这种风险…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "嗯，我要去。你知道我本就是不愿意放弃任何一次演出机会的人，更何况这次的演出如此意义非凡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "谢赫祖拜尔",
+     "text": "唉…好吧，看来你很相信他们，那我也不好说什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "谢赫祖拜尔",
+     "text": "但万一出了事情，我们几个可不一定救得了你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "放心吧，那些人里可多得是化解危机的高手，不会有问题的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "谢赫祖拜尔",
+     "text": "好吧好吧，其实…要是你真被抓起来了，我们肯定会拼了命救你的。就当为了我们着想，你可千万要当心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "嘿嘿，谢啦，祖拜尔先生，你们真好。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302212,
+   "comment": "前往教令院附近",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "妮露~！怎么样，紧张么？",
+   "role": "胡尚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "胡尚",
+     "text": "妮露~！怎么样，紧张么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "的确比平时的演出之前要更紧张一些，不过也只是单纯地害怕自己跳得不够好而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法哈德",
+     "text": "嗯，你就只把心思放在演出上吧，其他事情剧场的大家会帮你搞定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胡尚",
+     "text": "你这小子，说话可真好听，明明是一起来帮忙的，怎么好像便宜都让你占去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "唔…不如等事情结束后，我来做饭给大家吃吧！真的很谢谢大家的心意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胡尚",
+     "text": "还有这种好事，好好好，到时候我肯定不会客气的，哈哈哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法哈德",
+     "text": "好了好了，说正经的。妮露小姐，我们会负责在这里暂时拦住要去教令院的人，以防来往的路人打扰你的演出。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胡尚",
+     "text": "对的，我准备说教令院那边做了什么奇怪的实验，有怪物从教令院跑出来了。现在很危险，千万不要过去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法哈德",
+     "text": "呃…真的不再想个别的理由了么？唉，算了，反正教令院似乎也真的可能做出这种事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "呵呵呵…我也觉得这个理由还不错，那就拜托你们了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "胡尚",
+     "text": "放心放心，小事一桩！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302213,
+   "comment": "前往教令院附近",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "你到了啊，妮露小姐，我这里正忙着呢，「发放免费的雅尔达糖引走广场上碍事的人们计划」非常顺利。",
+   "role": "毗伽尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "你到了啊，妮露小姐，我这里正忙着呢，「发放免费的雅尔达糖引走广场上碍事的人们计划」非常顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "对了，你要不要也来一点，反正发不完。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "真是辛苦你了，毗伽尔，还又要扮成花之骑士的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "至于糖就算了，演出前为了保持体态，我会很长一段时间不吃甜食，更何况现在马上就要演出了，呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "也对也对，哈哈。现在「舞台」已经清空完毕了，一切准备工作也已经就绪，你随时可以开始演出了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "妮露",
+     "text": "是啊，多亏了你，真是太谢谢了。那我就准备「登台」咯~！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "毗伽尔",
+     "text": "不客气，能有机会在这么近的地方看你的演出，我才是赚到了的那个。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302236,
+   "comment": "（眼前这两个人被打晕了，虚空终端也被卸了下来。应",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（眼前这两个人被打晕了，虚空终端也被卸了下来。应该是倒下没多久，似乎还没人发现他们…）",
+   "role": "观察倒下的卫兵…",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "观察倒下的卫兵…",
+     "text": "（眼前这两个人被打晕了，虚空终端也被卸了下来。应该是倒下没多久，似乎还没人发现他们…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "观察倒下的卫兵…",
+     "text": "（假如他们晕倒前是在押送什么人的话，那个人一定已经顺利脱身了。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302227,
+   "comment": "与派蒙对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302215,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#欸欸，，你刚刚听到了吗？好像有很多卫兵匆匆跑过去的声音。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#欸欸，，你刚刚听到了吗？好像有很多卫兵匆匆跑过去的声音。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是计划进展到了下一个阶段的标志吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很有可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "听上去妮露也完成了任务。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，是呀是呀，能进展顺利就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，艾尔海森是什么时候把即将录入虚空的罐装知识给掉包的呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他装作被神明知识污染的时候…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还记得他朝着大贤者扑了上去吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是那个时候啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我当时太紧张，都没有留意到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么说，曾经在奥摩斯港，艾尔海森也是趁大家都很紧张的时候，偷偷拿走了佣兵头子身上的神明罐装知识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对他来说可真是屡试不爽的小把戏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "场面混乱的时候，他比别人要冷静。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "所以才能做到这些…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哼，说着说着怎么夸起他了，他不过是个有一点点聪明，但是非常非常气人的家伙罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们还是再回忆一下这个阶段计划的内容吧，反正也没事做，心里也会更踏实些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "妮露小姐的任务，当初我记得好像是这么安排的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "…如今，小吉祥草王的意识被迫封闭之后，教令院里那些核心人物和卫兵们又重新戴起了虚空终端。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "想必有「博士」的技术撑腰，他们开始有恃无恐了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "依靠那种人，真是丑陋至极。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "但这同时也是我们的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "关于「艺术禁令」的罐装知识内容，是当初我在教令院时被要求起草的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "它现在应该就在大贤者的办公桌上，下次「识藏日」的时候会被录入虚空。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "贤者他们居然真的要彻底禁止艺术了吗？也太过分了吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "我会再制造一个一模一样的罐装知识，只不过这次，我会将误导信息「埋伏」进去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "只要找到机会将两枚罐装知识替换，等「识藏日」录入后，再找人违反那条「艺术禁令」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "贤者们势必会趁势将「艺术禁令」在虚空中颁布，到那时，误导信息也会在安防人员的脑内散播开来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "可真是复杂…不过听起来只要过程顺利，就可以不费一兵一卒地清空教令院内的安防…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "还挺高明的嘛，这就是头脑攻势吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "我只有一个问题，就算误导信息被投放到大脑里，那些卫兵们就一定会相信？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "习惯依赖虚空的人，好奇心会不断减弱，对信息的辨别能力也大大降低…他们只会将虚空投放的信息视为真理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "虚空会把人变成「机器」，我见识过很多次了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "呃…好在我在须弥城工作的时候，没有戴很久，我一开始也以为是个百分百的好东西呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "哦对了，这个计划还需要一个「艺术家」参与才行吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "你有什么人选么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "妮露呀，祖拜尔剧场的妮露，我和她可熟了，绝对信得过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "只是有点不好意思让她参与这种危险的计划，不过这个就到时候再当面问问她的意见吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "嗯。等清空了教令院内的安防之后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "我知道，接下来就是我和那些「偷渡」兄弟们的工作了，没错吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "很有可能。",
+     "options": [
+      "很有可能。",
+      "听上去妮露也完成了任务。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "他装作被神明知识污染的时候…",
+     "options": [
+      "他装作被神明知识污染的时候…",
+      "还记得他朝着大贤者扑了上去吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "场面混乱的时候，他比别人要冷静。",
+     "options": [
+      "场面混乱的时候，他比别人要冷静。",
+      "所以才能做到这些…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302228,
+   "comment": "幕间·迪希雅与拉赫曼的对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302216,
+   "comment": "幕间·迪希雅与拉赫曼的对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "来了来了，看到了没，拉赫曼，那些家伙一窝蜂地从教令院里出来了。",
+   "role": "迪希雅",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "来了来了，看到了没，拉赫曼，那些家伙一窝蜂地从教令院里出来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "（口哨——）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在城里埋伏了这么久，就为了这一刻啊，弟兄们已经行动起来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "呵呵，在教令院里可能奈何不了他们。可出了教令院…就是我们的狩猎场了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "有你这头雌狮子在，那些猎物的运气可实在不怎么好啊，哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "一定要尽快在城里把他们解决掉，不然等贤者们反应过来，计划可就泡汤了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不过是些拿着薪水养尊处优的家伙们罢了，跟我们这些每天在沙漠里历练的人比，也就人数上有点优势吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "说起来，这些教令院里直属六贤者的卫兵们，尽管大多也是隶属「三十人团」的佣兵，可风评实在差得很。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "对那些贤者唯命是从，没有一点作为佣兵的原则…身为同行，今天可要好好教训教训他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "就是。「陷阱」已经准备好了，把人引过去就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "嗯，你我各走一路，把那些分散的卫兵重新聚拢。不过…要吸引卫兵注意，关键还是要看伊萨克的发挥了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这么重要的任务交给那个小孩…他不会有危险吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "没事，既然伊萨克执意要帮忙，就相信他好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "况且就算他被抓了，那些卫兵也不敢拿他怎么样…毕竟他们也没见过小吉祥草王真正的模样吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "说得对，我看人快过来了，我们也出发吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "嗯，回头见。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302217,
+   "comment": "吸引教令院卫兵进入埋伏圈",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "…这身衣服，唔…",
+   "role": "伊萨克",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "…这身衣服，唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔尼娜",
+     "text": "还记得你要做的事吧，伊萨克？等卫兵们来了，你就假扮成小吉祥草王，从他们面前逃走。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "啊…记得，当然记得，只是稍微有点紧张…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔尼娜",
+     "text": "放轻松，不要去想自己会不会被抓到的事，就算被抓了，我们也一定不会放弃你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔尼娜",
+     "text": "你只需要想着如何吸引那些卫兵的注意，并把他们引到大巴扎，剩下的就交给我们好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "嗯，我明白的。我是为了替「爷爷」报答小吉祥草王才来的，不会临阵退缩的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛克林",
+     "text": "喂，他们来了！我看到那些教令院里的卫兵了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔尼娜",
+     "text": "好的！到时间了，伊萨克，深呼吸…去吧！加油！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（那边怎么会有卫兵啊，难道已经跑在我前面了么…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（和计划有些不一样，但现在没有时间了，必须做出决定…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "躲进田地里",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "躲在房屋后面",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "嗯？刚才是不是…有什么东西闪过去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "还是过去看看吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "是我看错了吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "吱吱…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "去看看有什么东西藏在那边吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "偷偷向右移动",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "喂！站住，我看到你了！别想跑！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "伊萨克被卫兵抓住了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "这里好像没发现什么，保险起见，还是再搜索一下附近吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "离开田地",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "喂！站住，我看到你了！别想跑！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "伊萨克被卫兵抓住了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（还好没被发现，就差一点点…抓紧继续行动吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "喂！小吉祥草王在那边，站住！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "什么，小吉祥草王？我刚刚怎么没有发现！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（糟糕，被发现了，现在应该去哪个方向？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "逃往城区方向",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "逃进大巴扎",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "逃往城门方向",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "虽然伊萨克逃离了教令院的追捕，但是作战失败了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "疑似小吉祥草王的目标逃进了大巴扎，集合，开始抓捕！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（怎么会！这里也有教令院的卫兵，糟了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "伊萨克被卫兵抓住了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "嗯…到房子后面看看吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（接下来该怎么行动呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "往左边躲藏",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "喂！站住，我看到你了！别想跑！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "伊萨克被卫兵抓住了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "唔，看起来什么也没有，浪费时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（还好没来树后面调查，接下来该怎么办呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "返回房屋后面",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "精神过于疲劳的伊萨克竟然睡着了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（卫兵看来还是很警惕呢，接下来该怎么行动呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "继续等待",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看准时机跑出去",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "这里…好像没什么异常啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "喂！站住，我看到你了！别想跑！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "伊萨克被卫兵抓住了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（看起来卫兵终于离开了，赶快走吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "喂！小吉祥草王在那边，站住！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "什么，小吉祥草王？我刚刚怎么没有发现！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（不好，被发现了，现在应该去哪个方向？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "逃往农田方向",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "逃往城区方向",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "逃进大巴扎",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "（怎么会！这里也有教令院的卫兵，糟了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "伊萨克被卫兵抓住了，作战失败…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "虽然伊萨克逃离了教令院的追捕，但是作战失败了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "疑似小吉祥草王的目标逃进了大巴扎，集合，开始抓捕！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302224,
+   "comment": "吸引教令院卫兵进入埋伏圈",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "…去哪儿了，怎么不见了，难道是跟丢了？快去找找！",
+   "role": "教令院卫队长",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "…去哪儿了，怎么不见了，难道是跟丢了？快去找找！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫兵",
+     "text": "欸？你们小队怎么也在这里，不是说分散搜索么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院护卫",
+     "text": "…快跟上！啊？这里是…你们怎么都在这里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "是啊，可真是太巧了，大家都聚在这里…究竟是怎么回事呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这下应该都到齐了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "是谁！？难道你们是故意的…你们想干什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊萨克",
+     "text": "呼哈…呼哈…真是辛苦的差事，差一点点就被追上了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "小鬼…你难道不是小吉祥草王？你们究竟是什么人…沙漠里的镀金旅团么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "一些同行罢了，你们当做是商业竞争也好，个人恩怨也罢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "总之，踏进我们的陷阱，就别再把自己当成「猎人」了，要乖乖当好「猎物」才对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "（口哨——）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "教令院卫队长",
+     "text": "是埋伏！怎么可能…这可是须弥城内啊，我们居然被沙漠中的佣兵们埋伏了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "谁叫你们一直龟缩在教令院不出来，这里早就是我们的主场了，认命吧！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302229,
+   "comment": "幕间·大贤者阿扎尔的疑虑",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302219,
+   "comment": "幕间·大贤者阿扎尔的疑虑",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "嗯…？这种感觉…",
+   "role": "阿扎尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "嗯…？这种感觉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "刚结束了「识藏日」的仪式，终于清静了一些。但相比平时，也有些太安静了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "卫兵呢？为什么一路过来的卫兵都不见了…卫兵？卫兵——？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "大贤者大人，请问有什么要吩咐的么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "我叫的是卫兵，你来干什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "啊…对不起，对不起，大贤者大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "现在教令院内的卫兵都按照吩咐，到城内实施抓捕去了，我以为您是知道的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "抓捕？抓捕什么…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（这股不祥的预感是怎么回事…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "这…抓捕小、小吉祥草王啊？难道不是么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "小吉祥草王？你是说小吉祥草王不见了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "啊、是的，这种程度的事我哪有胆量乱说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "现在大家都很慌乱，还有很多人说…说…小吉祥草王怕是会报复我们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（怎么回事，究竟发生了什么…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（小吉祥草王居然逃走了？难道是艾尔海森他们解救成功了？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（不可能…明明今天防卫尤其严密，释放小吉祥草王的指令也是绝对的机密，艾尔海森和旅行者又已经落网…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（他们究竟变了什么魔术，小吉祥草王怎么可能凭空消失…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（消失…等等…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "喂，抓捕的命令是怎么发布给卫兵们的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "是早些时候通过虚空发布的，这种信息的发布权限应该只在您的手里，所以…所以我还以为是您下达的命令…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "…你等我确认一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "「小吉祥草王已逃离净善宫，立即赶往城内搜捕」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（虚空中的确有这样的信息，在脑海中清晰地出现了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（…他们究竟是如何绕过我的权限，来发布这样的信息的。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（难道是通过艾尔海森提交的，关于旅行者的报告？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（不对，我在录入虚空之前还刻意检查过那枚罐装知识…莫非…那只是在吸引我的注意力？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（算了，现在就算弄明白了也没有意义，关键是确认小吉祥草王的状态…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "你们有没有去净善宫确认过，小吉祥草王真的逃走了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "确认？没有过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "虽、虽然这么说可能有些冒犯…但大贤者大人，您的说法有些奇怪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "虚空中的信息…怎么可能是假的呢，这对我们来说应该是常识的范畴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "如果虚空中的信息与知识都需要自己去确认…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "那、那跟一开始就自己去了解有什么区别，大慈树王的宝贵遗产岂不是失去了意义…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "当初，是我要你们坚定地信任虚空，信任大慈树王的遗产…如今，你却用我那一套观点来质疑我…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "不、不…大贤者大人，我正是相信您的观点，才感到疑惑的，绝对没有想要反驳您的意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "哼…你就守在这里吧，盯好附近看有没有可疑的人…我自己去净善宫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌代",
+     "text": "大贤者大人…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302218,
+   "comment": "幕间·大贤者阿扎尔前往净善宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 302220,
+   "comment": "幕间·大贤者阿扎尔前往净善宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "大贤者阿扎尔孤身一人来到了净善宫…",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "大贤者阿扎尔孤身一人来到了净善宫…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（「小吉祥草王已逃离净善宫，立即赶往城内搜捕」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "（这怎么可能…不要再想这种可能性了，不要再想了…一定只是那些家伙耍的手段，只要我亲眼确认的话…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "…不可能，这不可能，一定是我眼花了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "欸？真的又出现了…这是怎么回事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "真是让我看到了滑稽的一幕啊，阿扎尔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "…！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "即便是大贤者，一旦头脑中被虚空投入了某种想法，也会变得连眼前的事物都认不清。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你们从来都只能看到自己脑海里的世界，自己认为的世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "也正是如此，你们才无视了小吉祥草王的存在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "她明明是那样一位贤明的神。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "赛诺…你一直在等这样的机会么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "尽管虚空预判到你会再次回来与我对峙，可我却没有料想到会是这样的情景，算是我大意了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "宁可承认是自己的错误，也不愿说是虚空的问题，你果然还是老样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "我的确想不到，高傲的你也会跟艾尔海森和旅行者他们联合在一起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "人是会变的，阿扎尔。所以承认吧，虚空再也预判不了我的行动了，对么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "哼，跟我说说吧，你们都调查到了些什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "想拖延时间？这里是净善宫，在你自己的规定下，教令院的人员都严禁出入这里…不会有人来救你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "至于调查…至少我知道了你忤逆神明的重罪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿扎尔",
+     "text": "那又如何？你做这一切，是想我在你面前认罪么，大风纪官？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "不，是在神明面前认罪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你曾说我没有立场审判你，如今的话…以神明的名义如何？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302230,
+   "comment": "与派蒙对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 302221,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "唔…到底还要等多久呀，好想知道外面到底怎么样了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…到底还要等多久呀，好想知道外面到底怎么样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好像门外已经很久很久都没动静了，该不会有什么意外吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不要去想那些了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "信任同伴是最基本的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "话虽这么说，但难免还是会害怕一辈子被关在这里吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么一想，至少还有你在，我们还可以这样说说话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "想到纳西妲一直一个人被关在净善宫，就觉得她真的好可怜…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "哟！救星来咯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "迪希雅！欸嘿，我就知道你一定会来救我们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "明明刚才还那么提心吊胆…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "你们可真的要好好感谢我，我不知道搜了多少个卫兵的身，才找到这里的钥匙…感觉比打败他们还要辛苦，可累坏我了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "辛苦你啦，那要我帮你揉揉肩吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "啊…不要不要，唯独这个…这个就算了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你慌什么呀？难道说你怕痒吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "呃…好啦好啦，不是谈论痒不痒的时候啦…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "外面进展如何了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纳西妲怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "城里的状况，还有赛诺那边都很顺利，那些教令院里跑出来的卫兵们已经全部解决掉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "至于负责城防的「三十人团」那边，我们也已经跟阿斯法德先生联络过，他们早就对贤者们的颐指气使忍无可忍了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "在不违背雇佣契约的前提下，他们会当做没看到来处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "其实也是因为你们和城里的「三十人团」很早就认识，都是老朋友吧？那赛诺那边呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "大贤者已经在赛诺手上了，落在赛诺的手里有多恐怖，连我都知道，我想大贤者也应该清楚得很。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "赛诺逼迫他释放小吉祥草王，他也只能照做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "所以你们快去净善宫看看吧，不出意外的话…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "…我们已经拯救了神明哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "听起来可真了不起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们拯救了神明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "想不到我们这支临时组建起来拯救神明的队伍，还是很靠谱的嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "好了你快去吧，城里还有些烂摊子等着我去处理，回头见了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不要去想那些了。",
+     "options": [
+      "不要去想那些了。",
+      "信任同伴是最基本的。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "外面进展如何了？",
+     "options": [
+      "外面进展如何了？",
+      "纳西妲怎么样？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "听起来可真了不起。",
+     "options": [
+      "听起来可真了不起。",
+      "我们拯救了神明。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 302234,
+   "comment": "我发现你小子可真爱在妮露小姐面前出风头啊。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我发现你小子可真爱在妮露小姐面前出风头啊。",
+   "role": "胡尚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "胡尚",
+     "text": "我发现你小子可真爱在妮露小姐面前出风头啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法哈德",
+     "text": "得了得了，是关注这些的时候么…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302222,
+   "comment": "前往净善宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 302223,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "纳西妲…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "纳西妲…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "该说「初次见面」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这还是我们第一次在现实中见面呢。曾经都是在梦里，在意识里，或者我在别人的身体里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "终于见面了，纳西妲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯。真的谢谢你们大家能来救我，但同时我也要向你们道歉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这段时间里我有在好好反思，是我的妄自菲薄与对教令院的迁就才促成了现在的局面，给你们添了这么多麻烦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没关系，你也帮助我们很多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纳西妲值得被拯救。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，我们是因为纳西妲是一位好神明，是我们的朋友，所以才来到这里的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "呵呵…谢谢你们能这么说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "呼…这种感觉可真是奇妙，用自己的身体走出牢笼，原来会是这样的心情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "好像我刚刚做了一场无比漫长的梦一样，甚至分不清此刻究竟是梦醒，还是说我其实刚刚才诞生在这世界上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "关于「我」的概念认知也变得如此清晰…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "不过，现在好像不是该沉醉于这种感觉的时候呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "教令院的造神计划…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "拯救世界树…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯，真是不好意思，明明你们刚拯救了一个神明…现在却又要你们帮忙拯救一个国家，甚至是一个世界了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没关系，有纳西妲在，我相信都会解决的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "然后还有一件事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "教令院对我所做的一切，以及他们以智慧之名所做的一切愚行，我都会以神明的名义…好好报复他们的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦~！这才对嘛！纳西妲终于不是任人欺负的纳西妲啦，可喜可贺！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "呵呵…我现在明白了，在做好「神明」之前，要先做好「自己」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "就像如果做不好毛虫，还怎么做好蝴蝶呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是只有你自己才能领悟的知识呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯。说起来，不知道教令院的造神计划进展到什么程度了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "总之我们也要抓紧时间行动，争取阻止那个「伪神」的诞生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我现在要先做一些准备工作。从禁锢中出来以后，现在的我就可以直接与虚空核心建立联系并进行操作了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "必须先解除掉「博士」在虚空中对我的封锁措施…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "然后再进行一些调整，取消对贤者们的权限，让虚空回到仅由神明操作的最初状态…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "…毕竟，教令院辜负了大慈树王的信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这可能需要一些时间，在这期间你们也去做一些准备吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "如果我们没来得及阻止造神计划，想必将会面对一场很艰难的战斗。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没关系，你也帮助我们很多。",
+     "options": [
+      "没关系，你也帮助我们很多。",
+      "纳西妲值得被拯救。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "教令院的造神计划…",
+     "options": [
+      "教令院的造神计划…",
+      "拯救世界树…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 302241,
+   "comment": "离开净善宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "离开"
+  }
+ ]
+}

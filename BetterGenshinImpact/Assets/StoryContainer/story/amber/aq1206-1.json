@@ -1,0 +1,1187 @@
+{
+ "id": "aq1206-1",
+ "quest": "回响渊底的安魂曲",
+ "quest_id": 1206,
+ "act": 1,
+ "name": "回响渊底的安魂曲 · 渊底不期的再会",
+ "desc": "凯瑟琳小姐似乎有新的委托，去看看委托的内容吧。",
+ "count": 6,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 800401,
+   "comment": "与凯瑟琳对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "啊旅行者，可真是巧啊，呵呵。",
+   "role": "凯瑟琳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "啊旅行者，可真是巧啊，呵呵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "凯瑟琳小姐，今天有什么委托吗？还有…你今天见到我们怎么好像格外开心的样子？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "因为今天早些时候我去神社求签，巫女告诉我说，最近适合「意料之外的再会」哦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "凯瑟琳小姐会去神社求签？怎么感觉是非常非常稀奇的景象！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不对，重点是你一天之内去稻妻跑了个来回吗？这里可是璃月欸！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "呵呵，哪怕是我，也偶尔会有些私生活的嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以你说「意料之外的再会」，指的是和我们吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "谁知道呢，至少有了这份期待，就感觉见到谁都会很开心了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好吧…明明我们几乎每天都要见面的，凯瑟琳小姐开心就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "意料之外的再会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "或许…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#你是说…嗯，我理解你的心情，，如果巫女所说的真能灵验就好了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#你的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "我是不是…说了什么不该说的话呢？看到你们好像有些沮丧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没事没事，凯瑟琳小姐，我们还是回到委托的话题吧，有没有什么适合我们的委托呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "嗯，正巧有一位矿工大哥的委托，似乎是关于层岩巨渊的调查。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，那边难道已经解除封锁了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "那么具体情况就让委托人再详细与你们沟通吧，他叫玥辉，现在应该就在层岩巨渊的附近。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好的，凯瑟琳小姐，那我们就动身啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "嗯，向着星辰与深渊…唔，这次好像真的是向着「深渊」呢，祝两位好运。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "意料之外的再会…",
+     "options": [
+      "意料之外的再会…",
+      "或许…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800402,
+   "comment": "在层岩巨渊附近找到发布委托的矿工",
+   "class": "move",
+   "hold": 0,
+   "evidence": "找到",
+   "text": "你好！是那个…那个玥辉吗？我们是冒险家协会派来的。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你好！是那个…那个玥辉吗？我们是冒险家协会派来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "哦，幸会幸会，确实是我发布的委托。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "嗯？这位看起来好像有点眼熟…是很有名的冒险家么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我的来历比较复杂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还是直接说正事吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "这样啊，好吧。先自我介绍一下，我是前不久才拿到层岩巨渊开采许可的矿工，手下有一些跟着我的兄弟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然可以拿到层岩巨渊的开采许可？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "嗯，玉京台那边终于也开窍了，在千岩军的保护下，开始准许一些仅限于浅表范围的矿物开采，我们还是第一批。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "可最近发生了一些事情，矿工兄弟们都有些人心惶惶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "发生了什么事？我们好像没听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "嗯…这件事说大不大，说小不小，只是有些诡异…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "有个兄弟在休息的时候，忽然注意到几个丘丘人神情恍惚地路过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "而且这些丘丘人看都没看他一眼，只是径直朝着层岩巨渊深处去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "于是那个兄弟刻意留心观察了一段时日，发现时不时便会有类似的情况发生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "丘丘人难道也有好奇心吗？会不会只是来这边转转…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "不，诡异的地方在于，他发现来到层岩巨渊的丘丘人们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "…从来都是「只进不出」的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "那些丘丘人的行迹永远都是单向的，进去之后就再也没有出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "这段时间，类似的情况愈发频繁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "「那些丘丘人的目标究竟是什么」，「它们后来怎么样了」，「会不会是在酝酿什么灾厄」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "这些念头在矿工兄弟们的脑海中不断出现，很多人都要把自己吓得发疯了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔呃，我好像能理解…光是听上去就觉得有些头皮发麻…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不敢想象层岩巨渊内部的画面…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "确实是非常诡异的事件…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "是啊，可能源于未知的恐惧才是最深的恐惧吧。只有查明了真相，兄弟们才能安心干活啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们…我们真的要接这个委托吗？那个，矿工大哥，让我们再考虑一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "交给我们吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！你也照顾一下我的意见呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "类似这样的诡异情况…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我怀疑和「深渊教团」有所关联。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来你是这样考虑的，唔…那、那好吧，或许真的藏着什么关于你血亲的线索呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不去的话，你会一直很在意的吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "二位决定要接下这个委托了吗？我可不想我的开采许可证就这么白费了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，就当是我们也想满足一下好奇心吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玥辉",
+     "text": "那可真是帮了大忙了，我这就告诉你们那些丘丘人去往的大致位置…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我的来历比较复杂。",
+     "options": [
+      "我的来历比较复杂。",
+      "还是直接说正事吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不敢想象层岩巨渊内部的画面…",
+     "options": [
+      "不敢想象层岩巨渊内部的画面…",
+      "确实是非常诡异的事件…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "类似这样的诡异情况…",
+     "options": [
+      "类似这样的诡异情况…",
+      "我怀疑和「深渊教团」有所关联。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800407,
+   "comment": "进入层岩巨渊·地下矿区",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 800403,
+   "comment": "前往指定区域进行调查",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "这里是…一座城市！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里是…一座城市！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "在空中的，倒立的，一整座城市？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "令人震撼的景象…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "完全超乎了想象…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#看着这座城市，，你会不会想起些什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，是什么来着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「污秽逆位神像」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对的对的！就是这个，又诡异，又是倒立的，还有一些震撼的感觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样说的话，难道层岩巨渊的下面真的会跟深渊教团有关吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们要想办法去调查一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "戴因斯雷布？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是别样的出场方式。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我也没料到会在这里遇上你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好久不见，戴因…不对，你为什么会突然出现在层岩巨渊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "层岩巨渊…这里是层岩巨渊之下么，连我也未曾涉足过的地方…原来是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我有很多事情要问你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那次的「相见」与「分别」都有些仓促，我能理解你的心情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "而从眼前的这份巧合来看，命运确实欠你一个解答。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先解释一下你是怎么出现在这里的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "刚才的传送门是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "应该不难猜才对。我之前又捕捉到一名深渊使徒的动向，并开始了追迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "只可惜，那家伙被我逼入绝路后，又玩起了老把戏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我紧随其后穿过了传送门，果不其然，还是错误的地点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这么说来，之前那次你穿过传送门…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#也没能追上我的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嗯，透过近期的一些经历，我只能推断…深渊操控着的传送能力，似乎不只是点对点，而是一个完整的网状结构。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "传送门的对面可能是传送网络中的任何一个节点，这由他们来决定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听起来和传送锚点也有些相似呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "总之，尽管那次我紧随着你的血亲进入了传送门，可当我认清四周的时候…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…却发现自己已经独自一人，身处那条风魔龙的巢穴之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦，说起来，那颗第一台「耕地机」的眼睛怎么样了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我已经安顿好了，在搞清楚那所谓「命运的织机」计划的真面目之前，无需担忧它落入深渊之手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请你重新自我介绍一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「末光之剑」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "哼，你记住了这个名号么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "并非我有意隐瞒。这个名号曾沐浴着坎瑞亚的荣光，可如今…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…更像一种讽刺，一种诅咒罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "作为见证了自己国度覆灭的宫廷卫队队长，我想我有理由不愿再提起这个名号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#看来你的说的都是真的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#关于我的往事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们之间究竟发生过什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我们曾是「旅伴」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那是一段怀抱着苦痛不断搜寻命运的旅途，只不过…我们未能共同抵达「终点」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「旅途的终点」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "在你继续没完没了地发问之前，我有必要提示你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "假如我对「传送网络」的猜测是正确的，刚刚我又恰巧被传送至此，那就证明在深渊教团眼里，此处存在着设立传送节点的价值。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是说深渊教团准备在这里进行什么行动吗？这倒是跟我和旅行者的预感一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那么，此时此刻的我们…很有可能正在被「深渊」窥伺着。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "别、别这么说，我好像有些毛骨悚然了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先进行调查吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我暂且相信你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "呵，明智。那边的岩壁附近似乎有火光，我们过去看看。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "令人震撼的景象…",
+     "options": [
+      "令人震撼的景象…",
+      "完全超乎了想象…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "戴因斯雷布？",
+     "options": [
+      "戴因斯雷布？",
+      "真是别样的出场方式。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "先解释一下你是怎么出现在这里的。",
+     "options": [
+      "先解释一下你是怎么出现在这里的。",
+      "刚才的传送门是怎么回事？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这么说来，之前那次你穿过传送门…",
+     "options": [
+      "这么说来，之前那次你穿过传送门…",
+      "#也没能追上我的？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "请你重新自我介绍一下吧。",
+     "options": [
+      "请你重新自我介绍一下吧。",
+      "「末光之剑」。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "#关于我的往事…",
+     "options": [
+      "#关于我的往事…",
+      "你们之间究竟发生过什么？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "先进行调查吧。",
+     "options": [
+      "先进行调查吧。",
+      "我暂且相信你。"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "矿工大哥是要我们来这边调查的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#看着这座城市，，你会不会想起些什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔，是什么来着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「污秽逆位神像」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对的对的！就是这个，又诡异，又是倒立的，还有一些震撼的感觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样说的话，难道层岩巨渊的下面真的会跟深渊教团有关吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们要想办法去调查一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "戴因斯雷布？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是别样的出场方式。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我也没料到会在这里遇上你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好久不见，戴因…不对，你为什么会突然出现在层岩巨渊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "层岩巨渊…这里是层岩巨渊之下么，连我也未曾涉足过的地方…原来是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我有很多事情要问你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那次的「相见」与「分别」都有些仓促，我能理解你的心情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "而从眼前的这份巧合来看，命运确实欠你一个解答。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先解释一下你是怎么出现在这里的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "刚才的传送门是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "应该不难猜才对。我之前又捕捉到一名深渊使徒的动向，并开始了追迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "只可惜，那家伙被我逼入绝路后，又玩起了老把戏…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我紧随其后穿过了传送门，果不其然，还是错误的地点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这么说来，之前那次你穿过传送门…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#也没能追上我的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "嗯，透过近期的一些经历，我只能推断…深渊操控着的传送能力，似乎不只是点对点，而是一个完整的网状结构。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "传送门的对面可能是传送网络中的任何一个节点，这由他们来决定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听起来和传送锚点也有些相似呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "总之，尽管那次我紧随着你的血亲进入了传送门，可当我认清四周的时候…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…却发现自己已经独自一人，身处那条风魔龙的巢穴之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦，说起来，那颗第一台「耕地机」的眼睛怎么样了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我已经安顿好了，在搞清楚那所谓「命运的织机」计划的真面目之前，无需担忧它落入深渊之手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请你重新自我介绍一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「末光之剑」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "哼，你记住了这个名号么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "并非我有意隐瞒。这个名号曾沐浴着坎瑞亚的荣光，可如今…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…更像一种讽刺，一种诅咒罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "作为见证了自己国度覆灭的宫廷卫队队长，我想我有理由不愿再提起这个名号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#看来你的说的都是真的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#关于我的往事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们之间究竟发生过什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我们曾是「旅伴」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那是一段怀抱着苦痛不断搜寻命运的旅途，只不过…我们未能共同抵达「终点」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「旅途的终点」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "在你继续没完没了地发问之前，我有必要提示你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "假如我对「传送网络」的猜测是正确的，刚刚我又恰巧被传送至此，那就证明在深渊教团眼里，此处存在着设立传送节点的价值。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是说深渊教团准备在这里进行什么行动吗？这倒是跟我和旅行者的预感一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那么，此时此刻的我们…很有可能正在被「深渊」窥伺着。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "别、别这么说，我好像有些毛骨悚然了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先进行调查吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我暂且相信你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "呵，明智。那边的岩壁附近似乎有火光，我们过去看看。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "戴因斯雷布？",
+     "options": [
+      "戴因斯雷布？",
+      "真是别样的出场方式。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "先解释一下你是怎么出现在这里的。",
+     "options": [
+      "先解释一下你是怎么出现在这里的。",
+      "刚才的传送门是怎么回事？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这么说来，之前那次你穿过传送门…",
+     "options": [
+      "这么说来，之前那次你穿过传送门…",
+      "#也没能追上我的？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "请你重新自我介绍一下吧。",
+     "options": [
+      "请你重新自我介绍一下吧。",
+      "「末光之剑」。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "#关于我的往事…",
+     "options": [
+      "#关于我的往事…",
+      "你们之间究竟发生过什么？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "先进行调查吧。",
+     "options": [
+      "先进行调查吧。",
+      "我暂且相信你。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 800405,
+   "comment": "前往指定区域进行调查",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "这里的开采许可，我可是花了好大工夫才弄到的。后面的事就拜托你们了。",
+   "role": "玥辉"
+  },
+  {
+   "type": "move",
+   "amber_id": 800404,
+   "comment": "前往指定区域进行调查",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  }
+ ]
+}

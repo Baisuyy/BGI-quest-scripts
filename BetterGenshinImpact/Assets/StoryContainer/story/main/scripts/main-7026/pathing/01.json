@@ -1,0 +1,146 @@
+{
+  "info": {
+    "name": "7026 草和智慧 1/4",
+    "description": "第七章 第六幕·寄自彼岸的昨日｜前往须弥城 → 去净善宫见纳西妲",
+    "author": "Baisuyy",
+    "version": "1.0.0",
+    "type": "farming",
+    "order": 1,
+    "map_name": "Teyvat",
+    "map_match_method": "TemplateMatch"
+  },
+  "positions": [
+    {
+      "x": -454.5,
+      "y": 2765.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -450.1,
+      "y": 2771.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -445.7,
+      "y": 2778.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -441.3,
+      "y": 2785.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -436.9,
+      "y": 2791.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -432.6,
+      "y": 2798.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -428.2,
+      "y": 2805.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -423.8,
+      "y": 2811.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -419.4,
+      "y": 2818.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -415.0,
+      "y": 2825.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -410.6,
+      "y": 2831.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -406.2,
+      "y": 2838.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -401.8,
+      "y": 2845.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -397.4,
+      "y": 2851.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -393.0,
+      "y": 2858.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -388.7,
+      "y": 2865.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -384.3,
+      "y": 2872.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -379.9,
+      "y": 2878.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -375.5,
+      "y": 2885.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -371.1,
+      "y": 2892.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -368.0,
+      "y": 2896.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": -369.4,
+      "y": 2902.2,
+      "type": "target",
+      "move_mode": "run"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+ "id": "aq1001-7",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 7,
+ "name": "捕风的异乡人 · 自由之都",
+ "desc": "有了你们的帮助，麻烦很快解决。在安柏的带领下，你们来到了自由城邦——蒙德。",
+ "count": 5,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 35601,
+   "comment": "与安柏对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1574.31,
+   "y": 275.85,
+   "text": "容我正式介绍，风与蒲公英的牧歌之城，自由之都——",
+   "role": "安柏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "容我正式介绍，风与蒲公英的牧歌之城，自由之都——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "受西风骑士团庇护的旅人们，欢迎来到蒙德城！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "终于不用在荒野露宿啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过城里的大家…精神都不太好的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "因为最近全城都在烦恼风魔龙的事吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "但有琴在的话，一切都不会有问题的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "琴？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "西风骑士团代理团长——琴。蒙德的守护者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "与琴同在的我们，即使是风魔龙这种级别的灾害，也一定能够战胜的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（看来是一位大人物…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（希望她能知道关于风神的事…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "#对了，在一起去骑士团总部之前，我有礼物要送给。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "是刚才帮我清理丘丘人营地的酬谢喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "见，见者有份！为什么我没有礼物？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "嗯…因为那是小派蒙没法用的东西吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "但我今晚会请你吃蒙德特色的蜜酱胡萝卜煎肉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "蜜酱胡萝卜煎肉！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "现在就先跟我来吧，我们要去城区的…<color=#00E1FFFF>高处</color>。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "（看来是一位大人物…）",
+     "options": [
+      "（看来是一位大人物…）",
+      "（希望她能知道关于风神的事…）"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 35602,
+   "comment": "（过场演出）",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1574.31,
+   "y": 275.85
+  },
+  {
+   "type": "move",
+   "amber_id": 35603,
+   "comment": "前往安柏指示的地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 35604,
+   "comment": "与安柏对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1574.31,
+   "y": 275.85,
+   "text": "那么，说好的礼物就是——",
+   "role": "安柏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "那么，说好的礼物就是——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "<color=#00E1FFFF>风之翼</color>！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "侦察骑士靠它在天空中行动，蒙德的市民们也很喜欢用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "我特地把你叫到这里来，就是为了让你第一时间感受到它的好处！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是正在热心推荐的语气呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "因为「风」是蒙德的灵魂嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "好了，赶快来试试风之翼的性能吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "虽然操作起来很简单，但你一定要听我指示。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 35606,
+   "comment": "飞往喷泉广场",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 1574.31,
+   "y": 275.85
+  }
+ ]
+}

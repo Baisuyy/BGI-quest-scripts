@@ -1,0 +1,94 @@
+{
+ "id": "aq1001-2",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 2,
+ "name": "捕风的异乡人 · 鸟瞰风物",
+ "desc": "从坠星山谷启程，你和派蒙走走看看，一路前行。",
+ "count": 6,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 35200,
+   "comment": "继续前进",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35201,
+   "comment": "到派蒙附近",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 35202,
+   "comment": "与派蒙对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "那就是「七天神像」了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那就是「七天神像」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "神灵的造像散布在大陆上，象征七神守护世界。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "在七位元素神灵中，这一位掌控的是「风」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "虽然不知道你要找的是不是风之神，但…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我先带你来风神的领地，也是有理由的喔。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 35203,
+   "comment": "跟随派蒙",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随"
+  },
+  {
+   "type": "move",
+   "amber_id": 35204,
+   "comment": "游过星落湖",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35205,
+   "comment": "七天神像1解锁",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

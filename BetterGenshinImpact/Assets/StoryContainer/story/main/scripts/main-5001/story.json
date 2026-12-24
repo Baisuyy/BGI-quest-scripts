@@ -1,0 +1,31 @@
+{
+ "id": "main-5001",
+ "name": "5001 归火圣夜巡礼",
+ "desc": "第五章 第一幕·荣花与炎日之途 · 3 段 33 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第一幕-荣花与炎日之途/5001-归火圣夜巡礼",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5001/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 和卡齐娜等人会合 → 观看开幕仪式",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5001/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 开始团体赛 → 开始团体赛",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5001/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 完成团体赛 → 参加颁奖典礼",
+   "optional": true
+  }
+ ]
+}

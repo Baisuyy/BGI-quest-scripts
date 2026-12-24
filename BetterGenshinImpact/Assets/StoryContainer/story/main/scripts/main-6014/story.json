@@ -1,0 +1,31 @@
+{
+ "id": "main-6014",
+ "name": "6014 如月长存",
+ "desc": "空月之歌 第三幕·不存在的国土 · 3 段 67 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第三幕-不存在的国土/6014-如月长存",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6014/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 想办法回到秘密基地 → 躲避巡逻中的狂猎",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6014/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 跟随「木偶」完成对机械的修理 → 跟随「木偶」完成对机械的修理",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6014/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 抵达「仆人」所说的位置 → (test)废弃",
+   "optional": true
+  }
+ ]
+}

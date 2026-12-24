@@ -1,0 +1,38 @@
+{
+ "id": "main-7013",
+ "name": "7013 冰原上的伟业",
+ "desc": "第七章 第一幕·无神怜爱的雪国 · 4 段 226 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第一幕-无神怜爱的雪国/7013-冰原上的伟业",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7013/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 乘坐列车前往至冬堡 → 乘坐列车前往至冬堡",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7013/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 离开列车，进入至冬堡 → 与木偶同行前往「火炬书行」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7013/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 赶往彩冰镇 → 在彩冰镇与木偶会合",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7013/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 返回至冬堡 → 前往炉灰区见阿罗夏",
+   "optional": true
+  }
+ ]
+}

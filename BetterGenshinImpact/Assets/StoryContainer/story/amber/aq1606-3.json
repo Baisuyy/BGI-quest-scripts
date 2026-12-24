@@ -1,0 +1,905 @@
+{
+ "id": "aq1606-3",
+ "quest": "散于晨雾的月芒",
+ "quest_id": 1606,
+ "act": 3,
+ "name": "散于晨雾的月芒 · 回到月亮上去",
+ "desc": "是时候踏上归途了…",
+ "count": 5,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 602801,
+   "comment": "踏上回月亮的路",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2105.12,
+   "y": 226.9
+  },
+  {
+   "type": "talk",
+   "amber_id": 602802,
+   "comment": "踏上回月亮的路",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这里就是…亥珀波瑞亚时期，人们与「月亮」沟通的地方…",
+   "role": "「少女」",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "这里就是…亥珀波瑞亚时期，人们与「月亮」沟通的地方…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "恒月、霜月、虹月…当三个月亮的力量汇聚时…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "通往月亮的门就会打开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "嗯…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "月髓已经准备就绪，只差最后一步了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "现在的那夏镇，应该是最热闹的时候吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，可惜我们不得不在这种时候送你回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "没关系的，作为最后一份，也是唯一一份行李，我很满意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我已经感受到了，来自月亮的召唤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "你的家就在这束光的彼岸，哥伦比娅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "以后终于有对真正的月亮祈祷的理由了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哥伦比娅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "嗯，我听着呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果有机会，就多回来看看吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "哈…当然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果没有…也请记得，在这个星球上有一群想念着「哥伦比娅」的朋友们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "嗯，一定会的，谢谢你们为我做那么多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "也请你们记得，月光永远联系着我们，不论日夜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "呼…那么…再见了，我的朋友们。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 602803,
+   "comment": "踏上回月亮的路",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 602804,
+   "comment": "与同伴们商讨对策",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "如何，伤口还痛吗？",
+   "role": "菈乌玛",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "如何，伤口还痛吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我找人准备了些可能会用到的药品，需要就吃吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还是尽快进入正题吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "那，我把事件发生后，和艾莉丝女士的通话内容复述一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "多托雷那个家伙，为了吸引「魔女会」的注意，在提瓦特的边界做了大文章。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "我一直以为是来自世界外的深渊力量在干扰提瓦特，这是相当常见的情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "但是在杜林你们成功干涉了挪德卡莱的虚影之后，我意识到这种干扰也有可能来自提瓦特内部。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "可是，我们并没有改变虚影的命运啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "对，你们没有影响那个虚影的结局，但是某种「变数」被堆砌到了你的身上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "「变数」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "嗯，比如你们听到了本来无从得知的消息，或是产生了原本不会萌发的想法，这都算是「变数」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "当然这种事在几乎无穷无尽的可能性面前，并不算什么，可是当它被刻意堆砌，概念就不一样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "而这一切「变数」，便是让多托雷能够在这一晚，在你们开启传送门的时候，达成自己阴谋的必要条件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "不过，具体多托雷做了什么，我们还无从得知。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "嗯，还要搞清楚哥伦比娅的现状如何。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "大概就是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "和我想的一样，多托雷完全消失了。但至少他并没有如愿控制哥伦比娅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但现状可能比那更糟…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她为了破坏「博士」的计划…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "跳进了「月亮倒影」之中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，是这样吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们没看到吗？她跳了进去…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们只看到「博士」出现，使用了某种力量，接着他和哥伦比娅就都消失了，你也从空中掉进了海里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（原来如此，「博士」锁定了时间，只有我可以自由行动。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（在他们眼里，那场战斗和哥伦比娅的决断都只是一瞬间的事。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这就是「三月」的权能吗…我没受到影响…是因为我是「降临者」？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "所以，哥伦比娅主动开启了「月之门」，落入了雷利尔和索琳蒂丝曾踏入的神秘空间…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "凶多吉少啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "所以多托雷一直躲着我们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就是在准备这个计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这么看来，「三月现世」、还有猎月人的出现…恐怕背后都有多托雷在操纵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "按照艾莉丝女士的说法，他想做的事，就是超越自己的命运，完成只有神才能完成的实验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "…真是个疯狂的家伙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对了，阿帽呢，他怎么不在这里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "在和艾莉丝女士通讯之后，他说有些眉目，就拿走了嘟嘟通讯仪，独自去调查了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "临走的时候他的表情变得很可怕，我从来没见过他那副样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（应该是愤怒和不甘心吧，明明已经在提防多托雷了，还是被他抢先了一步。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这么说的话，我又何尝不是这样…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "我回来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "阿帽！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "我又去找了那些「亥珀波瑞亚」的虚影，总算是搞清楚了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "我让他们和通讯仪另一边的尼可细细对质，发现他们描述的历史和尼可的记忆果然是不同的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么会这样？尼可应该不会出错才对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "因为被骗的是那些虚影。他们的历史里出现了一个根本就不该存在的救世主。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "这个救世主许诺他们能够在虚假之天内创造一个新的月亮，还能把他们的月神带回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "这些人愚蠢地相信了他，将他所需要的关于月亮的知识全部告诉了他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "一听就知道，这是多托雷在搞鬼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "在亥珀波瑞亚的遗迹中，听虚影聊起历史，尼可会说里面有些错误…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可多托雷应该没办法进入那扇门啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "他没进去过。尼可说，这是同时代的虚影因果联系被干扰后引发的异样状况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "而多托雷所堆砌的「变数」，甚至大到能够对不曾见过的虚影造成影响。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "原来不是记忆不清，而是被篡改了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "这就是多托雷想方设法堆砌的可能性，他将变数化为知识，都堆砌在了自己的身上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "「祈月之夜」的夜晚…他用这些知识，真的创造了一轮「伪月」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这怎么可能做到？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "准确来说，是让术法的感知出现了偏差——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "术法通过月矩力感受月亮的位置，只要「伪月」比天外的霜月更像月亮…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "那扇门就会把哥伦比娅送到「伪月」的位置，也就是多托雷身边！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "在多托雷控制了哥伦比娅之后，传送术法依然维持着，他又操纵她的力量，夺走了两块月髓。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "那个时候，月髓从我们眼前突然消失…离开遗迹的时候，为时已晚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "那时候，多托雷已经集齐了三月的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "现在要…如何是好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "我想知道女皇陛下的想法，之前和她提及的担心果然发生了。但我们也不能一味等待女皇陛下的决断…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "将我们视作朋友的，并非愚人众执行官「少女」，而是哥伦比娅·希珀塞莱尼娅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "在此严峻情形下，如果女皇陛下仍然执意禁止执行官之间的兵刃相向…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "那我也将遵从内心的选择，以「佩露薇利」的身份出战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "阿蕾奇诺…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "时间紧迫，我先走一步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就连阿蕾奇诺好像也变得不太冷静了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（可能她觉得这件事有她的责任，而我也是同样…可恶。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "来来来，大家不要都丧着脸，听我说两句。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "情况很糟，非常糟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "多托雷采取了每位骑士都会唾弃的方式，侥幸获得了一时之利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "连魔女都说他用「变数」影响了命运，哈哈，但我看未必。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "我听过很多人告诉我，提瓦特的命运既定，事实好像真的如此。那多托雷凭什么能让自己成为例外呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "既然多托雷可以堆砌「变数」，我们怎么不行？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "而且，你就更不应该沮丧了，远道而来的旅人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "一切都还没结束呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我有些自责。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "你不是一个人。这里的所有人，说话的，不说话的，全都在自责。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "但我们没一个人是会躺在安乐椅上晒太阳的家伙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "即便被击倒，也会很快站起来，这才是骑士之道！不要忘了，荣誉骑士你可是我们蒙德的正统骑士！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "法尔伽说得对，还没结束呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "至少多托雷这个家伙，我们要痛揍他一顿，新账旧账一起算！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "这才像话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "其他人呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我会借助月矩力，调查哥伦比娅的下落，我也不愿意就此放弃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "发生在挪德卡莱的事情，「秘闻馆」想知道就一定能知道。情报这边我来提供。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伊涅芙",
+     "text": "「叮铃哐啷蛋卷工坊」也会提供全力支持，我和爱诺计划逆向研究多托雷的本次行动，寻找突破口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "虽然艾莉丝女士和尼可女士要解决提瓦特边界的突发灾害，暂时回不来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "但她们都很生气，要求我和阿贝多作为「魔女会」的代理人不留余力地抗击多托雷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "准备好了？前期也有许多研究工作要做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "我会尽力的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "我算是了解多托雷的行事风格，能尝试预测他的下一步行动。调查上我来帮忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "嗯，听起来算是有个初步分工了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "我会和菲林斯与叶洛亚取得联系，请他们找执灯长谈，让「执灯人」也站在我们这一边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "同时我也会交代挪德卡莱的西风骑士，尽全力协助「执灯人」和其他组织，保护此处民众的安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我知道了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "做好迎接一切的准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对，谁怕谁啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "嗯，各位加油。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "谢谢…",
+     "options": [
+      "谢谢…",
+      "还是尽快进入正题吧…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "她为了破坏「博士」的计划…",
+     "options": [
+      "她为了破坏「博士」的计划…",
+      "跳进了「月亮倒影」之中。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "所以多托雷一直躲着我们…",
+     "options": [
+      "所以多托雷一直躲着我们…",
+      "就是在准备这个计划。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "嗯。",
+     "options": [
+      "嗯。",
+      "我有些自责。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我知道了…",
+     "options": [
+      "我知道了…",
+      "做好迎接一切的准备。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 602805,
+   "comment": "出门看看月亮",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 1678.98,
+   "y": 278.07,
+   "text": "（哥伦比娅…）",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（哥伦比娅…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "出门看看月亮",
+     "text": "……",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

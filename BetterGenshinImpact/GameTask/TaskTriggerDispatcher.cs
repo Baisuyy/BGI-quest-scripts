@@ -576,8 +576,16 @@ namespace BetterGenshinImpact.GameTask
 
                     foreach (var trigger in needRunTriggers)
                     {
+                        // 自动剧情特例：有些剧情对话没有隐藏界面（小眼睛）按钮，
+                        // 但左上角有「自动对话」按钮/文字，此时也要让自动剧情继续处理。
+                        // 主界面一定不是对话，先用派蒙图标挡掉，避免日常跑图时反复 OCR。
+                        var autoSkipInTalk = trigger is AutoSkipTrigger
+                                             && content.CurrentGameUiCategory == GameUiCategory.Unknown
+                                             && !Bv.IsInMainUi(content.CaptureRectArea)
+                                             && Bv.IsInAutoTalkUi(content.CaptureRectArea);
                         if ((PrevGameUiCategory != content.CurrentGameUiCategory || (DateTime.Now - PrevGameUiChangeTime).TotalSeconds <= 30) // UI变化了后的30s内则所有触发器执行一遍
-                            || trigger.SupportsGameUiCategory(content.CurrentGameUiCategory))
+                            || trigger.SupportsGameUiCategory(content.CurrentGameUiCategory)
+                            || autoSkipInTalk)
                         {
                             trigger.OnCapture(content);
                             speedTimer.Record(trigger.Name);

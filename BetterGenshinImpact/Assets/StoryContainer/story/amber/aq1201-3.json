@@ -1,0 +1,979 @@
+{
+ "id": "aq1201-3",
+ "quest": "振袖秋风问红叶",
+ "quest_id": 1201,
+ "act": 3,
+ "name": "振袖秋风问红叶 · 一路随风",
+ "desc": "「南十字武斗会」的决赛即将开始，对手的真容也将浮出水面，距离夺冠只差一步。",
+ "count": 12,
+ "holds": 2,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 200202,
+   "comment": "进入场地，参加决赛",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "唔，怎么还没有来…",
+   "role": "北斗",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "唔，怎么还没有来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "#算了，还是先开始你的隆重登场好了，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "各位，安静一下，注意这边！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "紧张刺激的「南十字武斗会」，终于来到了最后的决赛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "经历了许多许多惊心动魄的比试之后，终于有两位选手来到了今天的舞台之上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "#首先，我要介绍的这一位，大家就算没有见过，也一定听过的名声。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "#就是，令魔神奥赛尔也为之胆寒，愚人众的执行官也闻之色变的，璃月的异乡人英雄！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "参赛者",
+     "text": "哦哦哦哦哦哦哦——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "参赛者",
+     "text": "等了好久了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "#想必在半决赛的时候，大家都看到了的精彩表现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "今天的决赛，精彩程度一定会更胜一筹！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "而我们的另一位选手…唔，现在还没有到场。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "真是的，搞什么去了。决赛又不能像是之前的比赛，直接判定弃权…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "抱歉抱歉，麻烦大家再稍等一会儿！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "会不会是记错时间了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "会不会是不敢来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "不管怎么样，如果还不到场的话，这场决赛就只能延期了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "等等，我觉得有点奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "大姐头，我们去检查一下奖品吧，就是那个放置神之眼的盒子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "#，你也跟我们过来。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "会不会是记错时间了？",
+     "options": [
+      "会不会是记错时间了？",
+      "会不会是不敢来了？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200203,
+   "comment": "查看存放神之眼的箱子",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200204,
+   "comment": "随万叶追寻神之眼的去向",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我看看…",
+   "role": "北斗",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "我看看…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "嗯…那颗神之眼居然不见了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是被偷了吗？光天化日之下，谁能做得到这种事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "而且也不知道是什么时候下的手…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "呵，没料到趁我兴起，有人敢钻我北斗的空子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "不用太着急，再高明的手法也瞒不过自然的眼睛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "嗯…行窃的人是刚刚下手的，并且还没有跑得太远。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "神之眼是我许诺的奖品，没有看好它也是我的责任，我会负责把它找回来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "唔，既然你这么说，那只能这样了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "北斗",
+     "text": "我要留在这里，给这些来看武斗会的人一个解释。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "#对了，，你也跟我一起去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "反正对手也没有来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但是，这里是个岛啊，追的话，往哪里追？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "跟我来吧，我能感觉到，「风」快要来了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没办法了。",
+     "options": [
+      "没办法了。",
+      "反正对手也没有来。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200201,
+   "comment": "前往乘风之处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "请直接入场吧，大姐头已经在等你了。",
+   "role": "珠函"
+  },
+  {
+   "type": "move",
+   "amber_id": 200205,
+   "comment": "前往前方小岛，寻找线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 200206,
+   "comment": "与万叶一起确认线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 200207,
+   "comment": "继续向前追踪",
+   "class": "move",
+   "hold": 0,
+   "evidence": "追踪"
+  },
+  {
+   "type": "fight",
+   "amber_id": 200208,
+   "comment": "击败拦路的盗宝团",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200209,
+   "comment": "与偷走神之眼的盗宝团交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "怎么会有人比我跑得还快！",
+   "role": "飞飞",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "怎么会有人比我跑得还快！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "为了顺利逃跑我还提前准备了船，居然一下子就被追上了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "船再快，也比不上风的速度啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "风？你在说什么…啊，我明白了，是你神之眼的能力吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "可恶，要是我也有神之眼…或者如果我能让这颗神之眼亮起来，你们怎么可能追得到我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "和神之眼无关，或许你很擅长在「人群」中销声匿迹，但显然你还不知道如何甩开「自然」的目光。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "此外，逃跑路径的选择也破绽百出，而且，我循风而来的路上，还听到了你得意洋洋的炫耀与放声大笑…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "换句话说，神偷的三项信条，「迅速」，「隐秘」，「优雅」，你一项都没有做到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "你、你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但比起这些，更令我失望的是你手中神之眼的状态…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "——果然，它不会无差别地回应「愿望」呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "行吧行吧！这次算我认栽了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "这神之眼我盯上它很久了，听说这次武斗会的参赛者都是不入流的家伙，我就报了名，一路打到了决赛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来你就是我们的决赛对手啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "本来我以为凭实力夺冠也没问题！结果，就是因为你们突然杀了出来！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "我看了半决赛，我当场就知道我没有半点胜算，但都已经到这份儿上了，我肯定不甘心放弃神之眼啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "既然明争行不通，那…我就趁大家的注意力在北斗和你的身上时，用上了我老本行的技巧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "明明我的准备已经够充分，结果还是被你们追上了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "走投无路了就识相点吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "该死，还是不甘心啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "把东西交出来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "可是，好不容易才拿到的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再抵抗的话，代价就大了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "赤裸裸的威胁啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "乖乖听话的话就什么事都没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "真、真的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "东西拿出来，就放过你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "行，不过你要说话算话！反正我拿到它，它也没被唤醒，那就只是个没用的壳子而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那怎么行，光是偷东西这一项罪责，按海上的规矩，就应该断臂赎罪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "噫？！不至于吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "再加上你偷走了奖品，没有参加决赛，让「南十字」船队的首领北斗丢了面子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "看来，还要用烫红的烙铁，在你的脸上烙下「小偷」两字，才算公允吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂喂，不用这么狠吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "可恶，没想到你这个人这么心狠手辣！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "既然没得谈，那还废什么话，我跟你们拼了！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "走投无路了就识相点吧。",
+     "options": [
+      "走投无路了就识相点吧。",
+      "把东西交出来吧。",
+      "东西拿出来，就放过你。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 200210,
+   "comment": "击败盗宝团",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 200211,
+   "comment": "再次与盗宝团交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "可、可恶…",
+   "role": "飞飞",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "可、可恶…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "不要，不要，只有烙字千万不要…！求求你了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "生死攸关，已尽全力之人，依然无法令神明垂青。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "留下神之眼快走吧，我心意已改，之前的责罚，不作数了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "欸？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "怎么，难道你又想主动受罚了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那我当然无所谓，这种符合武士之道的觉悟值得赞赏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "飞飞",
+     "text": "不不不，怎么可能呢，谢谢放过，谢谢大人有大量！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没太明白，你只是故意想吓唬他？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "我没有这种古怪的兴趣，只是神之眼还在他的手上，我想试试最后的可能性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "人被逼入绝境之时，会爆发出相当强大的力量，我原以为，这会成为神之眼亮起的契机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "可惜，什么都没有发生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "从头到尾，都是为了这件事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "是的，我只想知道熄灭的神之眼，有无重燃的可能性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "从察觉到他在偷那颗神之眼的时候起，我就决定用他来做这场「实验」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "而且在过去的时间里，我也已经尝试过许多种办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我试试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "看起来，没有什么特殊的反应呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "原来如此，就算是你也不行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "没关系，这也是意料之中的事，那这枚神之眼，就可以继续陪着我了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "为什么这么执着？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一定要点亮它吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对哦，这个神之眼有什么特殊的由来吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那就，不得不提及一位故人了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "可能我现在做的一切，最后会发现都是无意义的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但浪人武士一生，除了旅途的「意义」和沿途的花鸟风月，还有心中的「道」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "万叶…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "呵呵，不过是随性而为而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "好了，是时候回去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那么，就再一次由我引你乘风。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再散散心吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "…不必顾虑我的感受。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "不过，还是谢谢你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "虽然「无主的神之眼还能重新发光」这种事，我只在少数传说中听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "但既然见识到了你可以同时掌控多种元素，还有什么是不可能的呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "来，你也试试看吧，看看你能不能给我理想的答案。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "为什么这么执着？",
+     "options": [
+      "为什么这么执着？",
+      "一定要点亮它吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "嗯，走吧。",
+     "options": [
+      "嗯，走吧。",
+      "再散散心吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我试试。",
+     "options": [
+      "我试试。",
+      "……"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 200212,
+   "comment": "返回孤云阁的会场",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "x": -322.34,
+   "y": 200.26,
+   "text": "咦？北斗不在这里了吗？她回船上去了？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？北斗不在这里了吗？她回船上去了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "大姐头的话，她被凝光叫走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "好像是因为这次「南十字武斗会」规模超出了报备的数倍，实在不能视而不见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "大姐头一边骂着「扫兴的女人」，一边去璃月港了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "哈哈，和凝光之间的各种矛盾，也算是常有的事了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "不过，大姐头最遗憾的还是没能见证冠军的诞生，走之前一直在念叨这件事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "其实偷走神之眼的，就是这位大英雄原本的决赛对手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "因为自知毫无胜算，才萌生了盗走奖品的邪念。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "这样一来，这场「南十字武斗会」的结果，应该尘埃落定了才是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "原、原来是这样？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "那么根据规则，那个人就算失去了资格，冠军就是大英雄的了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样夺冠，还挺意外的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珠函",
+     "text": "没关系没关系，我觉得这叫「实至名归」。我现在就把特别准备的冠军奖牌交给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就可以去稻妻了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "应该是的，虽然现在大姐头不在，但之后我会转告她，以她的性格，说到定会做到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "不过，前往稻妻的海路很不好走，风雨无时无刻不在咆哮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "无休的暴风雨，其实也是雷电将军锁国意志的一种体现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "意志就连天气都可以改变吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "那可是「尘世七执政」，就像璃月的摩拉克斯投下岩枪造就孤云阁，雷电将军可以唤起永恒的风暴，也不值得大惊小怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "总之，若要驶向稻妻，「死兆星」号还需要一点时间。准备停当之后，你们会收到通知的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "这段时间我也要四处走走，看看璃月的广袤大地上，有没有唤醒神之眼的契机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我相信，一定可以的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "谢谢，希望我们各自的旅途都能寻到意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "枫原万叶",
+     "text": "我还有一句告诫——在无尽雷暴的前方，可能是你们最艰难的一段旅途。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

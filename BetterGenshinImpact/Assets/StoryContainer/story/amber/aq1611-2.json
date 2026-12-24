@@ -1,0 +1,2716 @@
+{
+ "id": "aq1611-2",
+ "quest": "道成千壑，因果异灭",
+ "quest_id": 1611,
+ "act": 2,
+ "name": "道成千壑，因果异灭 · 妄念与真知的通天塔",
+ "desc": "眼下已非常人能应对的紧急事态，即便如此，没有人离开自己应处的位置。被封闭的智慧之国内，一场空前的战争即将打响…",
+ "count": 26,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 603509,
+   "comment": "与艾尔海森和卡维对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2294.45,
+   "y": -264.71,
+   "text": "最终行动能完成到什么程度，取决于虚空的改造与配置情况。而为达成配置目标，阿如还需要被进一步优化。",
+   "role": "艾尔海森",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "最终行动能完成到什么程度，取决于虚空的改造与配置情况。而为达成配置目标，阿如还需要被进一步优化。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "嗯，也是预期中的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "接下来的行动中，已有虚空终端的须弥人可以继续沿用原终端。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "佣兵、沙漠子民和其他一些特殊情况人群，考虑到他们从没领取过终端，人员设备上还有相当的缺口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "改造阿如和制作新终端都得用到稀有材料，赤王陵内的元能构装体算是现阶段就地取材的最好选择了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "…这次工程时间很紧张。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "阿如的合并改造工程就麻烦两位了。一个只能成功不能失败的方案…唉，辛苦你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "材料方面，如先前所说，交给大风纪官赛诺和阿帽先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳菲斯",
+     "text": "赛索斯先生对赤王陵地形比较熟悉，有他一起的话，他们应该也会顺利的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "值得信赖。在那之前就先休息吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "也好，等材料到齐我们才好开工。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "整队了，都跟紧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "也不用那么有仪式感吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "赛诺一直这样，你也知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "记得我们的目标吗？找多余的元能构装体，把它们处理成材料。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "赤王七柱没意见？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "放着也是放着，不如拿去用。图特说的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 603510,
+   "comment": "在赤王陵内搜集所需材料",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "搜集",
+   "x": -2605.87,
+   "y": 44.87,
+   "text": "还想和大家聊聊的话，就到处走走吧。忙完记得好好休息，明天很重要哦。",
+   "role": "纳西妲"
+  },
+  {
+   "type": "collect",
+   "amber_id": 603517,
+   "comment": "在赤王陵内搜集所需材料",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "搜集",
+   "x": -2663.93,
+   "y": 30.49,
+   "text": "唉，你明明是学弟，却老表现得比我还像个学长，也是奇怪。",
+   "role": "卡维",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "唉，你明明是学弟，却老表现得比我还像个学长，也是奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "恐怕只能是气质问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "我真是服了你了…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 603518,
+   "comment": "在赤王陵内搜集所需材料",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "搜集",
+   "x": -2618.89,
+   "y": 18.49,
+   "text": "晚安，祝你明天一切顺利。",
+   "role": "#",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "晚安，祝你明天一切顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "谢谢你，先生。你也一样。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 603519,
+   "comment": "在赤王陵内搜集所需材料",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "搜集",
+   "x": -2633.42,
+   "y": -19.95,
+   "text": "平凡、温馨…正如人们追逐着辉煌与奇迹，我也追逐着我的奇迹。",
+   "role": "尼可",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "平凡、温馨…正如人们追逐着辉煌与奇迹，我也追逐着我的奇迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "指引人类将他们心中的奇迹付诸现实，就是我的奇迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "嘻嘻，这么说应该还不错哦？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603511,
+   "comment": "与众人对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2633.42,
+   "y": -19.95,
+   "text": "一共要多少？",
+   "role": "赛索斯",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "一共要多少？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "得给所有没虚空终端的人补一个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "我记得你说过，虚空终端异常强大，你也被这东西影响过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "教令院称虚空为有史以来最强大完美的智慧辅助系统，可想而知它的厉害。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "确实不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛索斯",
+     "text": "我和阿帽都没有虚空终端呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "机会这不就来了嘛。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603512,
+   "comment": "与众人对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2340.7,
+   "y": 218.73,
+   "text": "哎呀呀，辛苦你们把这些运到这里来！路好远好深，真的是辛苦了哪！",
+   "role": "多莉",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "哎呀呀，辛苦你们把这些运到这里来！路好远好深，真的是辛苦了哪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "而且一路上颠颠簸簸，别说有多危险，要不是知道计划的人不能离开赤王陵，我也想自己监督护送呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "噢，看我的组装，简直天衣无缝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "不过，真的要这么多吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "按照我们的计划，还是要的。这东西什么都好，就是…就是成本有点高…呜呜…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "听说很大一部分资金由你赞助？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "倒也没有。教令院出了不少钱，我算是略尽心意吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "当然啦，相比平时肯定没什么赚头可言…唉，大难当头，钱也不好挣了呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "嗯，设计还是很有美感的。这么小小一台，却能还原光界力…有点意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "前辈，光界力讲座你去了吗？那天怎么没见到你？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "去了呀，就是迟到了一小会儿，只能缩在后门外听完全程…咳！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "总之，光界力、元素力和深渊力，三者关系我搞得很清楚！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "那就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "老师私下跟我说，光界力与元素力转换涉及到相当机密的知识，不适合传播给太多人。即使如此，学者们也共享了信息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "哼哼，这叫什么？法不责众？是这个意思吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "最开始，出于安全考虑，草神大人不愿将相关信息讲得太清楚。后来她释然了，只是通知老师，大家将一同面对存亡问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "要从危险中保护一个人，就要使其不知缘由；而要一个人理解并推行某种智慧，就必须告诉他智慧的本质。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "知晓这些知识，我们就会暴露在危险中…它就像诱饵，提供解决问题的可能，也变着法子引诱人们去追逐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "这很矛盾。但在今天，这件大事被轻巧地消解成了很多件小事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "小事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "啊，我能懂。比如说，你和我共享着秘密的知识，而我和她一同承担生死与命运…之类的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "哎哎！这么大的事还能叫小事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "因论派常说，一件事发生在一个人身上，会是巨大的，而放到历史中去，则又是极小的。个人命运整体还是偏小。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "可惜我是生论派出身，研究的东西对我们来说更切身一点。在我看来，与人相关的事很难不重要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "所以你是觉得，巨大的存亡问题被解构成了许多互相关联的小事件，而这些小事件就是我们每一个人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "同一个秘密分享给更多人，同一种命运就能联系起更多人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "…在其他人看来，大概是无法想象的吧。但对我们学者来说，这条路一直就在那里，我们总会走上去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "共享知识是对抗命运的好方法。我会一直这样相信下去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "好，都搬完了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "嗯，辛苦两位啦，接下来，还得辛苦你们调试仪器喽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "等全都准备完，麻烦提纳里带队把它们送去赤王陵。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603513,
+   "comment": "盘点材料并开始改造",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2392.55,
+   "y": -264.71,
+   "text": "好。材料都准备好了，可以进入下一阶段。",
+   "role": "卡维",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "好。材料都准备好了，可以进入下一阶段。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "艾尔海森，你那边怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "阿如里的信息大都采用古老的沙漠文字记录。这些是沙漠文字拼写的部落语，还有这些，从字形来看像是某些绿洲文字的变体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "呃，该不会失传了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "有一些确实失传了，只能靠相近语种的规律去推测。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "不过这里面也补全了一些失传信息，我在誊写，可以带回院里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "阿如启动以后，这里还有两句话，能看懂吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "「人类无从『阅读』神的文字，除非不阅读它。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "「胜利不该唾手可得，其象征神的智慧。认知不可左右摇摆，其本有外在界限。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "是解密用的口诀吗？还是象征着什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "无从阅读，便不阅读…胜利是智慧，而认知有边界…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "等等，我好像想到了，这是隐喻？意思是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "——棋盘。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "果真如你所说，现在的年轻人很擅长解开谜语。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "图特",
+     "text": "哈哈，黄沙里那么多秘密，不都一点点被人琢磨出来了？阿如既然是智慧可触达的地方，也就早晚有这一天。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索贝克",
+     "text": "我向来反对把句子搞得太复杂。你们写和读不累吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "三位！来得正好，我们深入研究阿如以后，触动了这个棋盘。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "听说你们每天茶余饭后都靠这个消遣，想必很有心得。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "诚然，神王留下那许多奇迹中，他的棋局颇受好评。假如你们曾到过「神的棋盘」，应当对这些棋子有印象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "这个棋盘，难道也是阿如内部的显性表现吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "自然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "一切已为来访者准备完全。唯有按照规律完成棋盘上的挑战，你们才被准许覆写阿如。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "等一下，这东西…危险吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "图特",
+     "text": "啊，危险，那当然有了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "那我去吧，你在这里等我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "听起来像是从附近每个人身上借了点自信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "胡说什么啊！我可是学长，学长保护后辈很正常吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "心领了，不过一局棋通常需要两个人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "而且，这种游戏的安全性应该可控。局面稳定，对你们也有好处，不是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "…好吧。如果棋局的难度由几位把控，还请行个方便。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "图特",
+     "text": "唉，贝努还说要给你们点下马威呢…好吧好吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "谢谢！当然我们也会小心的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "看起来，这不是普通的棋啊，是要打倒对方吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "不，是进入棋局，通过我等布下的考验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "准备好了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "走吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "wait",
+   "amber_id": 603520,
+   "comment": "通过第一关挑战",
+   "class": "wait",
+   "hold": 0,
+   "evidence": "",
+   "x": -2345.32,
+   "y": -266.35
+  },
+  {
+   "type": "talk",
+   "amber_id": 603514,
+   "comment": "通过第一关挑战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2354.69,
+   "y": -251.59,
+   "text": "奈芙尔小姐，在想事情吗？",
+   "role": "尼可",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "奈芙尔小姐，在想事情吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "没什么特别的。只是对未来感到陌生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "未来甚至不曾来到，又谈何陌生？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "一些人知晓灾劫将至，另一些人则全然不知情。这两批人幻想的未来不同，抵达同一个未来时感触也不同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "环境造就了人的差异性，差异性决定了人的观念。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "教令院因论派的观点，总是很犀利呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "挪德卡莱最危险的日子里，人的认知也有出入。但这次不一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "是啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "无论信仰，无论性别，无论贫穷或富有，无论肤色和瞳色…所有须弥人都知道明天要发生的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "世上本也没那么多公正，可就是这样的世界，竟然迎来了如此的时刻。真有趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "…父亲要是能活着抵达这个时代该多好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "时代。于我，这个词象征的跨度更大。但我有时感到恐惧，我惧怕这个词语。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "天使也会害怕吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "是啊。至少我会。惧怕日益夸张的跨度，和永无终点的时光…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "时间令记忆变得无关紧要，令所有辉煌的东西失重。而我最不想失去的…就是那些记忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你这一点倒是像极了人类。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "天使离人类太近，最终被认知的火焰烧断翅膀，落入尘世。我与人类相处太久，更是失去了不少荣耀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "…但这样很好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你比一些人类更有人性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "这些天我跟柯莱聊了很多。我们两个好像是完全相反的状况呢，算是对照样本吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "对照给谁看呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "也许是我自己吧。比较过后，忽然发现自己有了更多想要的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "平凡、温馨…正如人们追逐着辉煌与奇迹，我也追逐着我的奇迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "指引人类将他们心中的奇迹付诸现实，就是我的奇迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "尼可",
+     "text": "嘻嘻，这么说应该还不错哦？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603521,
+   "comment": "通过第二关挑战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2345.32,
+   "y": -266.35,
+   "text": "接下来去哪里？",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603522,
+   "comment": "通过第二关挑战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2340.01,
+   "y": -252.15,
+   "text": "赤王陵中层房间",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603527,
+   "comment": "离开",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2340.01,
+   "y": -252.15,
+   "text": "离开",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603523,
+   "comment": "通过第三关挑战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2345.32,
+   "y": -266.35,
+   "text": "赤王陵底层",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603524,
+   "comment": "通过第三关挑战",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2364.4,
+   "y": -252.12,
+   "text": "赤王陵入口处",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603515,
+   "comment": "复盘棋局",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2345.32,
+   "y": -266.35,
+   "text": "好了。",
+   "role": "艾尔海森",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "呼，总算结束了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "不过这个真的很有意思！人站在棋盘上的时候，感受和站在地上很不一样。而且…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "噢，感想先说到这里。谢谢三位特意帮忙，刚才有不少部分是你们在指引我们吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "绵薄之力罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "图特",
+     "text": "果然跟我们想的一样，你们能把事情做好。不错！这个忙没白帮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "除了目前现有的功能，还想请你们几位帮个忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "阿如的干扰屏障既然能覆盖全赤王陵，应该也能扩散得更远。你们或许有办法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "你是说，在现有的功能上…啊，我懂了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "想一下，这种功能配合装置达到理想效果会是什么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "图特",
+     "text": "哎呀呀，既然你们两个诚心诚意说了，那我们也…老羊，老鳄，行不行？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫里沙夫",
+     "text": "自然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "确实是再好不过的办法，各位，请务必帮帮大家。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603501,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2352.63,
+   "y": 178.16,
+   "text": "你们来了。",
+   "role": "纳西妲",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你们来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "尼可小姐不愧是天使，在指明方向这件事上，她充满了智慧，已经提前帮我们传过口信给纳塔那边了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "她还说，魔女会的各位都有要务在身，但她很闲，愿意全程陪伴须弥的人民。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是的，尼可一直很有耐心，也总是愿意帮助大家。嘿嘿，我觉得她人很好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是的，她善良而热忱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#接下来，该我们行动了。，出发吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 603502,
+   "comment": "前往国境线",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1175.07,
+   "y": 289.85,
+   "text": "这里应该就是须弥最接近纳塔的地方之一了…",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里应该就是须弥最接近纳塔的地方之一了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那个就是尼可和奈芙尔说的屏障。完全阻隔在须弥与其他国家之间…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可是，为什么呢？为什么非要在这种时候把你们和其他地方隔开？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "而且，我记得…世界树曾经被污染过，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如果我没记错，禁忌知识被清除，但世界树曾被污染的事实没有变。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "问得好。我也抱有同样的疑问。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这个声音…是玛薇卡，你来得好快。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "#，好久不见了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "你好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "你好，草神纳西妲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "玛薇卡，很抱歉突然把你叫到国境线上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#也很抱歉以这样的形态与你对话。你现在见到的我借由的身体存在，我正从赤王陵内与你意念触碰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#世界树遭到了「博士」入侵，必须提防他从树的内部窥探世间信息。而不被世界树记录，你也还在纳塔境内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "——我的记录会被留存在夜神之国而非地脉，只要夜神之国不接入地脉循环，「博士」就无法知晓我的行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我们三个用这种方式相见，基本就等同于不存在。难怪派蒙不在，你们也是考虑到了她会被世界树记录这一点吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "须弥的情况，我们纳塔人都有所耳闻。边界被封锁，商队被迫中止运输…情况相当严重，你们辛苦了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "关于你们刚刚的问题，我要稍作说明，不过接下来的话稍微有些残酷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我并不想这样定论…但世界树先于天理存在，早在纳塔龙族鼎盛的时期，它就存在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "哪怕须弥的子民因此出现什么病症，对世界树而言都不是十分严重的问题。它本身仍在正常运转，屏障自然不会启动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "而现在，「博士」的入侵切实影响到世界树本身，屏障便展开了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "天理定下这一规则：当世界树陷入严重危机时，会确保留出一部分力量将须弥隔绝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "这样即便须弥毁灭，外界也有喘息的时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这一点我们也深有共鸣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "天理创造了提瓦特如今的绝大部分事物。对天理而言，维护大部分事物存在下去的优先级，高于保护须弥。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "所以你要用自己的方式保护须弥？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "是的。相比你，我的个体力量要弱一些，但这不意味着须弥要坐以待毙。必要时，我将动用一切手段。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "魔女会的尼可小姐没明说，不过听完这些，我多少也猜到你们的来意了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是的，我和纳西妲认真讨论过，我们都知道这有些僭越，但…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "——你们需要火神之心，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "嗯，你猜得很准。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我原本想说「借用」这个词，可事态远超预期，所以…我请求你，将火神之心给予须弥。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "哈哈哈，为什么犹豫？你不用不好意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "神之心对一个神来说，很重要吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "不能说不重要，但也没到拿走就会让我们变得无力的地步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "你们去过那么多国家，与许多神明打过交道，应该知道这点吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "于我而言，神之心相当于元素增幅器。不过我平时用不到它，就像你们知道的那样…我觉得我还挺强的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们都知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "哈哈哈，所以我才说，你们应该放轻松些。来，这是火神之心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "欸？就这样给我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "拿出来又没难度。而且，我原本也想过将它交给有需要的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "#，你陪纳西妲来找我，是想增加这件事的成功率。而实际上，你的出现恰恰也是说服我的理由之一。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的可以吗？事关极度重要的神之心…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我不会量化你的付出，可你要相信，将神之心交给杜麦尼对我来说不是什么很离奇的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "#而且，哪怕不来，纳西妲，我也会同意你的请求。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "世界树不只影响须弥，它能作用于全提瓦特。我非常清楚「守护」有多难，于情于理都该尽力帮你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "具体计划不用告诉我。神之心的事，越是保密，成功率就越高。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "玛薇卡…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "衷心感谢你和纳塔的人民。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "别客气。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "唔，不过目前的难点是怎么将东西递给你们。世界树制造的屏障还挡在中间呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我有个想法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "果然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "#好神奇啊，，你做了什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也是瞎猜的，不是经常有那种事吗？大家是一个状态，我是另一个状态。这次说不定也一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#世界树通常基于记录产生影响。是降临者，世界树内没有关于的记录，也就无法阻挡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "原来是这样，你还真有意思啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "接好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "谢谢你，玛薇卡。谢谢你愿意把这么重要的东西给我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "行了行了，不用谢我，我们的交情你心里有数。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "#而且，还有个问题。你能穿过屏障，神之心可未必…，有办法吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我…可以试试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（火神之心在我手中了。重量普通，甚至该用很轻来形容。而它竟然象征着神明至高的权柄…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（好好想一想，火的回忆…在纳塔旅行的记忆…那些都是非常非常重要的经历。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#神之心消失了…，你怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我没事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "火神之心…像燃素一样消失在我身体里了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "说不定就是因为你掌握了燃素，它能与你共鸣。就算不被地脉记录，你到底还是我们的杜麦尼啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…呼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（真的过来了，好神奇啊。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "请允许我再次表示感谢，玛薇卡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我能帮的忙就到这里。后面交给你们了，加油。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "一定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，我们绝对不会输！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603503,
+   "comment": "与纳西妲对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2352.63,
+   "y": 178.16,
+   "text": "#，派蒙，心情如何？",
+   "role": "纳西妲",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#，派蒙，心情如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "稍微有一点点紧张…不过，只有一点点哦。我觉得这几年我的胆子变大了好多呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "#因为派蒙一直在和一同冒险，经历得多，自然有成长。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我还好。你呢？纳西妲，身体状况还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "世界树带来了负面影响，程度…相当于果子被虫蛀穿、腐烂了。不能说是没关系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "不过别担心哦，我们都做好了觉悟与准备。我相信大家，相信你，和我自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "点燃自己固然是一种活法，懂得在必要时依靠同伴也是极大的智慧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "我像悄悄抽走驮兽几团绒毛那样，悄悄从大家身上学习着这些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也是。不断旅行，不断学习成长。人生本就是这样的旅行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "看起来，还有另一个人也和我们抱有相同想法呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "路过听听你们在聊什么而已，不用那么关心我的意见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "阿帽在说什么呢，这里可是顶楼！谁会路过顶楼？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "怎么不会？你和我一样会飞，这个道理别人不懂，你还不懂么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…不知道为什么，我好像又放松了一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "说明我们的存在能让你卸下负担。说明须弥对你来说，是值得信赖，值得交付后背的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "纳西妲",
+     "text": "而那恰恰也是我们对你的感受，朋友的意义正在于此。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603525,
+   "comment": "四处逛逛，看看大家在聊什么",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2352.63,
+   "y": 178.16,
+   "text": "赤王陵顶层",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603526,
+   "comment": "及时休息，备战次日",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2349.38,
+   "y": 462.16,
+   "text": "休息一晚",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 603504,
+   "comment": "四处逛逛，看看大家在聊什么",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2340.7,
+   "y": 218.73,
+   "text": "明天太阳升起之后，我们就准备行动。",
+   "role": "赛诺",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "明天太阳升起之后，我们就准备行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "嗯。你都准备好了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "能做的准备都做了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "那就够了。别有压力，走一步是一步。我们一直都是这样过来的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "提纳里师父，赛诺先生，你们在这里啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "我拿了果汁和水，喝点吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "这里是沙漠，你容易缺水，那你喝水吧，我喝果汁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "哈哈…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "不过真没想到，这个点居然还有果汁喝？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "珐露珊前辈说她有点紧张，我说我这里有个朋友自主发明的自动果汁机，她马上就拿过去用了，一箱接一箱地榨果汁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "果汁机，砂糖寄给你的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "嗯。刚拿到还没来得及试试，就出事了…我不舍得留它在化城郭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "果汁很甜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "我也觉得。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "柯莱，你感觉怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "身体没有大问题。不过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "…我觉得很古怪。这样伟大的力量，为什么会出现在我身上呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "我太懂了，我小时候天天这么想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "现在好了，我也跟你一样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "所以我才说你该考素论派，提纳里非不让。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "两件事根本没有关联。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "在聊什么呢？喝果汁吗？欸，都喝上了啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "前辈，我刚领过了，多的给其他人吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "也好也好，那我先走了哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "巨大的力量与渺小的自己，你觉得两者之间没有关联，也不适应这种割裂感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "唉，都那么久了，这些事居然还时不时困扰我，我也是有点幼稚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "柯莱。平时不把话聊得太深，不代表我们不能深入地聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "就比如你刚刚说的，我不这么想。你是某一起事件的受害者，受到负面影响很正常，这绝不可耻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "老师以前对我说，只要被害人认为一起事件还没过去，它就不能算结束。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "你的愤怒和痛苦十分正当。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "尼可小姐说，这些残渣…曾经让我无比痛苦的东西，变成了保护我们大家的武器。这是只属于我的「进化」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "每个受到伤害的无辜者，都要花点时间来弄清楚受害不是自己的错。我也是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "但这些马上就会过去…明天就会过去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "你发现没？你现在说话很少舌头打结，心态也变得积极了很多。以前你可不是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "既然事情还没有结束，就用你的双手去终结它。现在的你肯定能做到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "嗯。须弥是我最重要的家，我想保护它…不，我一定会保护它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赛诺",
+     "text": "然后回来报考素论派，怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "停停停，这个就不用了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "喂喂，这里还有三杯果汁没人领，要不你们拿去喝了吧？拿着走来走去我胳膊都酸了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "噗…前辈，你怎么…来，给我吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "提纳里",
+     "text": "多谢了，珐露珊前辈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "好好见识下前辈我的手艺吧。我再去做点别的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "前辈！你也不要太紧张了啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "知道知道，哎呀。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603505,
+   "comment": "四处逛逛，看看大家在聊什么",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2376.14,
+   "y": 173.79,
+   "text": "可惜明天要战斗，不能喝酒喽。",
+   "role": "迪希雅",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "可惜明天要战斗，不能喝酒喽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "那么，来祈祷吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "祷告…真怀念啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "桑歌玛哈巴依老爷也来吹风吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "是喽！对了，还想着去哪儿找你说一声呢，迪希雅，你上次说好闻的香膏，我这里进到货了哟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "哦？真的？我要两个，有折扣吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "哎哎，就知道你会这么问…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "铛铛！不要钱大放送！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "桑歌玛哈巴依老爷是在挪德卡莱挣大钱了？这么大方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "那地方钱不算好挣呢，我还亏了一些有的没的…不过这个啊，本来就想送给迪希雅和你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "上个月你们两位在沙漠随手保护的那支商队，运的是我的货哟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "哈哈哈哈，真没想到，原来是你的货，我说怎么有那么多稀奇古怪的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "老爷这些年在沙漠的投资和储备帮了许多人。多亏有你投资建造的庇护所，老人和孩子们才好过一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "等等，你怎么又知道了？哦…我知道了，奈芙尔告诉你的吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "呜…那家伙，情报贩子卖情报不是该按条计费的吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "她俩以前就认识，有些事告诉老朋友也正常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "那为什么是关于我的事呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "这是奈芙尔对你的关心。她希望我们都知道你是怎样的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "都在外面打拼，我们能看出来，不代表别人也知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "唉…我倒觉得她好心是一方面，拿我寻开心是另一方面…奈芙尔这个女人，有点坏心眼的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "这我同意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "祈祷会让你平静一点吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "守护家园是正当之事，我心中充满了愤怒与期待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "愤怒…啊，能生气是好事，说明人依然能感受到外界，还能为追逐什么而燃起斗志。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "唔？小姐，你怎么跑这里来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "我想透透气，散步散到这里来了…你们刚才是在祈祷吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "是的，迪娜泽黛小姐。一起吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "没事的，来吧，她不介意你向谁祈祷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "啊，好的好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "我对迪娜泽黛小姐有印象呢，你来我店里买过东西。我记得，你最信仰的神明是草神大人吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "是啊，草神大人是一位非常温柔，非常善良的神明。不过…如今我对她的感情，比单纯的信仰更多一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "她…对我来说，是一位朋友。不光是我，她对许多人来说都不是高高在上的神明，而是真正的朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "多莉",
+     "text": "嗯，良师益友呢。我同意哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "这次迁徙路上我跟好几个人聊过。大家都知道明天是一场普通人也能参与的战斗，为了守护朋友和家园而发生的战斗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "我很高兴。我…终于能为保护过我的人做些什么了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "哈哈哈，和第一次见面相比，你成长了好多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "那你愿意夸夸我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "毋容置疑，小姐一直都很坚强，又有进取心。这不是夸奖，而是陈述。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "你祈求着什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "我们的信仰不完全相同，可我们的心愿相通。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "（我祈祷，人们可以攻克难关，平安归来。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "（我祈祷所有的同伴安全，健康。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 603506,
+   "comment": "四处逛逛，看看大家在聊什么",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2294.45,
+   "y": -264.71,
+   "text": "好好见识下前辈我的手艺吧。我再去做点别的。",
+   "role": "珐露珊",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "好好见识下前辈我的手艺吧。我再去做点别的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "柯莱",
+     "text": "前辈！你也不要太紧张了啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珐露珊",
+     "text": "知道知道，哎呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "哈——！终于忙完了…呜呜，但又觉得还有什么事没做完…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "噢，你在这里啊。手头事都结束了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "好吧这是句废话。你的进度跟我是并行的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "看来你真的很累。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "我做了很多事嘛。你也是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "该下班时就要果断下班。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "是该休息一会儿了。这个点，饮料什么的也免了吧，喝水就行…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "来，这杯给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "谢谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "吃点什么吗？我去拿？或者旁边应该有炉子吧，我看看…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "你很紧张？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "…有一点吧。倒不如说，你为什么看起来不太紧张？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "因为接下来的一切都非我个人能力可决定的。我不为无法撼动的事情烦心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "怎么能叫无法撼动呢，这次不少战略方案都是你想的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "能做的事有限，我也只是尽到责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "上一次也是这样吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "你指阿扎尔及其党羽那次？是也不是。当时的情况比现在更好掌握，准备却比现在少一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "也就是说，敌人变得更厉害，而我们也变强大了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "哼，我记得很清楚，你那时候还在图书馆质问我，须弥最需要你的时候你在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "我以为你至少记得是你主动来找我吵架。很多时候争执话题都由你开启。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "那我聊的时候也不知道后面会吵起来啊！反正这次我参加了，怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "怎么样？那肯定是挺好的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "有我帮忙也不错，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "诚然，你作为须弥人面对灾难时爆发了无上的责任感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "确实是这样。万一局面失控，我都不知道世界会变成什么样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "你说…这就是灾难来临的样子吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "明明天空还很干净，风里没有任何腐朽与灭亡的味道…人的未来，怎么能葬送在寻常的日子里呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "无可奈何的事每天都有。有时人们可能截停一些无可奈何，有时不能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "你我所做的，是增加这种可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "…「宏大的理想未必能够对抗虚无，微小的选择却可以」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "不不，没什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "希望明天一切顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "会的。按计划行事，赢面不会太小。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "唉，你明明是学弟，却老表现得比我还像个学长，也是奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾尔海森",
+     "text": "恐怕只能是气质问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡维",
+     "text": "我真是服了你了…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 603507,
+   "comment": "四处逛逛，看看大家在聊什么",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -2367.45,
+   "y": 143.62
+  },
+  {
+   "type": "talk",
+   "amber_id": 603516,
+   "comment": "四处逛逛，看看大家在聊什么",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2342.24,
+   "y": 173.79,
+   "text": "你祈求着什么呢？",
+   "role": "迪希雅",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪希雅",
+     "text": "你祈求着什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "我们的信仰不完全相同，可我们的心愿相通。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪娜泽黛",
+     "text": "（我祈祷，人们可以攻克难关，平安归来。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "坎蒂丝",
+     "text": "（我祈祷所有的同伴安全，健康。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "这个点了，应该早点回去…噢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "对不起，我走得太急了没看路…你没事吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "啧，没关系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "…你是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "我们认识吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "论程度，大概是在智慧宫附近擦肩过吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "唔…啊！你是因论派的那个阿帽吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "你怎么认出我的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "谜底就在谜面上，阿帽先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "好吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "呵呵，这么晚了，阿帽先生还不休息吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "你不也一样还在外面吗？如果我没记错，明论派相关的工作已经结束很久了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "我算是对林居狂语期有些心得的学者，帮着草神大人做了点准备工作，一不小心弄到现在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "…那段经历带给你启发了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "坦白说，起初是枯燥无趣的。但后来，我似乎真的感受到许多宏伟真知…甚至从中品出了很多痛苦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "据说我还在冥想中流过眼泪呢，也不知道是为什么…但愿这些不会吓到你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "不会。这说明你是一个成功的学者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "#",
+     "text": "晚安，祝你明天一切顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海芭夏",
+     "text": "谢谢你，先生。你也一样。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

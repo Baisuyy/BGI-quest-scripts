@@ -1,0 +1,3853 @@
+{
+ "id": "aq1004-1",
+ "quest": "悖理",
+ "quest_id": 1004,
+ "act": 1,
+ "name": "悖理 · 第一及第二罪行",
+ "desc": "风花节期间，本该轻松快乐的蒙德城却有些反常…",
+ "count": 21,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 60003,
+   "comment": "前往蒙德城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "第二次审判将在两天后举行。届时还请到场参加。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "第二次审判将在两天后举行。届时还请到场参加。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好的，我们记住了。那…我们就先走啦，你也别太难过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "嗯，谢谢你们的关心，我会努力尽到应尽的责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "麦尔斯…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60020,
+   "comment": "前往蒙德城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2236.64,
+   "y": 212.46,
+   "text": "节日快乐，吃点什么吗？",
+   "role": "莎拉",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "莎拉",
+     "text": "节日快乐，吃点什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺玛",
+     "text": "让我想想…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60017,
+   "comment": "前往蒙德城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2236.64,
+   "y": 212.46,
+   "text": "风花节期间，还请注意观察。",
+   "role": "凯瑟琳"
+  },
+  {
+   "type": "move",
+   "amber_id": 60001,
+   "comment": "前往蒙德城",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2236.64,
+   "y": 212.46,
+   "text": "这间办公室已被封锁，需要琴团长的批准才能进入。",
+   "role": "威拉格"
+  },
+  {
+   "type": "talk",
+   "amber_id": 60018,
+   "comment": "(test)废弃",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2236.64,
+   "y": 212.46,
+   "text": "贝雅特丽奇…唉，到底怎么了…",
+   "role": "昆恩"
+  },
+  {
+   "type": "talk",
+   "amber_id": 60002,
+   "comment": "与凯瑟琳对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2231.36,
+   "y": 212.13,
+   "text": "哇，城里果然布置起来了，嘿嘿，真好看。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，城里果然布置起来了，嘿嘿，真好看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "一到风花节蒙德就没什么委托可接，这下没有收入了…不过不管怎么说平时都深受凯瑟琳关照，要不要去跟她问个好？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好啊，走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "#，派蒙，你们好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "凯瑟琳，最近还好吗？是不是老样子，风花节期间没有委托？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "广义来说，是的，风花节期间，蒙德的各位依然遵循那个传统，不能将自己的事委托给别人代劳。不过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "仔细观察周围，是你们的话，一定能发现异样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "周围…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "…唉。难得的风花节，我却…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昆恩",
+     "text": "没有精神也没关系啊，这种事勉强不来嘛。要不然，今晚我们去逛逛街散散心，看看星星？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "看星星？摘星崖一到晚上就有人占座，你又不是不知道。唉…总觉得心烦，我还是走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？贝雅特丽奇居然很没精神呢，以前见到她，她总是在跟昆恩拌嘴呀聊天什么的，第一次见她这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昆恩",
+     "text": "你要去哪儿？我送你回家吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "不用啦。我想一个人静一静。而且，等会儿我还…有点事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "…昆恩，其实我不久前…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昆恩",
+     "text": "怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "…还是算了。没什么。昆恩，我想，我们最近先不要见面比较好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "昆恩",
+     "text": "欸？等一下，这句话的意思是要跟我绝交吗？我不是你最好的朋友了吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "天啊，贝雅特丽奇头也不回地跑开了…我们才多久没回蒙德，他们俩的爱…呃，友情之路就走到头了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么会这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这算暧昧期吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你刚才说的反常该不会就是这个吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "这确实是其中一环，贝雅特丽奇小姐郁郁寡欢好几天了。而且，还没完呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "啊，是荣誉骑士和派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你怎么啦？看起来精神很差的样子呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "唔，按理说，身为蒙德城的卫兵，我不应该如此萎靡，可最近精神一直不好，注意力也很难集中…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "有时半夜醒来，发现自己站在屋子外面，不知怎么就开始梦游了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "该看医生了哦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "你说得对，我去了诊所，可是，医生检查结果表明，我的身体状态良好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "奇怪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "我也拜访过祭礼牧师芭芭拉小姐，她的结论和医生一样，不过非常好心地为我祈祷了，还说巴巴托斯大人会保佑我好起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "…难道是因为看见了不该看的东西吗？所以才会…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "啊！抱歉，现在可是风花节期间，我会自己想办法的。那么，二位，我还要巡逻，回见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难道现在是大家睡不好觉的季节吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "…呼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "唐娜小姐她最近似乎也…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "唉，哪里才有有趣的男人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔？没记错的话，唐娜不是钟情于迪卢克老爷吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "这个问题我也想过，她的想法好像变了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "嗯？那是骑兵队长凯亚先生？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "奇怪…这么一看，凯亚先生才比较符合我的审美，我以前怎么会对他完全没有感觉呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "能听见您说这种话我当然高兴了，唐娜小姐，但首先，我能听见您说的话，是否就是一种问题呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "噢我的天哪，瞧我在说什么…抱歉，凯亚先生，请您忘了我说的话吧！呃…祝您风花节快乐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "当然好，亲爱的小姐。不过，能否问问您为什么突然对迪卢克老爷毫无兴趣了？据我所知…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（问得好啊，凯亚！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "您居然也知道这些…其实，迪卢克老爷最近来过蒙德城，可我看到他，心中完全没有以前那样的澎湃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "那种感觉，像跟一个自己不爱的男人结了婚，好些年后突然觉得后悔一样。只是个比方，不好意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "总之，刚才看见您还比较好些，但这也不是您有什么变化导致的，很难解释…感觉！就只是感觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "明白了，那很高兴能为您带去一点澎湃，可惜我还有要事在身，先告辞了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "朝我们走过来了呢，嘿嘿，肯定很早就注意到我们在这边了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "#怎么能说注意？我就是来找你们的。，派蒙，最近如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还不错。凯亚和骑士团的各位呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "关于这一点，我想借一步说话。凯瑟琳小姐，您不介意吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯瑟琳",
+     "text": "没问题，几位聊得开心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有事找我们吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "刚才听说你们回蒙德了，琴团长特意让我来接你们。具体的就到办公室说吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "怎么会这样…",
+     "options": [
+      "怎么会这样…",
+      "这算暧昧期吗…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60019,
+   "comment": "前往骑士团",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2243.33,
+   "y": 240.16,
+   "text": "又到风花节了呢，不知道今年的风之花会是什么。",
+   "role": "玛乔丽",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "玛乔丽",
+     "text": "又到风花节了呢，不知道今年的风之花会是什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优律",
+     "text": "我也很好奇哦！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60004,
+   "comment": "前往骑士团",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "凯亚，还有你们。",
+   "role": "优菈",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "凯亚，还有你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "#带过来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "也好，这个时间点你们在总比不在强。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "骑士团总部里居然有这么多人…发生什么事了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "荣誉骑士，派蒙，久仰大名。先来介绍一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "第二小队队长诺特，第三小队队长斯凯戎，第四小队队长优菈，啊，还有我，第九小队队长，凯亚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "全是队长？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯凯戎",
+     "text": "是的，琴团长正在里面等你们，她会亲口说明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "琴！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#，派蒙，辛苦你们特地过来一趟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "发生什么事了吗？外面好多人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "也是，那里有几位队长是你们的旧识，还有几位你们应该是第一次见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "最近蒙德城有些状况，为了处理案件，我将大家召集到这里，接下来骑士团各小队队长将与我一同出席庭审。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "庭审？等一下，我们应该是在蒙德，不是在枫丹，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "这里确实是蒙德，也是，你们确实没参与过这些流程，事实上，也很久没有发生过这样的事件了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "在蒙德，大部分治安事务由西风骑士团审理，一些重大案件则会由西风教会和西风骑士团联合审理，互相监督确保公正。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "在巴巴托斯的见证下，西风骑士团将贯彻正义与骑士精神，而西风教会将把福音与好的事物带到风所能及的每个角落。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "而今天的案件…需要联合庭审。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听起来好严重啊，那叫我们来是需要帮忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（等一下。刚才走廊里那些人，似乎有谁缺席了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "阿贝多为什么不在？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么一说，刚才完全没看到他呢，调查小队的队长不是阿贝多嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "…你非常敏锐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是的，这正是我请你们来的原因。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "接下来的庭审中，我们会尽力了解真相，对西风骑士团调查小队队长阿贝多先生做出不失公正的判决。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "阿贝多？！他、他做了什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "琴团长，时间差不多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#我明白了。，派蒙，请随我来。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60012,
+   "comment": "与琴对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 60006,
+   "comment": "前往审判厅",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "找个合适的位置吧，我现在要到那边去。稍后无论听到什么，也请保持镇定。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "找个合适的位置吧，我现在要到那边去。稍后无论听到什么，也请保持镇定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "也别太担心，我们一定会公正地处理问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "…人都到齐了，那就开始吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "鉴于西风骑士团团长法尔伽先生暂不在蒙德，本次庭审不得不由我，琴·古恩希尔德代为进行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "同时，庭审陪审员由西风教会助祭塔利雅先生担任。我们将分别代表西风骑士团与西风教会，公正地给出判决结果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "新面孔呢，以前没见过那位。西风教会…是芭芭拉和罗莎莉亚的同事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "本次案件的被告人是，西风骑士团调查小队队长，阿贝多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（阿贝多…你干了什么？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "案件部分涉密，受害人是否蒙德公民，也尚未完全确定，因此，本次庭审将不作公开处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（受害人的身份还未明朗？奇怪。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "如犯罪事实成立，将在作出最终判决结果后公开通知。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "接下来，将由后勤队长赫塔小姐发言提出指控。法庭为阿贝多先生指派的代理发言人是凯亚先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "一切就绪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "开始吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "赫塔小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "本次庭审之前，教会与骑士团已就阿贝多谋杀蒙德城居民并藏尸一事展开深入调查并掌握相关证据。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "谋杀？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "有目击者称，十一天前的深夜，她看见被告在距离蒙德城门东南方向一定距离的位置拖行某种大型物件，该物件随后被查明是人的尸体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不会吧？不会的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "证人贝雅特丽奇小姐，请到这里来说出你看到的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（是她？难道刚才在城门口她想告诉昆恩的，就是这件事？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "那天晚上我出门办事，回来得晚，路上借着月色看到有个人走了过去，似乎是阿贝多先生，他…他还拖着一个诡异的大袋子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "我觉得奇怪，悄悄跟了他一段，然后，突然有金色的力量闪烁，我借着光看见袋子打开了，里面是…一具…一具尸体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "阿贝多先生能使用元素力，处理地面对他来说好像很轻松。他将尸体埋进去，又飞快地处理了痕迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "而且，不知道是不是错觉，临走前他往我的方向看了一眼。当时我害怕极了，生怕会死在那里…幸好！他没发现我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "被告阿贝多先生，十一天前的夜晚你在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我在骑士团二楼自己的办公室里工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "正是。十天前，被告向骑士团提交了最新的雪山地区环境调查报告。从文字量来看，被告应当花了许多时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "是否有人能证明被告当晚确实在办公室内处理文书工作？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "没有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "那么，报告的文字量将不能代替案发当晚被告的不在场证明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "情况不乐观。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "假如被告确实杀人藏尸，现场不可能没有尸体。教会与骑士团联合调查的成果呢？是否提到尸体被发现了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "…并未提及。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "也就是说，你们挖开了贝雅特丽奇小姐所说的地点，却没有找到尸体？想必这是有问题的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "可我真的看到了！是真的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "赫塔小姐，我说的都是实话！而且不是说作证是为了蒙德大家的安全吗？不然，不然我根本不敢站出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "没错。联合调查小组也不是一无所获。就在案发现场旁边的树丛中，藏着一只男鞋和一小块碎布，均为证物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "证据刚好就出现在被目击的现场附近。如果没有犯罪事实，这一切是不是太过巧合了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "死者的身份至今仍未查明，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "这也是疑点之一。没人报案，但贝雅特丽奇小姐与被告并无恩怨，没有必要作伪证，所以不应忽视可能存在的犯罪事实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "被告对此是否有要说的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "赫塔小姐，无论你相信与否，我都没有杀人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "作为西风骑士团调查小队队长，我的职责是保卫蒙德与蒙德居民。如果我杀人，动机是什么？尸体又在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "诚然，如被告先生所说，动机非常重要。但恕我直言，世上不只有充满预谋的谋杀，还有意外的矛盾与冲突。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "否则，只凭一只皮鞋与一块布片，我们不可能站在这里检举你的罪行。下面，我将说明阿贝多先生所犯的第二起案件。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还有第二件？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "请开始说明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "七天前，凌晨时分，有目击者看见被告在龙脊雪山与晨曦酒庄的中间地区处理一具成年男性的尸体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "请允许我请出第二位证人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？他、他是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "…迪卢克·莱艮芬德先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "请说出你看到的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "凌晨三点四十分左右，我看见阿贝多先生在山崖下处理尸体。天色昏暗，但他使用岩元素力照亮了周围环境。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "我判断被害者是成年男性，高瘦，年龄暂时无法判断。阿贝多将他掩埋在山崖下的土地中，之后抚平了痕迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "我们可以保证，两位证人是分别给出的证词，其中对被告藏尸的关键描述竟完全一致。这难道也是巧合吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "迪卢克先生凌晨时分为何会出现在龙脊雪山与晨曦酒庄的中间地区？一般没人选那个时段散步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "外出走走还要挑时间么？我就住在晨曦酒庄，到家附近散步没什么奇怪的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "若非如此…也不会发现这件事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "迪卢克老爷在蒙德颇有名望，确实没有陷害阿贝多先生的理由。但还是那个绕不开的问题——尸体在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "如果你想说依然缺乏证据，很遗憾，这次在被告离开后，证人从他挖掘过的地方找到了这个。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "这是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "应该是人的牙齿和大腿骨。假如你要问为什么尸体才埋下去就只能找到这些，恐怕得由阿贝多先生本人来回答。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "…哎呀哎呀，迪卢克老爷似乎意有所指。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "牙齿与骨头，意味着尸体已经腐朽，只剩骨骼。考虑到被告是优秀的炼金术士，有理由怀疑他使用了某种炼金术。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "而金色的元素力光芒，便是使用炼金术的副产物。这种光帮助被告销毁尸体，也使证人有机会在黑暗中看清真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "原来如此…因为我是炼金术士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "不无道理，但我们也有证人。案发前一天，阿贝多与他的学生砂糖在图书馆内进行很长的讨论会，从下午到次日上午。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "为何举行如此漫长的课题讨论？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "因为当天是砂糖小姐当期课题的汇报日，砂糖小姐纠结于细节数据问题，一直研究到了次日，阿贝多先生也在场。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "是的！我一直在图书馆里，我可以作证。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "砂糖小姐一直在图书馆里，可阿贝多先生是否一直在那里呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "在。而且，我…我坚信阿贝多先生不会做出杀人藏尸的事情，他不是那种残忍的人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "但证人更没有理由无端指控他。此外，砂糖小姐，你从前一天下午到案发当日中午一直清醒着吗？你难道不睡觉？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "希望你能实话实说。这关系到蒙德城内无数人的安全。放任犯罪者逍遥法外，是对所有人不负责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "我…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "可以了。我来说吧，那次研讨会后期，零点之后，砂糖确实挡不住倦意睡着了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不必为了证明什么而说出不实之言，这里是神圣的裁决现场，希望你慎言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "阿贝多先生…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "既然如此，被告的不在场证明恐怕无法成立，你应该清楚吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "没错。同时我也很清楚，只强调自己没做过什么并不能博取信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "可检方同样没有解决某些问题，请容我反问一句：我的动机是什么？我又是怎么让尸体消失到只剩下骨头和牙齿？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "缺乏决定性物证，可不同目击证人之间的证词确实也无法用巧合来解释。还真是扑朔迷离啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "各位请稍等。这里有一份被调查小组截下的，阿贝多先生的书信记录。我将宣读其中最重要的部分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "（这个信封，好像真的是阿贝多先生的信件…糟了…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "…「人体研究的课题我从未放下。应当说，深入龙脊雪山令我彻悟，生命这一词语得到进一步诠释，变化为『诞生』。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "「人诞生的奥秘，通常与死亡联系在一起。而死应被视为新生的最合适质料。为此，我们需要实施腐化与提炼。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "腐化…提炼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "…这封信讲的是炼金术吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "信的最后写道：「此外，实验试点开始，龙脊雪山西北、蒙德城正门东南，均已完成，数据符合预期。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "「正如您所尝试的那样，我亦要贯彻创造之路，突破桎梏达成『生灵』的新境界。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "相信调查小组确认过，这确实是被告阿贝多的笔迹。信件中也多次提及「腐化」与「提炼」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "是的，信中内容所示地点与犯罪现场完全吻合。亲笔所写，才是最有力的证据。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不可能吧…天啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "为什么…为什么会有这种事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "原本我认为，没有足够证据支撑，不应认定任何一个人有罪。此乃符合原则的行事作风，也对人有着保护作用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "但目前看来，接下来要查明的，就只有死者的具体身份和炼金术的实施细节了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "…认可，我与陪审员意见一致。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "证据确凿，犯罪事实成立。根据蒙德律法，我宣布被告阿贝多谋杀、销毁尸体的罪名成立，有罪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在场的诸多人士表情都变得极为沉重。没有人愿意相信，一直以来温和友好的阿贝多会犯下这种罪行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "判决宣布后，琴也提到如果不服判决结果，可在指定日期内提出异议并再次上诉。然而在这一刻，人们的心似乎都凉了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "阿贝多被西风骑士团带回总部，远远看着那一幕，你感到无比怪异。你心里有种感觉，某种暗藏的事实就要暴露…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "与信的内容有千丝万缕的关联。一个你与阿贝多清楚理解，目前蒙德的人们却很可能闻所未闻的秘密。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么阿贝多会做这么可怕的事啊，快告诉我这只是噩梦吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（阿贝多曾经告诉我他的秘密，炼金术创造出的人造人——这个身份会不会与本次的案件有关呢？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（可那又能是什么关系？正因为是人造人，才更想像「黄金」莱茵多特一样创造出生命吗？这样一来嫌疑反而更大…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "情况糟糕透了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "罗莎莉亚！你居然也在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "从开庭就在了。正好还能替人传一句话给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "给我们的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "对。去摘星崖，他在那里等你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「他」是谁？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "到了就知道。快去吧，时间如风，从不等人。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60007,
+   "comment": "前往摘星崖",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2524.9,
+   "y": 345.17,
+   "text": "#嗯，风吹来了你的消息。，派蒙，来找我吗？",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#嗯，风吹来了你的消息。，派蒙，来找我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "温迪！是你喊我们来的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "不是他，是我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇！你怎么也在？你们认识？呃，这家伙叫什么来着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "记性真差啊，我叫塔利雅，西风教会的助祭，风神巴巴托斯的传道者。记住哟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你喊我们来这里见温迪？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "没错。庭审期间我注意到了你这位传说中的荣誉骑士，你看起来有很多想法，既然如此，我们一起聊聊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "怎么说我都是巴巴托斯的传道者，像这种性质恶劣影响民生的重大案件，怎么也该帮风神大人留意一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？等等，你知道…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "知道什么？酒馆里的好伙伴，街头巷尾的流风，亲爱的温迪——就是巴巴托斯？啊哈哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "不用担心，塔利雅跟我很熟，我没有瞒他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "再怎么说巴巴托斯也总要找人帮忙在正式场合传达意见的嘛。这位传道高手，不就刚刚好适合我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "#刚开始和你交朋友那会儿真没想到后来的事…好了，言归正传。似乎也知道阿贝多的来历。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果你是指他的真实身份…是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听口气你们也知道，该说不愧是风神吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "最初莱茵多特与艾莉丝将阿贝多送来蒙德，我就知道这件事了。那样的人物来访，城中各位自然也不敢懈怠。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "白垩之子，完美的人造生命…现阶段案件里种种谜团都引导人们思考阿贝多的动机，他的身份会成为弱点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "人造人失控，丧失理智，做出伤害他人的疯狂举动。小说会这么写，自然也有人会这么想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，我记得阿贝多讲过，人类不只渴望超越与奇迹，也很需要「平凡」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "与我不同，即为异类。非常普遍的现象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "得想办法帮帮你的朋友了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于这件事，温迪知道什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我吗？我知道阿贝多是人造人，也知道近来蒙德城里有不少怪事，还知道风花节是喝酒、唱歌和聚会的好日子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦！所以城里那些怪事你也知道呀？我跟你说，我们一回来就遇到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "向温迪和塔利雅转述了先前见到的反常现象…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "你说的这些，我也观察到了一部分。麦尔斯总是无精打采，贝雅特丽奇心神不宁…就是没发现唐娜不再爱迪卢克老爷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "「再也没有值得歌颂的爱了，山谷之间仅余灾难的叙事。谁愿迎接如此命运？拯救的勇士尚未来到吗？」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "卖唱的在暗示什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "回答你们好奇的事。如果要巴巴托斯来说，这回的故事算得上必经的考验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "有人得想办法跨越难关了。在命运面前，七执政也应予以尊重。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "不过，唉，哪位好心人能去帮帮那位亲爱的朋友呢？万一他真有个三长两短，遭遇不测，蒙德大概不会好过哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "搞了半天，叫我们过来是让我们多帮忙呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊哈哈，无论阿贝多是不是凶手，守护蒙德也是荣誉骑士的使命吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我也不会让你一个人忙碌的啦。准备了一点小惊喜，嘿嘿，请看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "炸弹啊！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咿呀——！又是这个蹦蹦炸弹！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "放心，火芯都拔了，不会爆炸的。嘟嘟通讯仪，向大家问好咯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这东西现在归你用了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯哼，都是老相识，借来用两天没什么关系吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "用这个小发明加上我的一点小把戏，就能和你们保持联络啦。需要的时候，拿起它找我就行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们会尽力而为找出真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "非常感谢。无论接下来有什么，风都会常伴你左右。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60008,
+   "comment": "返回西风骑士团总部",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "我知道你们非常震惊，但证据确凿，阿贝多…形势对他非常不利。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我知道你们非常震惊，但证据确凿，阿贝多…形势对他非常不利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯凯戎",
+     "text": "我还是不相信阿贝多会做这种事…把活人拿去当炼金材料？这种小说里才会出现的事情，他不会干吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "单论立场我不应该偏袒任何一方，可我和阿贝多一起工作过，他是炼金术士，不是疯子。所以…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我比你们任何人都不愿相信这个结果，可是关于阿贝多…法尔伽曾经说过他很特别，我想，我们了解得还不够多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "先看看阿贝多自己的态度吧。各位，给我一点谈话空间，后面还有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "琴！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#，派蒙。来得正好，凯亚有事找你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "刚才琴也说过，一定时间内还能对判决结果提出抗议，我作为代理发言人，必须说服阿贝多这样做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "他的状态有些奇怪，我不确定他那种表情是什么意思…无论如何，你恐怕也得开始调查了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "是的，现阶段需要你们也行动起来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "加入联合调查小组吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "不，是你自己调查。我这边会继续我的任务，如果你找到任何帮得到他的证据，提交给我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样真的可以吗？我们毕竟只是冒险家…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "蒙德的荣誉骑士，阿贝多的朋友。这些立场足够了。我们各有任务在身，只有你是客观又自由的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "虽说现在是风花节，于情于理我们似乎不应该委托你什么…可阿贝多是我们一同战斗过的同伴，没有人想放弃帮他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我会以个人身份调查。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "如果是你的话，我们都信任你，也相信你会找到真相。这正是你对蒙德的意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是，万一那些都是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "万一那些都是真的，你的判断同样有意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "多半有第二次庭审，在那之前，骑士团二楼阿贝多的办公室将对你开放。拜托了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "加入联合调查小组吗？",
+     "options": [
+      "加入联合调查小组吗？",
+      "这样真的可以吗？我们毕竟只是冒险家…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我明白了。",
+     "options": [
+      "我明白了。",
+      "我会以个人身份调查。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60005,
+   "comment": "前往阿贝多的办公室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "最近心不在焉的人可真多。",
+   "role": "瓦格纳",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "瓦格纳",
+     "text": "最近心不在焉的人可真多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "舒茨",
+     "text": "是吗？我倒是一样工作…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "威拉格",
+     "text": "凯亚队长！这么说来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "这两位受琴委托调查阿贝多的办公室。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "威拉格",
+     "text": "既然琴团长批准，请进。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里就是阿贝多的办公室啊…第一次见呢，确实有他的风格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "去吧，好好加油。我这边还有事要忙，先不打扰你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们两边都要加油哦！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60009,
+   "comment": "调查阿贝多的办公桌",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "好，来看看这里都有些什么线索吧。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好，来看看这里都有些什么线索吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查试管",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "架子上的试管底部有残留物，呈黑色粉末状。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一旁的纸条上，写着极为工整的备注：",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「『白垩』应为『黑土』之进阶呈现，目前的质料并不足以构建出稳定结构。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可恶，我完全看不懂…到底是我太笨还是炼金术太难呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查书本",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "桌面上堆放着一摞书刊，内容大都关于炼金术、环境及自然生命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "书中有些地方被以炼金术符号做了标记，还有些页数上被画了蛇形或三角形符号。目前尚不清楚它们代表什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "炼金术士的书本都好高深哦，还很有来头的样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查书本下方",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "书本移开后，桌面上再没什么东西了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "移开书本时不慎手滑了一下，精装书敲在桌上，发出的声音有些反常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "并不明显，但对有探险经验的人来说，这个声音作为一块桌板显得太空洞了，简直像是…桌板下另有空间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查桌上的密码箱",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "桌上有一只密码箱。搭扣有磨损痕迹，说明它内部保存的东西较为重要，平日多半都被上锁，需要时才打开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不过现在，箱子盖敞开着，恐怕是箱子的持有者走得匆忙，或是遭遇了什么不得不离开的情况，来不及锁上它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "联合调查小队截获的信件，或许就曾存放在这里。剩下的应当不足以成为决定性证据，但观看后，你也产生了异样的感觉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在一封精美的信件中，有几句话如下：「…此外，你上次提到人体炼成所需的材料及法阵一事，我确实握有部分资料。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「记载中这些图阵模型，很可能源于坎瑞亚的黑土之术，但久缺整理，不敢说没有错漏。随信附上，以报答你以前的帮助。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「但这并不意味着我支持你研究这些。即使不考虑伦理风险，我也不相信世上有人能创造出与自己相同的『人类』。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「同族之间存在造物主与被创造物的关系，怎么想也不是好事。即使是你这样的奇才，我也只能说，慎重。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "署名是一个陌生名字，出现在旁边书架上一本炼金术书籍的书脊上。读前言可知，这位炼金术士年事已高，也很有成就。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来他是阿贝多的学术之友，还人情的同时也劝阻了阿贝多不要做太过危险的研究。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "人体炼成？阿贝多真的在研究这种事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…不行，不能多想…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（看起来很不妙，不过这封信恐怕不能直接指向阿贝多做了什么。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（而且，这种程度的技术，应该是保密的吧？所以才没有出现在庭审上。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查研究笔记",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "阿贝多的笔记静静躺在桌面上，看起来与你以前见过的那些并无区别，不过这一次，笔记中记的内容很不一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "字迹依然非常工整，正如阿贝多这个人一直以来给你的印象：平稳高效的同时不失风度与分寸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "纸上写道：「腐朽应当被视为对生命过程的反模拟，可被视为高效、高破坏性的凋败法术。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「使用后，对象会在极短时间内腐化、粉碎为肉眼几乎无法看见的粉尘后消散。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查桌子下方",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？桌子这里好像有个暗格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "说来奇怪，桌子一侧确实藏有非常不起眼的暗格，恐怕是什么人自己添加上去的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "即使发现，也无法轻易打开，你察觉到那似乎是跟元素力有关的机关，尝试着使用岩元素力…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "暗格应声打开，里面藏着另一张纸，上面信息更多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "调查纸张",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「腐殖，亦是凋败的一种体现。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「与足够鲜活的生命力碰撞时，两种能量互斥，反而催生出极强的副作用，放入炼金实验中，提炼出的成果令人意外。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「生命桎梏的突破口，■■■■计划的模拟…机不可失。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "计划的名字被滴下来的墨水搞得完全看不清了…会是什么计划呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（笔记上提到了腐殖，看来这件事可能和龙脊雪山有关。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（假如与人造人什么的有关…阿贝多难道会为实行实验而去做这些事…不对，不应该是这样的！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "笔记中还有一张地图，上面被做了几个标记，其中两个与案发地点完全符合，另一个则在龙脊雪山中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你不愿那么想，可如果调查小组给出的信息正确，这最后一处，恐怕也藏着尸体…或者说，曾经藏有尸体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是什么意思，这个位置难道也有东西？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "看起来都调查得差不多了呢。你有什么想法吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有的话，就去找琴团长吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "调查试管",
+     "options": [
+      "调查试管",
+      "调查书本",
+      "调查书本下方",
+      "调查桌上的密码箱",
+      "调查研究笔记",
+      "调查桌子下方",
+      "调查纸张"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60013,
+   "comment": "与温迪对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "各位，本次庭审为阿贝多被指控谋杀与藏尸一案的第二次审判，依然由我琴·古恩希尔德代为进行。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "各位，本次庭审为阿贝多被指控谋杀与藏尸一案的第二次审判，依然由我琴·古恩希尔德代为进行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "庭审人员配置不变，陪审员仍由西风教会助祭塔利雅先生担任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "检举方代表——赫塔小姐。被告的代理发言人——凯亚先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "本次案件被告人，西风骑士团调查小队队长，阿贝多。人员均已就位，我们开始吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "赫塔小姐，联合调查小组是否有新发现？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "是的。我们将证人从藏尸处找到的牙齿与骨骼送往教会医务部门进行检验，得到结论，这确实是人的牙齿和骨骼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "同时，调查小组查阅了蒙德近期的人员流动情况，我们注意到，有几个人消失了好一阵子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "牙齿和骨骼为我们提供了死者的年龄与性别信息。有趣的是，近期失踪的蒙德居民中有一位恰好与检验结果完全匹配。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "医务部门工作繁忙，因此委托西风教会的罗莎莉亚小姐将结果带到庭审现场。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "汉瑟曼，猎户，男，四十六岁，单身，没有亲人。因为没有亲人，所以无人报案，符合上次审判中提及的内容。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "此外，根据医务部门的就诊记录，这位猎户曾在三年前被机关伤到大腿骨。迪卢克先生找到的大腿骨上确实有对应伤痕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "因此可以认定，被阿贝多先生埋藏起来的尸体之一是汉瑟曼。至于反常的白骨化速度，恐怕与一些专项技术有关。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "推定这项技术是炼金术也算合理，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "对，可以这么说。魔法、炼金术…均有可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "感谢证人的发言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "所以，目前至少有一位死者的身份明确了。可被告的动机是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "基于被告的书信，有理由认为他故意选择没有亲属的单身人士下手，将他们作为炼金术实验试点对象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "为了成就牺牲蒙德居民，实在是性质恶劣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "…哼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "另外，还有一位证人。有请，唐娜小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "…糟糕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦，是花店的那个唐娜？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "…我…很抱歉现在才站出来。其实，就在迪卢克老爷看见阿贝多先生毁尸灭迹的那天，我也…我也在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "那天我和朋友外出露营，夜晚在山间休息。一整晚我都没睡好，就在凌晨时分起来散步。然后，我就看到了迪卢克老爷。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "我有点…有点想试着与迪卢克老爷聊两句，便也往那个方向走去，随后我就看到山崖下有一个人，在处理尸体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "我非常害怕，生怕他会发现我，就算逃离了那个地方也成日心惊胆战…我甚至开始想，如果没有暗恋迪卢克老爷该多好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "如果没有和他说话的愿望，就不会见到这些可怕的事了…我是这么想的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "因为害怕，直到今天才被赫塔小姐说服，站到证人席上。我，我感到非常抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "能站出来就已经非常勇敢了，唐娜小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "法庭会感谢您的勇敢与公正，唐娜小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "是的…是的！谢谢您。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "两个证人，确凿无疑。现在，待解决的问题只剩下如何让尸体消失了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "我依然认为与书信中提到的炼金技术有关。被告是蒙德首屈一指的炼金术士，他完全有这个实力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "关于这一点，有位特别调查员查到了一些相关信息，我将在这里出示这些证据。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，难道是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（是我们从阿贝多办公室发现的证据吗…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "下面是从被告阿贝多位于骑士团二楼的办公室内搜出的证据。而其中最重要的一项，是这张地图。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "琴出示了你从暗格中找到的那张地图。三个标记静静地躺在地图上，等待着诉说秘密。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "这张地图与被告的笔记放在一起，上面标出的地点也与被告的书信内容以及犯罪地点一致。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "请问这张地图是你的东西吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "上面的标记，也是你亲手画上去的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "你应该明白这意味着你犯罪的事实将越发确凿，甚至无从推翻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "不要…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "既然你们连我办公桌的暗格都能打开，我也得为自己辩解两句。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "人证俱在，你还有什么借口？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "请允许我坚持之前的说法——从始至终我都没有杀过人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "哼，事到如今你竟然还敢说这种话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "赫塔小姐，客观来说，你的推论算得上缜密，也有说服力。不过我还不打算就此认罪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "难道你还有什么借口？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "无罪之人想方设法自证清白，怎么能被称为找借口呢。何况目前我只是在等待。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "等待可不会让你犯罪的事实消失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我更愿意相信，等待是一种技巧。有些事不会自然浮现出来，总得有什么人把遮盖其上的积雪拂掉才行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（阿贝多的态度足够严肃，但并不特别紧张。这是否证明他的确没有犯下罪行？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（积雪…拂掉积雪？是某种暗示吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#发现这份笔记的人，是你吧？。那地图上的第三个标记点，你一定也去看过了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "可以告诉我们那里是什么样子吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你点了点头，忠实、公平而沉重地转述了当时你在雪山见到的那个场面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "土坑里藏着的东西消失不见，周围还有不知什么生物留下的爪印。积雪掩盖了真相，无人发现那里有着那样一个坑洞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "从这个描述来看，那里面一定也是尸体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（阿贝多的态度足够严肃，但并不特别紧张。这是否证明他的确没有犯下罪行？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（积雪…拂掉积雪？是某种暗示吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（如果这算暗示，那与之有关的，似乎就只有龙脊雪山了吧。说起来，暗格里的地图是不是标出了龙脊雪山上某处…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "原来如此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嘟嘟——嘟嘟——嘟嘟可——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "温迪联络我们了，快听听！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗨，调查得如何，还顺利吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "顺利是顺利，但…好像只是顺利地找到了一些加深阿贝多嫌疑的证物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "是吗…所以，阿贝多确实保存着一些不利于他的研究记录，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "将刚才的调查成果告诉温迪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "的确很不乐观。阿贝多毕竟是「黄金」莱茵多特创造出来的孩子，这件事没公开还好，一旦公开…人们会说是子承母业。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "无论从炼金技术还是道德伦理观来看，莱茵多特都很疯狂。而这些证据，连知道他身份的人看了都会动摇，比如你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "笔迹应该不是假冒的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "记录的口吻也是阿贝多本人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你呢？你相信阿贝多吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…我不知道，但我想那样做。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我相信他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对啊！他毕竟是我们的朋友，我不想怀疑朋友！可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃，如果这些都是真的，阿贝多为什么要那样做？他一定有他的苦衷吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他、他只是不方便说出来，对吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "无论如何，既然你们答应过要公正地调查，那就要给出公平的调查结果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（连温迪都这么说的话…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "客观地面对真相也是一种帮助。按照你真实的感受汇报结果吧。记住，你是客观的，也并没有任何责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "也是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们走吧，去跟琴团长汇报情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇！那个人，麦尔斯，他怎么在那里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "啊，抱歉，我看门里有些声音，不确定是不是该进去看看谁在那里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们是经过琴团长同意来调查的哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "好的，抱歉，我无意打扰你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等，你刚刚应该没听到我们说什么吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "呃…说实话，没听清太多，也听不懂…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那就当没听过吧，拜托拜托~",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "噢噢，好的，好的。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "笔迹应该不是假冒的…",
+     "options": [
+      "笔迹应该不是假冒的…",
+      "记录的口吻也是阿贝多本人。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "…我不知道，但我想那样做。",
+     "options": [
+      "…我不知道，但我想那样做。",
+      "我相信他。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60016,
+   "comment": "前往地图所示的位置",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 1344.5,
+   "y": 347.68,
+   "text": "关于蒙德城。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于蒙德城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "蒙德有什么传说吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "蒙德有什么逸闻吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "是「北境的明冠」，是「牧歌之城」，是多少赞美之词都不足以描述的美妙城市。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "最近城里又来了个吟游诗人，想体验蒙德风情的话，可以去进城找找他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "不过他的曲子…怎么说呢，有点太古典了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "…那种千年前的歌谣，他究竟是从哪里学到的呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "那你可问对人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "据说蒙德最近的晚上，经常有一位惩恶扬善的英雄人物出现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "不过至今还没人知道他的身份…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "不行不行，提起他的事我就要说个没完啦，万一又被团长看到…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "等下次有机会再和你聊吧，真是不好意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "逸闻啊…不知道这个算不算。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "我在这里站岗的时候，偶尔会注意到天气突变，电闪雷鸣…不过一小会儿就又消失了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "嗯…感觉不像是自然现象，是人为操控天气所致。可又是谁拥有这么强的魔力呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "骑士团的高层似乎也没有这样的人物，真是奇怪。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "蒙德有什么传说吗？",
+     "options": [
+      "蒙德有什么传说吗？",
+      "蒙德有什么逸闻吗？"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "仔细观察地面",
+     "text": "尽管山中大雪会掩盖住一切，身为资深冒险家，你依然敏锐地察觉到有一处地面与周遭明显不同。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "仔细观察地面",
+     "text": "扒开地面上的积雪，底下果然是一个不小的土坑，藏尸足够了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "仔细观察地面",
+     "text": "不过，坑里空无一物，而周围地面上好像有刨出来的痕迹。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（…动物干的，还是魔物干的？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好奇怪的坑…难道这里面的尸体也不见了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "按照检方的意思，他们怀疑阿贝多用炼金术把这些尸体全都处理掉了。可是这个地方跟之前两个不太一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "要是阿贝多干的，他干嘛不把坑填到看不出来呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（不同的痕迹…真是同一人所为吗？如果不是阿贝多做的，为什么这里也被标注在他的笔记中呢？）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60010,
+   "comment": "返回西风骑士团总部",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "两位，准备好的话，我们就出发吧。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "两位，准备好的话，我们就出发吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "好，请跟我来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "稍等一下，我还有些事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "好的，忙完请告诉我。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们走吧。",
+     "options": [
+      "我们走吧。",
+      "稍等一下，我还有些事。"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "二位，你们回来了。有什么发现吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "发现是有，但…没有什么能帮助阿贝多的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "将办公室中发现的信息如实告诉琴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "这样啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我明白了，不论如何，还是很感谢你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "阿贝多对判决结果提出异议了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是的，他要求进行第二次审判。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "而且，我也希望案件中剩余的谜团能被解开，例如死者究竟是谁，尸体是怎么消失的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "藏尸地留下的牙齿和骨骼已经送去化验了，总能找到死者来历的。只不过…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你怎么这个表情呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "假如死者的身份被确认是蒙德公民，这起案件的性质只会更严重，而且第二次审判可能就要被转为公开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "那对阿贝多来说相当不利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么会这样…唉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "第二次审判将在两天后举行。届时还请到场参加。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好的，我们记住了。那…我们就先走啦，你也别太难过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "嗯，谢谢你们的关心，我会努力尽到应尽的责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "麦尔斯…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60014,
+   "comment": "等待至两天后",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "请不用担心，我会自己想办法的。",
+   "role": "麦尔斯"
+  },
+  {
+   "type": "talk",
+   "amber_id": 60015,
+   "comment": "与琴对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "要将凯亚先生在我心中的排名提高吗？唔…可是，迪卢克大人也没做错什么呀…",
+   "role": "唐娜"
+  },
+  {
+   "type": "talk",
+   "amber_id": 60011,
+   "comment": "出席阿贝多的审判现场",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "欢迎来到蒙德，旅行者。有什么可以效劳的吗？",
+   "role": "劳伦斯",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "欢迎来到蒙德，旅行者。有什么可以效劳的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（没猜错的话，阿贝多有他的打算。既然如此，作为朋友我应该配合他。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（他对我的期待是什么呢？思维的突破口吗？嗯…目前看来，稳妥发言会更好一些。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我已经公平地说出调查到的事实，也该公平地提出当时看到的疑点。这同样是对朋友负责。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（而且，我似乎已经明白了——阿贝多的提示。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请等一下，关于我提交给琴团长的调查结果，我自己还有一个疑问。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在上次庭审提到的两起案件中，被告阿贝多都被指控销毁尸体后用炼金术将地面恢复原状。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可是，我在雪山看到的第三处地点却不是那样。土坑里的土，是向外洒出的，更像是有什么东西被刨了出来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "假如罪犯是同一个人，为什么不把第三处地点还原成没有痕迹的样子？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "此外，第三处地点周围的痕迹看起来也不是最近才弄上去的。我想这足够说明它与前两次事件发生在不同时期。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "基于这两点，我对本起案件仍抱有怀疑。我希望得到真相，看到公正的判决结果。谢谢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "你果然发现了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "的确存疑，但我必须指出一点：目前，除了那张地图，没有任何线索表明有被告之外的人知道那个地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "光凭这一项证据，被告的嫌疑就高于其他人。或者除非阿贝多先生现在要矢口否认那张地图是他画的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#关于这点，我来回答的问题吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "假如我想证明自己无罪，确实应当如赫塔小姐所说，矢口否认。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "但很遗憾，地图上的标记都是我做的，三处地点都被我藏了东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那里的确有过三具尸体，特别是龙脊雪山上那个地点，我处理了一个人，将他埋葬在那里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "哈，你果然做了这种事！听到了吗，他对犯罪事实供认不讳。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不，赫塔小姐，关于那个人，我有一些故事要说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "许久之前，我在雪山上遇到一位不速之客，不知为何，他似乎很想借助雪山这样人迹罕至的环境优势除掉我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "他是真心要杀我，为此，我们之间发生了战斗，我杀死他，将他的尸体埋葬在雪山那个位置。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "#咳。有关这件事，那天我、他、安柏、、派蒙还有冒险家协会的班尼特都在一起。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "那次是冒险家协会在雪山举办活动，后来活动结束，我们纷纷离开雪山。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "假如阿贝多说的不是我们在山腰上遇到的那个，那么…他与对方的战斗应该发生在我们走后。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "第一第二起案件果然是你干的…你杀死了那些无辜的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不。我不认可你的说法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "亲口承认过的事实，还要当场反悔吗？难道你害怕到胡言乱语了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "赫塔小姐，为什么如此尖锐呢？我还没说那件事最重要的一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "雪山上袭击我的那个人有一头金发，蓝色眼睛，身高与我相仿，穿着与我几乎完全一致的衣服…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哎呀，那不就完全和你一样了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "…一样的…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（看来我猜对了，果然与这件事有关！）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "唐娜",
+     "text": "长得一样，为什么穿着也一样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "天啊，他在说什么…我想离开这里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "可是，现在的重点应该是你在雪山实施了杀人行为吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是的。我在那一天，杀死了跟我外形几乎完全一样的对手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "但我从来没有说过，我杀的是「人」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "原来是这个意思。看来我有必要撤销我的证言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "你说什么？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "人带来了，各位！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "等等，你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "走进来的那个人，不是赫塔吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "这是…这是怎么回事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "你是谁？你…你为什么会有和我一样的脸？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "你好啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "如你所见，那位是西风骑士团后勤队长，赫塔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "是吗…这样啊。你刚才铺垫的一切，包括你供认犯罪事实，都是为了这一刻？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "可对我本人展开攻击，又能对检方提出的确凿事实造成多少动摇？我站在这里，只是为了捍卫蒙德的正义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "安静！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这些年我经常驻扎雪山，就是因为雪山上有我一直研究的对象，魔龙杜林。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "数百年前，杜林在与东风之龙特瓦林的全力一战中落败，被风神巴巴托斯与特瓦林封印在龙脊雪山。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "杜林是炼金术的造物，人工生命中拔尖的存在。死亡也无法真正消灭它，它的心脏仍在跳动，并随时间流逝逐渐复苏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "而雪山里那个与我一模一样的人，正是杜林腹中被舍弃的试验品，人造人计划中的失败者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "人造人？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "你想说什么…你想说我是人造人吗？还是说站在门口的是你从雪山弄来的冒牌货，一个人造生命？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "哈哈，看到自己气急败坏的样子还真是不习惯呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "「冒牌货」，这句话应该由我来说才对。你最近似乎很活跃嘛，冒牌货。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "琴团长，这不是什么需要犹豫的场合吧？你我相处这么久，难道还认不出哪一个才是你最熟悉的队长吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "二位看起来并无区别，但从谈吐和神态来看，我恐怕…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "恐怕更倾向于后来的那位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "你能为你说的话负责吗？要知道如果按照刚才的推论，阿贝多自己不是嫌疑更大吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "我们怎么判断两个一样的人中他不是假的那个？我当然可以说真的阿贝多早就被替代了，我们眼前这个只是杀人凶手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "西风骑士团的诸位战友，你们之中与我一同战斗过的人应该还记得，我身上最长的疤在哪里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "我知道。说出你的答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "在那之前，麦尔斯，你知道吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "欸？我…我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "你不知道？还是忘了？这些天听说你晕头转向，极度反常…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "于是，连那次战斗你是离我最近的人这件事也忘了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "不是的！我…唔！奇怪…我的头好痛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "疤在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "为什么一脸紧张？难道你没有意识到这件事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "还是说，骑士团里你的内应没有告诉你，赫塔的左臂有一条伤疤？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "阿贝多对你们这样的东西有所研究。假如你不承认，就露出自己的胳膊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不用惊慌，现在加上也来得及。你，或者说，你们这些享受着杜林生命力的衍生品，应该拥有这种能力才是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "强悍的生命力，肆意的变化…无形之人，你不敢行动，是担心一旦开始变化将影响到这里所有你的同伙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "同伙…她的同伙是，麦尔斯吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不只是麦尔斯。被同种生命之力影响的生物大多都因此汇聚，但有趣的是，呼朋引伴反而牵制了她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "一旦开始变化，你周围的人也会受到这种力量的影响，你无法控制，因为在这片生命网络里，你现在担任着核心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "亮出手臂！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "…呜…该死！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "贝雅特丽奇",
+     "text": "呜…啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "麦尔斯",
+     "text": "快走！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这些人突然开始掩护那个冒牌货了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "她要逃跑，拦住她！别让其他人阻挠了我们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "门外还有人要往里冲，应该也是和她一伙的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "行动起来，各位！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！她一下子跳得很高，越了过去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "可恶，跟我追！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是时候了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "全体列队行动！三队，冒牌货交给你们了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "是！依计划行事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "终于能跟你们说话了。这几天的事，我会逐条说明，但在开始之前，希望你能相信以下几点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "第一，我没有杀人，也从未将死者的尸体用于炼金实验。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "第二，在场大部分我们的人都知道骑士团的计划。而证人中，迪卢克老爷那样敏锐的类型也早在这次庭审前就察觉到异常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们似乎有一个很完整的计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是的，跟我来。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60021,
+   "comment": "再见。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "再见。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "劳伦斯",
+     "text": "再见，旅行者。愿您享受在蒙德的时光。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "aq1002-4",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 4,
+ "name": "为了没有眼泪的明天 · 听凭风引",
+ "desc": "这位神秘人自称吟游诗人温迪，你还没等到温迪解释清与巨龙的联系，他便自顾自离开了。追着他的脚步，你们来到了风起地的巨树下。",
+ "count": 4,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 37301,
+   "comment": "前往风起地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37302,
+   "comment": "与温迪对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "欸？你怎么来了？",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "欸？你怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "虽然我刚才还在想，你是不是会跟来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想知道更多风神的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "风神巴巴托斯？那家伙已经从蒙德消失了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "邻国璃月的岩神、稻妻的雷神都还在，但蒙德人已经很久没见过他们的神了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "为什么要打听风神的事？是因为特瓦林吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，这个嘛…是因为「神」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "嗯，有人告诉我龙的过往。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "哦？大家现在是怎么看待「风魔龙」的？我很感兴趣。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "不过，也不用那么急着说给我听——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "很久没回这里了，好像有些东西对我的到来很不满呢。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 37303,
+   "comment": "击败来袭的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 37304,
+   "comment": "与温迪对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呼…风向的变化，影响的不止是龙…",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "呼…风向的变化，影响的不止是龙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "对了，刚才你说，有人告诉你龙的过往？",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

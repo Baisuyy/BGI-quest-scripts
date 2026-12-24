@@ -1,0 +1,70 @@
+{
+ "id": "main-6026",
+ "name": "6026 无法传达的涟漪",
+ "desc": "空月之歌 第五幕·终北的夜行诗 · 8 段 237 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第五幕-终北的夜行诗/6026-无法传达的涟漪",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 去见哥伦比娅 → 去见哥伦比娅",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 去那夏镇收集情报 → 去那夏镇收集情报",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往「银月之庭」 → 思考接下来的行动",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 继续和艾莉丝交谈 → 在那夏镇漫步",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 前去寻找魔女尼可 → 在「霜月之坊」寻找资料",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 前往会见愚人众执行官 → 前往会见愚人众执行官",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/07.json",
+   "map": "Teyvat",
+   "comment": "[7] 调查虚影 → 保护拉撒抹培",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6026/pathing/08.json",
+   "map": "Teyvat",
+   "comment": "[8] 抢在拉撒抹培前封锁大门 → 与拉撒抹培交谈",
+   "optional": true
+  }
+ ]
+}

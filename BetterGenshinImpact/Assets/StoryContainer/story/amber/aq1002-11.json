@@ -1,0 +1,66 @@
+{
+ "id": "aq1002-11",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 11,
+ "name": "为了没有眼泪的明天 · 遗落之泪",
+ "desc": "天空之琴的状态已经不如以往，但是通过风龙泪滴，你们成功地将风元素注入到天空之琴中。为了让天空之琴进一步恢复力量，你们需要更多的风龙泪滴。",
+ "count": 4,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 38001,
+   "comment": "前往千风神殿",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "fight",
+   "amber_id": 38002,
+   "comment": "完成挑战，消灭守卫怪物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "消灭"
+  },
+  {
+   "type": "move",
+   "amber_id": 38003,
+   "comment": "获得风龙泪滴",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 38004,
+   "comment": "与琴对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "没想到在这种地方找到了龙泪呢。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没想到在这种地方找到了龙泪呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "身为骑士，我对「搜寻」这门技术很有自信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦！真可靠。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

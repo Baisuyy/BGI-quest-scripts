@@ -1,0 +1,1504 @@
+{
+ "id": "aq1503-3",
+ "quest": "命定将焚的虹光",
+ "quest_id": 1503,
+ "act": 3,
+ "name": "命定将焚的虹光 · 席卷而来的暗潮",
+ "desc": "深渊魔物侵入纳塔，一场规模巨大的战争已然拉开了帷幕…",
+ "count": 44,
+ "holds": 9,
+ "steps": [
+  {
+   "type": "fight",
+   "amber_id": 501128,
+   "comment": "离开「倦意之屋」，加入战斗",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "战斗",
+   "x": -1877.3,
+   "y": 60.38
+  },
+  {
+   "type": "talk",
+   "amber_id": 501101,
+   "comment": "与玛薇卡交谈，了解战况",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1878.42,
+   "y": 60.38,
+   "text": "我知道了，那这两个地方我会调度人手去帮忙。这里太危险了，我去。",
+   "role": "玛薇卡",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我知道了，那这两个地方我会调度人手去帮忙。这里太危险了，我去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "至于剩下的位置，都比较偏远，人烟稀少，让战士们都先回来吧，注意不要在撤退的时候受伤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "通皮斯",
+     "text": "我知道了，我现在就和伙伴们去传达。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "我们来了，现在是什么情况，深渊又冒头了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "嗯，情况不乐观，之前深渊魔物还只是零星出现，部署在各处的队伍还有能力处理，但现在魔物更多，频率也更高了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "范围呢，分布在什么地方？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "纳塔全境，不只是竞技场附近，就连遥远的沃陆之邦也传来了被袭击的消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "这难道也是某种预兆吗？如果再继续这样下去…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "很可能马上就没办法应对了。我明白这点，我认为深渊现在很急躁，因为它也知道，六位英雄现在只剩一人缺席。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我现在并没有与之一战的力量，这是它最好的机会，也是最后的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "所以说，现在只能靠我们硬撑了是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "会是一场持久战，现在最应该关注的是平民的安全，以及战力的保存。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "现在有很多战士已经前往野外各处，解救被困在那里的商队和冒险者，但人手依然远远不够。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "那就交给我们吧，我们现在都可以行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "拜托了，希诺宁和卡齐娜去支援回声之子附近的营地。茜特菈莉的话，回烟谜主，那边的人需要你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "烟谜主距离圣火竞技场有一段路程，欧洛伦作为计划中最重要的六人之一，会留在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "茜特菈莉",
+     "text": "我知道了，那我马上回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "这里准备了热气球，可以把你们送去目的地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "在完成任务之后，请将现状分享给奔波于各地的悬木人讯使，他们会将消息整合起来，做成战报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "我会根据各地的实时信息，为你们安排下一步行动的计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "希诺宁",
+     "text": "好，那事不宜迟，我们先走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡齐娜",
+     "text": "你们都要注意安全啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们呢，我们应该去什么地方？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "根据讯使的情报，有一队护送平民前往竞技场的小队被深渊魔物缠上，他们虽然有抵抗的能力，但坚持不了太久。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "他们就交给你了，没问题吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "放心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "玛薇卡",
+     "text": "好，热气球就在那边，快去吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501138,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1831.82,
+   "y": 59.21
+  },
+  {
+   "type": "move",
+   "amber_id": 501129,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1831.82,
+   "y": 59.21
+  },
+  {
+   "type": "move",
+   "amber_id": 501102,
+   "comment": "乘坐热气球，前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1831.82,
+   "y": 59.21,
+   "text": "要休息了吗？等下还要赶去其他的地方。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "要休息了吗？等下还要赶去其他的地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "休息吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我再四处看看。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "休息吧。",
+     "options": [
+      "休息吧。",
+      "我再四处看看。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501132,
+   "comment": "前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "fight",
+   "amber_id": 501103,
+   "comment": "解决眼前的魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "talk",
+   "amber_id": 501104,
+   "comment": "与战士交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1704.55,
+   "y": 138.11,
+   "text": "谢谢你们赶来，不然我们也不知道还能支撑多久。",
+   "role": "达尔戈",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达尔戈",
+     "text": "谢谢你们赶来，不然我们也不知道还能支撑多久。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔妲",
+     "text": "魔物太多了，干掉一批又来一批，我还是第一次见到这么险恶的情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没关系，赶上了就好，你们快走吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔妲",
+     "text": "嗯，我知道，但现在有点麻烦，在刚刚的战斗里，有好多人受了伤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔妲",
+     "text": "我们装物资的车也被袭击了，东西散得到处都是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "科科庞",
+     "text": "现在不是说东西的时候了吧，保住命才是最重要的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔妲",
+     "text": "我知道我知道，但那些都是医疗用品啊，如果竞技场那边有很多人需要该怎么办…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "战场情报",
+     "text": "哦，在这里，是他们！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "战场情报",
+     "text": "原来危机已经被解决了啊，你们真是身手不凡，看来已经用不着我们支援了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努斯妲",
+     "text": "这不是正好吗，我们可以直接去下一个地方了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还有其他地方需要救援？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "战场情报",
+     "text": "是的，既然在这里遇到了，我把现在的战报交给你们吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "战场情报",
+     "text": "现在悬木人的讯使奔走在纳塔的每个地方，为大家传递最新的信息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "战场情报",
+     "text": "你们之后遇到了其他悬木人的讯使，都可以向他们了解现阶段各地的情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "谢谢，我们看看要去什么地方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "努斯妲",
+     "text": "看你们实力很强的样子，我们分头行动吧，你们选个地方，剩下的就由我们去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "战场情报",
+     "text": "不过他们看起来也需要帮助，这些东西都很重要，怎么办呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿尔妲",
+     "text": "没关系，不能因为我们耽误你们的救援行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达尔戈",
+     "text": "但在这里逗留太久也有危险，刚刚的魔物不确定还会不会再袭来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#怎么办呢，，要不要再帮帮忙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不管你怎么决定，我都听你的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501139,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501105,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501107,
+   "comment": "乘坐热气球，前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1791.51,
+   "y": 177.67
+  },
+  {
+   "type": "move",
+   "amber_id": 501116,
+   "comment": "前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -2075.44,
+   "y": 138.75
+  },
+  {
+   "type": "fight",
+   "amber_id": 501117,
+   "comment": "击败所有魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -2075.44,
+   "y": 138.75
+  },
+  {
+   "type": "talk",
+   "amber_id": 501118,
+   "comment": "与驻守战士交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -2082.56,
+   "y": 141.46,
+   "text": "呼，太感谢你们了，你们来得很及时。",
+   "role": "阿奇亚库",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿奇亚库",
+     "text": "呼，太感谢你们了，你们来得很及时。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦卡尔",
+     "text": "谢谢，但这到底是怎么回事，其他地方也有深渊出现吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，看上去是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦卡尔",
+     "text": "虽然火神大人已经通知我们要预防危险，做好迁移的准备，但谁知道会有这么多深渊魔物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦伊妲",
+     "text": "也幸亏你们行动及时，可这一屋子的伤员要怎么办…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "伤员？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿奇亚库",
+     "text": "这附近被深渊袭击的人有很多，我们暂时都把他们集中到了这里，现在很缺药物，他们行动又不方便。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿奇亚库",
+     "text": "我们也不知道下一步该怎么办，死守这里只是坐以待毙，又不可能丢下他们不管，强行突围。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦卡尔",
+     "text": "幸好你来了，你救了我们所有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "趁现在快转移到悬木人去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿奇亚库",
+     "text": "嗯，现在的确是个好时机，魔物都被消灭了，暂时比较安全，我们可以分出一部分人手护送伤员。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "瓦伊妲",
+     "text": "但这肯定需要时间，还有很多行动不便的人，只能先留在这里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿奇亚库",
+     "text": "没关系，等第一批人送到悬木人之后，我会叫来更多的支援，这样大家就都能撤离了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们也帮助一下这里的人，然后就去下个地方吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "悬木人的讯使就在那边，别忘了去更新情报。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 501136,
+   "comment": "与讯使交谈，获取战报",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "获取",
+   "text": "感谢你们的帮助，这里的情况我已经更新了，我会把消息送回去。",
+   "role": "阿希莉",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿希莉",
+     "text": "感谢你们的帮助，这里的情况我已经更新了，我会把消息送回去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿希莉",
+     "text": "你们也要加油，现在还有很多地方需要帮忙。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501140,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501115,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501111,
+   "comment": "乘坐热气球，前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1744.0,
+   "y": 136.12
+  },
+  {
+   "type": "move",
+   "amber_id": 501119,
+   "comment": "前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1679.23,
+   "y": 50.09
+  },
+  {
+   "type": "fight",
+   "amber_id": 501120,
+   "comment": "击败所有魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1679.23,
+   "y": 50.09
+  },
+  {
+   "type": "talk",
+   "amber_id": 501123,
+   "comment": "尝试疏散此地的龙",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1700.38,
+   "y": 47.85,
+   "text": "呼，你们安全了，没事了哦，坏人都被消灭了。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼，你们安全了，没事了哦，坏人都被消灭了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "快走吧，去找你们的伙伴，现在外面很危险，最好集合在一起活动哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它们大概听不懂吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那就…走，走，快走！走！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好像也没反应…等等，那个地上是不是有东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我看看，这个不就是我们之前看过的，悬木人的战报吗？这些龙想保护的是这个吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "内容还挺新的，至少我们能知道接下来要去哪里了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "内容新也意味着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "讯使可能还在附近…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有道理！不过，也可能是不小心掉了没发现呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "总之，我们看到这个东西了，这下你们应该安心了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好像还是没反应呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们是直接根据战报去下个地方，还是继续在周围看看呢？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "内容新也意味着…",
+     "options": [
+      "内容新也意味着…",
+      "讯使可能还在附近…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501134,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1700.38,
+   "y": 47.85
+  },
+  {
+   "type": "move",
+   "amber_id": 501141,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501135,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501108,
+   "comment": "前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1478.76,
+   "y": 70.61
+  },
+  {
+   "type": "fight",
+   "amber_id": 501109,
+   "comment": "击败魔物，破坏深渊界门",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1473.04,
+   "y": 70.87
+  },
+  {
+   "type": "talk",
+   "amber_id": 501110,
+   "comment": "与驻守的战士交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1473.04,
+   "y": 70.87,
+   "text": "谢谢你们能来，我们终于有时间喘口气了。",
+   "role": "奇马利",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "谢谢你们能来，我们终于有时间喘口气了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "回声之子的情况怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "目前还比较安全，我们守在这里，就是为了起到缓冲的作用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但是那些突然出现的魔物要怎么办？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "哦，就经验来看，深渊的魔物会被有生命的物体，以及正在发生的争斗吸引。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "所以我们刻意把战线设立在和部族有一定距离的地方，也是为了不要让战斗波及到更多普通人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "啊，你们看，讯使来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "正好，我们需要下一步的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "嗯，我们会坚守在这里，继续履行我们的职责。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "只是…刚刚才结束战斗，需要处理的事很多，可我们特别缺人手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奇马利",
+     "text": "如果你们不急的话，能不能帮帮忙呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#知道了，这个就让来决定吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 501106,
+   "comment": "与讯使交谈，获取战报",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "获取",
+   "text": "现在的情况是这样，纳塔各处的人都在往竞技场迁移，但是这也已经被深渊魔物盯上了。",
+   "role": "乌兰塔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "乌兰塔",
+     "text": "现在的情况是这样，纳塔各处的人都在往竞技场迁移，但是这也已经被深渊魔物盯上了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌兰塔",
+     "text": "如果你们还有余力，希望也可以回去支援一下。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501142,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501137,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501112,
+   "comment": "前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1964.32,
+   "y": 218.26
+  },
+  {
+   "type": "fight",
+   "amber_id": 501113,
+   "comment": "击败所有魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1964.32,
+   "y": 218.26
+  },
+  {
+   "type": "talk",
+   "amber_id": 501114,
+   "comment": "与商队成员交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1976.5,
+   "y": 222.26,
+   "text": "谢谢你们出手相助。",
+   "role": "斯塔杜欣",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "谢谢你们出手相助。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你们是「队长」的部下吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "是的，事出突然，「队长」大人命令我们接受这片土地的神明，也就是火神的调度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "虽然不是所有人都能理解这个决定，但「队长」大人的命令高于一切。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡马加",
+     "text": "要是没有他们，我们早就完蛋了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那，按理来说还是要谢谢你们…唔，好不习惯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "古塞尼科夫",
+     "text": "同感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "你们之后要去哪里，是去流泉之众吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡马加",
+     "text": "原计划是这样，但现在我也不知道那里是不是安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "建议往竞技场的方向走，估计接下来战斗力也会聚集到那个方向，会比部族里更安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "等我们处理完周围的魔物，可以安排人手把你们送过去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡马加",
+     "text": "那、那太感谢你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "多了一些帮手，总归也是好事吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "现在四处的人都在往竞技场聚集，那里的防守显得尤为重要，可不能有闪失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "如果你们的任务都完成了，也回去支援一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "感谢你的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯塔杜欣",
+     "text": "…果然我也不是很习惯，但现在只能接受这个情况了。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501143,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501124,
+   "comment": "查看地图，选择支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "x": -1699.89,
+   "y": 135.8
+  },
+  {
+   "type": "move",
+   "amber_id": 501125,
+   "comment": "前往支援地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": -1852.34,
+   "y": 118.98
+  },
+  {
+   "type": "fight",
+   "amber_id": 501126,
+   "comment": "击败魔物，破坏深渊界门",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1852.34,
+   "y": 118.98
+  },
+  {
+   "type": "talk",
+   "amber_id": 501127,
+   "comment": "与基尼奇交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1854.97,
+   "y": 118.6,
+   "text": "呜哇，这不是基尼奇嘛！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇，这不是基尼奇嘛！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "讯使的工作告一段落，我回来看看。有你们在，看来不需要我了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "人手越多越好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也想喘口气…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，就感觉人不够用，到处都有危险，去完这里就要去那里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我不是在抱怨，只是很着急，接下来会不会更糟啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "哼哼，弱小的虫豸才会心存侥幸，想想你那愚蠢的提问，你明明知道答案，只是不想面对而已！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你、你给我闭嘴！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "唉，这可能是为数不多我没办法反驳阿乔的时候，恐怕现状会继续恶化下去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "不过从积极的角度去想，我们已经聚集了很多在野外活动的平民，确保了他们的安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "悬木人将会集结起来，进行第二波全境巡查，只要我们不分散战斗力量，深渊也没有那么可怕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "是啊，根本无需战战兢兢，被源源不断的魔物吓得瑟瑟发抖，因为你怕也得打，不怕也得打！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "玛薇卡现在在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "她带了几个精锐的战士，去了矿洞里，救出了很多被困在下面的回声之子的人，刚刚才回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "上有魔物，下有岩浆，环境特别险恶，要是以前的火神大人也就算了，她现在只是拥有神之眼的普通战士，我本来还担心她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "从结果上来看，真是多余中的多余，那家伙还是一如既往不讲道理，哼，不愧是最强的战士啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "确实，她之前挺自信的，说当火神的前提就是要用力量决出胜负。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "多亏有她，那些地势险恶的地方不需要调度大量的人手去支援，节约了相当多的战力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "行了行了，听得我都烦了，你们到底还要不要休息，不休息就赶紧出发！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "也是，喘口气吧，保证好自己的状态，才有能力救更多的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们也休息一会儿，看看这附近的人有没有什么需要吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "虽说是休息，也不想浪费时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，你和我想的一样。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "人手越多越好。",
+     "options": [
+      "人手越多越好。",
+      "我也想喘口气…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501121,
+   "comment": "在此地稍事休息",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1846.43,
+   "y": 119.78
+  },
+  {
+   "type": "talk",
+   "amber_id": 501122,
+   "comment": "与基尼奇交谈",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1855.95,
+   "y": 118.53,
+   "text": "哦，原来是你们，谢谢你们救了我！",
+   "role": "拉曼",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "拉曼",
+     "text": "哦，原来是你们，谢谢你们救了我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "你们居然认识？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，当时他在野外受伤了，有龙保护了他，把他送去了安全的地方。呃，你的伤已经没问题了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拉曼",
+     "text": "哈哈，我真是运气好，医生说需要休养，但都是外伤，不用担心恶化。既然这样，我想试试我还撑不撑得住。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "拉曼",
+     "text": "唉，但好像比想象中痛很多，刚出来就不行了，我送完这份战报，还是回去好好休息吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "这样做才是最理智的，不要在伤病的问题上冒险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇，怎么回事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是「深渊界门」！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "捣蛋鬼又来了，真是没完没了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "居然出现在这种地方，我们必须赶紧解决。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "嗯，情况还是不太好，你们也看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "这么看的话，我们所在的地方也不是很安全，通往竞技场的大桥也非常不可靠。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇，怎么回事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是「深渊界门」！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "捣蛋鬼又来了，真是没完没了啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "居然出现在这种地方，我们必须赶紧解决。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 501144,
+   "comment": "击败魔物，破坏深渊界门",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1884.42,
+   "y": 112.79
+  },
+  {
+   "type": "fight",
+   "amber_id": 501130,
+   "comment": "击败魔物，破坏深渊界门",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败",
+   "x": -1884.42,
+   "y": 112.79
+  },
+  {
+   "type": "talk",
+   "amber_id": 501133,
+   "comment": "那、那是什么…",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -1884.42,
+   "y": 112.79,
+   "text": "那、那是什么…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那、那是什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿乔",
+     "text": "恐惧和毁灭凝聚成实体，这团漆黑的灾厄终于打算把你们一口吃掉了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还在幸灾乐祸，难道你不会被吃掉吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "难道那个就是深渊力量的源头？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "它抛洒出了大量的深渊力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这是对纳塔的总进攻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "我要赶紧去看看怎么回事，可能已经来不及了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "基尼奇",
+     "text": "你们快去战报上提到的地方，这家伙出现之后，情况一定会恶化得非常快，没有时间了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "知道了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "平时没什么情绪起伏的基尼奇，都紧张到这种程度…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#我们快走吧，，灾难真的发生了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "它抛洒出了大量的深渊力量。",
+     "options": [
+      "它抛洒出了大量的深渊力量。",
+      "这是对纳塔的总进攻。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 501131,
+   "comment": "与基尼奇交谈",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": -1856.74,
+   "y": 118.55
+  }
+ ]
+}

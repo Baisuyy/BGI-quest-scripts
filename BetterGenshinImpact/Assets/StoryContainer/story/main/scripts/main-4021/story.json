@@ -1,0 +1,33 @@
+{
+ "id": "main-4021",
+ "name": "4021 狩猎者，预见者",
+ "desc": "第四章 第五幕·罪人舞步旋 · 3 段 76 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第五幕-罪人舞步旋/4021-狩猎者，预见者",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4021/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往刺玫会据点 → 前往刺玫会据点",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4021/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往白淞镇 → 前往白淞镇",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4021/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往刺玫会据点 → 前往刺玫会据点",
+   "optional": true
+  }
+ ]
+}

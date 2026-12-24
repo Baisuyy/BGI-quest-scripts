@@ -1,0 +1,35 @@
+{
+ "id": "raw-main-7030",
+ "name": "7030 如同消融的积雪",
+ "desc": "第七章 第五幕·坏灭肇始之时 · 3 段 181 点。⚠️ 仅第一段可跑：段 2、3 在火车上，铁轨沿线无锚点",
+ "source": "Baisuyy/BGI-quest-scripts@main:原始-第七章-至冬/第五幕-坏灭肇始之时/7030-如同消融的积雪",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/raw-main-7030/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往至冬堡 → 前往至冬堡",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/raw-main-7030/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往雪桦车站 → 乘坐火车前往贝洛沃迪",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "脚本配置 skipSegs 跳过"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/raw-main-7030/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 击败涌出的魔物 → 与此同时，贝洛沃迪车站…",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "脚本配置 skipSegs 跳过"
+  }
+ ]
+}

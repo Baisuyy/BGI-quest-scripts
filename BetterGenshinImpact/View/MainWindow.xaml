@@ -244,6 +244,12 @@
                                 <ui:SymbolIcon Symbol="Map24" />
                             </ui:NavigationViewItem.Icon>
                         </ui:NavigationViewItem>
+                        <ui:NavigationViewItem Content="剧情容器"
+                                               PreviewMouseLeftButtonDown="StoryContainerNavItem_PreviewMouseLeftButtonDown">
+                            <ui:NavigationViewItem.Icon>
+                                <ui:SymbolIcon Symbol="BookOpen24" />
+                            </ui:NavigationViewItem.Icon>
+                        </ui:NavigationViewItem>
                         <ui:NavigationViewItem Content="{i18n:T 录制回放}"
                                                NavigationCacheMode="Enabled"
                                                TargetPageType="{x:Type pages:KeyMouseRecordPage}">

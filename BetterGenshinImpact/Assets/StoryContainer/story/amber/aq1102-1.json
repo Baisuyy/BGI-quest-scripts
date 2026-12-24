@@ -1,0 +1,613 @@
+{
+ "id": "aq1102-1",
+ "quest": "辞行久远之躯",
+ "quest_id": 1102,
+ "act": 1,
+ "name": "辞行久远之躯 · 往生",
+ "desc": "访仙归来之后，你得知岩神的仙体被「璃月七星」藏匿。「公子」答应为你寻找破局之人，为此，你再次前往「北国银行」…",
+ "count": 5,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 101001,
+   "comment": "等待到第二天",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 101002,
+   "comment": "与银行人员对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#欢迎，「公子」大人的朋友，。祝你今后在「愚人众」平步青云。",
+   "role": "叶卡捷琳娜",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "叶卡捷琳娜",
+     "text": "#欢迎，「公子」大人的朋友，。祝你今后在「愚人众」平步青云。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我不是「公子」的朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我不打算加入「愚人众」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "叶卡捷琳娜",
+     "text": "呵…我们都是凡人，不是「冰之女皇」。凡人的想法就像冰层下的水…是不会永远坚固锐利的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "叶卡捷琳娜",
+     "text": "失礼了，请容我回到正题。「公子」大人说，他与你们的约定已经完成了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "约定完成了？啊，是指他之前说的，要帮我们找人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "叶卡捷琳娜",
+     "text": "是的，「公子」大人答应会为你们找到能够突破僵局的人。「愚人众」执行官的承诺从不落空。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那么，他人在哪？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "叶卡捷琳娜",
+     "text": "大人在<color=#00E1FFFF>「琉璃亭」</color>。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "琉璃亭？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呀，是琉璃亭！我听说过！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "璃月的两大菜系，「璃菜」和「月菜」，互相斗争了几百年，不分上下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「璃菜」的最高代表，就是「琉璃亭」酒家。老板特地把店开在了绯云坡，和代表「月菜」的「新月轩」当面竞争呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙只有在这种时候才像个好向导。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "一到蹭吃蹭喝的话题，你就…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#不要这么说嘛——总之，有好吃的！，我们快点过去吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我不是「公子」的朋友。",
+     "options": [
+      "我不是「公子」的朋友。",
+      "我不打算加入「愚人众」。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "派蒙只有在这种时候才像个好向导。",
+     "options": [
+      "派蒙只有在这种时候才像个好向导。",
+      "一到蹭吃蹭喝的话题，你就…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101003,
+   "comment": "寻找「公子」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "哟，你们来了。",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哟，你们来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "约定已经完成了，我找到了能帮助你们的人——能解决「岩神的仙体被七星藏匿」这个难题的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那么，这个人又在哪？<color=#00E1FFFF>「琉璃亭」</color>里吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "没错。跟我来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "我准备了一场——嗯，在这个国家，叫做「饭局」的见面仪式。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101005,
+   "comment": "进入琉璃亭",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "我来介绍一下，这位朋友是道上人士、「往生堂」的客卿，钟离先生。",
+   "role": "达达利亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "我来介绍一下，这位朋友是道上人士、「往生堂」的客卿，钟离先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "道上人士？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "往生堂？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "嗯，在璃月，像「往生堂」这样的产业，总是不得不接触一些「道上」的生意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "而我们愚人众，一向都喜欢与这些…在阴影中行走的朋友们打交道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "在，在阴影中行走…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "二位，幸会。我听过你们在蒙德的传闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "道上人士…阴影…送人「往生」…哇！难道说，「往生堂」这个组织，是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "没错，正如你所猜测。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呀——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "「往生堂」是执掌葬仪的组织，旨在送人安心往生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈，难道是把钟离先生误认成杀手了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "愚人众的朋友里确实有很多杀手，但「往生堂」并不是做这一行的…起码明面上不是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "明面上…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "毕竟还是「道上人士」嘛，这就不能细说了。总之，我带你们来认识钟离，是因为…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "因为我有办法让你们见到岩王帝君的仙体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈，不必惊讶，虽然在「天权星」凝光的操纵下，岩神的仙体早已被藏匿起来…但，还是先听听钟离的说法吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "岩王帝君虽是众仙之祖，但说到底也算是仙人之一。纵观璃月数千年的历史，仙人纷纷离去，这是不可挽回的趋势。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "因为时代变了——你在绝云间，应该也已体会到这种变迁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "确实，仙人们正在远离璃月。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "七神之一的岩神，也是仙人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "神有许多尊名。契约之神、商业之神、武神、摩拉克斯、岩王帝君…其中自然也包括「仙人」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "如你所见，仙众的时代正在远去，人的时代正在逐渐成为现实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "往年每位仙人离去时，都会有一场盛大的纪念仪式。这是璃月的传统。但这次竟连七星都无暇顾及这项传统…实在不成样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "毕竟是「谋杀神明的奇案」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，连真正的凶手都没抓到呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "谋杀神明的奇案…「往生堂」不关心这种事。「往生堂」关心的是，请仙的仪式如此隆重，送仙的仪式就没人管了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "旅者，我从「公子」那里听说了你的事。既然你与风神有些交情…那么，可否考虑与我一起，筹备一场送别岩神的仪式？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我需要再思考一下…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#唔…，仔细想想，恐怕也没有别的办法了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "没错，再多思考也是一样的结果。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "要接受邀请，也不是不行…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "明智之选。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「公子」的话太多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哦？在「道上」，这句话就是要灭口的意思咯…很有意思，拔剑吧，我们就在这里——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "开玩笑的。我们继续说正事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "「天权」凝光…她正在阻止任何人瞻仰帝君的仙体。所以，如果你想达成寻访七神的目标，就只剩这样一条渠道了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "正是如此。唯有参与「送仙典仪」，你才能再次得见岩神之躯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "看来也没有别的办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯，若你答允，就跟我来吧。详细的情况，我们路上再说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "（黑屏，钟离出门）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "好了，我牵线搭桥的任务已经完成了。怎样，这结果还不错吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "你们要走的话就走吧，不用管我，我也许会在这里再喝几杯…顺便熟悉一下「筷子」的用法。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "道上人士？",
+     "options": [
+      "道上人士？",
+      "往生堂？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "确实，仙人们正在远离璃月。",
+     "options": [
+      "确实，仙人们正在远离璃月。",
+      "七神之一的岩神，也是仙人？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我需要再思考一下…",
+     "options": [
+      "我需要再思考一下…",
+      "要接受邀请，也不是不行…",
+      "「公子」的话太多了。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101006,
+   "comment": "在门外与钟离对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "旅者，经历了「神离开的城邦」以后，你对璃月这「有神之地」，感受如何呢？",
+   "role": "钟离",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "旅者，经历了「神离开的城邦」以后，你对璃月这「有神之地」，感受如何呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我更喜欢蒙德的气氛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "原来如此…你是这种类型的游人。那也不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不过，「有神之地」三千七百年的历史厚度，或许你还没有完全体验到吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "果然还是璃月好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯，「有神之地」三千七百年的历史厚度，在七国中亦是最深。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "筹办「送仙典仪」的过程，也会成为你旅途的一部分，增广见闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "璃月是尘世七国里最繁荣的一国，往年也有神灵镇守、七星统治。所以「愚人众」的许多外交手段，在璃月都施展不开。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "七星之一的凝光，始终对愚人众重重防备，或许这就是「公子」想借「往生堂」关系办事的原因吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔…我们要办「送仙典仪」，对「公子」有什么好处呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "我不知道，也不想知道。对我来说，「愚人众」只是提供资金支持，我只希望璃月的传统不要被人遗忘。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "（钟离交给主角一个钱袋）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "这是「公子」给的第一笔垫付资金。如果用完，也可以再去找他报销后续款项。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇哦…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "好了，我们动身吧。筹备仪式的第一步…是要取得品质足以匹配神灵的，最上等的<color=#00E1FFFF>「夜泊石」</color>。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我更喜欢蒙德的气氛。",
+     "options": [
+      "我更喜欢蒙德的气氛。",
+      "果然还是璃月好。"
+     ]
+    }
+   ]
+  }
+ ]
+}

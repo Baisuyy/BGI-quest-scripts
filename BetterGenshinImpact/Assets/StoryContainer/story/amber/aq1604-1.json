@@ -1,0 +1,4134 @@
+{
+ "id": "aq1604-1",
+ "quest": "回望湮灭的月光",
+ "quest_id": 1604,
+ "act": 1,
+ "name": "回望湮灭的月光 · 皆为预言",
+ "desc": "返回基地后，众人就接下来的行动展开讨论。这时，一个意想不到的人加入了…",
+ "count": 47,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 601801,
+   "comment": "返回基地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "x": 1765.44,
+   "y": 200.0,
+   "text": "不知道其他人那边进展如何？希望一切顺利…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不知道其他人那边进展如何？希望一切顺利…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，快看，他们刚好也回来了呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂，菲林斯，菈乌玛，你们那边怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "感谢关心，我们这里一切都好。不过奈芙尔和雅珂达需要留在秘闻馆整理信息，暂时不在。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "回来路上我遇到了伊涅芙小姐和爱诺小姐，她们正在依计划调查，估计还赶不回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "菲林斯先生似乎心情不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "是的，不仅执行了该做的事，还有额外收获，心情自然好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "额外收获？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "战斗容易让人乏味，要不是在外面遇见了这两位年轻骁勇的战士…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "好久不见。最近好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "阿贝多！你怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好久不见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "找你们的过程很顺利，真让人高兴。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "是来找法尔伽的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不难猜到，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "我与狂猎战斗的过程中意外获得了这两位的帮助。听说他们是法尔伽先生的同僚，我也丝毫不觉得意外。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "优秀的人总是扎堆出现，所以，听说你们彼此认识当然也没能让我产生多少惊讶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「这两位」？除了阿贝多还有别人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不过来跟大家打个招呼吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "一位绅士，看起来不苟言笑。怎么？他不是你们的朋友吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "头上的角？等等，难道你是…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "该说初次见面，还是好久不见…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是…你是小杜林？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "是的，是我。见到你们真好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "据他本人说，现在不在名字前面加个「小」字也没问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "毕竟我的个子也没那么小了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不觉得很有趣吗？融入人类社会的第一步，就是在意起自己的名字和外形是否匹配了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "天啊，你、你现在这样…这样很好呢，看到你这么健康真是太好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "谢谢，派蒙。我知道大家的习俗，为表达对你的尊敬，我也不该再管你叫「小」派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦？一下就变得很会说话，很有礼貌了呢。嘻嘻，这样好像也不错，就叫我尊敬的向导派蒙吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "倒也没关系啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙还是小小的嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我也觉得派蒙小小的模样非常讨人喜欢哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "只有可爱的人会被赠予可爱的称号，这不正是社会关系的体现吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "菈乌玛小姐所言极是，所以说，我的这位兄弟在人情世故方面还有很长的路要走。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "说起来，库塔尔…哥伦比娅小姐不是跟各位一起出门了吗？怎么没见到她？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "她的话，忙着跟老朋友闲聊，可能绕路去喝茶了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "呀，有人聊起我？不要是什么不好的话题哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（和以前的同事见面，似乎让她心情变得不错。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "瞧各位的表情，这次任务应该很顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "好多人呢，我去霜月之子搬几把椅子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "没关系的，椅子这种东西，用炼金术制作就行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "诚挚感谢绅士与女士们的周全，我只是护送这几位朋友回来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "我和桑多涅还有事要谈，稍后约了在她那里见面，所以，各位，我们就在这里告别吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "非常感谢你的帮助。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "感谢你能和我们一起行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿蕾奇诺",
+     "text": "若是真正的朋友，彼此之间不必太过拘泥于礼节。我愿意将这份亲近给到你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "我明白了，那么，先再见啦，阿蕾奇诺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "哈，真热闹！虽然刚走一个，但这个基地里依然塞满了我们，和我们的同事与朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "听你的意思，难道椅子真不够了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "可不是嘛。进来看看就知道了。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "好久不见。",
+     "options": [
+      "好久不见。",
+      "是来找法尔伽的吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "倒也没关系啦。",
+     "options": [
+      "倒也没关系啦。",
+      "派蒙还是小小的嘛。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601802,
+   "comment": "进入基地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "……",
+   "role": "法尔伽",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "你们在门口唠叨的那些我都听到了。哥伦比娅小姐的同事刚刚离开，现在这里除了原本的参与者，还有我的同事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "既然如此，这位又是谁同事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不好意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这位应该是来找我们的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "诚然，这里我只认识你和派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#这位是伟大向导派蒙和提瓦特最强冒险家的同事…呃不是，朋友，戴因斯雷布先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "由别人报出名号，想来是不得了的身份。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "他似乎有话想说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "（话说慢了，被派蒙抢先报出名字…啧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "戴因来找我们，绝对是有重要的事。我猜你也听说了狂猎的事，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你们似乎要开会。假如我说，狂猎是我们共同的敌人，会议上是否有我的座位？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "同样的敌人指引你和我们走到一起。这里当然有你的位置。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "只不过，其他人的位置就不一定了。阿贝多，得给他们准备两把椅子了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这么久不见，法尔伽团长的第一道命令竟然是制作椅子，真怀念啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "…阿贝多，是真的在怀念吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他不是你兄弟吗？这种事还要问我们？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "我在谈吐方面还有很长的学习路要走，一上来就试图理解阿贝多的语言风格，对我来说有点难度…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是这样。没事啦，也有人活了很久都掌握不了这些呢，相比起来你已经非常厉害了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们派蒙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "根本就是鼓励型教育大师…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "奈芙尔那边还没结束吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "也许你应该去看看她的情况？谁也不能说菈乌玛小姐就不是最适合邀请奈芙尔小姐的人选。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "我才刚从「秘闻馆」过来。另外，菲林斯先生怎么没有去看看的兴趣？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "奈芙尔小姐一看就是不愿分享秘密的类型，而获取情报是她的长项，很可能涉及到不能被分享的秘密技术。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "我怎么能如此不识趣地去做这个讨嫌的人呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "那我去讨嫌就没关系吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "这当然是因为咏月使小姐亲和力远胜他人啊。再说，二位都是女性，比跟我在一块儿有话题多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "唉…我明白了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "她真的去了，而且没有谴责你。这一点我非常钦佩，朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "亲爱的菈乌玛小姐早晚会明白，生活的智慧就是在该他人承受责任时潇洒地出现，而在自己可能承受什么时有选择地出现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "或者装作自己没有出现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "是的，您果真是拥有智慧的人物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "看起来我们还不能马上进入会议时间。既然如此，各位，先休息一会儿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "自由活动时间，尽情地寒暄吧。在那两位女士抵达前聊会儿愉快的天，也趁着我们还没正式忙起来。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不好意思…",
+     "options": [
+      "不好意思…",
+      "这位应该是来找我们的…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们派蒙…",
+     "options": [
+      "我们派蒙…",
+      "根本就是鼓励型教育大师…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601830,
+   "comment": "在等待的间隙与众人闲聊",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "两位都很沉默呢。我来起个话题吧。",
+   "role": "阿贝多",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "两位都很沉默呢。我来起个话题吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "麻烦你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是否有人为你们绘制过肖像画呢？如果没有的话，我可以帮忙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "听起来是很好的事。你擅长绘画，对吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "算是会一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "他画得非常好。桌子、椅子、人、龙…都很擅长。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "过奖了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "假如有机会，我也想试一试。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "好的，我记下了。杜林呢？喜欢哪种风格的画像？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "我的话，都行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜林",
+     "text": "你想画成什么样都没关系，嗯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯，画的时候看手感好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "原来可以自选风格吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "可以，带样图给我就行。我会试着向你喜欢的风格靠拢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "「少女」",
+     "text": "谢谢，我会找些参考来。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601831,
+   "comment": "在等待的间隙与众人闲聊",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "有话要对我说？",
+   "role": "戴因斯雷布",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "有话要对我说？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你居然跑这里来了，也不提前跟我们说一声！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果你有印象的话，我一直都是说来就来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "倒也是呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你找到住的地方了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对哦，你也要住旅馆的吧！要不要跟我们一起？说不定人多可以打折呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "可以。按你们说的办吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我先记下来，到时候安排一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样一来，戴因斯雷布就可以当我们的保镖了呢！真不错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "派蒙，不要说出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你有这个想法，大可以直接告诉我。我会为你们实现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸…原来可以直接说啊…啊哈哈，不过那个其实是玩笑啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "既然遇到了，就住得近一点，有事的时候也能彼此关照。我们跟朋友一直都是这样的哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…谢谢。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601832,
+   "comment": "在等待的间隙与众人闲聊",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "实话跟你说吧，我好久没参加过这么多人的会议了。",
+   "role": "法尔伽",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "实话跟你说吧，我好久没参加过这么多人的会议了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "我又何尝不是呢，朋友。我们的团队很难凑出这么多人齐聚一堂探讨正事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "哈哈，可不是嘛。我一共就认识两位执灯士，你，还有那个名叫叶洛亚的小兄弟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "不得不说，叶洛亚善良，正直，还会定期送些物资到我那灯塔。他显然比我更像一位真正的执灯士。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "噢，难道你就是一个虚假的执灯士吗？我不觉得你想表达这个意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "为什么在这种时候沉默？很尴尬好不好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "抱歉，我还是不愿意撒些无谓的谎。朋友，你不是早就有所察觉了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "这里又有什么沉默的必要呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "有些事你知我知就好，还是不要让叶洛亚知道了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "当然不能告诉一个年轻的朋友太多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "#还有谁知道你的身份吗？我猜，和派蒙？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "太敏锐的人容易招致杀身之祸，你应该明白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "那我向风神巴巴托斯起誓好了，绝不将你出卖给叶洛亚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "你在酒桌上说过巴巴托斯是你的至交好友，这句誓言真能算数么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "算的，算的。我和巴巴托斯很熟的事，你也千万别告诉别人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "好啊。互相要挟当然算是友情的一种了，真叫人高兴啊。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601833,
+   "comment": "与奈芙尔对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "……",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "啊！奈芙尔小姐，亲爱的老板，你果然来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "不过，雅珂达小姐呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我过来同步情报，会议结束以后我打算继续深入调查猎月人的事，反正都要回去，就让雅珂达留在秘闻馆待命了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "欸，我怎么记得有人说过什么「只此一次下不为例」来着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你小声点！现在形势一片大好，万一人家想起来后悔了怎么办！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "咳…法尔伽先生刚才有说什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "唔？我没说过话啊，对吧菲林斯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "是青蛙吧，这附近的青蛙确实很热闹，有时还会在夜里举办音乐会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "言归正传。首先，介绍一下在场诸位。这么多有来头的人齐聚一堂，我很荣幸担任本次讲解。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "挪德卡莱本地宗教团体「霜月之子」的咏月使，菈乌玛小姐。秘闻馆的老板，优秀的情报工作者，奈芙尔小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "奈芙尔小姐负责深入调查猎月人的信息，雅珂达小姐与菈乌玛小姐担任她的助手，她们的行动想必很顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "执灯士的一员，废弃灯塔的看守者，菲林斯先生。他在先前的行动中负责引开狂猎，为大家争取行动时间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "蒙德西风骑士团调查小队队长兼知名炼金术士，阿贝多先生。随他一同前来帮助我的新朋友，杜林先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "月之少女，同时也是前愚人众执行官，哥伦比娅小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "#，说到啊，头衔可就太多了，请允许我不展开说明。以及最好的伙伴，提瓦特向导，派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好多人啊，这回真是大阵仗呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "另外，奈芙尔小姐可能会接到新委托。生意兴隆总是一件大好事啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "在这种时候吗？谁找我？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "是我。我有事委托你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你是谁？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我是谁在此刻并非主要议题。我希望你能探查更多有关猎月人的情报。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "秘闻馆不是不能接匿名委托，但对你，我认为不行。你看起来很特别，接你的工作大概会赔本。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "因为我的眼睛？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你是坎瑞亚人吧？还戴着面具，难道不喜欢以真面目示人？无论如何，坎瑞亚人能活到现在就已经很稀奇了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我叫戴因斯雷布，确实是坎瑞亚人。猎月人原本叫做雷利尔，这点你已经知道了。他曾是我的…旧识。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菲林斯",
+     "text": "那您想必也是不可多得的绝世人物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "您客气了。在如今，这些毫无意义。我只想借此说明我委托奈芙尔小姐调查雷利尔的动机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "同为坎瑞亚人，我猜你们以前是朋友？你的朋友为何会成为五大罪人，你难道不清楚吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "关于这点，我将分享我所持有的情报。坎瑞亚曾经的事，五大罪人的名字与身份…我都记得很清楚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "过去我从未坦白过这一点。正如人们所说，五大罪人各有欲望。而深渊分化坎瑞亚、诱惑他们堕落的方式，就是放大欲望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "解读未来的「预言家」维瑟弗尼尔、司掌学识的「贤者」海洛塔帝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "渴望创造的「黄金」莱茵多特、追求至强的「极恶骑」苏尔特洛奇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "以及，疯狂撕咬月亮的「猎月人」——雷利尔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那五个人里，我唯一不明白的就是雷利尔。他从没有堪称远大志向的念头，为什么一夜之间也与其他人一样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "也就是说，你并不知道他遇到过什么，他的变化对你而言是突兀的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "你提到深渊诱惑他们，使他们堕落…具体是什么场面？前后还有什么关联事件，方便透露一下吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…真到这一刻，竟不知该从哪里开始诉说了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "那是坎瑞亚黑日王朝时期的事。我的哥哥，预言家维瑟弗尼尔受黑王传召，进宫觐见。随后，他被黑王刺瞎双目投入大牢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "得知此事的我异常愤怒，便召集了一切能拉拢的人手，约定在一个夜晚杀入王宫，营救维瑟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "即使过去数百年，那个夜晚…仍像不会结束的噩梦一般。我们制定计划，冲破王宫大门，各奔目标，然后…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…然后，他们背叛了我。就连本该是营救对象的维瑟弗尼尔，也在那个晚上瓜分了深渊之力，弃我而去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "原来你们之间还有私人恩怨。那么你打算支付何种报酬？戴因斯雷布先生，你应该知道一切都有代价。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我也不知道怎样的价格才配得上这份委托，但雷利尔从前并不疯癫，他只是一个服务于坎瑞亚特务机关的普通人类而已。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "查清雷利尔的经历是你们必经的环节。在你做出决定之前，我会再向你分享一些有关雷利尔的事，帮助你们制定对策。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "那太好了，我们像是站在路边一扬手就拦住了一个跟猎月人有仇的高手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不久后…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601827,
+   "comment": "前往秘闻馆",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 601804,
+   "comment": "与奈芙尔对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "两位久等了。",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "两位久等了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没事啦，我们刚才也走开了一趟，帮戴因斯雷布到旅馆开了间房。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "对朋友很贴心呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#，派蒙，你们也很想知道雷利尔的过去，对吧。而且我看你们和戴因斯雷布先生很熟悉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对，我们认识挺久了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "会后我找他详细谈过了。他说，如果是你们的话，应该会被我邀请参加这次的行动，而他很放心一切秘密有你们看着。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "戴因那家伙，很相信我们嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就谢谢你们两位的信任了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "#我很欣赏果断的地方。例如你不会问我为什么邀请你，因为你猜到我早晚会向你们说明我的方法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "因为奈芙尔也是个果断又明智的人嘛！如果说第一次参与行动是形势所迫，那第二次加入行动就是你的选择了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "可以这么说。决定的事就是决定了。接下来只有一个目标，就是办好、办成它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "接下来，我会继续用我的方式接入猎月人的思维。我猜你四处冒险也遇到过不少类似情况，肯定明白这其中的危险性。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "请你们几位来，是帮我维持我本身的稳定性。我和你们将一同进入到对方的精神残留领域之中，由我为主导搜集信息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "想象我们正在一个人的大脑中潜水。我是那个推进的人，你们是稳定我的维生装置，维持我安全的辅助者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "进入仪式，就是与我一同窥探秘密。安全起见，仪式开始后请保持绝对沉默。仪式结束后我们再讨论细节。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "同时，身体各方面素质偏弱的个体最好不要进入这个仪式，而且派蒙本就有自己的工作，她得留在这个房间。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（奈芙尔提到她能够潜入对方残留的精神领域，却没有提到具体办法…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（看来这就是她的商业机密了。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "既然这样，我也只能在这里给你们加油了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "不，没那么简单。原本我就打算请你留在这里，因为仪式一旦开始，我们的精神都会进入到某个领域内。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我会尽量避免，但万一发生什么意外，你在就能及时反应，我们的保障也就能更多一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "没错，这次行动难度很高，派蒙是大家的接应人，有多重要不用我说吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我是救生员那样的角色对吧？明白了，这件事交给我吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "嗯。那么就座吧，准备完毕我们就开始。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "戴因斯雷布先生还传达了什么信息吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "啊，他说，雷利尔的生活里存在一些不可告人的秘密，他不确定那是否是雷利尔最终堕落的根源。他请我查清这点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "你应该不会不计成本地完成任务吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "那你就把我想得太高尚了。我是商人，不是佣兵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "而且，我接这桩生意也有职业方面的考虑在。错过这次，我们还能从哪里了解坎瑞亚当年的故事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "少些恶趣味，多些安全意识就行。我们都会尽力配合的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "啧，你好没意思。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（熏香、蜡烛…降灵仪式般的布置。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（奈芙尔还是没打算透露她的独家妙方。现在也不是贸然打听的时候，先压抑一下好奇心吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（她窥探真相的技巧、获取情报的手段…会是与桌上那只棋盒有关吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "菈乌玛",
+     "text": "一切就绪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雅珂达",
+     "text": "好了老板，我也准备完毕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也准备好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "千万小心呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "会的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "放松身体，我们要开始了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "闭上眼睛。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601805,
+   "comment": "跟随奈芙尔进入仪式",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随"
+  },
+  {
+   "type": "talk",
+   "amber_id": 601828,
+   "comment": "与自己对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（…呼。）",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（…呼。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（这次是办公室吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（布置倒不稀奇。书架、文件、档案…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（根据戴因斯雷布提供的情报，雷利尔曾在特务机关就职。大概会在这屋里藏不少情报吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（你的秘密会在这里吗？我很期待。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601806,
+   "comment": "去办公桌旁坐下",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "雷利尔！你在吗！",
+   "role": "戴因斯雷布",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "雷利尔！你在吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "喂，雷利尔，快出来，急事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "戴因？你怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "先跟我走。稍后你会见到其他人，等碰面我再一起解释。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这…好吧。不过索琳蒂丝还在深秘院研究所里，我得留张纸条给她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "明白了，快点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（从没见过戴因这家伙如此着急的样子。怕是遇到什么不得了的麻烦了。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601807,
+   "comment": "开始审阅文件",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "今天的新文件已经送到了。我应该像往常一样批阅他们。",
+   "role": "雷利尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "今天的新文件已经送到了。我应该像往常一样批阅他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■■，男，51岁，厨师，已确认为赤月遗民，过去一年内频繁与其他遗民接触。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「已于■月■日肃清。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这份文件将被存档，归入肃清对象档案袋。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■，女，23岁，办公室文职，已确认为赤月遗民，过去一年内频繁与其他遗民接触。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「已于■月■日肃清。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这份文件也将被存档，归入肃清对象档案袋。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（…这个女孩好像是前面那个男人的女儿。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（罢了，关我什么事。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■■■■，男，40岁，教师，已确认为赤月遗民，过去一年内被发现与其他遗民有所接触。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「已于■月■日肃清。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "一个不值得一提的小人物。归档。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（我监视过这个人，说真的，放在从前他绝对算不上什么重点关注对象。他和其他那些赤月遗民几乎没有任何接触。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■■，女，16岁，无业孤儿，已确认为赤月遗民。过去一年内被发现与其他遗民有所接触。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「已于■月■日肃清。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "已归档。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（这个女孩，我完全没有印象。她似乎不是什么重要人物…应该说，这些人里到底有多少是真正重要的？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■■，女，13岁，无业孤儿，已确认为赤月遗民。过去一年内被发现与其他遗民有所接触。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「已于■月■日肃清。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "已归档。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■，男，11岁，无业孤儿，已确认为赤月遗民。过去一年内未被发现与其他遗民有任何接触。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「已于■月■日肃清。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "「■■，男，6岁，无业孤儿，已确认为赤月遗民。对王朝有威胁。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊低语",
+     "text": "多有意思啊，既可以说工作越来越困难了，也可以说工作越来越容易了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊低语",
+     "text": "赤月遗民早晚会被肃清干净。人越来越少，越来越难找。这是困难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "…不是这样的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊低语",
+     "text": "但好在幸存的青壮年都已清理得差不多，剩下那些弱小的人越来越好处理。这是容易。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "维护黑日存续，清除可能存在的隐患。我的工作并没有任何问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "任何一位同僚都可以佐证我的公正，任何一位知情的朋友也都愿意为我撑腰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "…前提是，他们真的知情的话。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601808,
+   "comment": "去找维瑟弗尼尔",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "维瑟弗尼尔先生。酒局一别，也是挺久没见了。",
+   "role": "雷利尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "维瑟弗尼尔先生。酒局一别，也是挺久没见了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "雷利尔，你找我应该是有什么重要的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "噢抱歉，不是走神，只是在想，你刚才的话甚至都不是一个问句。真有趣，你很清楚我会来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "对维瑟先生这样的人来说，有什么事是你真正需要询问的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "我确实能预知一些事。例如你的到来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我在想，也许再过不久就该请你和戴因一同出席我的婚礼了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "这不是一句谎言，而是一个愿望，是么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "预言家果然很敏锐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "从那一天酒桌见面之后，我就知道你迟早会来找我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "预知未来的感觉好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "很难用好或坏来定义。给一个人预知未来的能力，他或许就会生活在恐惧与忧郁之中，除非摒弃感知。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "你害怕我沉默，希望我告知那天未能如实道出的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "你应当感觉到了我对此事讳莫如深。这是因为，我要说的话不可能符合你的期待，不说出来对我们双方都更好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "预言的分量，没有必要压在你肩头上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "那什么样的人才有资格聆听你所说的「预言」？难道就只有尊贵的陛下？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "如果你问我，那想必是曾经的陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "你离陛下比我更近，非常清楚他的变化。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "显然那不是什么好事。但正因如此，我更不能贸然进言。君王可成为至善的明君，也可成为骇人的恶龙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这样聪慧贤明的你，竟然打算令我生活在对未知的恐惧中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "…也是。最初我的沉默就足以让你恐惧了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "那好吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "撇开预言家，仅以你朋友的兄长的身份，向你劝解——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "雷利尔，你的婚姻很难幸福，且原因诸多。如果想图一个好的结局，不妨换一个结婚对象。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601809,
+   "comment": "调查空间中的黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "先别急，听我说完。这一次，我们看清了那个「猎月人」的面容，并查清了他的身份。",
+   "role": "乌洛",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "先别急，听我说完。这一次，我们看清了那个「猎月人」的面容，并查清了他的身份。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "他的名字是雷利尔，对外宣称自己是亲卫队的士兵。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "…你说什么？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "真是讽刺啊。你订婚的对象，居然是这样一个刽子手呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "你突然找我说这些，到底想做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "很简单，我希望你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "杀了他。他不会防备你的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "这不可能，我绝对不会做这种事！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "那你要眼睁睁地看着我们被杀戮殆尽？别忘了，你的身体里流淌的也是赤月的血脉！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "血脉…在王朝灭亡许久的现在，你谈论血脉又有什么意义？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "就因为与赤月有关，就要赔上一切去追求那些？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "难道不是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "你也曾和我一样是赤月的子民，就没有一刻为那些被践踏的往昔感到愤怒吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "只要你们不再奢求复国…我可以试着说服他，或是让他说服黑王。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "黑王？哈哈…哈哈哈哈哈哈！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "你可知他为什么要执着于抓捕我们，为何要一而再再而三地逼问那些秘密的答案？你可知为什么我们要执着于重建赤月王朝？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "黑王…黑王…被世界之外的力量蒙蔽双眼的昏君，气量狭隘的小人！他也配坐在王座上？坎瑞亚早晚要毁在他的手里！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "乌洛",
+     "text": "你下不去手也没关系。看着吧，用不了多久…灾难就要来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "…「猎月人」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "雷利尔，你还真是藏了一个了不得的秘密。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "但…我也没资格抱怨什么。我又好到哪里去呢？不也从没说出我的身世吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "爱本该坦诚，可我们的爱诞生于谎言之中。可是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "可是，想隐瞒不利于生活的事，难道错了吗？不遮去那些不便示人的部分，我们又要怎么装作普通呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "那个维瑟弗尼尔，一定也是知道这些才做出预言的吧。哈哈…到头来，什么也瞒不住。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "但我绝不会坐视灾难发生，我会尽力保护好所有不能失去的事物…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "无论对手是谁。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601825,
+   "comment": "返回办公室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "（深秘院…如此说来，似乎听过一个传闻——）",
+   "role": "雷利尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（深秘院…如此说来，似乎听过一个传闻——）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（王宫乃至整个王都范围内都有陛下暗藏的机关。谁都不知道他在哪里布设了何种力量。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（可一旦发生意外，机关也许会被启动…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "呼救的人",
+     "text": "救命，救命啊——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "坚持住！别让那些怪物靠近你！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "呼救的人",
+     "text": "快救我，我不能…啊——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（远处有爆炸声？难道传闻是真的，可这是否意味着陛下已经…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（如果是陛下的布置，他还能依靠什么？深渊吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（那作为研究重心之一的深秘院恐怕很危险了，我得赶快！）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601826,
+   "comment": "调查空间中的黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "你应当知道他不是看起来那样的人！死了那么多人了！他们说，现在的王越来越疯狂…",
+   "role": "芙蕾尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "你应当知道他不是看起来那样的人！死了那么多人了！他们说，现在的王越来越疯狂…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "我们快活不下去了吧？可是，为什么呢？我们出身不对…就活该被杀吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "你在听吗？索琳蒂丝姐姐！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "…啊，抱歉，芙蕾尔，我走神了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "你是指雷利尔的话…我知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "是黑王的命令。他服务于特务机构，肃清谋反分子是他必须完成的工作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "你认识他的时候，他就已经杀过人了啊！你说，他会不会从一开始就想利用你？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "不会的。雷利尔不知道我跟赤月有关。我的血脉来自旁系，眼睛也很普通。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "应该说，除了老师，几乎没什么人知道我与赤月有关。我们家脱离赤月也有些年头了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "乌洛说过，这个世上还有谁能劝住那疯子一样的王…没有了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "我会想办法，我和大家同在，但在此之前，你也要隐藏好，别被任何人找到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "雷利尔是黑日的特务，你得小心他，也要小心我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "暂时不要来找我，如果我出事了，你也装作不认识我就行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "姐姐，就算是你也不能逃离这些吗？你不是…不是早就和那个雷利尔生活在一起了吗？难道他还能对你动手？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "我不打算为他辩解，也无法给你确切的答案。但我会尽力阻止这一切。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "对了，这个你拿着。遇到能逃走的场合就逃出去，带些钱总不会错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "这么多？！这、这…那你怎么办？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "我有工作，还会有进账的。你现在不能外出，多考虑考虑自己吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601810,
+   "comment": "前往训练室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 601811,
+   "comment": "开始训练",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（他看起来比之前忧郁一些。事态进一步发展了？）",
+   "role": "奈芙尔"
+  },
+  {
+   "type": "talk",
+   "amber_id": 601812,
+   "comment": "继续训练",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（放满资料的书架。）",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（放满资料的书架。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（这里面收纳的都是资料。好多坎瑞亚人的详细信息。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（赤月之于黑日是前朝，雷利尔是黑日时代的人，作为特务，他的工作包含肃清赤月也很合理。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（嗯，和戴因斯雷布给出的信息完全吻合。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601813,
+   "comment": "完成训练",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（一封放在档案袋里的文件。标题写着：亲爱的早餐店主亲启。）",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（一封放在档案袋里的文件。标题写着：亲爱的早餐店主亲启。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（内容是…一份名单。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（也不知道上面记录的人分别是谁。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601834,
+   "comment": "调查空间中的黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "「记录者：索琳蒂丝。」",
+   "role": "索琳蒂丝",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「记录者：索琳蒂丝。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「本周已对目标进行长达四十七小时的干涉实验。数据如下…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「…送入其中的观测对象都已■■■■■，内部情况比预想更难处理。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "可以说毫无进展…怎么办？难道你也不能带给我希望吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "情况一天比一天糟糕，我必须找到办法，否则最后只会让所有人都身处险境。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "可是…可是我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "…呼…呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "如果这些研究毫无意义…我又该怎么办？总有一天会轮到我的，总有一天…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "他会…他会选择杀了我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "不…不会的，不会有这种事。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601835,
+   "comment": "调查空间中的黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查"
+  },
+  {
+   "type": "move",
+   "amber_id": 601814,
+   "comment": "返回办公室",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "（这是什么加密技术？唔…似乎要放在旁边的伪装性仪器内使用。）",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（这是什么加密技术？唔…似乎要放在旁边的伪装性仪器内使用。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（原来是录音。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伦沃提尔",
+     "text": "「听我说，我一直觉得有人在监视我们家…不！不是我神经质，是真的！」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "伦沃提尔",
+     "text": "「我看见了一个黑衣服的人，那人前两天就出现过，但不是在我家附近，是在另一条街…我绝对没记错！」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（旁边有行备注：针对伦沃提尔宅邸的监视工作已结束。昨夜，我等对目标实施了抓捕，行动报告已提交。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（…录音中的，是雷利尔的监视对象吗？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "今天的新文件已经送到了。我应该像往常一样批阅他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不，我不会感到厌烦。这是工作，我正在从事一份难得的工作，我能做好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "…等等！这是…？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "索琳蒂丝？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不，不…该死！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "为什么？为什么…为什么！你的身上明明没有赤月的任何特征！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "你怎么会跟他们有关系？这根本不可能…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "…我明白了，稀薄的血脉加上刻意的隐藏…你和我一样，都活在阴影里是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "可笑的我还曾用公正麻痹自己，还幻想过朋友会为我撑腰。到头来…我竟然…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "黑日之王伊尔明苏尔，你到底要做到什么地步？！从直系到旁系，然后呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "现在是赤月，下一个又是谁？非要把这地底下的人全杀光才满意吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不行，不能这么下去。到此为止了！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601815,
+   "comment": "前往走廊",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "（一个盒子，里面放着一枚镶嵌着昂贵石头的戒指…）",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（一个盒子，里面放着一枚镶嵌着昂贵石头的戒指…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（是要送给未婚妻的吧。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "你…你真的会放我走吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "真的。前提是你不被任何人发现。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "我知道。我会非常小心，不让任何人知道我来过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "…可是，你呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "放我走的话，你的任务不就完不成了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "是啊。要不然你就留下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "不行！不行，我想回到外面去，我想…我想…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "想活下去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "嗯！我、我知道你说话算数…放我走吧，好不好？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "你走了，我该怎么办呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "开玩笑的，去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不过记住，别让任何人知道你被抓住过。否则，我们很快又要见面了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊低语",
+     "text": "黑暗中的影子也应有其道义。但你拯救不了所有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这些日子你一直在我耳边絮絮叨叨，维瑟弗尼尔。是你在干扰我的精神？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊低语",
+     "text": "你渴求解法，我才劝告。放弃那个女人，或者失去你的所有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我不会放弃索琳蒂丝。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "深渊低语",
+     "text": "那么你需要更多力量和适当的警戒。你应擦亮双眼，关注这世界何时变化得对你有利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（过去十分模糊的声音，在此刻已经能听出它究竟来自何人了…维瑟弗尼尔。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（他拒绝告诉我改变这一切的办法，却又对我百般引导。他到底想干什么？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "…对我有利？什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（维瑟弗尼尔的声音消失了。他像一个鬼魂，总在我烦躁时干扰，却不在我渴望时作答。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "黑日王朝对赤月后裔实施肃清…不，应该用屠杀来形容。而这些似乎都跟黑王进行的研究有关。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "王醉心深渊力量，坎瑞亚未来局势难以明朗。难怪雷利尔的职责和生活都不稳定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "至于索琳蒂丝…没法称她为雷利尔的未婚妻，她还没答应雷利尔。因为她不幸与赤月有关，是他们的旁系后裔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "这样的两个人，居然能隐瞒彼此这么久…如果黑王不做出什么激进举动，他们可能会就这么互相欺骗着过完一辈子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "而维瑟弗尼尔，戴因斯雷布的兄长，他为什么对雷利尔欲言又止？哼…这家伙的脑子里藏着不少秘密呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "人的大脑如同混沌无边的沙海。顺着记忆的流势去了解，只能看到当事人可以见光的部分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "该用点手段了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "我们一直处在名为「雷利尔」的思绪中，对他的解读就是搜集信息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "现在，棋盘上积攒了足够多的线索，足够进入拟定势态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "棋盘将运算出我想知道的事。当然了，正如其名字，也只是拟定加计算，好在准确率还算高。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "建立对观察对象的认知存档，验算其行为逻辑…看一看那些雷利尔隐藏起来的「真相」。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601816,
+   "comment": "进入拟定势态",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 601841,
+   "comment": "与戴因斯雷布对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 601845,
+   "comment": "与戴因斯雷布对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 601817,
+   "comment": "与戴因斯雷布对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 601818,
+   "comment": "跟随戴因斯雷布",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随",
+   "text": "索琳蒂丝姐姐，你还记得乌洛吗？",
+   "role": "芙蕾尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "索琳蒂丝姐姐，你还记得乌洛吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "乌洛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "就是那个假装卖花的男孩子。他跟你说过不少话，对吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "…对。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "他怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "他…前两天被捕，应该已经死了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "他…他…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "我只是不明白，为什么他都做了这样的事，你却还选择站在他那边？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "还是说，其实你不在乎有人死掉吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "不是的！不是的，你听我说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "姐姐，我要走了…他们在找我们。你也小心一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "如果…如果需要藏身的地方，可以来找我们的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601852,
+   "comment": "头一回在这种时间见到诸位。看起来我们的坎瑞亚总算",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "头一回在这种时间见到诸位。看起来我们的坎瑞亚总算是好起来了，有志之人能在大白天面对面谈话。",
+   "role": "莱茵多特",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "头一回在这种时间见到诸位。看起来我们的坎瑞亚总算是好起来了，有志之人能在大白天面对面谈话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "笑话。我们何时躲藏在夜里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "那就要问骑士于何时举剑了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "坊间盛传苏尔特洛奇对敌卑劣，胜之不武，但这显然不是真的。否则，你的这条手臂和这条腿又去了哪儿呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "听上去就像你要捐赠一条胳膊和一条腿给我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "期待生物炼金吧。一切都好商量，只要你支持我的研究。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "哈，疯狂的女人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "海洛塔帝，你怎么也来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "自然是戴因斯雷布邀请我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "莱茵多特女士，不必用那种提防的眼神看我。陛下并不曾给我高于你的好处，传言就只是传言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "深秘院受人追捧却是事实。得利者扮出一幅可怜嘴脸并不能讨人喜欢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "你海洛塔帝当着深秘院院长，又有御赐的「贤者」与首席御前法师之名，王国四柱相关最受青睐的人物也是你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "维特副院长见到你，眼中艳羡可是一点都遮掩不住。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "那都是付出心血加上运气好换来的。若非王上激进，我这把年纪可选不上首席啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "但我也并非毫无怨言，为如今的王效力，难道不困难吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "而且，艾弗提尔维特没坐我这个位置，反而是回避了无数烦心事啊。有得有失，很正常。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "各位，抱歉，发生了不得不将你们召集至此的紧急情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "你是雷利尔？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "苏尔特洛奇先生，您被处刑的相关记录文件存档由我负责，但那不过是一面之缘，很感谢您能记得我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "能被邀请到这里的都不是简单人物。至于理由，戴因，我希望听到一个有说服力的答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "今天上午，我的兄长维瑟弗尼尔进宫谏言，他的话激怒了陛下，陛下命人刺瞎他的双眼，并将他打入大牢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "维瑟弗尼尔被打入大牢？这就奇怪了，他与海洛塔帝难道不是陛下最信任的人吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "还是说，现在的王已经连他也信不过了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "何来我备受信任一说呢。陛下渴望的东西从来就摆在那里，谁都能看明白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "只是我投其所好，才为深秘院谋了一些利益。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "你油滑，维瑟弗尼尔就难说了。双目失明的预言家…呵呵，说不定啊，这坎瑞亚终究不需要太聪明的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "探讨这些难道会比今晚的计划更重要？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "戴因，你有什么打算？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "你想营救维瑟弗尼尔，是不是？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我需要你们所有人今晚跟我一起行动，杀入王宫营救维瑟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "海洛塔帝",
+     "text": "这很危险！而且别忘了，戴因斯雷布，你是宫廷卫队长，你对王座立下过誓言。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莱茵多特",
+     "text": "哦？你…预谋已久？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我并无谋反的意愿，但维瑟弗尼尔向来忠于陛下，刺伤一个心系朝政的臣子，怎么也不可能是明君的行径。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我要用我的剑唤醒陛下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（听起来，维瑟弗尼尔给出的预言触怒了陛下。对于不想听到的言论，即便是「预言家」所揭示，陛下也已不愿容忍。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（坎瑞亚的王，终究昏庸到了这个地步…我这样的人，又怎么能保证自己全身而退呢。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（戴因，你有美好的愿望，但你的愿望与我这样的人并不相符。你高尚的救世之志，对我来说不如一封赦免信。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "赦免信…雷利尔提到的赦免信，要用来赦免索琳蒂丝吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "黑王真的可能赦免一个与赤月有关的人吗？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601846,
+   "comment": "跟随戴因斯雷布",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随"
+  },
+  {
+   "type": "move",
+   "amber_id": 601819,
+   "comment": "调查棋盘上的黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查"
+  },
+  {
+   "type": "move",
+   "amber_id": 601837,
+   "comment": "调查棋盘上的黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "「记录者：索琳蒂丝。」",
+   "role": "索琳蒂丝",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「记录者：索琳蒂丝。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「本周已对目标进行长达六十小时的干涉实验。数据如下…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「早在赤月时代，实验人员就已确认月髓与某种神的权柄有关，其背后还通往某一特殊空间。月髓本身即为空间之门。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「它究竟通往哪里，现阶段仍无法确认。首先，打开空间门需要特殊的力量，文献记载该力量■■■■…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「维持空间门需要不断注入极强的力量。实验仪器输出总能量单位数为…」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「月髓相关实验部门最初不止我一人，但近来，深秘院人力大都被调往研究深渊力量，对赤月遗留项目的重视度大大降低。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「这并非明智之举。我始终认为，我们对未知的某种单一力量寄予了太多希望，依赖过度的同时忽视了其他技术。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「此言或许不敬，我很抱歉，但身为研究人员，我想要见证月髓背后的世界。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "「如果能到达那里，第一件事该是什么？对未知的征服从哪里开始？我不断、不断地想象。」",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601838,
+   "comment": "调查另一处黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查"
+  },
+  {
+   "type": "move",
+   "amber_id": 601839,
+   "comment": "调查另一处黑雾",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查",
+   "text": "这个给你。听说你要跟父母一起离开王都了。",
+   "role": "索琳蒂丝",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "这个给你。听说你要跟父母一起离开王都了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "索琳蒂丝姐姐，你已经听说了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "不是听说。上周五雷利尔回来很晚，看起来稍微有些反常。但他睡得还不错，所以我猜，他大概是做了什么好事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "你没有见过他。我也不知道他做了什么。这就只是一次陌生人之间的谈话，好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "他会发现你窥探他的秘密吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "傻孩子，我不知道他有什么秘密。他就是个普通人，给陛下跑跑腿办点琐事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "…你害怕他吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "我不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "我所认识的雷利尔，和你们所说的人并不完全一样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "理应要害怕他，却又不想丢下他…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "…不说这些啦。快去吧，记得藏好我给你的东西，尽全力保护它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "包裹里是什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "是月亮的碎片。你就当我从月亮上摘了一小块碎片下来，留着它的话，未来大家就能看见红色的月亮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "红色的…月亮？是我们自己的月亮吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "是啊，我们自己的月亮。告诉我你会好好保护它，好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芙蕾尔",
+     "text": "请放心，索琳蒂丝姐姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "赤月的血脉绝不会断绝，血色的月光会化作我们身体内流淌的火焰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "无论过去多久…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601847,
+   "comment": "前往王宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 601853,
+   "comment": "照计划行动！抓紧时间！",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "照计划行动！抓紧时间！",
+   "role": "戴因斯雷布",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "照计划行动！抓紧时间！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宫廷卫队士兵",
+     "text": "戴因斯雷布大人？！您怎么…您这是要谋反吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "宫廷卫队士兵",
+     "text": "背叛陛下的人是什么下场您不会不知道，请三思啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "苏尔特洛奇",
+     "text": "背叛？是他先背叛了坎瑞亚才对吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果你心中还有对正义的追逐，应该到我身边来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（按照计划，王宫内驻扎的军事力量交由戴因他们解决，随后由海洛塔帝和莱茵多特破除王宫内的各种安保机关。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（而我的任务是，前往大牢，营救维瑟弗尼尔。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "注意安全，稍后会合！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "维瑟就交给你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "拔剑吧，我将贯彻正义！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601820,
+   "comment": "前往王宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 601821,
+   "comment": "前往监牢",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 601822,
+   "comment": "前往监牢",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "……",
+   "role": "雷利尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这里的气味并不好闻，环境也很脏污…陛下对待他的囚犯毫无风度，真糟糕。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "你在这里，维瑟弗尼尔先生。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "是你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "很惊讶吗？不对，你这样的人，真会有惊讶之类的感情吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "在我双目失明的瞬间，多少还是感受到了一些。惊讶于陛下的昏庸，惊讶于这世间对谏言者当真如此不公平。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "这一次你又说了怎样的预言？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "那并不可称为预言，而该说是对王最后的劝诫。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "王的神智已为他痴迷之物所虏，我只是告诉他，如此下去，坎瑞亚必将亡国。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "他却不听你的，还将你刺瞎，丢在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "戴因喊我来帮忙。现在王宫里一片混乱，想必你已经预见了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "一切都符合我所见的。但对这种种必将发生的事，我唯有叹息…叹息世间的命运如此不可撼动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "给予一个人望见命运的能力，或许只会加速他心灵的衰亡。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "维瑟弗尼尔先生，请恕我冒昧，陛下对你抱有诸多猜忌，绝不是始于今日。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "拥有旁人不可及的智慧，遭到的忌惮与臆测自然也是旁人所不可及的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "陛下不愿你看见他不想看到的景象，就刺瞎你的眼睛，认为这样能阻止你预见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "他所做的事，确实有其意义。我一度彻底失去看见未来的力量，直到刚才…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "刚才？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "刚才，我似乎又能见到什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我们团结一心冲入王宫只为营救你，这会是坎瑞亚最动荡的一日，今夜发生什么都不奇怪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "你心中隐隐有着愤恨与期盼，期待着暴君陨落，渴望故事以此结局。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "但现在还并非结局，而是另一种场面、另一段传奇的开始。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "雷利尔，这世上多的是怀抱勇气与正义的人，但你并不属于其中。你愿意来见我，应该是为了自己吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "真有趣，那是匕首吗？到了这一刻，你还不愿握起用得最趁手的长枪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "凭你的能力，我确实相信你有可能恢复一点视力，但现在的你应该不想与我为敌。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "当然了。我们难道不是一边的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我们可以是一边的。我希望你诚实，维瑟弗尼尔先生，现在你是我全部的希望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "为了你与你爱人索琳蒂丝的未来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "王朝、国家、世界…都很庞大，可我首先关心我自己，请原谅。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我做不到放弃所爱之人来保全自己，但你能看到更广阔的未来，甚至看见一切难题的解法，所以，请你告诉我答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "命运中只存在对与错，符合与不符。命运从不问人们是否愿意放弃某些代价去获得所谓的幸福。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "这正是命运残酷的地方。它看不上你的牺牲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "不对！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "你明明一直在我耳边劝诫，告诉我要关注这世界的变化，告诉我更多力量才能保护我爱的东西！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "是你引导我看见灾难，又不愿教我躲避的办法。你到底想干什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "劝诫？在你耳边？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "…哈哈，哈哈哈，原来你也听得见。那个声音夺走了你的心，令你信服，叫你狂躁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "如此一来，你我确实没太大区别了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（维瑟弗尼尔脸上露出极为奇怪的笑容，似乎他在一瞬间发现了某个重大的秘密。他的神情随后变得极为疲惫。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "既然如此，我给你的劝诫是：你必坚持，笃信一切苦难都是通往未来的桥梁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "只要你还活着，你们的故事就不算走到结局。这是唯一与命运抗争的可能。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "除此以外，我无权干涉任何事。任你信与不信，我都言尽于此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "我会去验证这句话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "感谢你打开牢门。作为报答，我要告诉你另一个不容忽视的事态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（正在这时，王都各处传来了异常的能量波动。我们无从理解那意味着什么。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "如果我是你，我会选择去深秘院看看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "深秘院？…糟了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "维瑟弗尼尔",
+     "text": "雷利尔…我想我们很快就会再见面的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "雷利尔",
+     "text": "（维瑟弗尼尔还说了什么，我听不清。我甚至没有搀扶他走出牢门，我没有时间。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601840,
+   "comment": "赶往深秘院",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 601842,
+   "comment": "赶往深秘院",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 601823,
+   "comment": "赶往深秘院",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "（白板上有几句手写留言…）",
+   "role": "查看",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "（白板上有几句手写留言…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「抽空画了几幅小画，记录不同组别的人员配置。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「我觉得我的画技还不错，大家应该会喜欢这些吧？以前米卡也夸我还算有天赋来着。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "（看来，似乎是法尔伽写的？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "（在这几句话后面，又出现了另一种字体的留言，内容如下：）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「法尔伽团长的创意画作让同伴们有些感慨。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「我认真看过了，我想，那可能是因为作品本身新意十足，技术却稍显稚嫩。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「这也是没办法的事。法尔伽团长显然并未接受正规美术教育。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「应要求，接下来将由本人代为绘制几幅新画，作为给大家的纪念。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "「另，还请理解：法尔伽团长的手通常都在守护他人，能画出如此作品已经是与火花骑士可莉相处的成果了。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "查看",
+     "text": "（角落有留言人的署名：阿贝多。）",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 601843,
+   "comment": "赶往深秘院",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 601844,
+   "comment": "消灭魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "消灭"
+  },
+  {
+   "type": "move",
+   "amber_id": 601829,
+   "comment": "前往索琳蒂丝所在地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "怪物？这个时间为什么会出现在深秘院？！",
+   "role": "索琳蒂丝",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "怪物？这个时间为什么会出现在深秘院？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "咕…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "糟了，它们想冲进来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "不行，桌子坚持不了太久…武器，武器在哪？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "不对，上周检验之后实验器材更新了一批，武器还没配置到位…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "该死…有人吗！有没有人能救救我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "吼——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "索琳蒂丝",
+     "text": "别过来…不要过来，不要过来…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 601824,
+   "comment": "整理思绪",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "……",
+   "role": "奈芙尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "这就是猎月人的人生？哈…真是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "时代造就的怪物，终究也还是怪物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（观看他人的思绪久了会引起不适，比如我现在感受到的强烈的厌恶。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（坎瑞亚的故事，就好像许多人都撒了谎，每一个都小得微不足道，串在一起却是弥天大谎。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "呼…我也该回去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "奈芙尔",
+     "text": "（可悲又怎样？每个已毁灭的文明底下都有数不完的悲哀。这就是坎瑞亚的命运。）",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

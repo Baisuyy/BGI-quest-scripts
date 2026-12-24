@@ -1,0 +1,3368 @@
+{
+ "total_quests": 55,
+ "total_acts": 246,
+ "total_steps": 3791,
+ "class_distribution": {
+  "move": 1908,
+  "talk": 1528,
+  "fight": 219,
+  "collect": 56,
+  "puzzle": 33,
+  "wait": 47
+ },
+ "acts": [
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 1,
+   "act_title": "流浪者的足迹",
+   "sid": "aq1001-1",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 5
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 2,
+   "act_title": "鸟瞰风物",
+   "sid": "aq1001-2",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 3,
+   "act_title": "异常的权柄",
+   "sid": "aq1001-3",
+   "nodes": 8,
+   "holds": 3,
+   "classes": {
+    "talk": 1,
+    "move": 4,
+    "fight": 3
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 4,
+   "act_title": "林间相会",
+   "sid": "aq1001-4",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 5,
+   "act_title": "随风而来的骑士",
+   "sid": "aq1001-5",
+   "nodes": 5,
+   "holds": 1,
+   "classes": {
+    "move": 3,
+    "talk": 1,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 6,
+   "act_title": "与轻风同行",
+   "sid": "aq1001-6",
+   "nodes": 4,
+   "holds": 2,
+   "classes": {
+    "fight": 2,
+    "talk": 1,
+    "move": 1
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 7,
+   "act_title": "自由之都",
+   "sid": "aq1001-7",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "talk": 2,
+    "move": 3
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 8,
+   "act_title": "龙灾",
+   "sid": "aq1001-8",
+   "nodes": 4,
+   "holds": 1,
+   "classes": {
+    "move": 2,
+    "fight": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 9,
+   "act_title": "西风骑士团",
+   "sid": "aq1001-9",
+   "nodes": 3,
+   "holds": 0,
+   "classes": {
+    "move": 2,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 10,
+   "act_title": "昔日的风",
+   "sid": "aq1001-10",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 11,
+   "act_title": "骑士的现场教习",
+   "sid": "aq1001-11",
+   "nodes": 8,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 12,
+   "act_title": "书页里的电火花",
+   "sid": "aq1001-12",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "捕风的异乡人",
+   "quest_id": 1001,
+   "act": 13,
+   "act_title": "(test)一阶段结束",
+   "sid": "aq1001-13",
+   "nodes": 1,
+   "holds": 0,
+   "classes": {
+    "talk": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 1,
+   "act_title": "阴影下的蒙德",
+   "sid": "aq1002-1",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 2,
+   "act_title": "不期而遇",
+   "sid": "aq1002-2",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "move": 11,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 3,
+   "act_title": "那个绿色的家伙",
+   "sid": "aq1002-3",
+   "nodes": 3,
+   "holds": 0,
+   "classes": {
+    "move": 2,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 4,
+   "act_title": "听凭风引",
+   "sid": "aq1002-4",
+   "nodes": 4,
+   "holds": 1,
+   "classes": {
+    "move": 1,
+    "talk": 2,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 5,
+   "act_title": "温迪的计划",
+   "sid": "aq1002-5",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 6,
+   "act_title": "温迪的新计划",
+   "sid": "aq1002-6",
+   "nodes": 4,
+   "holds": 0,
+   "classes": {
+    "talk": 2,
+    "move": 1,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 7,
+   "act_title": "逃亡",
+   "sid": "aq1002-7",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 8,
+   "act_title": "幕后谈话",
+   "sid": "aq1002-8",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 9,
+   "act_title": "追逐暗影",
+   "sid": "aq1002-9",
+   "nodes": 61,
+   "holds": 12,
+   "classes": {
+    "move": 28,
+    "talk": 20,
+    "fight": 12,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 10,
+   "act_title": "至宝的现状",
+   "sid": "aq1002-10",
+   "nodes": 4,
+   "holds": 0,
+   "classes": {
+    "move": 1,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 11,
+   "act_title": "遗落之泪",
+   "sid": "aq1002-11",
+   "nodes": 4,
+   "holds": 1,
+   "classes": {
+    "move": 2,
+    "fight": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 12,
+   "act_title": "藏匿之泪",
+   "sid": "aq1002-12",
+   "nodes": 5,
+   "holds": 1,
+   "classes": {
+    "move": 3,
+    "fight": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 13,
+   "act_title": "被夺之泪",
+   "sid": "aq1002-13",
+   "nodes": 2,
+   "holds": 0,
+   "classes": {
+    "move": 2
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 14,
+   "act_title": "澄净之泪",
+   "sid": "aq1002-14",
+   "nodes": 4,
+   "holds": 0,
+   "classes": {
+    "move": 1,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "为了没有眼泪的明天",
+   "quest_id": 1002,
+   "act": 15,
+   "act_title": "与巨龙重逢",
+   "sid": "aq1002-15",
+   "nodes": 4,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 1,
+   "act_title": "深渊法师",
+   "sid": "aq1003-1",
+   "nodes": 4,
+   "holds": 1,
+   "classes": {
+    "move": 1,
+    "talk": 2,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 2,
+   "act_title": "障壁",
+   "sid": "aq1003-2",
+   "nodes": 5,
+   "holds": 1,
+   "classes": {
+    "talk": 3,
+    "fight": 1,
+    "move": 1
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 3,
+   "act_title": "无人之家",
+   "sid": "aq1003-3",
+   "nodes": 10,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 4,
+   "act_title": "导光仪式",
+   "sid": "aq1003-4",
+   "nodes": 7,
+   "holds": 4,
+   "classes": {
+    "puzzle": 4,
+    "talk": 1,
+    "move": 2
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 5,
+   "act_title": "在终曲之前",
+   "sid": "aq1003-5",
+   "nodes": 2,
+   "holds": 1,
+   "classes": {
+    "puzzle": 1,
+    "move": 1
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 6,
+   "act_title": "为了青色的身影",
+   "sid": "aq1003-6",
+   "nodes": 3,
+   "holds": 3,
+   "classes": {
+    "puzzle": 1,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 7,
+   "act_title": "尾声，风停之后",
+   "sid": "aq1003-7",
+   "nodes": 10,
+   "holds": 1,
+   "classes": {
+    "talk": 7,
+    "move": 2,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "巨龙与自由之歌",
+   "quest_id": 1003,
+   "act": 8,
+   "act_title": "尾声的尾声",
+   "sid": "aq1003-8",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "悖理",
+   "quest_id": 1004,
+   "act": 1,
+   "act_title": "第一及第二罪行",
+   "sid": "aq1004-1",
+   "nodes": 21,
+   "holds": 0,
+   "classes": {
+    "move": 14,
+    "talk": 7
+   }
+  },
+  {
+   "quest": "悖理",
+   "quest_id": 1004,
+   "act": 2,
+   "act_title": "众生的渴求",
+   "sid": "aq1004-2",
+   "nodes": 29,
+   "holds": 3,
+   "classes": {
+    "talk": 12,
+    "move": 14,
+    "fight": 3
+   }
+  },
+  {
+   "quest": "悖理",
+   "quest_id": 1004,
+   "act": 3,
+   "act_title": "园丁",
+   "sid": "aq1004-3",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "move": 11,
+    "talk": 7
+   }
+  },
+  {
+   "quest": "浮世浮生千岩间",
+   "quest_id": 1101,
+   "act": 1,
+   "act_title": "请仙",
+   "sid": "aq1101-1",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 9
+   }
+  },
+  {
+   "quest": "浮世浮生千岩间",
+   "quest_id": 1101,
+   "act": 2,
+   "act_title": "惊变",
+   "sid": "aq1101-2",
+   "nodes": 4,
+   "holds": 1,
+   "classes": {
+    "move": 1,
+    "talk": 2,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "浮世浮生千岩间",
+   "quest_id": 1101,
+   "act": 3,
+   "act_title": "望舒",
+   "sid": "aq1101-3",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 8
+   }
+  },
+  {
+   "quest": "浮世浮生千岩间",
+   "quest_id": 1101,
+   "act": 4,
+   "act_title": "叠山",
+   "sid": "aq1101-4",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "浮世浮生千岩间",
+   "quest_id": 1101,
+   "act": 5,
+   "act_title": "留云",
+   "sid": "aq1101-5",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "wait": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "浮世浮生千岩间",
+   "quest_id": 1101,
+   "act": 6,
+   "act_title": "返尘",
+   "sid": "aq1101-6",
+   "nodes": 1,
+   "holds": 0,
+   "classes": {
+    "move": 1
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 1,
+   "act_title": "往生",
+   "sid": "aq1102-1",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 2,
+   "act_title": "指月",
+   "sid": "aq1102-2",
+   "nodes": 16,
+   "holds": 3,
+   "classes": {
+    "move": 8,
+    "fight": 3,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 3,
+   "act_title": "传香",
+   "sid": "aq1102-3",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 8
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 4,
+   "act_title": "壶天",
+   "sid": "aq1102-4",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "talk": 3,
+    "move": 1,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 5,
+   "act_title": "市井",
+   "sid": "aq1102-5",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 10,
+    "collect": 3
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 6,
+   "act_title": "归终",
+   "sid": "aq1102-6",
+   "nodes": 13,
+   "holds": 1,
+   "classes": {
+    "move": 5,
+    "talk": 6,
+    "collect": 1,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "辞行久远之躯",
+   "quest_id": 1102,
+   "act": 7,
+   "act_title": "邀约",
+   "sid": "aq1102-7",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "迫近的客星",
+   "quest_id": 1103,
+   "act": 1,
+   "act_title": "浮城",
+   "sid": "aq1103-1",
+   "nodes": 7,
+   "holds": 2,
+   "classes": {
+    "move": 3,
+    "puzzle": 1,
+    "fight": 1,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "迫近的客星",
+   "quest_id": 1103,
+   "act": 2,
+   "act_title": "玑衡",
+   "sid": "aq1103-2",
+   "nodes": 13,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "迫近的客星",
+   "quest_id": 1103,
+   "act": 3,
+   "act_title": "孤芳",
+   "sid": "aq1103-3",
+   "nodes": 8,
+   "holds": 1,
+   "classes": {
+    "move": 4,
+    "talk": 3,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "迫近的客星",
+   "quest_id": 1103,
+   "act": 4,
+   "act_title": "离心",
+   "sid": "aq1103-4",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "迫近的客星",
+   "quest_id": 1103,
+   "act": 5,
+   "act_title": "回天",
+   "sid": "aq1103-5",
+   "nodes": 3,
+   "holds": 0,
+   "classes": {
+    "talk": 1,
+    "move": 2
+   }
+  },
+  {
+   "quest": "迫近的客星",
+   "quest_id": 1103,
+   "act": 6,
+   "act_title": "送仙",
+   "sid": "aq1103-6",
+   "nodes": 17,
+   "holds": 0,
+   "classes": {
+    "talk": 10,
+    "move": 7
+   }
+  },
+  {
+   "quest": "我们终将重逢",
+   "quest_id": 1104,
+   "act": 1,
+   "act_title": "非自愿的祭献",
+   "sid": "aq1104-1",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "我们终将重逢",
+   "quest_id": 1104,
+   "act": 2,
+   "act_title": "无信者的使徒",
+   "sid": "aq1104-2",
+   "nodes": 9,
+   "holds": 1,
+   "classes": {
+    "talk": 5,
+    "move": 3,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "我们终将重逢",
+   "quest_id": 1104,
+   "act": 3,
+   "act_title": "不荣誉的试炼",
+   "sid": "aq1104-3",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "move": 6,
+    "talk": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "我们终将重逢",
+   "quest_id": 1104,
+   "act": 4,
+   "act_title": "有隔阂的魂灵",
+   "sid": "aq1104-4",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "talk": 4,
+    "move": 6,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "振袖秋风问红叶",
+   "quest_id": 1201,
+   "act": 1,
+   "act_title": "冲破雷暴之法",
+   "sid": "aq1201-1",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "振袖秋风问红叶",
+   "quest_id": 1201,
+   "act": 2,
+   "act_title": "南十字武斗会",
+   "sid": "aq1201-2",
+   "nodes": 13,
+   "holds": 1,
+   "classes": {
+    "move": 7,
+    "talk": 5,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "振袖秋风问红叶",
+   "quest_id": 1201,
+   "act": 3,
+   "act_title": "一路随风",
+   "sid": "aq1201-3",
+   "nodes": 12,
+   "holds": 2,
+   "classes": {
+    "move": 7,
+    "talk": 3,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 1,
+   "act_title": "起航之日",
+   "sid": "aq1202-1",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 2,
+   "act_title": "异乡人的忏悔录",
+   "sid": "aq1202-2",
+   "nodes": 17,
+   "holds": 0,
+   "classes": {
+    "move": 7,
+    "talk": 10
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 3,
+   "act_title": "离岛逃离计划",
+   "sid": "aq1202-3",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 7,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 4,
+   "act_title": "三个心愿",
+   "sid": "aq1202-4",
+   "nodes": 4,
+   "holds": 0,
+   "classes": {
+    "move": 4
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 5,
+   "act_title": "无意义的等待的意义",
+   "sid": "aq1202-5",
+   "nodes": 8,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 6,
+   "act_title": "愿仁义之人被仁义以待",
+   "sid": "aq1202-6",
+   "nodes": 7,
+   "holds": 1,
+   "classes": {
+    "move": 2,
+    "talk": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 7,
+   "act_title": "剑道家的道路铺满剑道梦的碎片",
+   "sid": "aq1202-7",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "不动鸣神，恒常乐土",
+   "quest_id": 1202,
+   "act": 8,
+   "act_title": "于狱中绽放之花",
+   "sid": "aq1202-8",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "无念无想，泡影断灭",
+   "quest_id": 1203,
+   "act": 1,
+   "act_title": "在审判的雷鸣声中",
+   "sid": "aq1203-1",
+   "nodes": 6,
+   "holds": 1,
+   "classes": {
+    "move": 4,
+    "fight": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "无念无想，泡影断灭",
+   "quest_id": 1203,
+   "act": 2,
+   "act_title": "以反抗之人的名义",
+   "sid": "aq1203-2",
+   "nodes": 30,
+   "holds": 6,
+   "classes": {
+    "move": 10,
+    "talk": 11,
+    "collect": 3,
+    "fight": 6
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 1,
+   "act_title": "剑与鱼与反抗者",
+   "sid": "aq1204-1",
+   "nodes": 16,
+   "holds": 2,
+   "classes": {
+    "move": 6,
+    "talk": 8,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 2,
+   "act_title": "渴求神明注视之人",
+   "sid": "aq1204-2",
+   "nodes": 8,
+   "holds": 1,
+   "classes": {
+    "move": 5,
+    "talk": 2,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 3,
+   "act_title": "邪眼",
+   "sid": "aq1204-3",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "talk": 2,
+    "move": 3
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 4,
+   "act_title": "眷属的践行",
+   "sid": "aq1204-4",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "talk": 3,
+    "move": 6
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 5,
+   "act_title": "定罪公文",
+   "sid": "aq1204-5",
+   "nodes": 13,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 6,
+   "act_title": "愚忠与愚勇",
+   "sid": "aq1204-6",
+   "nodes": 6,
+   "holds": 1,
+   "classes": {
+    "move": 4,
+    "fight": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 7,
+   "act_title": "御前决斗",
+   "sid": "aq1204-7",
+   "nodes": 4,
+   "holds": 1,
+   "classes": {
+    "move": 2,
+    "talk": 1,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 8,
+   "act_title": "千手百眼",
+   "sid": "aq1204-8",
+   "nodes": 9,
+   "holds": 2,
+   "classes": {
+    "move": 4,
+    "talk": 3,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 9,
+   "act_title": "愿望",
+   "sid": "aq1204-9",
+   "nodes": 2,
+   "holds": 0,
+   "classes": {
+    "move": 1,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "千手百眼，天下人间",
+   "quest_id": 1204,
+   "act": 10,
+   "act_title": "第 10 幕",
+   "sid": "aq1204-10",
+   "nodes": 1,
+   "holds": 0,
+   "classes": {
+    "talk": 1
+   }
+  },
+  {
+   "quest": "风起鹤归",
+   "quest_id": 1205,
+   "act": 1,
+   "act_title": "琼台玉阁",
+   "sid": "aq1205-1",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "风起鹤归",
+   "quest_id": 1205,
+   "act": 2,
+   "act_title": "鸣海栖霞",
+   "sid": "aq1205-2",
+   "nodes": 34,
+   "holds": 2,
+   "classes": {
+    "move": 11,
+    "talk": 19,
+    "puzzle": 2,
+    "wait": 2
+   }
+  },
+  {
+   "quest": "风起鹤归",
+   "quest_id": 1205,
+   "act": 3,
+   "act_title": "往事如尘",
+   "sid": "aq1205-3",
+   "nodes": 21,
+   "holds": 0,
+   "classes": {
+    "talk": 11,
+    "move": 10
+   }
+  },
+  {
+   "quest": "风起鹤归",
+   "quest_id": 1205,
+   "act": 4,
+   "act_title": "此心安处",
+   "sid": "aq1205-4",
+   "nodes": 11,
+   "holds": 2,
+   "classes": {
+    "talk": 8,
+    "fight": 2,
+    "move": 1
+   }
+  },
+  {
+   "quest": "风起鹤归",
+   "quest_id": 1205,
+   "act": 5,
+   "act_title": "第 5 幕",
+   "sid": "aq1205-5",
+   "nodes": 1,
+   "holds": 0,
+   "classes": {
+    "talk": 1
+   }
+  },
+  {
+   "quest": "回响渊底的安魂曲",
+   "quest_id": 1206,
+   "act": 1,
+   "act_title": "渊底不期的再会",
+   "sid": "aq1206-1",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "talk": 1,
+    "move": 5
+   }
+  },
+  {
+   "quest": "回响渊底的安魂曲",
+   "quest_id": 1206,
+   "act": 2,
+   "act_title": "被守护者的灵柩",
+   "sid": "aq1206-2",
+   "nodes": 16,
+   "holds": 3,
+   "classes": {
+    "move": 9,
+    "fight": 3,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "回响渊底的安魂曲",
+   "quest_id": 1206,
+   "act": 3,
+   "act_title": "因提瓦特的记忆",
+   "sid": "aq1206-3",
+   "nodes": 12,
+   "holds": 1,
+   "classes": {
+    "move": 9,
+    "talk": 2,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "回响渊底的安魂曲",
+   "quest_id": 1206,
+   "act": 4,
+   "act_title": "黑蛇骑士的荣光",
+   "sid": "aq1206-4",
+   "nodes": 10,
+   "holds": 5,
+   "classes": {
+    "move": 3,
+    "fight": 1,
+    "talk": 2,
+    "puzzle": 4
+   }
+  },
+  {
+   "quest": "危途疑踪",
+   "quest_id": 1207,
+   "act": 1,
+   "act_title": "意外之客",
+   "sid": "aq1207-1",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "危途疑踪",
+   "quest_id": 1207,
+   "act": 2,
+   "act_title": "岩下迷境",
+   "sid": "aq1207-2",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "危途疑踪",
+   "quest_id": 1207,
+   "act": 3,
+   "act_title": "危机四伏",
+   "sid": "aq1207-3",
+   "nodes": 27,
+   "holds": 0,
+   "classes": {
+    "move": 13,
+    "talk": 13,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "危途疑踪",
+   "quest_id": 1207,
+   "act": 4,
+   "act_title": "穷途末路",
+   "sid": "aq1207-4",
+   "nodes": 25,
+   "holds": 3,
+   "classes": {
+    "talk": 12,
+    "move": 10,
+    "fight": 3
+   }
+  },
+  {
+   "quest": "危途疑踪",
+   "quest_id": 1207,
+   "act": 5,
+   "act_title": "绝处逢生",
+   "sid": "aq1207-5",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "talk": 4,
+    "move": 2
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 1,
+   "act_title": "林中遇变",
+   "sid": "aq1301-1",
+   "nodes": 8,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 2,
+   "act_title": "疗养观察",
+   "sid": "aq1301-2",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "move": 8,
+    "puzzle": 1,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 3,
+   "act_title": "痼疾",
+   "sid": "aq1301-3",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "talk": 5,
+    "move": 6,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 4,
+   "act_title": "缄默的求知者",
+   "sid": "aq1301-4",
+   "nodes": 18,
+   "holds": 1,
+   "classes": {
+    "move": 12,
+    "fight": 1,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 5,
+   "act_title": "智慧之神的踪影",
+   "sid": "aq1301-5",
+   "nodes": 19,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 10
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 6,
+   "act_title": "失物匿于繁华",
+   "sid": "aq1301-6",
+   "nodes": 15,
+   "holds": 0,
+   "classes": {
+    "move": 7,
+    "talk": 8
+   }
+  },
+  {
+   "quest": "穿越烟帷与暗林",
+   "quest_id": 1301,
+   "act": 7,
+   "act_title": "近在咫尺的目标",
+   "sid": "aq1301-7",
+   "nodes": 14,
+   "holds": 2,
+   "classes": {
+    "move": 6,
+    "fight": 2,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 1,
+   "act_title": "终将到来的花神诞祭",
+   "sid": "aq1302-1",
+   "nodes": 22,
+   "holds": 0,
+   "classes": {
+    "move": 12,
+    "talk": 10
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 2,
+   "act_title": "已然来临的花神诞祭",
+   "sid": "aq1302-2",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 6
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 3,
+   "act_title": "流转存续的花神诞祭",
+   "sid": "aq1302-3",
+   "nodes": 16,
+   "holds": 0,
+   "classes": {
+    "talk": 13,
+    "move": 3
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 4,
+   "act_title": "轮回意志的花神诞祭",
+   "sid": "aq1302-4",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "talk": 5
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 5,
+   "act_title": "因果命运的花神诞祭",
+   "sid": "aq1302-5",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "talk": 4,
+    "move": 1
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 6,
+   "act_title": "空幻回响的花神诞祭",
+   "sid": "aq1302-6",
+   "nodes": 10,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 2
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明",
+   "quest_id": 1302,
+   "act": 7,
+   "act_title": "终将结束的花神诞祭",
+   "sid": "aq1302-7",
+   "nodes": 13,
+   "holds": 1,
+   "classes": {
+    "talk": 8,
+    "move": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "迷梦与空幻与欺骗",
+   "quest_id": 1303,
+   "act": 1,
+   "act_title": "如凯旋的英雄一般",
+   "sid": "aq1303-1",
+   "nodes": 17,
+   "holds": 0,
+   "classes": {
+    "talk": 6,
+    "collect": 3,
+    "move": 7,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "迷梦与空幻与欺骗",
+   "quest_id": 1303,
+   "act": 2,
+   "act_title": "来自某位「神明」的凝视",
+   "sid": "aq1303-2",
+   "nodes": 7,
+   "holds": 1,
+   "classes": {
+    "move": 4,
+    "fight": 1,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "迷梦与空幻与欺骗",
+   "quest_id": 1303,
+   "act": 3,
+   "act_title": "剑拔弩张四人众",
+   "sid": "aq1303-3",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "move": 5,
+    "talk": 5,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "赤土之王与三朝圣者",
+   "quest_id": 1304,
+   "act": 1,
+   "act_title": "失踪的守村人",
+   "sid": "aq1304-1",
+   "nodes": 21,
+   "holds": 1,
+   "classes": {
+    "talk": 12,
+    "move": 8,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "赤土之王与三朝圣者",
+   "quest_id": 1304,
+   "act": 2,
+   "act_title": "魔鳞病医院的哭声",
+   "sid": "aq1304-2",
+   "nodes": 19,
+   "holds": 4,
+   "classes": {
+    "move": 7,
+    "fight": 1,
+    "talk": 7,
+    "puzzle": 3,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "赤土之王与三朝圣者",
+   "quest_id": 1304,
+   "act": 3,
+   "act_title": "热沙中的秘密",
+   "sid": "aq1304-3",
+   "nodes": 16,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 8
+   }
+  },
+  {
+   "quest": "虚空鼓动，劫火高扬",
+   "quest_id": 1305,
+   "act": 1,
+   "act_title": "行于黎明前夜幕里",
+   "sid": "aq1305-1",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "move": 7,
+    "talk": 7
+   }
+  },
+  {
+   "quest": "虚空鼓动，劫火高扬",
+   "quest_id": 1305,
+   "act": 2,
+   "act_title": "如临神之畔",
+   "sid": "aq1305-2",
+   "nodes": 16,
+   "holds": 2,
+   "classes": {
+    "move": 8,
+    "talk": 6,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "虚空鼓动，劫火高扬",
+   "quest_id": 1305,
+   "act": 3,
+   "act_title": "识藏日",
+   "sid": "aq1305-3",
+   "nodes": 34,
+   "holds": 0,
+   "classes": {
+    "move": 18,
+    "talk": 16
+   }
+  },
+  {
+   "quest": "虚空鼓动，劫火高扬",
+   "quest_id": 1305,
+   "act": 4,
+   "act_title": "意识之舟所至之处",
+   "sid": "aq1305-4",
+   "nodes": 19,
+   "holds": 2,
+   "classes": {
+    "move": 9,
+    "talk": 8,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "虚空鼓动，劫火高扬",
+   "quest_id": 1305,
+   "act": 5,
+   "act_title": "请饮下祝胜之酒",
+   "sid": "aq1305-5",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "talk": 12,
+    "move": 6
+   }
+  },
+  {
+   "quest": "千朵玫瑰带来的黎明·尾声",
+   "quest_id": 1306,
+   "act": 1,
+   "act_title": "黎明",
+   "sid": "aq1306-1",
+   "nodes": 2,
+   "holds": 0,
+   "classes": {
+    "talk": 2
+   }
+  },
+  {
+   "quest": "倾落伽蓝",
+   "quest_id": 1307,
+   "act": 1,
+   "act_title": "夜中飞鸟坠于三段",
+   "sid": "aq1307-1",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "move": 14,
+    "talk": 10
+   }
+  },
+  {
+   "quest": "倾落伽蓝",
+   "quest_id": 1307,
+   "act": 2,
+   "act_title": "乱世轮舞",
+   "sid": "aq1307-2",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "talk": 4,
+    "move": 2
+   }
+  },
+  {
+   "quest": "倾落伽蓝",
+   "quest_id": 1307,
+   "act": 3,
+   "act_title": "幕切——倾奇之末",
+   "sid": "aq1307-3",
+   "nodes": 25,
+   "holds": 4,
+   "classes": {
+    "move": 12,
+    "talk": 9,
+    "puzzle": 1,
+    "fight": 3
+   }
+  },
+  {
+   "quest": "倾落伽蓝",
+   "quest_id": 1307,
+   "act": 4,
+   "act_title": "如朝露一般",
+   "sid": "aq1307-4",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "talk": 3,
+    "move": 2
+   }
+  },
+  {
+   "quest": "卡利贝尔",
+   "quest_id": 1308,
+   "act": 1,
+   "act_title": "如命运般的相逢",
+   "sid": "aq1308-1",
+   "nodes": 15,
+   "holds": 1,
+   "classes": {
+    "talk": 5,
+    "move": 9,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "卡利贝尔",
+   "quest_id": 1308,
+   "act": 2,
+   "act_title": "嘲弄命运的资格",
+   "sid": "aq1308-2",
+   "nodes": 32,
+   "holds": 2,
+   "classes": {
+    "move": 23,
+    "talk": 7,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "卡利贝尔",
+   "quest_id": 1308,
+   "act": 3,
+   "act_title": "命运尽头的垂泪者",
+   "sid": "aq1308-3",
+   "nodes": 18,
+   "holds": 3,
+   "classes": {
+    "move": 10,
+    "fight": 3,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "卡利贝尔",
+   "quest_id": 1308,
+   "act": 4,
+   "act_title": "既已写下的命运",
+   "sid": "aq1308-4",
+   "nodes": 20,
+   "holds": 0,
+   "classes": {
+    "move": 17,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "白露与黑潮的序诗",
+   "quest_id": 1401,
+   "act": 1,
+   "act_title": "独舞者的序幕",
+   "sid": "aq1401-1",
+   "nodes": 29,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 16,
+    "collect": 3
+   }
+  },
+  {
+   "quest": "白露与黑潮的序诗",
+   "quest_id": 1401,
+   "act": 2,
+   "act_title": "细雨眷恋之城",
+   "sid": "aq1401-2",
+   "nodes": 13,
+   "holds": 1,
+   "classes": {
+    "move": 9,
+    "fight": 1,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "白露与黑潮的序诗",
+   "quest_id": 1401,
+   "act": 3,
+   "act_title": "聚光灯下谎言成影",
+   "sid": "aq1401-3",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "talk": 13,
+    "move": 11
+   }
+  },
+  {
+   "quest": "仿若无因飘落的轻雨",
+   "quest_id": 1402,
+   "act": 1,
+   "act_title": "如同昔日的微茫月明",
+   "sid": "aq1402-1",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "仿若无因飘落的轻雨",
+   "quest_id": 1402,
+   "act": 2,
+   "act_title": "真相流逝于雨后",
+   "sid": "aq1402-2",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "仿若无因飘落的轻雨",
+   "quest_id": 1402,
+   "act": 3,
+   "act_title": "当一切回归于水",
+   "sid": "aq1402-3",
+   "nodes": 23,
+   "holds": 0,
+   "classes": {
+    "move": 12,
+    "talk": 11
+   }
+  },
+  {
+   "quest": "向深水中的晨星",
+   "quest_id": 1403,
+   "act": 1,
+   "act_title": "锋芒难掩的茶会",
+   "sid": "aq1403-1",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "向深水中的晨星",
+   "quest_id": 1403,
+   "act": 2,
+   "act_title": "梅洛彼得堡",
+   "sid": "aq1403-2",
+   "nodes": 20,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "wait": 1,
+    "talk": 8,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "向深水中的晨星",
+   "quest_id": 1403,
+   "act": 3,
+   "act_title": "匿于日常之禁忌",
+   "sid": "aq1403-3",
+   "nodes": 64,
+   "holds": 0,
+   "classes": {
+    "talk": 40,
+    "move": 22,
+    "collect": 2
+   }
+  },
+  {
+   "quest": "向深水中的晨星",
+   "quest_id": 1403,
+   "act": 4,
+   "act_title": "深海的迷路者",
+   "sid": "aq1403-4",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 6
+   }
+  },
+  {
+   "quest": "谕示胎动的终焉之刻",
+   "quest_id": 1404,
+   "act": 1,
+   "act_title": "探入水底迷雾",
+   "sid": "aq1404-1",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "talk": 2,
+    "move": 6,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "谕示胎动的终焉之刻",
+   "quest_id": 1404,
+   "act": 2,
+   "act_title": "真相隐于影中",
+   "sid": "aq1404-2",
+   "nodes": 20,
+   "holds": 0,
+   "classes": {
+    "move": 12,
+    "talk": 8
+   }
+  },
+  {
+   "quest": "谕示胎动的终焉之刻",
+   "quest_id": 1404,
+   "act": 3,
+   "act_title": "守秘者与禁区",
+   "sid": "aq1404-3",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "谕示胎动的终焉之刻",
+   "quest_id": 1404,
+   "act": 4,
+   "act_title": "灾厄的脚步",
+   "sid": "aq1404-4",
+   "nodes": 15,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "谕示胎动的终焉之刻",
+   "quest_id": 1404,
+   "act": 5,
+   "act_title": "片刻安宁",
+   "sid": "aq1404-5",
+   "nodes": 6,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "罪人舞步旋",
+   "quest_id": 1405,
+   "act": 1,
+   "act_title": "怒涛之灾",
+   "sid": "aq1405-1",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "罪人舞步旋",
+   "quest_id": 1405,
+   "act": 2,
+   "act_title": "相见亦是离别",
+   "sid": "aq1405-2",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "罪人舞步旋",
+   "quest_id": 1405,
+   "act": 3,
+   "act_title": "狩猎者，预见者",
+   "sid": "aq1405-3",
+   "nodes": 13,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "罪人舞步旋",
+   "quest_id": 1405,
+   "act": 4,
+   "act_title": "审判日",
+   "sid": "aq1405-4",
+   "nodes": 10,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 5,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "罪人舞步旋",
+   "quest_id": 1405,
+   "act": 5,
+   "act_title": "黑潮与白露的歌剧",
+   "sid": "aq1405-5",
+   "nodes": 25,
+   "holds": 1,
+   "classes": {
+    "move": 10,
+    "talk": 14,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "罪人舞步旋",
+   "quest_id": 1405,
+   "act": 6,
+   "act_title": "终幕礼",
+   "sid": "aq1405-6",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "talk": 7,
+    "move": 5
+   }
+  },
+  {
+   "quest": "睡前故事",
+   "quest_id": 1406,
+   "act": 1,
+   "act_title": "积存已久的委托",
+   "sid": "aq1406-1",
+   "nodes": 7,
+   "holds": 1,
+   "classes": {
+    "move": 3,
+    "talk": 3,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "睡前故事",
+   "quest_id": 1406,
+   "act": 2,
+   "act_title": "不应存在的记忆",
+   "sid": "aq1406-2",
+   "nodes": 9,
+   "holds": 1,
+   "classes": {
+    "move": 4,
+    "talk": 3,
+    "wait": 1,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "睡前故事",
+   "quest_id": 1406,
+   "act": 3,
+   "act_title": "以世界之格的诉说",
+   "sid": "aq1406-3",
+   "nodes": 15,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "荣花与炎日之途",
+   "quest_id": 1500,
+   "act": 1,
+   "act_title": "纳塔！新的旅程",
+   "sid": "aq1500-1",
+   "nodes": 20,
+   "holds": 1,
+   "classes": {
+    "move": 10,
+    "talk": 9,
+    "puzzle": 1
+   }
+  },
+  {
+   "quest": "荣花与炎日之途",
+   "quest_id": 1500,
+   "act": 2,
+   "act_title": "归火圣夜巡礼",
+   "sid": "aq1500-2",
+   "nodes": 21,
+   "holds": 0,
+   "classes": {
+    "talk": 14,
+    "wait": 1,
+    "move": 3,
+    "collect": 3
+   }
+  },
+  {
+   "quest": "荣花与炎日之途",
+   "quest_id": 1500,
+   "act": 3,
+   "act_title": "温泉之乡",
+   "sid": "aq1500-3",
+   "nodes": 18,
+   "holds": 2,
+   "classes": {
+    "move": 5,
+    "talk": 11,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "黑石湮落白石下",
+   "quest_id": 1501,
+   "act": 1,
+   "act_title": "抉择",
+   "sid": "aq1501-1",
+   "nodes": 10,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "黑石湮落白石下",
+   "quest_id": 1501,
+   "act": 2,
+   "act_title": "古名寻回之旅",
+   "sid": "aq1501-2",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 4,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "黑石湮落白石下",
+   "quest_id": 1501,
+   "act": 3,
+   "act_title": "生命的回响",
+   "sid": "aq1501-3",
+   "nodes": 7,
+   "holds": 0,
+   "classes": {
+    "talk": 6,
+    "move": 1
+   }
+  },
+  {
+   "quest": "黑石湮落白石下",
+   "quest_id": 1501,
+   "act": 4,
+   "act_title": "坠入永夜",
+   "sid": "aq1501-4",
+   "nodes": 15,
+   "holds": 2,
+   "classes": {
+    "move": 8,
+    "talk": 5,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "黑石湮落白石下",
+   "quest_id": 1501,
+   "act": 5,
+   "act_title": "过去与未来",
+   "sid": "aq1501-5",
+   "nodes": 8,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "镜与谜烟的彼方",
+   "quest_id": 1502,
+   "act": 1,
+   "act_title": "皆为崇高之名",
+   "sid": "aq1502-1",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "镜与谜烟的彼方",
+   "quest_id": 1502,
+   "act": 2,
+   "act_title": "向着迷烟飘往之处",
+   "sid": "aq1502-2",
+   "nodes": 19,
+   "holds": 1,
+   "classes": {
+    "move": 14,
+    "talk": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "镜与谜烟的彼方",
+   "quest_id": 1502,
+   "act": 3,
+   "act_title": "摇曳灯火一分为二",
+   "sid": "aq1502-3",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "wait": 1,
+    "talk": 13,
+    "move": 10
+   }
+  },
+  {
+   "quest": "命定将焚的虹光",
+   "quest_id": 1503,
+   "act": 1,
+   "act_title": "秘源之下",
+   "sid": "aq1503-1",
+   "nodes": 13,
+   "holds": 3,
+   "classes": {
+    "talk": 4,
+    "move": 6,
+    "fight": 1,
+    "puzzle": 2
+   }
+  },
+  {
+   "quest": "命定将焚的虹光",
+   "quest_id": 1503,
+   "act": 2,
+   "act_title": "共睹那日之将落",
+   "sid": "aq1503-2",
+   "nodes": 9,
+   "holds": 0,
+   "classes": {
+    "move": 4,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "命定将焚的虹光",
+   "quest_id": 1503,
+   "act": 3,
+   "act_title": "席卷而来的暗潮",
+   "sid": "aq1503-3",
+   "nodes": 44,
+   "holds": 9,
+   "classes": {
+    "fight": 9,
+    "talk": 9,
+    "move": 24,
+    "collect": 2
+   }
+  },
+  {
+   "quest": "命定将焚的虹光",
+   "quest_id": 1503,
+   "act": 4,
+   "act_title": "绝望高悬天之上",
+   "sid": "aq1503-4",
+   "nodes": 55,
+   "holds": 12,
+   "classes": {
+    "move": 32,
+    "fight": 12,
+    "talk": 11
+   }
+  },
+  {
+   "quest": "命定将焚的虹光",
+   "quest_id": 1503,
+   "act": 5,
+   "act_title": "我们不会孤军奋战",
+   "sid": "aq1503-5",
+   "nodes": 12,
+   "holds": 3,
+   "classes": {
+    "move": 8,
+    "fight": 3,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "命定将焚的虹光",
+   "quest_id": 1503,
+   "act": 6,
+   "act_title": "名为「命运」的燃料",
+   "sid": "aq1503-6",
+   "nodes": 19,
+   "holds": 0,
+   "classes": {
+    "talk": 11,
+    "move": 7,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "炽烈的还魂诗",
+   "quest_id": 1504,
+   "act": 1,
+   "act_title": "地中残景",
+   "sid": "aq1504-1",
+   "nodes": 8,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "炽烈的还魂诗",
+   "quest_id": 1504,
+   "act": 2,
+   "act_title": "正如日出日落",
+   "sid": "aq1504-2",
+   "nodes": 25,
+   "holds": 0,
+   "classes": {
+    "talk": 13,
+    "move": 12
+   }
+  },
+  {
+   "quest": "炽烈的还魂诗",
+   "quest_id": 1504,
+   "act": 3,
+   "act_title": "星与火的征途",
+   "sid": "aq1504-3",
+   "nodes": 37,
+   "holds": 4,
+   "classes": {
+    "move": 9,
+    "talk": 23,
+    "fight": 4,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "炽烈的还魂诗",
+   "quest_id": 1504,
+   "act": 4,
+   "act_title": "众望所归",
+   "sid": "aq1504-4",
+   "nodes": 15,
+   "holds": 6,
+   "classes": {
+    "move": 7,
+    "fight": 6,
+    "talk": 1,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "炽烈的还魂诗",
+   "quest_id": 1504,
+   "act": 5,
+   "act_title": "当一切镌刻成碑",
+   "sid": "aq1504-5",
+   "nodes": 17,
+   "holds": 0,
+   "classes": {
+    "talk": 13,
+    "move": 4
+   }
+  },
+  {
+   "quest": "万火归一",
+   "quest_id": 1505,
+   "act": 1,
+   "act_title": "为同一片土地",
+   "sid": "aq1505-1",
+   "nodes": 20,
+   "holds": 1,
+   "classes": {
+    "move": 8,
+    "talk": 11,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "你存在的时空",
+   "quest_id": 1506,
+   "act": 1,
+   "act_title": "命运始动的钥匙",
+   "sid": "aq1506-1",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "move": 6,
+    "talk": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "你存在的时空",
+   "quest_id": 1506,
+   "act": 2,
+   "act_title": "「救世主」",
+   "sid": "aq1506-2",
+   "nodes": 13,
+   "holds": 2,
+   "classes": {
+    "move": 5,
+    "fight": 2,
+    "talk": 5,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "你存在的时空",
+   "quest_id": 1506,
+   "act": 3,
+   "act_title": "你所不在的时空",
+   "sid": "aq1506-3",
+   "nodes": 20,
+   "holds": 1,
+   "classes": {
+    "move": 12,
+    "talk": 7,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "雪浪与苍林之舞",
+   "quest_id": 1600,
+   "act": 1,
+   "act_title": "月亮升起的地方",
+   "sid": "aq1600-1",
+   "nodes": 29,
+   "holds": 1,
+   "classes": {
+    "move": 18,
+    "talk": 10,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "雪浪与苍林之舞",
+   "quest_id": 1600,
+   "act": 2,
+   "act_title": "于月光下重逢",
+   "sid": "aq1600-2",
+   "nodes": 41,
+   "holds": 5,
+   "classes": {
+    "move": 24,
+    "talk": 11,
+    "wait": 1,
+    "fight": 4,
+    "puzzle": 1
+   }
+  },
+  {
+   "quest": "雪浪与苍林之舞",
+   "quest_id": 1600,
+   "act": 3,
+   "act_title": "在夜的阴影中",
+   "sid": "aq1600-3",
+   "nodes": 46,
+   "holds": 5,
+   "classes": {
+    "move": 30,
+    "fight": 3,
+    "talk": 10,
+    "wait": 1,
+    "puzzle": 2
+   }
+  },
+  {
+   "quest": "尘与灯的挽歌",
+   "quest_id": 1601,
+   "act": 1,
+   "act_title": "轰鸣与暗涌",
+   "sid": "aq1601-1",
+   "nodes": 27,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 14,
+    "collect": 4
+   }
+  },
+  {
+   "quest": "尘与灯的挽歌",
+   "quest_id": 1601,
+   "act": 2,
+   "act_title": "窥见记忆的暗面",
+   "sid": "aq1601-2",
+   "nodes": 2,
+   "holds": 0,
+   "classes": {
+    "move": 2
+   }
+  },
+  {
+   "quest": "尘与灯的挽歌",
+   "quest_id": 1601,
+   "act": 3,
+   "act_title": "曾有人追猎月亮",
+   "sid": "aq1601-3",
+   "nodes": 18,
+   "holds": 1,
+   "classes": {
+    "talk": 6,
+    "move": 11,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "尘与灯的挽歌",
+   "quest_id": 1601,
+   "act": 4,
+   "act_title": "灰白的秩序熊熊燃烧",
+   "sid": "aq1601-4",
+   "nodes": 18,
+   "holds": 2,
+   "classes": {
+    "talk": 10,
+    "move": 5,
+    "wait": 1,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "尘与灯的挽歌",
+   "quest_id": 1601,
+   "act": 5,
+   "act_title": "遥不可及的安息",
+   "sid": "aq1601-5",
+   "nodes": 13,
+   "holds": 0,
+   "classes": {
+    "move": 11,
+    "talk": 2
+   }
+  },
+  {
+   "quest": "归途",
+   "quest_id": 1602,
+   "act": 1,
+   "act_title": "墟火",
+   "sid": "aq1602-1",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "move": 7,
+    "talk": 3,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "归途",
+   "quest_id": 1602,
+   "act": 2,
+   "act_title": "阴燃",
+   "sid": "aq1602-2",
+   "nodes": 15,
+   "holds": 1,
+   "classes": {
+    "move": 9,
+    "talk": 5,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "归途",
+   "quest_id": 1602,
+   "act": 3,
+   "act_title": "逆焰",
+   "sid": "aq1602-3",
+   "nodes": 25,
+   "holds": 4,
+   "classes": {
+    "move": 11,
+    "talk": 10,
+    "fight": 4
+   }
+  },
+  {
+   "quest": "不存在的国土",
+   "quest_id": 1603,
+   "act": 1,
+   "act_title": "匿于阴影",
+   "sid": "aq1603-1",
+   "nodes": 10,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 3,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "不存在的国土",
+   "quest_id": 1603,
+   "act": 2,
+   "act_title": "特别行动",
+   "sid": "aq1603-2",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 8,
+    "wait": 2
+   }
+  },
+  {
+   "quest": "不存在的国土",
+   "quest_id": 1603,
+   "act": 3,
+   "act_title": "如月长存",
+   "sid": "aq1603-3",
+   "nodes": 26,
+   "holds": 0,
+   "classes": {
+    "move": 16,
+    "talk": 7,
+    "wait": 3
+   }
+  },
+  {
+   "quest": "回望湮灭的月光",
+   "quest_id": 1604,
+   "act": 1,
+   "act_title": "皆为预言",
+   "sid": "aq1604-1",
+   "nodes": 47,
+   "holds": 1,
+   "classes": {
+    "move": 30,
+    "talk": 16,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "回望湮灭的月光",
+   "quest_id": 1604,
+   "act": 2,
+   "act_title": "蛇与蝎的亡命舞",
+   "sid": "aq1604-2",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "move": 15,
+    "talk": 9
+   }
+  },
+  {
+   "quest": "回望湮灭的月光",
+   "quest_id": 1604,
+   "act": 3,
+   "act_title": "命运的回声",
+   "sid": "aq1604-3",
+   "nodes": 23,
+   "holds": 4,
+   "classes": {
+    "talk": 11,
+    "move": 8,
+    "fight": 4
+   }
+  },
+  {
+   "quest": "终北的夜行诗",
+   "quest_id": 1605,
+   "act": 1,
+   "act_title": "月影轮番登台",
+   "sid": "aq1605-1",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "move": 9,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "终北的夜行诗",
+   "quest_id": 1605,
+   "act": 2,
+   "act_title": "无法传达的涟漪",
+   "sid": "aq1605-2",
+   "nodes": 38,
+   "holds": 0,
+   "classes": {
+    "talk": 24,
+    "collect": 2,
+    "move": 11,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "散于晨雾的月芒",
+   "quest_id": 1606,
+   "act": 1,
+   "act_title": "名于何处？",
+   "sid": "aq1606-1",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 6
+   }
+  },
+  {
+   "quest": "散于晨雾的月芒",
+   "quest_id": 1606,
+   "act": 2,
+   "act_title": "月亮回家的夜晚",
+   "sid": "aq1606-2",
+   "nodes": 20,
+   "holds": 0,
+   "classes": {
+    "talk": 18,
+    "move": 1,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "散于晨雾的月芒",
+   "quest_id": 1606,
+   "act": 3,
+   "act_title": "回到月亮上去",
+   "sid": "aq1606-3",
+   "nodes": 5,
+   "holds": 0,
+   "classes": {
+    "move": 2,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "如果在冬夜，一个旅人",
+   "quest_id": 1607,
+   "act": 1,
+   "act_title": "无月之夜",
+   "sid": "aq1607-1",
+   "nodes": 11,
+   "holds": 1,
+   "classes": {
+    "move": 6,
+    "talk": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "如果在冬夜，一个旅人",
+   "quest_id": 1607,
+   "act": 2,
+   "act_title": "你我交错的时空",
+   "sid": "aq1607-2",
+   "nodes": 46,
+   "holds": 1,
+   "classes": {
+    "move": 36,
+    "talk": 9,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "如果在冬夜，一个旅人",
+   "quest_id": 1607,
+   "act": 3,
+   "act_title": "循着过往的足迹",
+   "sid": "aq1607-3",
+   "nodes": 53,
+   "holds": 1,
+   "classes": {
+    "move": 34,
+    "talk": 14,
+    "collect": 4,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "真实之月",
+   "quest_id": 1608,
+   "act": 1,
+   "act_title": "最初的那抹月光",
+   "sid": "aq1608-1",
+   "nodes": 21,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 14,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "真实之月",
+   "quest_id": 1608,
+   "act": 2,
+   "act_title": "月之将坠",
+   "sid": "aq1608-2",
+   "nodes": 28,
+   "holds": 12,
+   "classes": {
+    "talk": 9,
+    "fight": 12,
+    "wait": 3,
+    "move": 4
+   }
+  },
+  {
+   "quest": "真实之月",
+   "quest_id": 1608,
+   "act": 3,
+   "act_title": "空月归乡",
+   "sid": "aq1608-3",
+   "nodes": 19,
+   "holds": 0,
+   "classes": {
+    "talk": 11,
+    "move": 8
+   }
+  },
+  {
+   "quest": "身土坏空，五蕴识转",
+   "quest_id": 1609,
+   "act": 1,
+   "act_title": "花于何处醒来",
+   "sid": "aq1609-1",
+   "nodes": 13,
+   "holds": 0,
+   "classes": {
+    "talk": 7,
+    "move": 6
+   }
+  },
+  {
+   "quest": "身土坏空，五蕴识转",
+   "quest_id": 1609,
+   "act": 2,
+   "act_title": "通向自我的歧途",
+   "sid": "aq1609-2",
+   "nodes": 34,
+   "holds": 4,
+   "classes": {
+    "talk": 9,
+    "move": 21,
+    "fight": 3,
+    "puzzle": 1
+   }
+  },
+  {
+   "quest": "身土坏空，五蕴识转",
+   "quest_id": 1609,
+   "act": 3,
+   "act_title": "旧影重现",
+   "sid": "aq1609-3",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 5
+   }
+  },
+  {
+   "quest": "道成千壑，因果异灭",
+   "quest_id": 1611,
+   "act": 1,
+   "act_title": "幽暗时分",
+   "sid": "aq1611-1",
+   "nodes": 24,
+   "holds": 6,
+   "classes": {
+    "talk": 7,
+    "wait": 1,
+    "puzzle": 6,
+    "move": 10
+   }
+  },
+  {
+   "quest": "道成千壑，因果异灭",
+   "quest_id": 1611,
+   "act": 2,
+   "act_title": "妄念与真知的通天塔",
+   "sid": "aq1611-2",
+   "nodes": 26,
+   "holds": 0,
+   "classes": {
+    "talk": 19,
+    "collect": 4,
+    "wait": 1,
+    "move": 2
+   }
+  },
+  {
+   "quest": "道成千壑，因果异灭",
+   "quest_id": 1611,
+   "act": 3,
+   "act_title": "虚空劫灰往世书",
+   "sid": "aq1611-3",
+   "nodes": 36,
+   "holds": 5,
+   "classes": {
+    "move": 19,
+    "talk": 12,
+    "fight": 5
+   }
+  },
+  {
+   "quest": "道成千壑，因果异灭",
+   "quest_id": 1611,
+   "act": 4,
+   "act_title": "你的往事如一座花园",
+   "sid": "aq1611-4",
+   "nodes": 12,
+   "holds": 0,
+   "classes": {
+    "move": 5,
+    "talk": 7
+   }
+  },
+  {
+   "quest": "无神怜爱的雪国",
+   "quest_id": 1700,
+   "act": 1,
+   "act_title": "逆风向苦寒之北",
+   "sid": "aq1700-1",
+   "nodes": 41,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 29,
+    "wait": 2,
+    "collect": 2
+   }
+  },
+  {
+   "quest": "无神怜爱的雪国",
+   "quest_id": 1700,
+   "act": 2,
+   "act_title": "沉寂之地的枪声",
+   "sid": "aq1700-2",
+   "nodes": 55,
+   "holds": 5,
+   "classes": {
+    "talk": 10,
+    "move": 37,
+    "wait": 1,
+    "fight": 5,
+    "collect": 2
+   }
+  },
+  {
+   "quest": "无神怜爱的雪国",
+   "quest_id": 1700,
+   "act": 3,
+   "act_title": "冰原上的伟业",
+   "sid": "aq1700-3",
+   "nodes": 29,
+   "holds": 1,
+   "classes": {
+    "move": 23,
+    "talk": 5,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "无神怜爱的雪国",
+   "quest_id": 1700,
+   "act": 4,
+   "act_title": "唯沉默不受眷顾",
+   "sid": "aq1700-4",
+   "nodes": 13,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "死魂灵的夜曲",
+   "quest_id": 1701,
+   "act": 1,
+   "act_title": "白幕降下",
+   "sid": "aq1701-1",
+   "nodes": 16,
+   "holds": 0,
+   "classes": {
+    "move": 6,
+    "talk": 10
+   }
+  },
+  {
+   "quest": "死魂灵的夜曲",
+   "quest_id": 1701,
+   "act": 2,
+   "act_title": "莱莱可的自白",
+   "sid": "aq1701-2",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 3
+   }
+  },
+  {
+   "quest": "死魂灵的夜曲",
+   "quest_id": 1701,
+   "act": 3,
+   "act_title": "冬日静默如谜",
+   "sid": "aq1701-3",
+   "nodes": 15,
+   "holds": 0,
+   "classes": {
+    "talk": 7,
+    "move": 5,
+    "wait": 3
+   }
+  },
+  {
+   "quest": "死魂灵的夜曲",
+   "quest_id": 1701,
+   "act": 4,
+   "act_title": "死魂灵的夜曲",
+   "sid": "aq1701-4",
+   "nodes": 15,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 7
+   }
+  },
+  {
+   "quest": "死魂灵的夜曲",
+   "quest_id": 1701,
+   "act": 5,
+   "act_title": "槲寄生",
+   "sid": "aq1701-5",
+   "nodes": 26,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 18
+   }
+  },
+  {
+   "quest": "白夜似梦初醒",
+   "quest_id": 1702,
+   "act": 1,
+   "act_title": "溯见光影交织",
+   "sid": "aq1702-1",
+   "nodes": 22,
+   "holds": 0,
+   "classes": {
+    "move": 19,
+    "talk": 3
+   }
+  },
+  {
+   "quest": "白夜似梦初醒",
+   "quest_id": 1702,
+   "act": 2,
+   "act_title": "星火交汇于冻原",
+   "sid": "aq1702-2",
+   "nodes": 19,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 7,
+    "collect": 2
+   }
+  },
+  {
+   "quest": "白夜似梦初醒",
+   "quest_id": 1702,
+   "act": 3,
+   "act_title": "仅此一着",
+   "sid": "aq1702-3",
+   "nodes": 33,
+   "holds": 3,
+   "classes": {
+    "move": 16,
+    "talk": 14,
+    "fight": 3
+   }
+  },
+  {
+   "quest": "往冥府的安魂歌",
+   "quest_id": 1703,
+   "act": 1,
+   "act_title": "邪眼",
+   "sid": "aq1703-1",
+   "nodes": 11,
+   "holds": 0,
+   "classes": {
+    "move": 7,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "往冥府的安魂歌",
+   "quest_id": 1703,
+   "act": 2,
+   "act_title": "被镌刻的时光",
+   "sid": "aq1703-2",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 8
+   }
+  },
+  {
+   "quest": "往冥府的安魂歌",
+   "quest_id": 1703,
+   "act": 3,
+   "act_title": "于饯别之时散落的黑羽",
+   "sid": "aq1703-3",
+   "nodes": 19,
+   "holds": 2,
+   "classes": {
+    "move": 9,
+    "talk": 7,
+    "wait": 1,
+    "fight": 2
+   }
+  },
+  {
+   "quest": "坏灭肇始之时",
+   "quest_id": 1704,
+   "act": 1,
+   "act_title": "如同消融的积雪",
+   "sid": "aq1704-1",
+   "nodes": 16,
+   "holds": 1,
+   "classes": {
+    "move": 11,
+    "fight": 1,
+    "talk": 3,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "坏灭肇始之时",
+   "quest_id": 1704,
+   "act": 2,
+   "act_title": "迈向未来的一步",
+   "sid": "aq1704-2",
+   "nodes": 35,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 19,
+    "collect": 7,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "寄自彼岸的昨日",
+   "quest_id": 1705,
+   "act": 1,
+   "act_title": "僭越者的试炼",
+   "sid": "aq1705-1",
+   "nodes": 20,
+   "holds": 0,
+   "classes": {
+    "talk": 6,
+    "wait": 1,
+    "move": 13
+   }
+  },
+  {
+   "quest": "寄自彼岸的昨日",
+   "quest_id": 1705,
+   "act": 2,
+   "act_title": "风和自由",
+   "sid": "aq1705-2",
+   "nodes": 18,
+   "holds": 0,
+   "classes": {
+    "talk": 3,
+    "move": 14,
+    "collect": 1
+   }
+  },
+  {
+   "quest": "寄自彼岸的昨日",
+   "quest_id": 1705,
+   "act": 3,
+   "act_title": "雷和永恒",
+   "sid": "aq1705-3",
+   "nodes": 17,
+   "holds": 1,
+   "classes": {
+    "move": 10,
+    "talk": 6,
+    "fight": 1
+   }
+  },
+  {
+   "quest": "寄自彼岸的昨日",
+   "quest_id": 1705,
+   "act": 4,
+   "act_title": "草和智慧",
+   "sid": "aq1705-4",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "move": 8,
+    "talk": 14,
+    "collect": 1,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "寄自彼岸的昨日",
+   "quest_id": 1705,
+   "act": 5,
+   "act_title": "火和战争",
+   "sid": "aq1705-5",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "talk": 8,
+    "move": 15,
+    "wait": 1
+   }
+  },
+  {
+   "quest": "寄自彼岸的昨日",
+   "quest_id": 1705,
+   "act": 6,
+   "act_title": "叩响终幕之门",
+   "sid": "aq1705-6",
+   "nodes": 4,
+   "holds": 0,
+   "classes": {
+    "move": 3,
+    "talk": 1
+   }
+  },
+  {
+   "quest": "致无垢的黎明",
+   "quest_id": 1706,
+   "act": 1,
+   "act_title": "临别赠礼",
+   "sid": "aq1706-1",
+   "nodes": 58,
+   "holds": 15,
+   "classes": {
+    "talk": 32,
+    "move": 11,
+    "fight": 15
+   }
+  },
+  {
+   "quest": "致无垢的黎明",
+   "quest_id": 1706,
+   "act": 2,
+   "act_title": "终末渐近",
+   "sid": "aq1706-2",
+   "nodes": 24,
+   "holds": 0,
+   "classes": {
+    "move": 13,
+    "talk": 9,
+    "wait": 2
+   }
+  },
+  {
+   "quest": "她所眷爱的世界",
+   "quest_id": 1707,
+   "act": 1,
+   "act_title": "哀思",
+   "sid": "aq1707-1",
+   "nodes": 14,
+   "holds": 0,
+   "classes": {
+    "move": 10,
+    "talk": 4
+   }
+  },
+  {
+   "quest": "她所眷爱的世界",
+   "quest_id": 1707,
+   "act": 2,
+   "act_title": "命运的续写",
+   "sid": "aq1707-2",
+   "nodes": 11,
+   "holds": 2,
+   "classes": {
+    "move": 6,
+    "talk": 3,
+    "puzzle": 2
+   }
+  },
+  {
+   "quest": "她所眷爱的世界",
+   "quest_id": 1707,
+   "act": 3,
+   "act_title": "于苍星的照耀之下",
+   "sid": "aq1707-3",
+   "nodes": 24,
+   "holds": 8,
+   "classes": {
+    "wait": 1,
+    "move": 9,
+    "fight": 8,
+    "talk": 6
+   }
+  }
+ ]
+}

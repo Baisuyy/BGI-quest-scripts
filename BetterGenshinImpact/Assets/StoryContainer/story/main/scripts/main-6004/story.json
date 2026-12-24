@@ -1,0 +1,22 @@
+{
+ "id": "main-6004",
+ "name": "6004 墟火",
+ "desc": "空月之歌 序奏·归途 · 2 段 130 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/序奏-归途/6004-墟火",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6004/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往花羽会 → 击败秘源机兵",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6004/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往希诺宁的工坊 → 与商队成员会面",
+   "optional": true
+  }
+ ]
+}

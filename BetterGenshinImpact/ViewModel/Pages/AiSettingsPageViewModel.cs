@@ -199,10 +199,22 @@ public partial class AiSettingsPageViewModel : ObservableObject, IViewModel
         {
             var result = await _recorder.StopAsync();
             Recording = false;
-            RecordStatus = result == null
-                ? "没有采到有效点，未保存（确认地图匹配正常、人确实走动过）"
-                : $"已保存 {result.Kept} 点（采样 {result.Sampled}，去折返 {result.Trimmed}）· "
-                  + $"{result.TotalMeters:F0}m · 状态 {result.MotionSummary}\n{result.FilePath}";
+            if (result == null)
+            {
+                RecordStatus = "没有采到有效点，未保存（确认地图匹配正常、人确实走动过）";
+                return;
+            }
+
+            var identity = string.IsNullOrEmpty(result.Kind) ? "未识别" : result.Kind;
+            if (!string.IsNullOrEmpty(result.QuestNode))
+            {
+                identity += "：" + result.QuestNode;
+            }
+
+            var upload = string.IsNullOrEmpty(result.UploadNote) ? "" : "\n" + result.UploadNote;
+            RecordStatus = $"已保存 {result.Kept} 点（采样 {result.Sampled}，去折返 {result.Trimmed}）· "
+                           + $"{result.TotalMeters:F0}m · 状态 {result.MotionSummary}\n"
+                           + $"识别：{identity}\n{result.FilePath}{upload}";
             return;
         }
 
@@ -220,7 +232,7 @@ public partial class AiSettingsPageViewModel : ObservableObject, IViewModel
         }
 
         Recording = true;
-        RecordStatus = "录制中…（每 200ms 采样一次，静止与非地图区域自动跳过）";
+        RecordStatus = "录制中…（每 200ms 采样一次，静止与非地图区域自动跳过；期间识别当前任务节点）";
     }
 
     [RelayCommand]

@@ -1,0 +1,31 @@
+{
+ "id": "main-7016",
+ "name": "7016 星火交汇于冻原",
+ "desc": "第七章 第三幕·白夜似梦初醒 · 3 段 29 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第三幕-白夜似梦初醒/7016-星火交汇于冻原",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7016/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 外出查看情况 → 在广场观察民众反应",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7016/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往彩冰镇 → 召唤火车返回至冬堡",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-7016/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往北国银行 → 前往北国银行",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

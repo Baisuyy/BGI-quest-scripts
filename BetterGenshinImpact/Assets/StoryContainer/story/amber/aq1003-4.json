@@ -1,0 +1,120 @@
+{
+ "id": "aq1003-4",
+ "quest": "巨龙与自由之歌",
+ "quest_id": 1003,
+ "act": 4,
+ "name": "巨龙与自由之歌 · 导光仪式",
+ "desc": "风龙废墟的入口就在眼前，光之封印阻挡了你进入废墟深处。为了解除封印，你再次面临考验。",
+ "count": 7,
+ "holds": 4,
+ "steps": [
+  {
+   "type": "puzzle",
+   "amber_id": 39003,
+   "comment": "调查塔顶封印",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "封印"
+  },
+  {
+   "type": "talk",
+   "amber_id": 39004,
+   "comment": "与温迪对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "看来我们破除机关的方式是正确的。",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "看来我们破除机关的方式是正确的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "现在这座塔里，还有三层护封的辉环…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "也就是说，还要寻找三座<color=#00E1FFFF>「导光机关」</color>，才能解开所有封印。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "看，从这里就能看到一座…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "剩下的也一定都在废墟内部，围绕这座高塔分布。找找看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…住在这种又是机关又是封印的地方，特瓦林平时回家不嫌麻烦吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "它不用从走人的地方走啊，它用飞的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…你，说得很有道理。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "puzzle",
+   "amber_id": 39005,
+   "comment": "解除风龙废墟封印",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "解除"
+  },
+  {
+   "type": "puzzle",
+   "amber_id": 39006,
+   "comment": "解除风龙废墟封印",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "解除"
+  },
+  {
+   "type": "puzzle",
+   "amber_id": 39007,
+   "comment": "解除风龙废墟封印",
+   "class": "puzzle",
+   "hold": 1,
+   "evidence": "解除"
+  },
+  {
+   "type": "move",
+   "amber_id": 39008,
+   "comment": "(test)调查所有光束",
+   "class": "move",
+   "hold": 0,
+   "evidence": "调查"
+  },
+  {
+   "type": "move",
+   "amber_id": 39009,
+   "comment": "(test)防止进度值被重置",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

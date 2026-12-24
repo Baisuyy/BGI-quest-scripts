@@ -1,0 +1,24 @@
+{
+ "id": "main-4008",
+ "name": "4008 真相隐于影中",
+ "desc": "第四章 第四幕·谕示胎动的终焉之刻 · 2 段 40 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第四幕-谕示胎动的终焉之刻/4008-真相隐于影中",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4008/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往生产区寻找林尼 → 陪同菲米尼回到医务室",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4008/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与菲米尼对话 → 与菲米尼对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "main-5015",
+ "name": "5015 皆为崇高之名",
+ "desc": "第五章 第三幕·镜与谜烟的彼方 · 3 段 13 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第三幕-镜与谜烟的彼方/5015-皆为崇高之名",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5015/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往冒险家协会 → 前往冒险家协会",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5015/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往「回声之子」 → 前往约定地点与基尼奇会合",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5015/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往约定地点等候茜特菈莉 → 前往约定地点等候茜特菈莉",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

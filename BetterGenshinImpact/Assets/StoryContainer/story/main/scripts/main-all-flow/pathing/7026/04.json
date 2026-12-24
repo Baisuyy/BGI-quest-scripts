@@ -1,0 +1,92 @@
+{
+  "info": {
+    "name": "7026 草和智慧 4/4",
+    "description": "第七章 第六幕·寄自彼岸的昨日｜前去使用「阿如」的力量 → 与纳西妲交谈",
+    "author": "Baisuyy",
+    "version": "1.0.0",
+    "type": "farming",
+    "order": 4,
+    "map_name": "Teyvat",
+    "map_match_method": "TemplateMatch"
+  },
+  "positions": [
+    {
+      "x": 5560.4,
+      "y": -2345.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5554.9,
+      "y": -2345.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5553.9,
+      "y": -2337.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5552.9,
+      "y": -2329.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5551.9,
+      "y": -2321.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5550.9,
+      "y": -2313.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5549.9,
+      "y": -2305.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5548.9,
+      "y": -2297.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5547.9,
+      "y": -2289.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5546.9,
+      "y": -2282.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5545.9,
+      "y": -2274.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5544.9,
+      "y": -2266.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 5544.1,
+      "y": -2259.6,
+      "type": "target",
+      "move_mode": "run"
+    }
+  ]
+}

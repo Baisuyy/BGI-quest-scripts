@@ -1,0 +1,56 @@
+{
+ "id": "main-3035",
+ "name": "3035 通向自我的歧途",
+ "desc": "空月之歌 第九幕·身土坏空，五蕴识转 · 6 段 270 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第九幕-身土坏空，五蕴识转/3035-通向自我的歧途",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-3035/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 在喀万驿讨论对策 → 带纳西妲寻找阿佩普",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3035/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 尝试与阿佩普交涉 → 尝试与阿佩普交涉",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3035/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 返回缄默之殿 → 返回缄默之殿",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3035/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 前往居尔城废墟 → 破坏影响镇灵的机关",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3035/pathing/05.json",
+   "map": "Teyvat",
+   "comment": "[5] 准备守卫阿如村 → 准备守卫阿如村",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3035/pathing/06.json",
+   "map": "Teyvat",
+   "comment": "[6] 尝试突破陷阱 → 平息镇灵引发的沙暴",
+   "optional": true
+  }
+ ]
+}

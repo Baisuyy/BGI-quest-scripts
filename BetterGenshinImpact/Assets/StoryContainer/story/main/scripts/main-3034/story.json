@@ -1,0 +1,40 @@
+{
+ "id": "main-3034",
+ "name": "3034 花于何处醒来",
+ "desc": "空月之歌 第九幕·身土坏空，五蕴识转 · 4 段 71 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第九幕-身土坏空，五蕴识转/3034-花于何处醒来",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-3034/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与赛索斯交流现状 → 探索须弥城",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3034/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与派蒙讨论信件内容 → 与派蒙讨论信件内容",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3034/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 进入须弥城查看情况 → 准备离开须弥城",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-3034/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 准备离开须弥城 → 准备离开须弥城",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

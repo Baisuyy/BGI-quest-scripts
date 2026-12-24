@@ -1,0 +1,31 @@
+{
+ "id": "main-5029",
+ "name": "5029 当一切镌刻成碑",
+ "desc": "第五章 第五幕·炽烈的还魂诗 · 3 段 96 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第五幕-炽烈的还魂诗/5029-当一切镌刻成碑",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5029/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与伙伴们交谈 → 继续「祝福之路」",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5029/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往玛薇卡所在之处 → 前往玛薇卡所在之处",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5029/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往纪念仪式所在地 → 踏上新的冒险",
+   "optional": true
+  }
+ ]
+}

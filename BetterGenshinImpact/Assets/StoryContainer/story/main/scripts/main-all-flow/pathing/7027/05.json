@@ -1,0 +1,398 @@
+{
+  "info": {
+    "name": "7027 火和战争 5/8",
+    "description": "第七章 第六幕·寄自彼岸的昨日｜前往任意部族的曜石图腾柱 → 前往任意部族的曜石图腾柱",
+    "author": "Baisuyy",
+    "version": "1.0.0",
+    "type": "farming",
+    "order": 5,
+    "map_name": "Teyvat",
+    "map_match_method": "TemplateMatch"
+  },
+  "positions": [
+    {
+      "x": 9485.8,
+      "y": -1205.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9489.4,
+      "y": -1212.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9493.0,
+      "y": -1219.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9496.6,
+      "y": -1226.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9500.2,
+      "y": -1234.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9503.8,
+      "y": -1241.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9507.4,
+      "y": -1248.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9511.0,
+      "y": -1255.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9514.7,
+      "y": -1262.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9518.3,
+      "y": -1269.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9521.9,
+      "y": -1276.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9525.5,
+      "y": -1284.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9529.1,
+      "y": -1291.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9532.7,
+      "y": -1298.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9536.3,
+      "y": -1305.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9539.9,
+      "y": -1312.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9543.5,
+      "y": -1319.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9547.1,
+      "y": -1326.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9550.7,
+      "y": -1334.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9554.3,
+      "y": -1341.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9557.9,
+      "y": -1348.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9561.5,
+      "y": -1355.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9565.1,
+      "y": -1362.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9568.8,
+      "y": -1369.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9572.4,
+      "y": -1376.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9576.0,
+      "y": -1384.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9579.6,
+      "y": -1391.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9583.2,
+      "y": -1398.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9586.8,
+      "y": -1405.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9590.4,
+      "y": -1412.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9594.0,
+      "y": -1419.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9597.6,
+      "y": -1426.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9601.2,
+      "y": -1434.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9604.8,
+      "y": -1441.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9608.4,
+      "y": -1448.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9612.0,
+      "y": -1455.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9615.6,
+      "y": -1462.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9619.2,
+      "y": -1469.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9622.9,
+      "y": -1476.9,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9626.5,
+      "y": -1484.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9630.1,
+      "y": -1491.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9633.7,
+      "y": -1498.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9637.3,
+      "y": -1505.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9640.9,
+      "y": -1512.6,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9644.5,
+      "y": -1519.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9648.1,
+      "y": -1526.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9651.7,
+      "y": -1534.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9655.3,
+      "y": -1541.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9658.9,
+      "y": -1548.3,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9662.5,
+      "y": -1555.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9666.1,
+      "y": -1562.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9669.7,
+      "y": -1569.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9673.3,
+      "y": -1576.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9677.0,
+      "y": -1584.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9680.6,
+      "y": -1591.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9684.2,
+      "y": -1598.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9687.8,
+      "y": -1605.4,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9691.4,
+      "y": -1612.5,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9695.0,
+      "y": -1619.7,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9698.6,
+      "y": -1626.8,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9702.2,
+      "y": -1634.0,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9705.8,
+      "y": -1641.1,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9709.4,
+      "y": -1648.2,
+      "type": "path",
+      "move_mode": "run"
+    },
+    {
+      "x": 9709.8,
+      "y": -1649.0,
+      "type": "target",
+      "move_mode": "run"
+    }
+  ]
+}

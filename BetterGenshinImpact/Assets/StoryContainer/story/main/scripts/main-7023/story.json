@@ -1,0 +1,15 @@
+{
+ "id": "main-7023",
+ "name": "7023 僭越者的试炼",
+ "desc": "第七章 第六幕·寄自彼岸的昨日 · 1 段 59 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第六幕-寄自彼岸的昨日/7023-僭越者的试炼",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7023/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 回到至冬宫分享与更新情报 → 知晓女皇的权能",
+   "optional": true
+  }
+ ]
+}

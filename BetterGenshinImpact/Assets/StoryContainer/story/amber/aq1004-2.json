@@ -1,0 +1,3028 @@
+{
+ "id": "aq1004-2",
+ "quest": "悖理",
+ "quest_id": 1004,
+ "act": 2,
+ "name": "悖理 · 众生的渴求",
+ "desc": "一切结束得过于突然，你来不及犹豫就与众人一同投身到战斗中…",
+ "count": 29,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 60109,
+   "comment": "与阿贝多对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "请到猫尾酒馆找迪奥娜小姐，那里很安全。放心留在那里直到一切结束就好。",
+   "role": "阿贝多",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "请到猫尾酒馆找迪奥娜小姐，那里很安全。放心留在那里直到一切结束就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米歇尔",
+     "text": "真的吗？好，好，我这就去。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60101,
+   "comment": "与阿贝多对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2350.42,
+   "y": 260.0,
+   "text": "怎么回事，城里竟然有魔物？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么回事，城里竟然有魔物？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "魔物的进攻就要开始了，都是从雪山过来的，不过我们也早有准备。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "应该说，我们早就在防范杜林的进一步复苏。这些怪物受到腐殖之力的影响变得极度躁动，迟早会攻击蒙德城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "为了无可避免的一战，我们安排了这些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "接下来，希望你们二位能跟我一起行动，机动支援其他人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好吧，那我们先去哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "去城墙上方。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60110,
+   "comment": "机动支援城内各地区",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2244.18,
+   "y": 213.99
+  },
+  {
+   "type": "talk",
+   "amber_id": 60111,
+   "comment": "机动支援城内各地区",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2219.73,
+   "y": 209.99,
+   "text": "刚才你倒在路边，我还以为你受伤了呢，没想到跳起来就要揍我！",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "刚才你倒在路边，我还以为你受伤了呢，没想到跳起来就要揍我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔",
+     "text": "哦天哪，真的很抱歉，我那时候实在走不动了，干脆就躺下来假装昏迷，借此机会伏击任何靠近我的敌人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#我明白，我明白，很常见的战术嘛。噢，阿贝多来了，还有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "看起来有人需要帮助。寻找<color=#00E1FFFF>安全地点</color>的事交给我们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这一带目前还算安全，在我们<color=#00E1FFFF>带回消息</color>前，请你们暂时留在这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好的，拜托啦！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60118,
+   "comment": "机动支援城内各地区",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2304.37,
+   "y": 213.99
+  },
+  {
+   "type": "talk",
+   "amber_id": 60119,
+   "comment": "没想到一离开审判所就是这种场面，像我这种容易被吓",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2304.37,
+   "y": 213.99,
+   "text": "没想到一离开审判所就是这种场面，像我这种容易被吓到的人，真不知道一天里要被吓多少次…",
+   "role": "砂糖",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "没想到一离开审判所就是这种场面，像我这种容易被吓到的人，真不知道一天里要被吓多少次…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "真的？我还觉得你心理素质挺好的呢，庭审中那么多突发信息你都听下来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "呜哇！塔利雅助祭？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "抱歉抱歉，我是受罗莎莉亚委托来保护你的，她说阿贝多这会儿满城跑到处支援，你可能会落单。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "女孩子一个人太危险了，我帮你吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "啊，谢、谢谢！真没想到，罗莎莉亚小姐还记得我…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "她肯定记得，以前她不是总监视阿贝多吗？你作为学生一直出现，想忘记都难。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "那个啊，也是呢。说起来，这次之后，是不是蒙德高层的各位都知道阿贝多先生的身份了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "据我所知，阿贝多好像在庭审开始前很久，就跟骑士团相熟的同僚们说明过自己的真实身份了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "欸——？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "我收回前言，你确实还挺容易被吓到的呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "对不起，只是没想到阿贝多先生会这么直接说出来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "大概是因为他判断时机已经成熟，可以说出口了吧。所以你看，你也知道，我也知道，这并没什么，不是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "前些日子阿贝多先生在图书馆跟我说这件事的时候，我都吓坏了，然后就觉得…太神奇了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "不害怕？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "不害怕。我相信自己学到的知识都是真实，也相信阿贝多先生的为人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "对了助祭，我们身边这一带没有那种大型的风场呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "幸好没有，否则我们声音太响的话，说的话就要被别人听去了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "欸？那个东西原来是这么用的啊。幸好幸好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "波尔托",
+     "text": "琴团长，目前骑士团周围暂无威胁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "波尔托",
+     "text": "我们应对得很及时，人员部署足够充分，甚至可以分出一些机动支援各个地区。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "嗯。各方面信息表明，雪山来的魔物有可能伪装成附近的居民。注意分辨。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莫娜",
+     "text": "对了，占卜结果显示，还有一些人是被某种神秘力量影响了，本身并不是魔物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "对于这些人，我们只控制，不伤害。所以，战斗前一定要先分辨敌人的身份。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "波尔托",
+     "text": "是！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60102,
+   "comment": "机动支援城内各地区",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2197.57,
+   "y": 230.09,
+   "text": "温迪！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "温迪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "糟糕有人来了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "救救我！拜托了，不要伤害我，求求你啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂搞什么呀，是我们啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊呀，不是普通民众啊…欸嘿，那不用装了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "差不多开始了，按我们说好的来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯，我也这么想。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "唉，不过好久没处理过这么大场面了，有预感会很累呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我当然会请客喝酒的，请不用担心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊哈，有这句话我就放心啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "看起来他们完全知道彼此的身份呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们不在的时候大家也会交朋友嘛…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "刚才你们庭审期间，魔物从龙脊雪山方面涌来，后来突然变得十分烦躁，恐怕是核心在里面受到了你们的压制。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "不过也真没想到，雪山的魔物会进化到这个地步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "进化从来都是一件值得敬畏的事情。更别说杜林还吸收了之前的假冒者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说起来，阿贝多刚刚提到的那张地图，还有三个坑，消失的尸体，都是怎么回事呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "目击证人看到我藏尸的场面是真的。我一直在观察雪山那边，有些人消失在雪山里，再回来时性情大变。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "他们之中有些还好些，只是被杜林的力量影响，有些则已经被怪物吞噬，怪物变作他的样子潜入蒙德城。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "被取代的人大多没有亲属，表现异样也难以被察觉。怪物借着他们的形象靠近其他人，我处理掉了两个试图动手的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那迪卢克找到的牙齿和骨头，是受害人的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是的。怪物吞噬他们，慢慢消化，有时甚至留些残骸作为化形的支撑。第一位受害人只剩下几根头发，第二位只剩牙和骨头。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "销毁的只是怪物身躯，残骸和埋葬的仪式都属于那些不幸的受害人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "总要有人做些什么的。而且，我得到了它们腐化时的数据，很有用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "当初我们在雪山一同战胜了化形成我的骗骗花，之后我和你们约定要各说一个故事，记得吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "记得，你讲了一个园丁的故事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "很高兴你还记得。那你一定记得，故事中的二号想要取代一号，为此，他用骗骗花改造出了三号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "所以，那天雪山上还有一个冒牌货？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯。我与二号正面冲突，解决了他，埋在雪山。你们所看到的那个坑就是那时留下的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "但这些日子，杜林的活性化程度不断提高，魔物们被它的力量影响，为它所用，甚至将二号的尸体刨出来送回杜林腹中。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "魔龙杜林吸收了那个失败品，将他的思维模式也一并纳入思考，之后，它分化出的怪物学会了「伪装」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "此外，近期在雪山逗留太久的人多少都会受到杜林力量的影响，而且这种力量并不会马上影响宿主，也无从判断危害程度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你们不是说城里许多人显得反常吗？刚才试图攻入骑士团的就是那些普通人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "杜林的力量潜伏在他们身上，爆发时，那种争斗的意识暂时控制了他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这正是我们想要的。生死关头，生命力才会完全爆发出来，我们才能找出所有受到影响变得攻击性很强的个体。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？！那该怎么办？总不能攻击那些普通人吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这就是为什么我在这里咯。都答应来帮忙了，总得出点力吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "风的力量暂时控制住他们，趁此机会，骑士们将被影响的人管制起来，稍后会有专人处理。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯，先说到这里应该差不多了。接下来要启动那个吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "是的，所以有些小秘密，例如我的身份，就先不要说咯。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯。风的感觉，差不多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "风场？而且是这么多个！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "全城范围内风场已就绪，各位，能听到吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "没问题。其他分队情况如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "情况良好！目前人手充足，可以提供支援。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯凯戎",
+     "text": "侧门请求支援！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "马上过去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好厉害…人居然可以靠着风对话吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "受到庇佑的战士可以。这是风神巴巴托斯的恩赐，诸位，我们将赢下这次保卫行动！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "其实啊，不对着风场，压低声音的话，也可以不被别人听到的啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "难怪你突然就蹲下来了呢，偷偷摸摸的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "哎？这是什么话呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "塔利雅",
+     "text": "哦？这个声音，温迪？温迪也在啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "暴露了呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#抱歉，我只是路过寻求救助的吟游诗人！就在刚才拼命呼救的时候，是阿贝多和，啊还有派蒙，救了我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "没事就好，现在，我们要往其他地方支援了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "感谢你朋友，风神之力保佑你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "至于这里嘛，交给我就行啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "唉，如果我能选，还真不想站在正中间，还是桥上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哦？过来了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "怪物丘丘人",
+     "text": "喝啊——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "闪开！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哇噻，真是千钧一发…这下得多谢迪卢克老爷出手相助了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不必客气。你不在这里我也会出手，你在这里反而挡着我的路了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "那我要不还是走吧，留下来也只能提供一些元素反应造成的水蒸气，感觉没什么用啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哈哈，好吧。你什么时候发现事情不对劲的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "第一次庭审。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "我猜猜，因为那个冒牌赫塔？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "相比她，你的问题更大点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "我？我怎么了？难道你要说我做代理发言人不够尽心尽力？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "没人这么说。只是你好像缺乏一些紧张感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "那迪卢克老爷觉得我什么时候才是真紧张？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "自己想吧。下一批怪物又来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "呵呵，我看我还是别想了比较好！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60112,
+   "comment": "前往蒙德城门口",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2211.7,
+   "y": 210.69,
+   "text": "唉，如果我能选，还真不想站在正中间，还是桥上。",
+   "role": "凯亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "唉，如果我能选，还真不想站在正中间，还是桥上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哦？过来了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "怪物丘丘人",
+     "text": "喝啊——！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "闪开！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哇噻，真是千钧一发…这下得多谢迪卢克老爷出手相助了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "不必客气。你不在这里我也会出手，你在这里反而挡着我的路了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "那我要不还是走吧，留下来也只能提供一些元素反应造成的水蒸气，感觉没什么用啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哈哈，好吧。你什么时候发现事情不对劲的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "第一次庭审。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "我猜猜，因为那个冒牌赫塔？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "相比她，你的问题更大点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "我？我怎么了？难道你要说我做代理发言人不够尽心尽力？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "没人这么说。只是你好像缺乏一些紧张感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "那迪卢克老爷觉得我什么时候才是真紧张？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "自己想吧。下一批怪物又来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "呵呵，我看我还是别想了比较好！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 60104,
+   "comment": "击退魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击退",
+   "x": 2211.44,
+   "y": 210.42
+  },
+  {
+   "type": "talk",
+   "amber_id": 60105,
+   "comment": "与迪卢克和凯亚对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2211.44,
+   "y": 210.42,
+   "text": "他们在那边！迪卢克，凯亚！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他们在那边！迪卢克，凯亚！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "你们有空过来，说明其他地方还不太紧急，对吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你怎么不觉得是我们关心你们才第一个过来呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "说不定是我们离城门近呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "把握主干道就是把握住战斗重心，这种选择确实稳妥。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "战况还顺利吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "嗯，不用担心，这里就交给我和这位热心支援骑士团工作的居民迪卢克老爷吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "怎么不说是前任骑兵队长和现任骑兵队长？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "我不觉得有这个必要。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "主干道就拜托了，我们先去其他地点了解情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "加油。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "对了，还得感谢你在庭审上的表现。我发现你后面似乎完全相信我了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "他可是从第一次审判就觉得不对劲了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "非要说的话，我更愿意相信曾经帮助过我的人不会突然堕落成一个冷血杀手。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "听着好暖心呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "诚挚感谢你对我的信任和对骑士团现任骑兵队长的帮助。凯亚也辛苦了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "回头见！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "去吧，你们也要注意安全。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60130,
+   "comment": "医治伤员",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2374.37,
+   "y": 260.0
+  },
+  {
+   "type": "move",
+   "amber_id": 60113,
+   "comment": "医治伤员",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2374.37,
+   "y": 260.0
+  },
+  {
+   "type": "talk",
+   "amber_id": 60103,
+   "comment": "与西风骑士对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2364.97,
+   "y": 260.0,
+   "text": "好，这样就没问题了。",
+   "role": "芭芭拉",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "好，这样就没问题了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯万",
+     "text": "谢谢你，芭芭拉小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯万",
+     "text": "外面现在有些混乱，还请各位牧师留在教堂里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "你也别急着回去支援前线，你都受伤了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯万",
+     "text": "我知道，请放心，我只想返回后方继续帮助后勤工作，不会贸然战斗的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "这样啊…那我们或许可以帮你一把。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "如你所说，外面战况很混乱。受伤的人最好不要落单行动，那边还有几位急着上前线的伤员，我送你们过去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "斯万",
+     "text": "我明白了。非常感谢，罗莎莉亚小姐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "罗莎莉亚",
+     "text": "别客气，分内事。芭芭拉，教堂里面就交给你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "请放心吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "…虽然不清楚事情的起源，但姐姐她们很早就开始为今天准备了。我想，应该没问题的吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "不不，是一定没问题！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "芭芭拉，在忙吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "姐姐！没有，我没事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "有些事想告诉你。接下来的日子，蒙德城里会发生一些事，会有战斗…你一定要保护好自己。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "咦？怎么知道的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "阿贝多事先预警过。事情与龙脊雪山有关，他有发言权。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "龙脊雪山…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "接下来城里会很危险吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我不敢保证，但骑士团的大家会尽力保护所有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "那…谁来保护你呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "别担心，我也答应你，我会保护好自己，好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "…希望那边一切顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "葛瑞丝",
+     "text": "芭芭拉小姐，能来搭把手吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "啊，好的，来了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "来了来了，准备迎击！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "各分队请注意！怪物正从十一点钟方向快速靠近！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "数量是…二十五个丘丘人，两个丘丘火斧王，还有多种史莱姆！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "请准备好元素对策！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "噢！谢啦，安柏，米卡！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "各单位已就位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "突然听到赫塔的声音，我都吓了一跳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "还没从冒牌货的事情里回过味来？你不是知道计划吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "我只知道你突然有一天就消失了，琴团长说你没事，但有个重要任务需要你消失一段时间，最好所有人都以为你死了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "然后隔了两天，你突然又冒出来了！看起来也没什么不一样，如果事先不知道，我可能真会被骗到吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "所以那种才可怕呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "就是。谁愿意相信身边人被这些怪物替代了呀，我想想都觉得恐怖呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "没关系，这次之后，同类问题应该会被根除，各位不用太担心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "阿贝多先生！你、你还好吧？没有遇到太多麻烦吧？我不在庭审里，真的很担心…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "我也是，一度以为是真的，简直不敢相信！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "连安柏都不知道，看来优菈小姐的保密工作完成得非常好。感谢二位关心，我很好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "优菈确实是这样，认真的时候不会松口，交给她保密的事也绝不会泄露。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个我们也很早就发现了！优菈确实非常可靠哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "不过，最初怎么决定让赫塔消失的来着？打了这么半天，我都有点想不起来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是凯亚提出我们的计划需要一个足够被大家注意到，有相当声望，又不那么高调夺目的人物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "毫无疑问，没有比赫塔小姐更适合这句话的人选。所以她主动提出「消失」，在西风骑士团内部留下一个巨大缺口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "这么说来，最开始还听说有骑士团的成员遭遇了不幸，可是后面很快就辟谣了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那也是策略之一。我们安排的顺序如下：首先，骑士团内传出消息，赫塔外出执勤时遭遇事故，下落不明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "传信人是骑兵队长凯亚和赫塔的直属队员，情况可信度极高。在赫塔迟迟没有出现的情况下，对方踏入陷阱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不久后，假赫塔便以一个负伤归来的形象出现在骑士团成员执勤的路上，装作被找到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是多久以前的事呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "至少半年。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然那么早就开始准备了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这一次的对手比我们想的还要谨慎。魔物们一直在野外搜索赫塔的尸体以便随时毁尸灭迹，思维比二号更缜密。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "时间必须足够长，才能让假赫塔确定她已经博取了我们的信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "此外，她也需要搜集有关我的不利证据，给她空间和时间，才能诱导她相信自己胜券在握，发起总攻击。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是，杜林那边是怎么知道骑士团内部消息的呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "因为骑士团内部也有它们的眼线。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "别担心，眼线不受风神庇护，巴巴托斯已经寻到那个人，不会让她听见我们的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过说真的，我被吓得不轻呢，第一次审判的时候阿贝多都没怎么找到有利于自己的证据，几乎都是那个冒牌货在说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯，是预期中的。如果我解释得太过具体，例如死者不是人类，难免会被对方反咬一口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "而涉及到雪山生物的伪装手法，她肯定会追问我为什么知道这些。万一抖出我的真实身份，容易使我失去社会意义上的信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那样反而是中了他们的圈套，反驳就会被迫暴露身世，不反驳则背负杀人罪名。它们也考虑了很多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，幸好后来找到了突破口！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#嗯，感谢。另外，你或许还不知道，从一开始，你也在我们的计划里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我吗？可我甚至不知道计划…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "关于这点，我在这里正式地向你们两位道歉。没能在事前将所有计划和盘托出，我很抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "虽然这么说可能会让你们有些意外…实际上，正是为了让计划更完整，我才暂时对你们隐瞒了那些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#早在计划阶段我就明白，留在办公室里的那些信件，需要一个公平、独立又愿意追逐真相的阅读者。所以我想到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "如果是你，风花节期间一定会赶回蒙德，得知有这样的庭审也一定会前来观看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "随后，基于正义感与责任感，你将肩负起荣誉骑士的名号，展开独立调查。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "假赫塔，也就是二号，她在雪山见过你，如果连你也动摇，她一定会被煽动开始全面攻击，我们才能趁虚而入。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#是的，在最初的计划中，我们就将一并列入了。但愿那部分没能及时交代给你的信息没有让你们心情太糟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "也请不要太过谴责阿贝多，他确实为蒙德考虑良多。计划涉及太多人，我们不得不做到这一步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "荣誉骑士和派蒙永远是蒙德人的伙伴，我们从未忘记这一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗？嘿嘿，太好啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很荣幸能参加这次行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是我们感谢你才对，亲爱的荣誉骑士。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "原来是这样。",
+     "options": [
+      "原来是这样。",
+      "很荣幸能参加这次行动。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60131,
+   "comment": "与安柏和米卡对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": "",
+   "x": 2208.73,
+   "y": 225.88
+  },
+  {
+   "type": "fight",
+   "amber_id": 60132,
+   "comment": "击退魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击退",
+   "x": 2188.32,
+   "y": 225.75
+  },
+  {
+   "type": "talk",
+   "amber_id": 60117,
+   "comment": "与安柏和米卡对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2191.33,
+   "y": 232.94,
+   "text": "来了来了，准备迎击！",
+   "role": "安柏",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "来了来了，准备迎击！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "各分队请注意！怪物正从十一点钟方向快速靠近！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "数量是…二十五个丘丘人，两个丘丘火斧王，还有多种史莱姆！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "请准备好元素对策！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "噢！谢啦，安柏，米卡！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "各单位已就位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "突然听到赫塔的声音，我都吓了一跳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "还没从冒牌货的事情里回过味来？你不是知道计划吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "我只知道你突然有一天就消失了，琴团长说你没事，但有个重要任务需要你消失一段时间，最好所有人都以为你死了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "然后隔了两天，你突然又冒出来了！看起来也没什么不一样，如果事先不知道，我可能真会被骗到吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "所以那种才可怕呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "就是。谁愿意相信身边人被这些怪物替代了呀，我想想都觉得恐怖呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "没关系，这次之后，同类问题应该会被根除，各位不用太担心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "阿贝多先生！你、你还好吧？没有遇到太多麻烦吧？我不在庭审里，真的很担心…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "我也是，一度以为是真的，简直不敢相信！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "连安柏都不知道，看来优菈小姐的保密工作完成得非常好。感谢二位关心，我很好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "优菈确实是这样，认真的时候不会松口，交给她保密的事也绝不会泄露。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这个我们也很早就发现了！优菈确实非常可靠哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "诺特",
+     "text": "不过，最初怎么决定让赫塔消失的来着？打了这么半天，我都有点想不起来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是凯亚提出我们的计划需要一个足够被大家注意到，有相当声望，又不那么高调夺目的人物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "毫无疑问，没有比赫塔小姐更适合这句话的人选。所以她主动提出「消失」，在西风骑士团内部留下一个巨大缺口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "这么说来，最开始还听说有骑士团的成员遭遇了不幸，可是后面很快就辟谣了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那也是策略之一。我们安排的顺序如下：首先，骑士团内传出消息，赫塔外出执勤时遭遇事故，下落不明。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "传信人是骑兵队长凯亚和赫塔的直属队员，情况可信度极高。在赫塔迟迟没有出现的情况下，对方踏入陷阱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "不久后，假赫塔便以一个负伤归来的形象出现在骑士团成员执勤的路上，装作被找到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是多久以前的事呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "至少半年。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然那么早就开始准备了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "这一次的对手比我们想的还要谨慎。魔物们一直在野外搜索赫塔的尸体以便随时毁尸灭迹，思维比二号更缜密。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "时间必须足够长，才能让假赫塔确定她已经博取了我们的信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "此外，她也需要搜集有关我的不利证据，给她空间和时间，才能诱导她相信自己胜券在握，发起总攻击。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是，杜林那边是怎么知道骑士团内部消息的呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "赫塔",
+     "text": "因为骑士团内部也有它们的眼线。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "别担心，眼线不受风神庇护，巴巴托斯已经寻到那个人，不会让她听见我们的话。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过说真的，我被吓得不轻呢，第一次审判的时候阿贝多都没怎么找到有利于自己的证据，几乎都是那个冒牌货在说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯，是预期中的。如果我解释得太过具体，例如死者不是人类，难免会被对方反咬一口。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "而涉及到雪山生物的伪装手法，她肯定会追问我为什么知道这些。万一抖出我的真实身份，容易使我失去社会意义上的信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那样反而是中了他们的圈套，反驳就会被迫暴露身世，不反驳则背负杀人罪名。它们也考虑了很多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，幸好后来找到了突破口！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#嗯，感谢。另外，你或许还不知道，从一开始，你也在我们的计划里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我吗？可我甚至不知道计划…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "关于这点，我在这里正式地向你们两位道歉。没能在事前将所有计划和盘托出，我很抱歉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "虽然这么说可能会让你们有些意外…实际上，正是为了让计划更完整，我才暂时对你们隐瞒了那些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#早在计划阶段我就明白，留在办公室里的那些信件，需要一个公平、独立又愿意追逐真相的阅读者。所以我想到了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "如果是你，风花节期间一定会赶回蒙德，得知有这样的庭审也一定会前来观看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "随后，基于正义感与责任感，你将肩负起荣誉骑士的名号，展开独立调查。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "假赫塔，也就是二号，她在雪山见过你，如果连你也动摇，她一定会被煽动开始全面攻击，我们才能趁虚而入。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#是的，在最初的计划中，我们就将一并列入了。但愿那部分没能及时交代给你的信息没有让你们心情太糟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "也请不要太过谴责阿贝多，他确实为蒙德考虑良多。计划涉及太多人，我们不得不做到这一步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "荣誉骑士和派蒙永远是蒙德人的伙伴，我们从未忘记这一点。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真的吗？嘿嘿，太好啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很荣幸能参加这次行动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是我们感谢你才对，亲爱的荣誉骑士。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "原来是这样。",
+     "options": [
+      "原来是这样。",
+      "很荣幸能参加这次行动。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60127,
+   "comment": "前往蒙德城侧门",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2323.88,
+   "y": 223.99
+  },
+  {
+   "type": "move",
+   "amber_id": 60129,
+   "comment": "前往蒙德城侧门",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2304.37,
+   "y": 213.99
+  },
+  {
+   "type": "move",
+   "amber_id": 60123,
+   "comment": "前往蒙德城侧门",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2228.49,
+   "y": 216.07,
+   "text": "这些怪东西，比醉酒滋事的酒鬼还讨厌！",
+   "role": "迪奥娜",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "迪奥娜",
+     "text": "这些怪东西，比醉酒滋事的酒鬼还讨厌！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪奥娜",
+     "text": "#阿贝多，！听我说，如果你们遇到需要帮助的人，可以送他们来猫尾酒馆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪奥娜",
+     "text": "我会一直在这里，所以猫尾酒馆是绝对安全的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "那就太好了，衷心感谢你，迪奥娜小姐。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60108,
+   "comment": "先别急，我们会为你找到安全的地方。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2268.35,
+   "y": 215.99,
+   "text": "先别急，我们会为你找到安全的地方。",
+   "role": "阿贝多"
+  },
+  {
+   "type": "move",
+   "amber_id": 60120,
+   "comment": "前往蒙德城侧门",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2215.99,
+   "y": 220.1,
+   "text": "#阿贝多先生！！",
+   "role": "砂糖",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "#阿贝多先生！！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "情况应该还好吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "嗯！刚才有一些怪物冲进了城内，不过我跟迪卢克老爷和凯亚先生一起击退了他们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "趁现在有空，我打算做些药剂分发给附近的战士，应该能够帮上些忙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "稳妥的判断，辛苦你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "注意安全。虽然我不觉得会有这种情况，但如果出现你无法应对的情况，立刻撤离到安全地区。不用担心阵线问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "砂糖",
+     "text": "是，我明白了！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60125,
+   "comment": "前往蒙德城侧门",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2215.99,
+   "y": 220.1,
+   "text": "刚才你倒在路边，我还以为你受伤了呢，没想到跳起来就要揍我！",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "刚才你倒在路边，我还以为你受伤了呢，没想到跳起来就要揍我！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "薇尔",
+     "text": "哦天哪，真的很抱歉，我那时候实在走不动了，干脆就躺下来假装昏迷，借此机会伏击任何靠近我的敌人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#我明白，我明白，很常见的战术嘛。噢，阿贝多来了，还有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "送她去猫尾酒馆吧，迪奥娜打算让那里成为临时避难所，任何需要帮助的人都可以过去找她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我明白了，我马上送她过去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#阿贝多，，情况如何？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "送她去猫尾酒馆吧，迪奥娜打算让那里成为临时避难所，任何需要帮助的人都可以过去找她。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我明白了，我马上送她过去。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60126,
+   "comment": "真的是太感谢你了！多亏有你和猫尾酒馆，好多人才能",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2215.99,
+   "y": 220.1,
+   "text": "真的是太感谢你了！多亏有你和猫尾酒馆，好多人才能安下心来。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "真的是太感谢你了！多亏有你和猫尾酒馆，好多人才能安下心来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪奥娜",
+     "text": "别这么客气啦，都生活在蒙德城里，互相帮助不是最基本的嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪奥娜",
+     "text": "老爸，好像又有人过来了，我去看看，那边先交给你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "杜拉夫",
+     "text": "噢！你也千万注意安全！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我也来帮忙！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60106,
+   "comment": "前往蒙德城侧门",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "x": 2360.45,
+   "y": 205.37,
+   "text": "哎！",
+   "role": "优菈",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "哎！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "怪我，明知道可莉动作很快，注意力还是不够集中，一眨眼她就消失了…糟糕，怎么跟阿贝多交代…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "跟阿贝多交代什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "哇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "#…阿贝多，还有和派蒙，你们怎么来了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "机动支援所有单位。有什么事要向我交代的话，直说无妨。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，反正我们都听见了嘛。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "大胆开口吧，没什么可怕的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "可莉她…她就在我眼前消失了。非常抱歉，我正在加急找回。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "如果是这方面，你不必…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等！有个家伙冲过来了，很危险啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "先应战吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 60114,
+   "comment": "击退魔物",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击退",
+   "x": 2361.78,
+   "y": 205.47,
+   "text": "#，刚好说到与你有关的话题。我希望阿贝多、你和派蒙能组成机动小队，灵活支援城内各个地区。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "#，刚好说到与你有关的话题。我希望阿贝多、你和派蒙能组成机动小队，灵活支援城内各个地区。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莫娜",
+     "text": "好久不见啦，我也来帮忙了哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莫娜",
+     "text": "我会留在这里帮助琴团长监控全局的，其他地方就劳烦你们多操心了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "莫娜",
+     "text": "别担心，水占盘上看不到一点失败的可能。这次我们一定会胜利的。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 60115,
+   "comment": "与可莉和优菈对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": 2360.45,
+   "y": 205.37,
+   "text": "胜利！",
+   "role": "可莉",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "可莉",
+     "text": "胜利！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "辛苦了，可莉做得很好，下次也麻烦你保护优菈了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "阿贝多，你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "可莉",
+     "text": "没问题！交给可莉吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "可莉",
+     "text": "阿贝多哥哥是不是要去巡逻？听说你露营了好几天，回来的时候，这些大家伙也跟来啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "露营…原来如此，不能让小孩子知道那些事啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯，所以我现在要去和琴团长会合，结算一下露营的开销之类的事。可莉有空的话，先陪优菈回骑士团吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "…哼，那就拜托这位火花骑士护送我了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "可莉",
+     "text": "哇，可莉感到很荣幸，可莉会加油的！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60107,
+   "comment": "返回蒙德城中央",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "x": 2253.7,
+   "y": 215.98,
+   "text": "告一段落。各位辛苦了。都没受伤吧？",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "告一段落。各位辛苦了。都没受伤吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "芭芭拉",
+     "text": "没问题的，这次准备充分，伤员不多。我这里有记录！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "那就好。稍后我看一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们回来啦——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "大家都没事吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "安柏，怎么样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "我没事，放心！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "可莉",
+     "text": "可莉护送优菈姐姐回来啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "优菈",
+     "text": "唔咳！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "哎呀？是这样吗，可莉好厉害呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "其他几位那边…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "米卡",
+     "text": "我回来了！任务都完成了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "没事就好。这次保卫行动，我们赢得很漂亮。感谢所有人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "琴团长指挥也辛苦了。这些日子你操了许多心，好好休息一下吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我会的。这话也应该送给你才是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我的话，事情还没结束，恐怕还要忙一会儿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "还有…啊，我想起来了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "#正好和派蒙也在。稍后一起回总部说吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "手头没事的各位也请先回骑士团或教会休息吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "安柏",
+     "text": "那可莉跟我们走吧？去喝点茶，我们那里还有新鲜的月亮派！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "可莉",
+     "text": "要吃要吃！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗨，各位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "温迪先生，这次辛苦您了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嗯？什么辛苦了？糟糕…难道我东躲西藏逃命的事被你发现了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "不是的，抱歉，请当我没说。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "啊哈哈，开玩笑的啦，不过这次确实不容易呢，风吹得我的帽子差点飞走，还是好几次！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "风里有没有你想要的话语？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我站在城墙上全神贯注听了好久呢。收获嘛，自然也是有的。烦躁的声音，孩童躁动愤怒的声音，全都有哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "故事中的二号，其情感被杜林吸收，让与世隔绝的杜林对如今这个世界稍微有了认识，譬如，它已经不是母亲唯一的孩子了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "它可能还得知了自己也不是完美作品，这显然让它无法接受。因此，它产生了一种非常真实的情感。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "「除掉完美体，母亲只需要我一个孩子就够了」。这样的思维被杜林的生存和竞争本能催生出来，影响与它有关的人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "指控我，是它模仿二号思维做出的最智慧行为。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "可归根结底，杜林并不具有高度社会化的能力，它的衍生物能做到这一步，已经是奇迹了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是这样，所以风里才能听到孩童的愤怒和躁动吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "很近。这种气息…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "方妮雅小姐。怎么不过来一起汇报？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我…好像没什么需要特别报备的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是吗？我们刚才还在战斗中提起你调任第七小队的事。这次保卫行动里你负责巡逻善后，还顺利吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "很顺利，请放心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "是吗…那请问为什么只有你从那个方向过来？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "难道说，你没有听见战斗最后风中传递的通知，始终都以为我们要按最初说的计划那样在侧门集合？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "战中计划临时变更不少，你应该听不到。因为早在大半年前去雪山的时候，你就被杜林的力量影响了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我…可恶！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "别动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "呜哇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "剩下的话，回总部慢慢说吧。别害怕，我会想办法解决你身上存在的恶性影响。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 60121,
+   "comment": "前往西风骑士团总部",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 60116,
+   "comment": "与琴对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "方妮雅已经交由其他人照看了。她的问题，你应该能解决，对吧。",
+   "role": "琴",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "方妮雅已经交由其他人照看了。她的问题，你应该能解决，对吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "嗯。只要我们接下来的行动顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "战斗不是已经结束了吗？还有什么行动？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "接下来，算是我个人的小小计划。我事先请教过温迪，现阶段是否可以发起三方会晤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "这个传统倒没有太久的历史，甚至是这些年才有的。最初发起人是大团长法尔伽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "我到现在还记得法尔伽跑来问我，能不能行个方便，帮他联系一下魔女会的各位。看他那个样子，就差开口叫她们姐姐了呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "姐姐？法尔伽难道是什么小年轻吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "唔…小年轻可能谈不上，年纪很大更是不至于。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是会在各种场合突然开始开玩笑的岁数。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "…确实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "所谓的三方会晤，是指西风骑士团及西风教会联合势力，魔女会，以及风神巴巴托斯三方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "靠着巴巴托斯大人引荐，法尔伽赢得了与魔女正式会面的机会。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "他凭借口才与魔女会交涉，得到魔女们的首肯，为蒙德赢下至关重要的承诺。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "承诺的内容是——未来某一刻，在蒙德最需要帮助的时候，魔女们将归来此地，成为蒙德的助力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "现在，我想再次请求会晤，提出我的要求。温迪，麻烦你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "#，把嘟嘟通讯仪给我一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？居然要用到这个东西啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "准备开始咯，嗯…应该是这样联系的吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嘟嘟——嘟嘟——嘟嘟可——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "嗯？什么东西在响…欸？风里的声音？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "等等，这个声音…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "等一下…巴巴托斯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "法尔伽？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "大团长？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "抱歉抱歉，是我联系错了呢，不好意思法尔伽，你应该在忙吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "如果你是指我头上有武器背后有敌人面前还有赶着来揍我的人的话，应该是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那你忙吧，有空再联系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "法尔伽",
+     "text": "替我跟大家问好，对了，我还有私房钱，你上次不是说我欠你酒吗？自己去拿吧，就藏在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嘟嘟——嘟嘟——嘟嘟可——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊——！干嘛打断他，让他说完呀，私房钱藏在哪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不会是藏在风起地的大树下吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "应该不至于吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "嘟嘟——嘟嘟可——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "嗯？喂？有人找我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "艾莉丝女士，你好啊，我是温迪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "温迪？我好像不认识叫温迪的朋友呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "就是巴巴托斯啦。不要一副不记得的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "哈哈哈哈，抱歉，忍不住就说了这种话。亲爱的巴巴托斯大人找我有什么事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "你还记得三方会晤吗？其实，今天有一位朋友想再次启动这个仪式，我是替他出面的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "哦？蒙德居然又有这么勇敢的人了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "是我，艾莉丝阿姨。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "西风骑士团调查小队队长阿贝多，恳请与魔女会展开一次正式会晤。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "你的愿望是什么呢？亲爱的小阿贝多。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "我要做一件前所未有的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "多前所未有？你的母亲莱茵多特也没有做过吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "从定义上说，不是。而从地点和原材料来说，是的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么意思来着…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "听起来有点意思，我马上到！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "艾莉丝女士到哪里？这间办公室吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "噢嗨，你们好呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "艾莉丝阿姨这次是大号嘟嘟可了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "不可爱么？看，嘟嘟可还有专属的帽子呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "真是心灵手巧啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "好久不见了，各位，很高兴见到大家。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "我谨代表魔女会同意小阿贝多的请求。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "我猜，你们多半还要准备一下？没关系，准备完毕到长桌旁找我就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "艾莉丝真贴心呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "艾莉丝",
+     "text": "嗯哼，向来如此哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "谢谢你，艾莉丝阿姨。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "出发之前，我认为你们有必要见见另一位朋友。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "阿贝多",
+     "text": "趁现在去一趟我的办公室吧，他在那里等你们。",
+     "options": []
+    }
+   ]
+  }
+ ]
+}

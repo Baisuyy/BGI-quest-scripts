@@ -1,0 +1,15 @@
+{
+ "id": "main-4019",
+ "name": "4019 片刻安宁",
+ "desc": "第四章 第四幕·谕示胎动的终焉之刻 · 1 段 32 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第四幕-谕示胎动的终焉之刻/4019-片刻安宁",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4019/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 返回监狱了解众人的情况 → 回到监舍区休息",
+   "optional": true
+  }
+ ]
+}

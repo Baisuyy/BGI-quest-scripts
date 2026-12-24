@@ -1,0 +1,40 @@
+{
+ "id": "main-4010",
+ "name": "4010 灾厄的脚步",
+ "desc": "第四章 第四幕·谕示胎动的终焉之刻 · 4 段 42 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第四幕-谕示胎动的终焉之刻/4010-灾厄的脚步",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4010/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往食堂 → 前往办公室",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4010/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 与那维莱特对话 → 前往歌剧院",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4010/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 了解现在的状况 → 了解现在的状况",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4010/pathing/04.json",
+   "map": "Teyvat",
+   "comment": "[4] 与仆人对话 → 与仆人对话",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

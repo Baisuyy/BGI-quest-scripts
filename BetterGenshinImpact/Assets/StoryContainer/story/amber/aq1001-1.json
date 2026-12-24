@@ -1,0 +1,52 @@
+{
+ "id": "aq1001-1",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 1,
+ "name": "捕风的异乡人 · 流浪者的足迹",
+ "desc": "神带走了你唯一的血亲，而你也被神封印，陷入沉眠。醒来后你先是独自流浪，后来又与奇妙的伙伴「派蒙」相遇，开启了提瓦特大陆的探索之旅…",
+ "count": 5,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 35100,
+   "comment": "到派蒙附近",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35101,
+   "comment": "跟随派蒙",
+   "class": "move",
+   "hold": 0,
+   "evidence": "跟随"
+  },
+  {
+   "type": "move",
+   "amber_id": 35102,
+   "comment": "爬上岩台",
+   "class": "move",
+   "hold": 0,
+   "evidence": "爬上"
+  },
+  {
+   "type": "move",
+   "amber_id": 35105,
+   "comment": "到崖壁下方",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35106,
+   "comment": "解锁传送锚点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "解锁传送锚点"
+  }
+ ]
+}

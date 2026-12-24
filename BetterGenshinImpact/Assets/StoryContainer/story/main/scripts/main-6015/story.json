@@ -1,0 +1,33 @@
+{
+ "id": "main-6015",
+ "name": "6015 最初的那抹月光",
+ "desc": "空月之歌 第八幕·真实之月 · 3 段 19 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:空月之歌-挪德卡莱/第八幕-真实之月/6015-最初的那抹月光",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-6015/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 继续探索 → 继续探索",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6015/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 继续前进 → 继续前进",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-6015/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 与同伴们对话 → 与尼可对话",
+   "optional": true
+  }
+ ]
+}

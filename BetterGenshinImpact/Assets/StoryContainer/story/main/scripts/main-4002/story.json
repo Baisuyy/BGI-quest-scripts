@@ -1,0 +1,33 @@
+{
+ "id": "main-4002",
+ "name": "4002 当一切回归于水",
+ "desc": "第四章 第二幕·仿若无因飘落的轻雨 · 3 段 139 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第二幕-仿若无因飘落的轻雨/4002-当一切回归于水",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4002/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 寻找潜入水下的方法 → 和「薇涅尔」对话",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4002/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 在枫丹廷闲逛 → 在枫丹廷闲逛",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4002/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 前往白淞镇旁的墓园 → 前往白淞镇旁的墓园",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

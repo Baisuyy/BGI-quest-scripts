@@ -1,0 +1,232 @@
+{
+ "id": "aq1001-9",
+ "quest": "捕风的异乡人",
+ "quest_id": 1001,
+ "act": 9,
+ "name": "捕风的异乡人 · 西风骑士团",
+ "desc": "你们艰难击退了来袭的风魔龙。来自西风骑士团的凯亚目睹了这一过程，此后，你们受邀前往骑士团总部一叙。",
+ "count": 3,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 35800,
+   "comment": "（过场演出）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 35801,
+   "comment": "进入骑士团总部",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 35802,
+   "comment": "与琴对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…事情的经过，就是这样。",
+   "role": "凯亚",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "…事情的经过，就是这样。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "蒙德欢迎你们，随风而来的旅行者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "我是代理团长，琴。这位是丽莎，骑士团的图书管理员。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "呀，是因为人手不足，所以来帮忙的好心孩子吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "真可爱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "只是，时机不怎么巧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "风魔龙自从复苏以来，一直在城市周围活动，制造混乱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "现在蒙德的元素流动、地脉循环，都已经变得好像被猫咪抓过的线团一样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "对魔法师来说这是最糟糕的情况喔…皮肤和心情都会变差…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "如果不受这些干扰，骑士团就有比寻人启事更好的办法来帮助你们了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "现在就请在蒙德暂住一下，由我们西风骑士团来努力解决问题吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "也不能只让骑士团烦心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "派蒙也会帮忙！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就全靠骑士团了。旅馆在哪里？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！不要偷懒，我们也该参与进来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "那么，就来决定一下作战计划。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "风魔龙进攻蒙德，反而让我们见到了终结灾难源头的契机。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "在丽莎的魔法侦测之下，笼罩蒙德的飓风已经暴露了源流。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "凯亚",
+     "text": "哦？ 那么答案是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "被废弃的<color=#00E1FFFF>「四风守护」庙宇</color>。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "丽莎",
+     "text": "风魔龙能够掀起这种程度的暴风，就是借助了那些残余的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "而我们的目标，是这四座废弃庙宇中的<color=#00E1FFFF>三座</color>。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "只选三座的理由…大家应该都明白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我不明白。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这可能是本地人的默契…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们过会再问…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "各位西风骑士，事不宜迟。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "暴风正在肆虐，被动防守也没有意义。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "在龙灾扩大之前，就由我们抢先一步，向<color=#00E1FFFF>废弃庙宇</color>的<color=#00E1FFFF>遗迹</color>进发吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "也不能只让骑士团烦心。",
+     "options": [
+      "也不能只让骑士团烦心。",
+      "那就全靠骑士团了。旅馆在哪里？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这可能是本地人的默契…",
+     "options": [
+      "这可能是本地人的默契…",
+      "我们过会再问…"
+     ]
+    }
+   ]
+  }
+ ]
+}

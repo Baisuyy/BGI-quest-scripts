@@ -1,0 +1,17 @@
+{
+ "id": "main-5028",
+ "name": "5028 众望所归",
+ "desc": "第五章 第五幕·炽烈的还魂诗 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第五幕-炽烈的还魂诗/5028-众望所归",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5028/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往「古斯托特」所在之处 → 前往「古斯托特」所在之处",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

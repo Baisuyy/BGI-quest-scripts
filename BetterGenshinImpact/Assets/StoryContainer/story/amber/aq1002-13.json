@@ -1,0 +1,28 @@
+{
+ "id": "aq1002-13",
+ "quest": "为了没有眼泪的明天",
+ "quest_id": 1002,
+ "act": 13,
+ "name": "为了没有眼泪的明天 · 被夺之泪",
+ "desc": "被污染的风龙泪滴甚至吸引了丘丘人，你不得不向丘丘人讨回泪滴。",
+ "count": 2,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 38201,
+   "comment": "前往达达乌帕谷的黑日族部落",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 38202,
+   "comment": "打开宝箱，获得风龙泪滴",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  }
+ ]
+}

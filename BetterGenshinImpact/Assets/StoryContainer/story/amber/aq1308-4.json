@@ -1,0 +1,1545 @@
+{
+ "id": "aq1308-4",
+ "quest": "卡利贝尔",
+ "quest_id": 1308,
+ "act": 4,
+ "name": "卡利贝尔 · 既已写下的命运",
+ "desc": "之前发生的事情虽然诡异，但又的确引发了奇迹，卡利贝尔真的恢复了神智。可这之中是否存在着不为人知的「代价」呢…",
+ "count": 20,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 801214,
+   "comment": "再次进入洞窟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801222,
+   "comment": "再次进入洞窟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801201,
+   "comment": "再次进入洞窟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入",
+   "text": "怎么回事，不对啊，这怎么可能…",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "怎么回事，不对啊，这怎么可能…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "消失了…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "明明就是这里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "那些朝拜的丘丘人也不知道哪里去了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "之前难道都是幻觉？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不太可能…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "总不能我们两个同时出现了幻觉吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "的确…不可能是幻觉，那种伟大而神秘的力量还在我的头脑里、在我的身体里回荡…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不是幻觉，不是巧合，更不是梦境，而是确确实实存在的「神秘」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "…走吧，旅行者，「它」的消失一定存在着意义…我相信在未来一定还会遇到。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你真是执迷不悟啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "先回去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不是神明…而是「罪人」吗…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "消失了…？",
+     "options": [
+      "消失了…？",
+      "明明就是这里…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不太可能…",
+     "options": [
+      "不太可能…",
+      "总不能我们两个同时出现了幻觉吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "你真是执迷不悟啊。",
+     "options": [
+      "你真是执迷不悟啊。",
+      "先回去吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801224,
+   "comment": "再次进入洞窟",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801202,
+   "comment": "前往神秘雕塑所在处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 801203,
+   "comment": "前往神秘雕塑所在处",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 801204,
+   "comment": "返回埃德的小屋",
+   "class": "move",
+   "hold": 0,
+   "evidence": "返回",
+   "text": "怎么回事，卡利贝尔呢！？",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "怎么回事，卡利贝尔呢！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不在房间里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不，卡利贝尔…难道有人来过了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不对，门没被破坏，周围好像也没有任何其他人留下的痕迹…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他自己跑出去了吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么这么突然…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "糟了，卡利贝尔现在的样子，万一遇上巡林员或者冒险家的话，岂不是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "想办法先找到他吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "事不宜迟…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "等等…这里好像被动过了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "镜子…碎掉了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（镜子？那面镜子…不是早就碎掉了么？）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "镜子碎掉了说明什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "他一定是摘掉了面具…看到了面具下自己的模样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "糟了，不听话的孩子…我们快去追他！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不在房间里…",
+     "options": [
+      "不在房间里…",
+      "难道…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "他自己跑出去了吗？",
+     "options": [
+      "他自己跑出去了吗？",
+      "怎么这么突然…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "想办法先找到他吧…",
+     "options": [
+      "想办法先找到他吧…",
+      "事不宜迟…"
+     ]
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "巡林员…不好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "喂，你们是什么人，怎么好像没见过你们，在这里干什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你们见到丘丘人了么？从这个方向过去的丘丘人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "先回答我的问题…不要自找麻烦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我问你！有没有！见到丘丘人！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "埃德…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "你…你干什么啊，有什么好激动的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "丘丘人不是随处可见吗？当然见到过了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "是啊，就刚才，我们还在那边解决掉了几个，愣头愣脑的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你们…你们…！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "该死的巡林员，该死的七神子民！给我为卡利贝尔偿命！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "你…！口出狂言的外国人，是在挑衅我们巡林员么！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你们这些巡林员…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "适可而止，埃德！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "否则我会和巡林员一起制服你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "真搞不明白，我们不过是干掉了几个丘丘人，怎么就发这么大的火…不可理喻…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "他才刚刚恢复神智，怎么能就这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "巡林员…真的、真的都没留手么？对所有见到的丘丘人都下手了么…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "好吧，莫名其妙的家伙，非要问的话，我之前自己离队去…去上厕所的时候，刚好撞见一个丘丘人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "我一开始很紧张，但后来发现那个丘丘人没什么敌意，只是浑浑噩噩在往…往那个方向走了，我就没管它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有希望！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "是啊，太好了…太好了…走，我们快过去找他！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "喂，就这么走了？你们也太目中无人了吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在你的规劝下，双方暂时冷静了下来…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "适可而止，埃德！",
+     "options": [
+      "适可而止，埃德！",
+      "否则我会和巡林员一起制服你。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801215,
+   "comment": "进入屋内",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801205,
+   "comment": "到屋外寻找线索",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "你们这些巡林员…",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你们这些巡林员…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "适可而止，埃德！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "否则我会和巡林员一起制服你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "真搞不明白，我们不过是干掉了几个丘丘人，怎么就发这么大的火…不可理喻…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "他才刚刚恢复神智，怎么能就这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "巡林员…真的、真的都没留手么？对所有见到的丘丘人都下手了么…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "好吧，莫名其妙的家伙，非要问的话，我之前自己离队去…去上厕所的时候，刚好撞见一个丘丘人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林护卫",
+     "text": "我一开始很紧张，但后来发现那个丘丘人没什么敌意，只是浑浑噩噩在往…往那个方向走了，我就没管它。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有希望！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "是啊，太好了…太好了…走，我们快过去找他！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "巡林员",
+     "text": "喂，就这么走了？你们也太目中无人了吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "在你的规劝下，双方暂时冷静了下来…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "适可而止，埃德！",
+     "options": [
+      "适可而止，埃德！",
+      "否则我会和巡林员一起制服你。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801216,
+   "comment": "进入屋内",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801206,
+   "comment": "继续寻找卡利贝尔",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "……",
+   "role": "卡利贝尔",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "卡利贝尔！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "找到了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "卡利贝尔，别往前走了，是我，是爸爸！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "不管你看到了什么，那些…那些都是幻觉，都是骗你的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "爸爸说过了，这里是童话的世界，不是真的。来，快过来，跟我一起回去！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "卡利贝尔？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没有反应…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "像最初的时候一样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "怎么回事，他应该已经恢复神智了啊？应该听得懂我说话啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "喂，卡利贝尔，我们回家吧，一起回家，好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "等等，他的状态好像有点不太对…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说是那种力量的影响…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "卡利贝尔",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没有反应…",
+     "options": [
+      "没有反应…",
+      "像最初的时候一样…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "等等，他的状态好像有点不太对…",
+     "options": [
+      "等等，他的状态好像有点不太对…",
+      "难道说是那种力量的影响…？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801217,
+   "comment": "进入屋内",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "talk",
+   "amber_id": 801207,
+   "comment": "与巡林员对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…哈哈，没错，就是这样…",
+   "role": "埃德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "…哈哈，没错，就是这样…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我终于弄明白了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（我…刚刚昏过去了么，隐约记得卡利贝尔摘下了面具，然后…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "啊，你醒了，旅行者…我正想跟你分享这份喜悦呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "哦，不对…没必要叫你什么「旅行者」了，我早就认出你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "认出我？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "埃德，你还好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "呵呵…我原本就认识你啊，只不过是在聊天的过程中逐渐确认是你罢了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可我之前并不认识你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "这很正常，你是那样高贵，怎么可能认识我们所有人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "而且…从一开始我就用了假名，埃德是我曾经的侍从的名字…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "而我真正的名字是克洛达尔…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "…克洛达尔·亚尔伯里奇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "亚尔伯里奇！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你是！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "所以你也看到了吧，那种力量…卡利贝尔身上的力量与你口中「罪人」的力量如出一辙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "而我现在非常确信…那种力量就是…「深渊」吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我终于见识到了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我什么也没看清…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "卡利贝尔到底怎么了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "你少管！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "罪人…罪人…唯有罪人才能拯救罪人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "卡利贝尔的命运不该是这样，不过现在…太好了，他可以重新纺织自己的命运了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "在那极度的悲伤之中诞生，他将会成为…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "…「命运的织机」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "（这个概念出现了…「命运的织机」…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那的确是深渊的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可深渊是危险而不祥的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "危险…不祥…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "没想到，你居然会这么说，居然在否定深渊…真是可笑…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我们曾经都相信，你会带给坎瑞亚力量与希望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "因为你就代表着深渊，代表了超乎想象、超越理解的神秘…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "而坎瑞亚只要掌控了深渊，就能掌控一切！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "我们曾如此憧憬着那样的未来，如此凝望着你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "可你…究竟给我们带来了什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "埃德",
+     "text": "#坎瑞亚的…大人？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "认出我？",
+     "options": [
+      "认出我？",
+      "埃德，你还好吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "亚尔伯里奇！",
+     "options": [
+      "亚尔伯里奇！",
+      "你是！？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我什么也没看清…",
+     "options": [
+      "我什么也没看清…",
+      "卡利贝尔到底怎么了？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那的确是深渊的东西…",
+     "options": [
+      "那的确是深渊的东西…",
+      "可深渊是危险而不祥的…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801220,
+   "comment": "进入屋内",
+   "class": "move",
+   "hold": 0,
+   "evidence": "进入"
+  },
+  {
+   "type": "move",
+   "amber_id": 801210,
+   "comment": "根据线索寻找卡利贝尔",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 801223,
+   "comment": "与埃德对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 801211,
+   "comment": "与埃德对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 801213,
+   "comment": "#…醒了，太好了，醒了！",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#…醒了，太好了，醒了！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#…醒了，太好了，醒了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#可担心死我了…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你昏迷的时候，发生了什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "我已经调查过附近的地脉了，似乎曾经受过深渊力量的影响，一直躁动不已…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "地脉里毕竟流动着世间的信息与记忆，莫非你看到了什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "创立深渊教团的亚尔伯里奇…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他后来怎么样了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "你是说克洛达尔·亚尔伯里奇么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "他创立深渊教团以后，为了自己对深渊的「信仰」而做了许多事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "但最终不死诅咒同时折磨着他的肉体和精神，他信仰的深渊并没有拯救他。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "在百年后，他完全变得疯疯癫癫，然后再也不知所踪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "不过他也的确留下了很多麻烦，就比如之前你们遇到过的「污秽逆位神像」，甚至也是他当年利用深渊力量制造的神秘产物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可是最终…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#我的还是站在了他那边，是吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#可以这么说吧，不然也就不会是深渊教团的了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#…你还好吗？看你的表情…到底发生什么事了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我有一个故事…要和你们讲。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你的讲述令戴因斯雷布陷入了深深的思考…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#以你的视角，看到了数百年前的记忆…简直不可思议。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "果然「命运的织机」这个概念出现于那个时代…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "而且很有可能克洛达尔的儿子卡利贝尔当时的状态，还与之有所关联…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#只是这段故事，你的血亲从未和我提起…所以其实那个时候，就已经下定决心要走这条路了么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我也很想知道…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "#那时候的想法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但可以确定的是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这不是一段美好的回忆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "是啊，那家伙一定独自思考了很久吧，可以说…这件事就是一切的「开端」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有一件事我需要确认下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "什么事？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这片田地里埋了什么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "田地？你怎么忽然关心这种事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "…是这里么？那就挖开来看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "花了一点时间，你和戴因确认了田地下埋藏的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…吓死我了，你们埋、埋回去了么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "埋好了，睁眼吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "一具男性尸骨和一具女性尸骨被埋在一起…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "有趣的是，这具男性尸骨埋葬时间明显晚于女性尸骨，男性尸骨手里还握着一条丝巾…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#这说明什么，，你怎么知道这下面埋着尸体的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想这具男性尸骨的身份…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就是克洛达尔·亚尔伯里奇。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "什么？这不可能…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "除非…克洛达尔·亚尔伯里奇最终摆脱了不死诅咒。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "或许吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "这一切太混乱了，我需要时间整理，也需要再努力从我的记忆中搜罗些东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#就这么先分别吧，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，你怎么又要走了，明明跟我们一起也可以呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "暂且还是分开行动为好，因为…「那家伙」说不定已经看见你了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「那家伙」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道你指的是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那时在我脑海中回荡的声音？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "没错，我已经对他的身份有了猜测…这也是我需要串联线索来确认的事情。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果时机成熟，下次见面我会告诉你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#可是你说，「那家伙」说不定已经看到了，要怎么「看到」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那毕竟是在回忆里的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "而且是在数百年前…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "如果是他的话…这些恐怕都不是可以限制他的要素。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这…究竟是什么样的存在啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「罪人」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "戴因斯雷布",
+     "text": "#好了，就聊到这里吧，的精神也需要好好休息，再见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "戴因那家伙又走了呢，这下又剩下我们两个啦…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哦对了派蒙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？怎么啦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我很想你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "创立深渊教团的亚尔伯里奇…",
+     "options": [
+      "创立深渊教团的亚尔伯里奇…",
+      "他后来怎么样了？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "可是最终…",
+     "options": [
+      "可是最终…",
+      "#我的还是站在了他那边，是吗？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我也很想知道…",
+     "options": [
+      "我也很想知道…",
+      "#那时候的想法。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "但可以确定的是…",
+     "options": [
+      "但可以确定的是…",
+      "这不是一段美好的回忆。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "但可以确定的是…",
+     "options": [
+      "但可以确定的是…",
+      "这不是一段美好的回忆。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "对了…",
+     "options": [
+      "对了…",
+      "还有一件事我需要确认下。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我想这具男性尸骨的身份…",
+     "options": [
+      "我想这具男性尸骨的身份…",
+      "就是克洛达尔·亚尔伯里奇。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "难道你指的是…",
+     "options": [
+      "难道你指的是…",
+      "那时在我脑海中回荡的声音？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那毕竟是在回忆里的事…",
+     "options": [
+      "那毕竟是在回忆里的事…",
+      "而且是在数百年前…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 801212,
+   "comment": "与戴因对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 801209,
+   "comment": "你也是…你也是这童话世界里的居民吗？你好，我叫卡",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你也是…你也是这童话世界里的居民吗？你好，我叫卡利贝尔。",
+   "role": "卡利贝尔"
+  }
+ ]
+}

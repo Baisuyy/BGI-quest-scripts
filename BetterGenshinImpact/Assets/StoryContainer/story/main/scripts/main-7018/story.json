@@ -1,0 +1,17 @@
+{
+ "id": "main-7018",
+ "name": "7018 邪眼",
+ "desc": "第七章 第四幕·往冥府的安魂歌 · 1 段 1 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第七章-至冬/第四幕-往冥府的安魂歌/7018-邪眼",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-7018/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 离开老庭院餐厅 → 离开老庭院餐厅",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "main-4007",
+ "name": "4007 探入水底迷雾",
+ "desc": "第四章 第四幕·谕示胎动的终焉之刻 · 1 段 69 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第四幕-谕示胎动的终焉之刻/4007-探入水底迷雾",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4007/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 与派蒙对话 → 返回监舍区",
+   "optional": true
+  }
+ ]
+}

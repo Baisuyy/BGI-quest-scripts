@@ -1,0 +1,518 @@
+{
+ "id": "aq1101-5",
+ "quest": "浮世浮生千岩间",
+ "quest_id": 1101,
+ "act": 5,
+ "name": "浮世浮生千岩间 · 留云",
+ "desc": "遵循着「削月筑阳真君」的指点，你们来到了「奥藏山」，想要面见「留云借风真君」。",
+ "count": 12,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 100901,
+   "comment": "寻找「留云借风真君」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 100915,
+   "comment": "寻找「留云借风真君」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "咦？这里怎么有张石桌，上面还摆着这么多餐具，还有酒壶…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？这里怎么有张石桌，上面还摆着这么多餐具，还有酒壶…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这旁边的椅子上还刻着字呢，「此处居留云」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「帝君」难道说的是「岩王帝君」？「归终」…不知道是什么意思…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「留云」…对了，那位削月筑阳真君提到的仙人里，有一位就叫「留云借风真君」来着！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么说来，这里说不定就是那位「留云借风真君」和其他仙人聚餐的地方了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嘿嘿，假如真是这样，那我们做点仙人喜欢的美食，是不是就能引起这位「留云借风真君」的注意了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，仙人到底会想要吃什么好吃的呢？完全没有头绪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没办法了，我们去周围看看吧，希望之前来这里供奉的人，能留下一点痕迹，当作参考。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对了，你说…仙人会喜欢吃蜜酱胡萝卜煎肉吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「此处坐归终」，还有「此处借帝君」。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100902,
+   "comment": "寻找供奉食物的痕迹",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "好像是有人在这里做过菜，是用来供奉仙人的吗？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好像是有人在这里做过菜，是用来供奉仙人的吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这旁边还有没用完的食材呢。金鱼草…莲蓬…还有豆腐，这道菜可真复杂…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哎，看那里，好像是…笔记。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么复杂的菜，也难怪要把做菜的方法用纸记下来…我们仔细看看吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100903,
+   "comment": "寻找供奉食物的痕迹",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "呜哇，好多面粉都撒在地上了，在这里做菜的人真马虎…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇，好多面粉都撒在地上了，在这里做菜的人真马虎…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "锅里的东西好像是肉…但具体是什么肉就不知道了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这道菜，会不会是为了供奉仙人才做的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…要用到「肉类」和「面粉」的菜…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？地上怎么丢着一页纸…呃，还有个占了半页的脚印…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，说不定它和这道菜有关…？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100904,
+   "comment": "寻找供奉食物的痕迹",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "这里好干净，应该是在这里做菜的人细心收拾过了…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里好干净，应该是在这里做菜的人细心收拾过了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "说不定，正是为了供奉仙人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这些材料是…「松茸」和「兽肉」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "菜谱就摊在旁边，在这里做菜的人，真的很有条理啊…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100907,
+   "comment": "供奉「美味的珍珠翡翠白玉汤」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100908,
+   "comment": "供奉「美味的摩拉肉」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100909,
+   "comment": "供奉「美味的松茸酿肉卷」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100910,
+   "comment": "向真君供奉美食",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100912,
+   "comment": "寻找「留云借风真君」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "wait",
+   "amber_id": 100913,
+   "comment": "过场演出 · 闲云",
+   "class": "wait",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 100914,
+   "comment": "面见「留云借风真君」",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "居然能闯过洞府，你们倒是有几分本事。",
+   "role": "闲云",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "居然能闯过洞府，你们倒是有几分本事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "本仙乃是留云借风真君，你们所为何事，速速报来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这个洞府是您自己建的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "那是自然，除了洞府之外，那些机关也是本仙自己所建。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "洞府里的机关是您建的？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "那是自然。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "本仙的「机关术」，就是连「归终」和岩王帝君见了，也是要称赞的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么大的洞府，您就一个人住吗？而且还有这么多机关…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "您是不是为了研究「机关术」，才独自住在这的呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "就和传说里的一样，仙人们离开凡世，在什么地方隐居，自己研究着很多厉害的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "本仙…只是觉着交际太过烦琐，想寻个清静。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "但清净了没多久，你们就拿着这「百无禁忌箓」来了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "算了，算了！你们所为何事，速速报来，莫要打扰了本仙休憩。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "帝君…帝君遇刺了！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "怎…怎会如此！居然有人敢犯下如此滔天大罪！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "如此荒诞，难以相信，本仙要去查证…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "不…不如本仙这就去先镇压了璃月港，再等群仙并至——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "…咦？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？！等，等一下！什么叫「镇压」璃月港？您是要把整座璃月港给毁掉吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "只是要使些雷霆手段，免得再多生事端。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "您可是守护璃月港的仙人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "正是，承帝君律令，我等守护璃月港三千七百余年。但如今恶徒当道，也不得不用一些非常手段。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "您不是应该守护凡人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "正是。但如今帝君遇害，璃月港也处在危急关头，假若不尽快镇压，只怕灾厄会再进一步。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "本仙正是不愿看见生灵涂炭，才在此非常关头，使出非常手段。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜啊！快想想办法，这位仙人是认真的！她真要去镇压整座璃月港了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我奉上了贡品，按照「契约」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "对啊！我们做了那么多好吃的，全都给您了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们是来请您去保护璃月港的，不是请您去「镇压」的！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "至少…您也应该，先听听大家的想法吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "…「契约」。契约之神都已遇刺，这两个字听来真是讽刺至极。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "璃月港里的凡人，时常会将「契约」抛之脑后，又极善混淆黑白…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "不过…你们既然是以「契约」之名前来请我，本仙也不能视「契约」于无物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "而且你们还拿着这「百无禁忌箓」…唉，帝君铸此神箓时，曾经封入仙力，助凡人征战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "然而如今此箓仙力少存，只余信物之效…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "不过，信物可证明不了你们本身的可信…刚才我听到的那些话，我也都会查证。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "想必削月筑阳真君延请我等，也是为此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "闲云",
+     "text": "好了，你们速速离去吧，莫要再滋扰本仙。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这个洞府是您自己建的？",
+     "options": [
+      "这个洞府是您自己建的？",
+      "洞府里的机关是您建的？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "您可是守护璃月港的仙人…",
+     "options": [
+      "您可是守护璃月港的仙人…",
+      "您不是应该守护凡人…"
+     ]
+    }
+   ]
+  }
+ ]
+}

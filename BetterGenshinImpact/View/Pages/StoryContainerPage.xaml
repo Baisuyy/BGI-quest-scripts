@@ -1,0 +1,223 @@
+<Page x:Class="BetterGenshinImpact.View.Pages.StoryContainerPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      xmlns:pages="clr-namespace:BetterGenshinImpact.ViewModel.Pages"
+      Title="剧情容器"
+      d:DataContext="{d:DesignInstance Type=pages:StoryContainerPageViewModel}"
+      d:DesignHeight="800"
+      d:DesignWidth="1100"
+      ui:Design.Background="{DynamicResource ApplicationBackgroundBrush}"
+      ui:Design.Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+      FontFamily="{StaticResource TextThemeFontFamily}"
+      Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+      mc:Ignorable="d">
+    <Page.Resources>
+        <Style x:Key="CardTitle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="{DynamicResource TextFillColorPrimaryBrush}" />
+        </Style>
+        <Style x:Key="HintText" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="Foreground" Value="{DynamicResource TextFillColorTertiaryBrush}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style x:Key="OptionLabel" TargetType="TextBlock">
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="0,0,8,0" />
+            <Setter Property="FontSize" Value="12.5" />
+        </Style>
+    </Page.Resources>
+
+    <Grid Margin="{StaticResource PagePadding}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="0,0,0,12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0">
+                <TextBlock FontSize="18" FontWeight="SemiBold" Text="剧情容器" />
+                <TextBlock Margin="0,2,0,0" Style="{StaticResource HintText}"
+                           Text="BetterGI 内置模块：按勾选的经典剧情或安柏主线幕自动传送、跑图、选对话选项并校验到位。新版已改为独立窗口（章/幕 → 脚本 → 节点，点节点上号执行），推荐使用独立窗口。" />
+            </StackPanel>
+            <ui:Button Grid.Column="1" VerticalAlignment="Center" Content="打开独立窗口"
+                       Click="OpenStandaloneWindow_Click" />
+        </Grid>
+
+        <ui:Card Grid.Row="1" Padding="14,10" Margin="0,0,0,12">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <RadioButton Grid.Column="0" Margin="0,0,16,0" VerticalAlignment="Center"
+                             GroupName="StoryMode" Content="经典脚本"
+                             IsChecked="{Binding IsClassicMode, Mode=TwoWay}" />
+                <RadioButton Grid.Column="1" Margin="0,0,16,0" VerticalAlignment="Center"
+                             GroupName="StoryMode" Content="主线幕（安柏计划）"
+                             IsChecked="{Binding IsActMode, Mode=TwoWay}" />
+                <ui:Button Grid.Column="2" Margin="0,0,8,0" Command="{Binding RefreshCommand}" Content="刷新列表" />
+                <ui:Button Grid.Column="3" Command="{Binding OpenFolderCommand}" Content="打开数据目录" />
+                <TextBlock Grid.Column="4" Margin="16,0,0,0" VerticalAlignment="Center"
+                           Style="{StaticResource HintText}" Text="{Binding ProgressText, Mode=OneWay}" />
+            </Grid>
+        </ui:Card>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="410" />
+                <ColumnDefinition Width="12" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- 运行选项 -->
+            <ui:Card Grid.Column="0" Padding="14,12">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource CardTitle}" Text="运行选项" />
+                        <TextBlock Margin="0,4,0,10" Style="{StaticResource HintText}"
+                                   Text="默认禁止游泳/飞行/攀爬路段，避免溺水、摔死和卡崖壁；确认安全后再放行。" />
+
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <TextBlock Style="{StaticResource OptionLabel}" Text="位移" />
+                            <ComboBox Width="120" ItemsSource="{Binding MoveModes}" SelectedItem="{Binding MoveMode, Mode=TwoWay}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <TextBlock Style="{StaticResource OptionLabel}" Text="到位半径" />
+                            <ui:NumberBox Width="100" Minimum="5" Maximum="200" SmallChange="5"
+                                          Value="{Binding ArriveRadius, Mode=TwoWay}" />
+                            <TextBlock Style="{StaticResource OptionLabel}" Margin="6,0,0,0" Text="米" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <TextBlock Style="{StaticResource OptionLabel}" Text="重试次数" />
+                            <ui:NumberBox Width="100" Minimum="0" Maximum="5" SmallChange="1"
+                                          Value="{Binding Retry, Mode=TwoWay}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <TextBlock Style="{StaticResource OptionLabel}" Text="总步数上限" />
+                            <ui:NumberBox Width="100" Minimum="0" Maximum="9999" SmallChange="1"
+                                          Value="{Binding MaxSteps, Mode=TwoWay}" />
+                            <TextBlock Style="{StaticResource OptionLabel}" Margin="6,0,0,0" Text="0=不限" />
+                        </StackPanel>
+
+                        <CheckBox Margin="0,4" IsChecked="{Binding ActRunMove, Mode=TwoWay}" Content="主线幕自动移动（有坐标按坐标跑，缺坐标跟随任务黄标）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding FollowQuestMarker, Mode=TwoWay}" Content="缺坐标的移动节点跟随任务黄标指引（按 V 导航跟黄标走）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding AllowTeleport, Mode=TwoWay}" Content="允许传送（关掉就全程步行）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding AllowSwim, Mode=TwoWay}" Content="允许游泳路段（默认关，防体力耗尽溺水）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding AllowFly, Mode=TwoWay}" Content="允许飞行/滑翔路段（默认关，防崖边摔死）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding AllowClimb, Mode=TwoWay}" Content="允许攀爬路段（默认关，防卡崖壁）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding RememberStuck, Mode=TwoWay}" Content="记住卡死点并在后续规划中绕开" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding DryRun, Mode=TwoWay}" Content="只试算，不传送不跑图" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding StrictArrive, Mode=TwoWay}" Content="严格到位（重试后仍未到位判节点失败）" />
+                        <CheckBox Margin="0,4" IsChecked="{Binding StopOnError, Mode=TwoWay}" Content="一条剧情出错就停" />
+                    </StackPanel>
+                </ScrollViewer>
+            </ui:Card>
+
+            <!-- 选择列表 + 运行控制 + 日志 -->
+            <Grid Grid.Column="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="190" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,8">
+                    <ui:Button Appearance="Primary" Command="{Binding RunCommand}"
+                               IsEnabled="{Binding IsRunning, Converter={StaticResource InverseBooleanConverter}}"
+                               Content="开始运行" />
+                    <ui:Button Margin="8,0,0,0" Command="{Binding ContinueNextCommand}"
+                               IsEnabled="{Binding IsRunning, Converter={StaticResource InverseBooleanConverter}}"
+                               Content="继续下一幕" />
+                    <ui:Button Margin="8,0,0,0" Command="{Binding ResetProgressCommand}"
+                               IsEnabled="{Binding IsRunning, Converter={StaticResource InverseBooleanConverter}}"
+                               Content="清空主线进度" />
+                    <ui:Button Margin="8,0,0,0" Command="{Binding StopCommand}"
+                               IsEnabled="{Binding IsRunning}"
+                               Content="停止" />
+                </StackPanel>
+
+                <ui:Card Grid.Row="1" Padding="8" Margin="0,0,0,8">
+                    <Grid>
+                        <!-- 经典剧情 -->
+                        <Grid Visibility="{Binding IsClassicMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <TextBlock Margin="4,2,4,6" Style="{StaticResource HintText}"
+                                       Text="勾选要执行的经典剧情（story/index.json 与用户目录下的自定义剧本）：" />
+                            <ListBox Grid.Row="1" ItemsSource="{Binding ClassicStories}" BorderThickness="0"
+                                     Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay}" Margin="2,4"
+                                                  VerticalContentAlignment="Top">
+                                            <StackPanel Margin="4,0,0,0">
+                                                <TextBlock FontSize="13" Text="{Binding Summary}" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </CheckBox>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+                        </Grid>
+
+                        <!-- 主线幕 -->
+                        <Grid Visibility="{Binding IsActMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <TextBlock Margin="4,2,4,6" Style="{StaticResource HintText}"
+                                       Text="勾选要执行的主线幕。一次只跑当前幕：遇战斗/解密自动挂起，未验证节点停在待确认；处理完后点「继续下一幕」。" />
+                            <ListBox Grid.Row="1" ItemsSource="{Binding Acts}" BorderThickness="0"
+                                     Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay}" Margin="2,3"
+                                                  VerticalContentAlignment="Top">
+                                            <StackPanel Margin="4,0,0,0">
+                                                <TextBlock FontSize="13" Text="{Binding Summary}" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </CheckBox>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+                        </Grid>
+                    </Grid>
+                </ui:Card>
+
+                <ui:Card Grid.Row="2" Padding="10,8">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Style="{StaticResource CardTitle}" Margin="0,0,0,4" Text="运行日志" />
+                        <TextBox Grid.Row="1" IsReadOnly="True" TextWrapping="Wrap"
+                                 VerticalScrollBarVisibility="Auto"
+                                 FontFamily="Consolas" FontSize="12"
+                                 Text="{Binding LogText, Mode=OneWay}" />
+                    </Grid>
+                </ui:Card>
+            </Grid>
+        </Grid>
+
+        <ui:Card Grid.Row="3" Margin="0,10,0,0" Padding="12,8">
+            <TextBlock FontSize="12.5" TextWrapping="Wrap" Text="{Binding StatusText, Mode=OneWay}" />
+        </ui:Card>
+    </Grid>
+</Page>

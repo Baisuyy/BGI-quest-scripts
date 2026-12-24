@@ -1,0 +1,1281 @@
+{
+ "id": "aq1102-2",
+ "quest": "辞行久远之躯",
+ "quest_id": 1102,
+ "act": 2,
+ "name": "辞行久远之躯 · 指月",
+ "desc": "「公子」为你介绍的人是「往生堂」的客卿，钟离。为了达成重见岩神的目标，你答应与他一起筹办「送仙典仪」。",
+ "count": 16,
+ "holds": 3,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 101101,
+   "comment": "前往购买夜泊石",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往",
+   "text": "哟，客官，欢迎光临「解翠行」。今天要不要来开两块「璞石」试试手气？",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哟，客官，欢迎光临「解翠行」。今天要不要来开两块「璞石」试试手气？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "便宜又好玩，也许一不留神就发家致富了呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「璞石」？不要不要，我们是来挑…什么石头来着？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "夜泊石，品相至少要「烛照」级。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「烛照」级的夜泊石…？嗯，原来不是游客。失礼了，我这就拿货，请看…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "（黑屏，拿来了货）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "您看这怎么样？我们「解翠行」可是玉石老字号。瞧瞧这品相！绝对上佳，简直是岩王爷也难得降下的恩赐。您就放心随便选吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这三块「夜泊石」看上去确实都很漂亮，不像是平时挖出来的那种…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但，到底该怎么选啊，要不我们就随便选一种回去？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "做赌石生意的老板，不能轻信。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "很好。贸易之都的生存法则，看来你已经悟到了几分。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那钟离先生的意见呢？这些「夜泊石」该怎么选？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我想问问钟离先生的意见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "哦？想要我来决定么。也好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "要我说的话，答案其实很简单…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？答案是…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "老板，我全要了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好！这位老爷，我早看出您气宇不凡，出手果真阔气——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等！等一下，老板，刚才他说的不算，我们再商量下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（黑屏遮盖，和石头稍微拉开距离，变成钟离主角派蒙三人对话）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！如果仪式只需要一种的话，全买下来不就白白浪费三倍的摩拉了吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "对，派蒙说得没错。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不，其实是浪费两倍。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "摩拉…嗯…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "确实如此。刚才没想到这方面的问题，是我考虑不周了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊？买东西怎么能不考虑摩拉啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "若凡事都要先考虑摩拉，也就等同于凡事都被摩拉束缚了手脚。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "摩拉天然是货币，但货币天然不是摩拉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "？？？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他说的是经济学。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这就是有钱人的世界吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "虽然很懂宏观经济，但不懂得省一些「小钱」呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "感觉他很有钱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是有钱到了从来不用省一些「小钱」的地步吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不必动摇。即使摩拉束缚了手脚，我也有在束手束脚的情况下，依然能解决问题的方法。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "「夜泊石」品相的鉴别，确实令人棘手。一块原矿不论好坏，它的质地、色泽，以及内部的岩纹，都不会有太大差别。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "只有当夜泊石制造的器物成型以后，才会发现其中一些成品根本上不了台面。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "这时再去找那些奸商理论的话，他们又会以「你的合成台不好」、「火候不对」之类理由来搪塞…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好险好险！原来这东西是这么容易上当受骗的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不过，真正的鉴别方式还是存在的——真正的内行人，还是能鉴别的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "「如愚见指月，观指不观月。」",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那是什么意思？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "你用手指指向月亮，聪明人能明白你在指月，但不聪明的人只能看到眼前的手指，看不到月亮。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "纹路、外壳…这些都是手指。夜泊石是夜间照明用的奇石，「亮度」的重要性，才等同于天上之月。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "优质的「夜泊石」会有更佳的火元素亲和力。也就是说，在高温之下，光泽越亮越蓝的矿石，品相就越好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "原来钟离先生这么内行…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这就是高雅人士的精致生活吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "我已将玉石界价值千金的秘密告诉了你们，剩下就是实践了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "价值千金…唔，可惜派蒙觉得，以后应该再也用不到了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（黑屏遮盖，回到石头摊前对话）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "老板，我们回来选石头了，麻烦把石头都借给我们烧一下！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "烧、烧一下？！烧不得啊几位老爷，你们烧完我还卖什么啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那我们只要一点点样品可以吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这…唉，罢了，还是听老爷们的吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不然我们就不买了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不买了…？欸，别，别这样，老爷…还可以商量，买卖就是商量的艺术，您说是不？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这样，我从三块石头上都取些样品来，我老石亏一点就亏一点，就当交朋友了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "放心，商界的规矩我明白。只要证明是好矿，自然不会让阁下吃亏。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "（黑屏取样品）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好了，就拿这些做样品吧，我用刻刀切下来的，还标上了号。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这些样品…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "好薄…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…也太薄了吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "比纸还要薄…不对，比虫子的翅膀还要薄，薄得都快透明了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "老板真小气…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "小气？已经很大方了，再多取一点都是要我的命！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "老板的手艺令人佩服…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哈哈哈…过奖过奖，这些石头都是我的心肝宝贝，不这样温柔可不行。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "万一不小心割了太多，可就真要了我的命了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是，薄成这样的话，一遇到火，就会马上灰飞烟灭了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "想让生意人让出利润，就如同要饿狼吐出刚下肚的肉一样，这也是没有办法的事。但其实在特殊条件下，这些薄片也够用了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "什么样的特殊条件？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "在施加「火」之高温的同时，用「水」的元素力从中保护，就可以让样品不至于瞬间烧毁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哦？这位老爷居然如此有见识。感谢体谅，感谢体谅…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "平心而论，我们没有给出一定会买的承诺，便这样索要样品…本身就是有失公平的。璃月的「契约」之道，还需处处基于公平才是。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那么，剩下的就是要找一个可以实验的地方了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我记得达达乌帕谷里…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "香菱家的厨房…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你是说「万民堂」吗？也好，趁香菱不在…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不妥，那里人来人往，万一元素反应失控，波及民众…我们不能冒这样的风险。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哦！我想起来了，在蒙德的时候见过…<color=#00E1FFFF>达达乌帕谷里</color>，「好肉族」的丘丘人有一口<color=#00E1FFFF>超大的锅</color>！很结实，应该能顶住元素反应！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，我们带好样品，然后出发吧？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "做赌石生意的老板，不能轻信。",
+     "options": [
+      "做赌石生意的老板，不能轻信。",
+      "我想问问钟离先生的意见。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "对，派蒙说得没错。",
+     "options": [
+      "对，派蒙说得没错。",
+      "不，其实是浪费两倍。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "他说的是经济学。",
+     "options": [
+      "他说的是经济学。",
+      "感觉他很有钱。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "原来钟离先生这么内行…",
+     "options": [
+      "原来钟离先生这么内行…",
+      "这就是高雅人士的精致生活吗…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那我们只要一点点样品可以吗？",
+     "options": [
+      "那我们只要一点点样品可以吗？",
+      "不然我们就不买了。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这些样品…",
+     "options": [
+      "这些样品…",
+      "好薄…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "老板真小气…",
+     "options": [
+      "老板真小气…",
+      "老板的手艺令人佩服…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我记得达达乌帕谷里…",
+     "options": [
+      "我记得达达乌帕谷里…",
+      "香菱家的厨房…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101116,
+   "comment": "（过场演出）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 101102,
+   "comment": "寻找好肉族大锅",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "fight",
+   "amber_id": 101103,
+   "comment": "击败丘丘人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "move",
+   "amber_id": 101112,
+   "comment": "接近大锅",
+   "class": "move",
+   "hold": 0,
+   "evidence": "接近"
+  },
+  {
+   "type": "talk",
+   "amber_id": 101104,
+   "comment": "哇…里面还有汤呢，丘丘人的胃口可真大。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "哇…里面还有汤呢，丘丘人的胃口可真大。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇…里面还有汤呢，丘丘人的胃口可真大。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "现在是我们的实验台了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "可惜了这锅汤…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这锅汤刚好可以作为「水」元素力的保护，那就开始点火，进行试验吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "【表现备注，伸手放置的动作or投石的视觉表现】",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这样应该就可以了吧？派蒙也会帮忙记着三块样品的编号和位置的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那么现在开始！用<color=#00E1FFFF>「火」的元素力</color>不断加热大锅，直到结果出现为止——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "钟离先生说，<color=#00E1FFFF>光泽越亮越蓝</color>的矿石品质越好，要注意观察哦。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "现在是我们的实验台了。",
+     "options": [
+      "现在是我们的实验台了。",
+      "可惜了这锅汤…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101105,
+   "comment": "用「火」加热大锅",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 101113,
+   "comment": "击败丘丘人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "move",
+   "amber_id": 101114,
+   "comment": "用「火」加热大锅",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "fight",
+   "amber_id": 101115,
+   "comment": "击败丘丘人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "move",
+   "amber_id": 101106,
+   "comment": "用「火」加热大锅",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 101107,
+   "comment": "回璃月港找石头",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "我要「三号夜泊石」。",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我要「三号夜泊石」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没错！我也记得是这块！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没问题，既然看中了，老爷们就拿去吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "话说…别怪我多嘴，纯粹是好奇，各位老爷要这么多极品「夜泊石」，是有何贵干呐？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯…说也无妨。是制作「送仙典仪」的器具所用。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "「送仙」…？！呃，最近我也听过不少小道消息，可一直没敢太多过问。那，那就是，岩王爷他，确实…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "…唉，难以置信。虽然如今「解翠行」有些没落，但祖祖辈辈一直多亏岩王爷护佑。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "据说两百年前岩王爷微服下城南，迷路时品尝民间小吃，就是用「解翠行」的玉勺…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "俱往矣…俱往矣…唉，既然是跟岩王爷道别所用，那这箱「夜泊石」就只收半价吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，这真的可以吗…明明老板之前还是一毛不拔的样子…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没有岩王爷的保佑，就没有这「贸易之都」如今的模样。作为一个生意人，怎么能去赚这种钱…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜…老板，你的心意一定会传达给岩王爷的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "在「璃月七星」与各位脚踏实地的商人共同努力之下，想必璃月也会一如既往地繁荣下去。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "所以，打起精神来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好…好，谢谢几位老爷了。嗯，我这是怎么了，哭哭啼啼的，财运都要溜走了，哈哈。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "既然挑选完毕，我们就带着「夜泊石」去…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！等等，虽说是半价，但也不代表可以不付钱呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "哦，不好意思，我又把付钱的事给忘了。让我看看…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "…嗯…果然没带。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没带什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "没带摩拉。真是惭愧，又疏漏了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "奇怪的金钱观念…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "居然有不把钱放在心上的璃月人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那可怎么办，这不是一笔小数目…啊，对了，「公子」似乎给过我们一笔垫付资金来着。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "在我身上。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好在有这些钱，老板看看，够不够？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "【表现备注：主角递给老板钱】",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "够了够了，半价的话，差不多正好…其实就算不够也没关系的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不错，摩拉的事解决了就好。我们先把夜泊石送去玉京台吧，那里是我预定的场地…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "一个摩拉都没出，钟离先生居然好意思说得这么轻描淡写！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "下次请记得带钱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯…我会尽力记住，这次多亏二位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "再去找公子申请些资金吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯…确实很有必要。我会记得的，这次多亏二位。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯。「三号夜泊石」这个种类的，来一箱。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好嘞！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "奇怪的金钱观念…",
+     "options": [
+      "奇怪的金钱观念…",
+      "居然有不把钱放在心上的璃月人…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "下次请记得带钱。",
+     "options": [
+      "下次请记得带钱。",
+      "再去找公子申请些资金吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101108,
+   "comment": "放置夜泊石",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 101109,
+   "comment": "「夜泊石」放在这里就行了。我已经派人去喊珠宝匠了",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "「夜泊石」放在这里就行了。我已经派人去喊珠宝匠了，之后就会把它们打造成仪式所需的器物。",
+   "role": "钟离",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "「夜泊石」放在这里就行了。我已经派人去喊珠宝匠了，之后就会把它们打造成仪式所需的器物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "对了，这么短的时间里，我还没来得及去见「公子」，珠宝匠的报酬，也…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "如果他回来的话我就先垫付吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "之后去找公子报销吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那也只能这样了。话说回来，这里就是…「送仙典仪」的会场？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯，这片场地我已经租借下来，开始进行仪式的筹备了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "与「请仙典仪」同一个地点…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "是的，用了相同的场地。这也是「璃月七星」默许的情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就这么把「现场」给…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "这也是「璃月七星」默许的情况。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可这里刚发生过那么大的案件…啊，这么说来，我们作为嫌犯回到现场，要小心别被千岩军抓走了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "还有，之前留在这里的，岩王帝君的…呃，仙体…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "以传统而言，可称之为「仙祖法蜕」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊对，是这个名字，钟离怎么什么都知道。所以「仙祖法蜕」是被七星藏起来了吗？可凶手不是还没有调查清楚…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "只能说明七星已经心里有数…或者已经确定，现场的线索都找齐了吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还是觉得很奇怪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "会不会太轻率了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "那些事，自会有玉京台的大人物考虑。想替他们分忧，也只是徒增烦恼。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "在仪式举办前，「仙祖法蜕」会被暂时安放在「黄金屋」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「黄金屋」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "璃月唯一的铸币厂…也是全提瓦特唯一的铸币厂。人类七国所流通的摩拉，全都是在那里铸造的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜哇——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不，我没在想不好的事。我是说，很符合「摩拉克斯」的身份。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但是，钟离为什么知道这件事呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "因为「送仙典仪」得到了七星的默许，也算是半官方活动了，所以我能得到一些内部消息。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "七星提供场地、公子提供资金…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "他们究竟想利用这场仪式做什么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "或许他们各有目的吧…不过，在这商业之都，偶尔被人利用，也不是什么不可接受的事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "在「契约」之神治下的璃月，唯有契约不可违背。至于契约之外的小动作，我倒是无所谓的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "好了，我们该去准备仪式所用的<color=#00E1FFFF>香膏</color>了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "香膏？要去哪里弄呢？直接去买吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不，这种敬神的香膏，若要熬制，所需的<color=#00E1FFFF>「霓裳花」</color>品质，同样也是很特殊的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "名为「霓裳」的花，其花瓣是上好的纤维材料，多用于制作锦缎。但它的芳香又十分清雅，尤其适合供奉仙神的严肃场合。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "又到了钟离普及上流社会知识的时间…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "更具体的细节，目前也不需要多言了。还是先随我一道去商人那里，收购材料吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过总觉得，从绝云间回来以后，就再没遇到过找麻烦的千岩军了，这是怎么回事呢？",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "如果他回来的话我就先垫付吧…",
+     "options": [
+      "如果他回来的话我就先垫付吧…",
+      "之后去找公子报销吧…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "与「请仙典仪」同一个地点…",
+     "options": [
+      "与「请仙典仪」同一个地点…",
+      "就这么把「现场」给…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "还是觉得很奇怪…",
+     "options": [
+      "还是觉得很奇怪…",
+      "会不会太轻率了…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "七星提供场地、公子提供资金…",
+     "options": [
+      "七星提供场地、公子提供资金…",
+      "他们究竟想利用这场仪式做什么…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101110,
+   "comment": "我要「一号夜泊石」。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "我要「一号夜泊石」。",
+   "role": "旅人"
+  },
+  {
+   "type": "talk",
+   "amber_id": 101111,
+   "comment": "我要「二号夜泊石」。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "我要「二号夜泊石」。",
+   "role": "旅人"
+  }
+ ]
+}

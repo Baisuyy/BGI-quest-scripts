@@ -1,0 +1,1265 @@
+{
+ "id": "aq1102-6",
+ "quest": "辞行久远之躯",
+ "quest_id": 1102,
+ "act": 6,
+ "name": "辞行久远之躯 · 归终",
+ "desc": "为取「永生香」，你来到了璃月港最有名的药庐「不卜庐」。但这一次的行程，似乎也没有那么简单…",
+ "count": 13,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 101501,
+   "comment": "前往不卜庐",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 101502,
+   "comment": "寻找「归终机」",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "talk",
+   "amber_id": 101503,
+   "comment": "想不到这么巨大，不愧是仙人留下的造物。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "想不到这么巨大，不愧是仙人留下的造物。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "想不到这么巨大，不愧是仙人留下的造物。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "可是，这东西要怎么用呀，需要多大的力气才能操纵呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "现在是操纵不了的，因为坏了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然…坏了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "毕竟历经了千年的风霜，再是仙家机关，也很难维持原样了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那我们可怎么办？钟离先生，快用你那无尽的「上流社会知识」想想办法呀！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "唔。怎么把我说得像是…除了听戏遛鸟，别的什么都不会的纨绔子弟一样？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "我想想…嗯，其实「归终机」建设之初，为了应对战损之类情况，是准备了备用材料的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "若没猜错，在这「古城垣」之中，一定可以寻到当年的战备室。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "有了战备室里储存的材料，只要知道「归终机」的运作原理，想要修理也并非难事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么说…钟离先生是知道原理的咯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "略知一二。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "只要收集了<color=#00E1FFFF>足够的材料</color>，就可以稍稍尝试一下。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "collect",
+   "amber_id": 101504,
+   "comment": "从战备室获取材料",
+   "class": "collect",
+   "hold": 0,
+   "evidence": "获取"
+  },
+  {
+   "type": "move",
+   "amber_id": 101505,
+   "comment": "修理「归终机」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 101506,
+   "comment": "嗯，这些备用材料应该可以派上用场了。",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "嗯，这些备用材料应该可以派上用场了。",
+   "role": "钟离",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯，这些备用材料应该可以派上用场了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "请二位稍等，我来尝试修理…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "完成了。「归终机」的结构，比我预想的还要精密一些。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唔哇，然后要怎么让它动起来呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "很简单，只要这样…看，仙家的机关，居然还自带「望远」之效。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "喂！你们几个在折腾什么！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "这是…这大弩枪，被你们给收拾好了？你们乱动这东西干什么？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不是什么弩枪，是「归终机」。还有——在提问前，先报上自家姓名。这是礼仪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "看不出来吗？哼，我们可是盗宝团的大佬。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "传说这一带埋藏着各种宝贝，但这大弩枪虽然是个机器，却又好像是这一带的看守一样，非常难搞。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "上次我们进山，有个兄弟差点被它穿成了串儿…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "后来是我们几个冒着性命危险，才把这大家伙弄坏了的——可一转头，你们居然又把它修好了！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "黄麻子",
+     "text": "我看今天，真得把你们好好修理修理！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "哼。为了一己私欲，玷污仙人智慧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "你们，更应该得到些教训。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#说得对！，我们上！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里…没有…那里也没有…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101507,
+   "comment": "回不卜庐找七七",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "抱歉，恕我们未能完成「契约」。名为「椰羊」的半仙之兽…我们实在没有头绪。",
+   "role": "钟离",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "抱歉，恕我们未能完成「契约」。名为「椰羊」的半仙之兽…我们实在没有头绪。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "啊。很失望。虽然没关系，但是很失望。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜——看到七七这样，为什么我突然有一种超级强烈的愧疚感！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "七七，还有什么别的线索吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "七七想要「椰羊」做什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "嗯…「椰羊」的奶，好喝。比一般的羊奶，好喝。所以它们，一定是半仙之兽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "对不起。我的记忆力，不好。所以我，把那种奶的名字，写下来…我，找找…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "啊，对了，就是这个，好喝的奶……叫「椰奶」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "对不起，二位。此前为与七七公平对等，我不经思考，答应得太过轻易…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯，没关系，钟离。用璃月的话说「世事无常，悲喜难料」，谁又知道结局会这么荒唐呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "咦…七七，说了什么，错误的话吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，不好意思，打破小孩子幻想的事可以交给你来做么。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "椰奶，不是椰羊产的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "椰奶的来源，是椰树。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "啊…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "七七好像陷入了思考。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我们不要打扰她了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "孩子的成长就是在这种时刻吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "哈哈，真是有意义的一堂人生课啊，多谢你们照顾我家的七七了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "阁下是…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "失礼失礼。我是这家「不卜庐」的老板，白术。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来老板不是七七啊——而且是个在脖子上挂了药材的怪人？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "真可怜。七七已经够单纯了，但居然还有比七七更单纯的受骗者。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊！那个药材…那条蛇，说、说说说说话了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "蛇说话了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这里是璃月，没什么奇怪的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "哼，我本不想开口。熟客还行，生客的话就难免会受些惊吓。可再不说话，就要被你们拿来跟抽屉里的那些蛇干相提并论了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "哈哈哈…这位是「长生」，她没有恶意。请问几位，撇开陪七七胡闹不谈…原本来此，有何贵干呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "请问贵店，有没有「永生香」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "哦，「永生香」啊，当然有，当然有。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…太好了，总算是没有白忙活半天。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "三百万摩拉，品质上等。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "三百万？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你去抢「黄金屋」吧！嗯…不过「黄金屋」现在被七星征用，大概会比平常更难抢吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "你去抢「黄金屋」吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过「黄金屋」现在被七星征用，大概会比平常更难抢吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯…三百万…乍一听也没什么，但以普遍理性而论，确实有些难办。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这么多摩拉！我们是不可能付得起的！——钟离先生就更不用说了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "确实。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真干脆。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "怎么办…唉，这次，也只能再找公子求助了吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哈哈哈哈哈哈哈哈哈——！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "椰羊…椰羊！太好玩了，你们居然被这种东西耍了一通！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "别幸灾乐祸！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "哎，真是眼泪都要笑出来了。好吧，为了感谢你们让我这么开心，我来解决所有问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "这位…白术老板，对吧？我是「愚人众」的执行官，「公子」。不嫌弃的话，我们未来可以多多合作。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "若「不卜庐」有需要，愚人众可以帮忙建立椰奶的快速供货渠道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "嗯？早就听说愚人众会拉拢「道上朋友」，但「不卜庐」是只用椰奶就能收买的吗…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "椰奶，椰奶。白先生，椰奶。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "白术",
+     "text": "好好好…那就多谢「公子」先生了，祝我们未来合作愉快。这「永生香」也打个折，算你们两百九十九万吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "三百万和两百九十九万有什么区别吗？！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯…两百九十九万…乍一听也没什么，但以普遍理性而论，确实比三百万少了一万。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "好了，既然事情都解决了，我们也该回玉京台了。「公子」先生、白术老板、七七小朋友，后会有期。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "真是一群有趣的人，好久没这么笑过了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "那么，在我来这里之前…早已潜伏的你，有「听见」什么吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "叶卡捷琳娜",
+     "text": "是，「公子」大人。他们提到，「黄金屋」被七星…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "原来如此，原来如此。呵，凝光，还有七星。你们想要隐匿在黄金屋的…除了「仙祖法蜕」，还能是什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "达达利亚",
+     "text": "#对不起了，。但我早就告诫过你吧？须知璃月古谚：「隔墙有耳」。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "七七，还有什么别的线索吗？",
+     "options": [
+      "七七，还有什么别的线索吗？",
+      "七七想要「椰羊」做什么？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "椰奶，不是椰羊产的。",
+     "options": [
+      "椰奶，不是椰羊产的。",
+      "椰奶的来源，是椰树。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我们不要打扰她了。",
+     "options": [
+      "我们不要打扰她了。",
+      "孩子的成长就是在这种时刻吧。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "蛇说话了！",
+     "options": [
+      "蛇说话了！",
+      "这里是璃月，没什么奇怪的。"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "三百万？！",
+     "options": [
+      "三百万？！",
+      "你去抢「黄金屋」吧！"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 101508,
+   "comment": "检查「归终机」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 101509,
+   "comment": "寻找声音来源",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找",
+   "text": "原来在这儿！还没有柜台高！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来在这儿！还没有柜台高！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "她是…「僵尸」吗！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊…好像是真的！额头上还贴着符咒…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "其实论身高的话，派蒙更…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂！我是飞着的，所以身高不重要啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "话说回来，她看上去是不是有些奇怪，额头上还贴着符咒…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "莫非是…「僵尸」吗！？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "欢迎光临「不卜庐」，我是七七。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "七七已经，死过一次。后来，被仙人救了。所以是，僵尸。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "平淡地说出了不可思议的事…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不愧是「有神之地」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "在蒙德，这种事就完全无法想象呢…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "这位…小朋友。敢问店内是否有卖「永生香」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "请问…药方。有没有，拿药方来呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "这…买「永生香」的话，是不需要药方的吧？和治病没有关系…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "有药方的话，七七可以，帮忙抓药。这是，七七给自己的，「敕令」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「敕令」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "感觉很难交流…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "恐怕如她自己所说，是因为「敕令」的关系。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "僵尸行动，需要敕令。但这位小朋友，不知为何，是自己给自己下敕令的状态。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "七七小朋友，我们没有药方，但我们希望你帮忙找来「永生香」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "可以哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "咦？怎么突然就可以了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "但是，你们也要帮七七的忙，这样才公平。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "店员给顾客帮忙，原来是不公平的事吗！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "呵…无妨，这样对等的关系也不错。在璃月，交易的艺术就是换位思考。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "那请你们，到天衡山。用「归终机」，帮我狩猎「椰羊」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我没太听懂…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "归终机…她刚刚提到的东西，我有所耳闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "该不会是在耍我们…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "不是的，她刚提到的东西，我有所耳闻。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "「归终机」是远古仙人在天衡山上架设的一种弩炮，属于机关术产物的一种。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "位置坐落在「天衡古城垣」之间，能够自行迎击体格巨大的魔物，防备来自外界的威胁。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "钟离先生真是对璃月了如指掌呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "也并非完全如此吧…比如这个「椰羊」，我就确实没有听说过。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "「椰羊」，是传说中的，半仙之兽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸？就这些吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "嗯。「椰羊」，是传说中的，半仙之兽。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "长什么样子，不知道。哪里最多，不知道。什么由来，不知道。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这就是「一问三不知」…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "这就难办了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "罢了…先去<color=#00E1FFFF>「归终机」</color>附近看看吧，或许到了那边就有线索了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「椰羊」…究竟是什么样的生物呢…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "她是…「僵尸」吗！？",
+     "options": [
+      "她是…「僵尸」吗！？",
+      "其实论身高的话，派蒙更…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "平淡地说出了不可思议的事…",
+     "options": [
+      "平淡地说出了不可思议的事…",
+      "不愧是「有神之地」…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "「敕令」？",
+     "options": [
+      "「敕令」？",
+      "感觉很难交流…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我没太听懂…",
+     "options": [
+      "我没太听懂…",
+      "该不会是在耍我们…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "这就是「一问三不知」…",
+     "options": [
+      "这就是「一问三不知」…",
+      "这就难办了…"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 101510,
+   "comment": "击败盗宝团成员",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 101511,
+   "comment": "放置永生香",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "x": -657.78,
+   "y": 219.54,
+   "text": "好了，如此一来，帮工也雇了，「永生香」也已备齐。离典仪的准备完成也不远了。",
+   "role": "钟离",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "好了，如此一来，帮工也雇了，「永生香」也已备齐。离典仪的准备完成也不远了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…终于！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "如何？旅者。在这场向岩神辞行的旅途里，有什么收获吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真是一趟奇奇怪怪的旅途。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "奇奇怪怪？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "不知该说是体验了富豪的生活…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还是体验了贫者的挣扎？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "哈哈哈，答案是哪一种呢？旅途中的疑问，总是如此复杂。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "旅者的体验就交给旅者自己慢慢咀嚼吧。对了，作为一起筹办「送仙典仪」的报酬，我决定——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "请客。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "钟离…请客？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "天啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "嗯？哦，放心。这一次，我会记得带钱的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "今天晚上，我会带你去寻访市井盛赞的港口老窖。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "港口老窖？喝酒的那种吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "没错。我们在码头附近的「三碗不过港」，不见不散。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "不知该说是体验了富豪的生活…",
+     "options": [
+      "不知该说是体验了富豪的生活…",
+      "还是体验了贫者的挣扎？"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "钟离…请客？",
+     "options": [
+      "钟离…请客？",
+      "天啊。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101513,
+   "comment": "欸，柜台前没有人呢，气氛也有些诡异…",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "欸，柜台前没有人呢，气氛也有些诡异…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "欸，柜台前没有人呢，气氛也有些诡异…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "请问——老板在吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "七七",
+     "text": "欢迎光临。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你们刚才…有听见是从哪里传来的声音么…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "似乎是柜台那边。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#这，这…要不，，你先过去看看？",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 101514,
+   "comment": "一群不识相的家伙，哼！",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "一群不识相的家伙，哼！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "一群不识相的家伙，哼！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "因这种人乱了心境，并不值得。我们还是回到和七七的「契约」上来吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯…契约…我们虽然修好了「归终机」，可是要杀的「椰羊」又在哪里呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "从刚才「归终机」的搜寻结果来看，这附近除了一些常见的野生动物以外，似乎没什么值得注意的东西。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "况且，如果是「半仙之兽」的话，凭借仙人的机关术，应该不难察觉…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「归终机」是不是白修了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "修都修了，就别说这种话啦…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "钟离",
+     "text": "只是站在这里考虑下去，不会得出解决问题的方法。不如先回不卜庐，承认我们没找到「椰羊」，再做打算吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是啊，毕竟我们也…按照璃月的说法，「尽力而为」了呢。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "……",
+     "options": [
+      "……",
+      "「归终机」是不是白修了？"
+     ]
+    }
+   ]
+  }
+ ]
+}

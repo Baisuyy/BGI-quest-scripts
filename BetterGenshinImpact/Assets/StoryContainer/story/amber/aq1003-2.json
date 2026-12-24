@@ -1,0 +1,160 @@
+{
+ "id": "aq1003-2",
+ "quest": "巨龙与自由之歌",
+ "quest_id": 1003,
+ "act": 2,
+ "name": "巨龙与自由之歌 · 障壁",
+ "desc": "你们来到风龙废墟，再次试图拯救特瓦林，而风魔龙的住所正被暴风的障壁包围着。但幕后黑手无意让你们就这么轻松地突破风障。",
+ "count": 5,
+ "holds": 1,
+ "steps": [
+  {
+   "type": "talk",
+   "amber_id": 38801,
+   "comment": "是暴风的<color=#00E1FFFF>障壁<",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "是暴风的<color=#00E1FFFF>障壁</color>！",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是暴风的<color=#00E1FFFF>障壁</color>！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇…真是看起来非常危险的景观。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "交给我吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "虽然手里只有一把普通的木琴…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "但要打破这种风障，也用不上「天空」——咦？那是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "敌袭！各位，准备迎战。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 38802,
+   "comment": "击败来袭的敌人",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "击败"
+  },
+  {
+   "type": "talk",
+   "amber_id": 38803,
+   "comment": "开启风障",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "呼…",
+   "role": "温迪",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "呼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "丘丘人…通常，它们不太会在元素浓度过高的区域活动。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "在这里，它们的身体要承受更大的负担…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "想必就是深渊教团在背后操控吧，但它们应该不能确定我们会来这里。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "迪卢克",
+     "text": "为了阻止我们的行动，教团恐怕正在向四处投放兵力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "那么，事不宜迟——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "温迪",
+     "text": "这次的听众只是「风」而已，拨弦的速度加快一点也无所谓吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 38804,
+   "comment": "与温迪对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哇，真的能打开耶。你偶尔也会有点用嘛，卖唱的。",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，真的能打开耶。你偶尔也会有点用嘛，卖唱的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "从这里开始，就算是正式进入<color=#00E1FFFF>「风龙废墟」</color>了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "琴",
+     "text": "请各位务必小心。我们走吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 38806,
+   "comment": "前往风龙废墟入口",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  }
+ ]
+}

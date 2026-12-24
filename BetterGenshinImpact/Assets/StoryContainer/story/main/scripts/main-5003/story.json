@@ -1,0 +1,24 @@
+{
+ "id": "main-5003",
+ "name": "5003 抉择",
+ "desc": "第五章 第二幕·黑石湮落白石下 · 2 段 70 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第二幕-黑石湮落白石下/5003-抉择",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5003/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 在「流泉之众」散步 → 在「流泉之众」散步",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5003/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往圣火竞技场 → 和众人对话",
+   "optional": true
+  }
+ ]
+}

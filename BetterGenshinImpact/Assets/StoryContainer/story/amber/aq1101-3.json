@@ -1,0 +1,921 @@
+{
+ "id": "aq1101-3",
+ "quest": "浮世浮生千岩间",
+ "quest_id": 1101,
+ "act": 3,
+ "name": "浮世浮生千岩间 · 望舒",
+ "desc": "你在绝云间遇仙，仙人「削月筑阳真君」见信物出手，从千岩军手中保护了你。当「削月筑阳真君」得知神明死讯，又了解到你的冤情之后，它认为七星的表现令人失望，甚至推断七星可能正是幕后黑手，暗害了神明，以图执掌璃月大局。在它的授意下，你前去寻访各位隐居的仙人，转达口信。",
+ "count": 18,
+ "holds": 0,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 100301,
+   "comment": "前往望舒客栈",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 100320,
+   "comment": "（过场演出）",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 100303,
+   "comment": "与魈对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…是你们。",
+   "role": "魈",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "…是你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "又见面了！你好呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "为何还要继续接近仙与魔的世界？你们的逾矩太频繁了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "人的灵魂不如仙人强韧，血液中也难以承载如此浓度的仙家气运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "算是为你们好，抓紧离开吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等一下，我们是来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，好生气。这个人怎么自说自话的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好想给他起个难听的绰号…但要是得罪了仙人，以后发现宝箱的时候，会不会只能开出卷心菜…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉…我们还是去请教一下客栈的老板娘，问问她怎么和仙人正常交流吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "「百无禁忌箓」？看来你们有备而来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "但这只是让我不伤害你们的信物，并不代表你们不会受到伤害。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呃…我不太明白…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "过分接近仙与魔的世界，即为逾矩。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "人的灵魂不如仙人强韧，血液中也难以承载如此浓度的仙家气运。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "算是为你们好，抓紧离开吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等一下，我们是来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，好生气。这个人怎么自说自话的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好想给他起个难听的绰号…但要是得罪了仙人，以后发现宝箱的时候，会不会只能开出卷心菜…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "唉…我们还是去请教一下客栈的老板娘，问问她怎么和仙人正常交流吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 100304,
+   "comment": "向客栈老板娘请教",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "关于那位仙人…",
+   "role": "旅人",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "关于那位仙人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哦？你们已经见过魈了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不错嘛，难得他心情好，居然愿意出来见人…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来这样的态度就已经是「心情好」了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "是啊，仙缘难得，许多人一心访仙，却终生未见仙人一面呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "岩神建立璃月时，借助了仙人的力量。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但因为仙人中的大多数，都只懂得以战斗来守护璃月…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "所以数千年来，终究还是人类掌握了贸易之都的运作，而仙人隐居在外。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "老板娘懂得真多啊。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "不是「老板娘」，是「老板」——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "总之，既然你们这么有仙缘，那事情就好办多了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "要问我的建议嘛…嗯，其实只要试着去哄魈开心就好啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "开心…？那位「护法夜叉」大人，很难想象他开心起来是什么样子的…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哼哼，很期待吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "（其实我也从没见他笑过…）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这样吧，先去找大厨要一份杏仁豆腐，再加上一道你拿手的菜。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "杏仁豆腐是魈难得喜欢的人间食物，拿手的菜就靠你自由发挥了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#唔，自由发挥…，你最擅长做什么菜呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「满足沙拉」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是那种很难出错的食物呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "「大红莲麻辣火史莱姆」吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇，听起来很新奇，想吃吃看！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过，送给仙人的礼物还是保守一点，就用「满足沙拉」好了…",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "「满足沙拉」吧。",
+     "options": [
+      "「满足沙拉」吧。",
+      "「大红莲麻辣火史莱姆」吧。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100305,
+   "comment": "制作一份「美味的满足沙拉」",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 100306,
+   "comment": "与大厨对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "大爷我正在休息，闲人勿扰。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "大爷我正在休息，闲人勿扰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "请问，杏仁豆腐…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "闲人勿扰。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呜…这位大厨的服务热情，和蒙德的铁匠瓦格纳先生不相上下呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "菜是戈黛特老板点的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "原来如此。老板吩咐下来的事，那就没办法了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但很可惜，我现在有心无力，没法做出杏仁豆腐这种细致甜食。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这是为什么呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "剑客的手必须稳定，咱当厨子的自然也是如此。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "但现在我的手，不好意思…有点不太稳…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "原因嘛…是因为有客人传言，这客栈里…闹鬼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "而且就在刚才！刚才…我在厨房…也看见了…不太对劲的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "（这位大厨看起来这么凶恶，说起灵异话题来，语气就变得很虚弱呢。）",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "总之…一想到连望舒客栈都不安全了，我磨甜杏仁的手就稳定不下来…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#好吧，。为了最高品质的精美杏仁豆腐，我们就去厨房看一下吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100307,
+   "comment": "前往厨房",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "move",
+   "amber_id": 100308,
+   "comment": "在厨房查看",
+   "class": "move",
+   "hold": 0,
+   "evidence": "查看",
+   "text": "这里好像什么都…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "这里好像什么都…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "…………",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "##%^%*&……！！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 100309,
+   "comment": "将情形告知言笑",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "啊！你们果然也看到了！真的有鬼！",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "啊！你们果然也看到了！真的有鬼！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这…这可如何是好…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "他已经不行了…怎么办？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "算了，我们还是去问问老板娘吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 100310,
+   "comment": "向戈黛特求助",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "哼哼…被这种小事吓到，亏他曾经还是江洋大盗。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哼哼…被这种小事吓到，亏他曾经还是江洋大盗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "戈黛特老板好像不怎么怕鬼的样子？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "神神鬼鬼的，我可见得多了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "啊，说起来，别人好像也不知道仙人在客栈出没，但戈黛特老板…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嘘…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "再细说下去，就是我的「小秘密」的范围了哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "好了，你们不如去跑一趟吧。让那小鬼别再吓人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "这可不是差使你们——正如那位仙人所说，人的灵魂不如仙人强韧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "为了接触仙人时不受伤害，就从接触小鬼开始锻炼吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我没问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "但要怎么劝说鬼魂呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "但要怎么劝说鬼魂呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "客栈里有一幅字画，描摹了璃月通行千年的「降魔印」，你们可以去看看它的样子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "——然后，就在这间客栈附近，寻找「能够见到完整降魔印的地方」吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "我没问题。",
+     "options": [
+      "我没问题。",
+      "但要怎么劝说鬼魂呢？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 100321,
+   "comment": "观察挂画",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100311,
+   "comment": "寻找能见到完整降魔印的地方",
+   "class": "move",
+   "hold": 0,
+   "evidence": "寻找"
+  },
+  {
+   "type": "move",
+   "amber_id": 100312,
+   "comment": "发现鬼魂",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100313,
+   "comment": "追逐鬼魂",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "move",
+   "amber_id": 100314,
+   "comment": "打倒遗迹猎者",
+   "class": "move",
+   "hold": 0,
+   "evidence": ""
+  },
+  {
+   "type": "talk",
+   "amber_id": 100315,
+   "comment": "与小冥对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "大丘丘病了♪，二丘丘瞧♪…",
+   "role": "小冥",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "大丘丘病了♪，二丘丘瞧♪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "呼…呼…终于抓到你了，真是累人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "三丘丘采药♪，四丘丘熬♪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "闹鬼是不好的！小朋友你明白吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "五丘丘死了♪，六丘丘抬♪…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "有没有在听我说话啊！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "好喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "小冥不会再捉弄住店的客人了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "#下次，就换再来和小冥一起玩吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "小冥",
+     "text": "#如果不来的话，小冥会去找你的…",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 100316,
+   "comment": "将情形告知言笑",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "什…什么，居然从鬼魂口中要到了不再作祟的保证…",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "什…什么，居然从鬼魂口中要到了不再作祟的保证…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "您…真是高人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我言笑服了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "请稍等，我为您认真做一道最细最滑的杏仁豆腐，包您满意。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哈哈，手指重新变得稳定的感觉，好。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 100317,
+   "comment": "与魈对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "…又是你们。",
+   "role": "魈",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "…又是你们。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等等！这次先别急着消失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "这是…？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是你最喜欢的杏仁豆腐，和这位异国旅行者的拿手好菜，充满异国风情的沙拉喔。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#！快！趁他吃东西的时候…把事情都跟他说了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "岩王帝君…竟遭此厄。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "我…无法想象。不论时代如何变易，我都从未想象过失去帝君的璃月之地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "掌管人间的七星…究竟在这件事里扮演了怎样的角色？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "……",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "我会去找削月、理水、留云三位真君。他们也是时候作出决断了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "仙人会来接管璃月吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "仙人会去质问七星吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "仙人不会逃避责任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "虽然…我有不愿沾染凡尘的理由，但职责终归是职责。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "因为我们的神，乃是「契约」之神。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "等一下！我还有最后一个问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "嗯？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那个…小冥…究竟是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "降妖除魔时，偶尔也会遇到从未害过人的恶灵，又暂时难以超度。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "魈",
+     "text": "所以拜托「老板」与「掌柜」，收留一段时日。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "原来是望舒客栈帮忙养着的啊——！这家客栈的业务范围也太广了吧？！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "仙人会来接管璃月吗？",
+     "options": [
+      "仙人会来接管璃月吗？",
+      "仙人会去质问七星吗？"
+     ]
+    }
+   ]
+  }
+ ]
+}

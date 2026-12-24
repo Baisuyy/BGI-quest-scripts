@@ -1,0 +1,22 @@
+{
+ "id": "main-4012",
+ "name": "4012 梅洛彼得堡",
+ "desc": "第四章 第三幕·向深水中的晨星 · 2 段 111 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第四章-枫丹/第三幕-向深水中的晨星/4012-梅洛彼得堡",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-4012/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 乘坐升降平台 → 进行工件加工",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-4012/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 拿取工件 → 回到监舍区休息",
+   "optional": true
+  }
+ ]
+}

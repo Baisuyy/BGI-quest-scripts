@@ -1,0 +1,31 @@
+{
+ "id": "main-5000",
+ "name": "5000 纳塔！新的旅程",
+ "desc": "第五章 第一幕·荣花与炎日之途 · 3 段 227 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/第一幕-荣花与炎日之途/5000-纳塔！新的旅程",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5000/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往海露港 → 前往海露港",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5000/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 前往纳塔 → 前往圣火竞技场",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5000/pathing/03.json",
+   "map": "Teyvat",
+   "comment": "[3] 点燃「燃素刻印碑」 → 继续前往圣火竞技场",
+   "optional": true
+  }
+ ]
+}

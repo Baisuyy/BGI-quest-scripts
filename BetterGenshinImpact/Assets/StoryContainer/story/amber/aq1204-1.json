@@ -1,0 +1,1160 @@
+{
+ "id": "aq1204-1",
+ "quest": "千手百眼，天下人间",
+ "quest_id": 1204,
+ "act": 1,
+ "name": "千手百眼，天下人间 · 剑与鱼与反抗者",
+ "desc": "循着与珊瑚宫心海的约定，你决定前往反抗军本部的珊瑚宫做客…",
+ "count": 16,
+ "holds": 2,
+ "steps": [
+  {
+   "type": "move",
+   "amber_id": 201001,
+   "comment": "前往约定地点与哲平汇合",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201002,
+   "comment": "与哲平对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#哟，，你来啦。",
+   "role": "哲平",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "#哟，，你来啦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "马上就到与珊瑚宫大人约定的日子了，我们也该出发了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "准备好了吗？我先带你去我们<color=#00E1FFFF>海祇岛</color>的军营看看，之后我们一起去找珊瑚宫大人。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "如果中途晕船的话，要及时跟我说。不过听说你在南十字船队待过，应该没事吧…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "准备，起航！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201003,
+   "comment": "前往反抗军营地",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201004,
+   "comment": "与哲平对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "这里就是我们海祇岛军队的训练营了。",
+   "role": "哲平",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "这里就是我们海祇岛军队的训练营了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "目前的反抗军，绝大部分都是由海祇岛的本土士兵组成。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "一部分人在踏鞴砂跟幕府军正面交战，一部分人留在海祇岛，保护百姓的安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哲平以前也在这里训练吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "是啊，可惜我还没有完全得到教官的认可，就不得不去踏鞴砂参战了，只能先在后勤部队帮点小忙…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "我暂时会住在这里，如果你想找我的话，来这里就好。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "要是我不在，你可以写个字条，贴在附近的墙上。我看到了就会去找你…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "…糟了，快到与<color=#00E1FFFF>珊瑚宫大人</color>约定的时间了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "下次再带你逛一逛海祇岛吧，我先带你去<color=#00E1FFFF>珊瑚宫</color>！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "珊瑚宫，应该就是那位<color=#00E1FFFF>珊瑚宫心海</color>住的地方…我们过去看看吧。",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201005,
+   "comment": "前往珊瑚宫",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201006,
+   "comment": "与珊瑚宫心海对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "无论如何，粮草都是重中之重，不能有任何闪失。",
+   "role": "珊瑚宫心海",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "无论如何，粮草都是重中之重，不能有任何闪失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "如今我们和幕府军之间的冲突日渐激烈，必须要优先保证后方稳定。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "是。我再想想办法…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "放心，有了之前那批物资，我也在着手扩充军队。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "人手不足的时候辛苦你们了，之后的局面应该会有所好转。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "扩充军队？太好了。虽然不知道这次是谁在背后资助我们，但真是帮大忙了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "欸？这不是哲平吗，你小子回海祇岛了？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "这位是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "#嘿嘿，是珊瑚宫大人的客人哦，我是负责把带回海祇岛的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "哦？莫非就是最近军队中已有传言的那位…力大无穷、百步穿杨、金刚不坏的新人？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "为什么会有这样的传闻啦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "两位远道而来，多半是有要紧事。我就不多打扰了，之后有空，也可以来我这坐坐。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "大久保大介",
+     "text": "那珊瑚宫大人，我就先行告退了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "珊瑚宫大人，我刚刚好像听到大久保大哥说什么「资助」，那是什么？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不久之前，有人写信给我，说愿意支持海祇岛的抗争，并且送来了大量的物资。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "拜此所赐，我们终于可以放开手脚招兵买马，与幕府军在正面战场展开对抗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那真是太好了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "其实我对此还有疑虑…不过海祇岛并不富庶，这笔物资确实是雪中送炭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "真的靠谱吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "我对此也有疑虑…不过海祇岛并不富庶，这笔物资确实是雪中送炭。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "对方的要求也不过分，只说让我们竭尽全力对抗幕府军。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不管他们的目的是什么，至少在这一点上我们是一致的，那就当做是多了一个不愿露面的盟友吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "当然，也不能完全放松警惕。如果你们发现任何异样，请及时汇报给我。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "珊瑚宫大人，那前线的伙食是不是也会变好？前几天去伤兵营，那些家伙吵着要吃烤肉。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "呵呵…放心，我已经安排好了。烤肉管饱，不过还是不许喝酒。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "太好了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "也难为你们了。从眼狩令颁布、我们起兵反抗以来，军中的饭菜确实很少更换。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "之后我会和后勤部队进行协商，在这方面做出一些改变。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不过我们的物资还是有限，胜利之前，还希望你们再忍耐一下。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那眼狩令，什么时候才能结束呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "这个问题…我也没有答案。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "眼狩令的颁布本就很奇怪。不管是天领奉行，还是将军大人，他们的态度都很微妙。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "天领奉行突然对眼狩令追捧至极，而将军大人似乎也对眼狩令带来的战争视而不见…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "在解开这些谜题之前，眼狩令恐怕都不会结束。我只能向你保证，只要眼狩令还在，我们就不会放弃反抗。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "#，现在我想再确认一下。在了解到海祇岛和反抗军的现状之后，你还愿意与我们一同抗争吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "我不会放弃。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "好，那现在，我正式颁布对你的任命——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "从现在起，你将升任海祇岛特别行动队「剑鱼二番队」的队长。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "剑剑剑剑鱼二番队？是我理解的那个，被冠以「剑鱼」之名的特别行动队吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "我记得光是进入特别行动队就很难了，居然可以一口气当上队长…这也太厉害了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "虽然是破格任命，但我相信以你的智慧、勇气与力量，可以带领这支队伍走向胜利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好耶！那我们什么时候去上任呀？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "剑鱼二番队如今正在本岛<color=#00E1FFFF>西南</color>处的山谷待命，最近有一些<color=#00E1FFFF>流浪武士</color>闹事，需要特别行动队来稳定后方。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "委任书我已经写好，你给他们看一下就可以了。那些流浪武士，也麻烦你一起清剿。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "特别行动队的人都是海祇岛的精锐，身上或许会有些傲气，不过相信你能够赢得他们的信任。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "那，那我呢？珊瑚宫大人，有什么作战需要我吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "我也想为反抗军多做一些贡献！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "当然有了，等下我也会给你安排。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "哲平",
+     "text": "#保证完成任务！嘿嘿，，虽然你已经当上了剑鱼二番队的小队长，但我也不会输给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好吧，你小心一点，不要太勉强了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#，我们也出发吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "那真是太好了。",
+     "options": [
+      "那真是太好了。",
+      "真的靠谱吗？"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201012,
+   "comment": "前往「剑鱼二番队」驻扎地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201013,
+   "comment": "与「剑鱼二番队」成员对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "你就是新任的剑鱼二番队队长吧，珊瑚宫大人已经跟我们说了。",
+   "role": "剑鱼二番队代理队长",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "剑鱼二番队代理队长",
+     "text": "你就是新任的剑鱼二番队队长吧，珊瑚宫大人已经跟我们说了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "剑鱼二番队代理队长",
+     "text": "军队中早有关于你的传闻，委任书也确认完毕。不过我尚有一个疑虑…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯？还有什么问题吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "剑鱼二番队代理队长",
+     "text": "简单来说，就是你是否值得我们追随。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "你们的意思是…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "剑鱼二番队老兵",
+     "text": "放在平时，最直接的做法就是痛痛快快地打一场。不过现在嘛，这里有更好的靶子。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "剑鱼二番队老兵",
+     "text": "我们驻扎在这里，是因为最近很多<color=#00E1FFFF>流浪武士</color>闹事。如果你能把这些<color=#00E1FFFF>流浪武士</color>干掉，我们就认可你的实力。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没问题。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯嗯，就让他们心服口服吧！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 201007,
+   "comment": "清除附近魔物威胁",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201014,
+   "comment": "与「剑鱼二番队」成员对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "有两下子嘛…虽然不如传闻中那么夸张，但确实很厉害。",
+   "role": "幸德",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "有两下子嘛…虽然不如传闻中那么夸张，但确实很厉害。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "介绍一下，我叫幸德，剑鱼二番队的代理队长。这位是嘉久，也是队伍中的老兵了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "现在，我正式把「队长」一职交给你。剑鱼二番队，随时待命。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "还有别的流浪武士闹事吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "嘉久",
+     "text": "遭到袭击的重灾区有两处，这里的流浪武士已经被队长干掉，他们的据点就只剩下<color=#00E1FFFF>本岛东部</color>的浅滩了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "嘉久",
+     "text": "不过那里的流浪武士数量更多，战斗力也更强。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "过去看看吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "心海也说要保证后方安全。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "是呀，海祇岛还在和幕府军打仗呢，不能让这些坏家伙在后面捣乱！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "过去看看吧。",
+     "options": [
+      "过去看看吧。",
+      "心海也说要保证后方安全。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201010,
+   "comment": "前往有魔物威胁的地点",
+   "class": "move",
+   "hold": 0,
+   "evidence": "前往"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201016,
+   "comment": "与「剑鱼二番队」成员对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "好多流浪武士…",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好多流浪武士…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "这还只是其中的一部分，他们在附近还有两个营地。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "不管我们进攻哪个营地，其他两个营地的流浪武士都会成为隐患。他们可以自由选择支援或逃走。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "那就同时进攻…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "可是这样的话，队长有可能遇到危险…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "分兵之后，保护队长的人数太少，我有点不放心。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没错没错，这点人还伤不到我们哦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "好吧。那我们将他们一网打尽，之后再回来与队长会合！",
+     "options": []
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "amber_id": 201008,
+   "comment": "清除附近魔物威胁",
+   "class": "fight",
+   "hold": 1,
+   "evidence": "魔物"
+  },
+  {
+   "type": "talk",
+   "amber_id": 201015,
+   "comment": "与「剑鱼二番队」成员对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#这样应该就可以了…，你没受伤吧？",
+   "role": "派蒙",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#这样应该就可以了…，你没受伤吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "没事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "就是有点累。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "嗯嗯…也不知道幸德和嘉久那边怎么样了。要不要过去看看呢？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "嘉久",
+     "text": "队长——",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "报告队长，其他两个营地清剿完毕，这样整个海祇岛的后方就暂时安全了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "太好了！嘿嘿，既解决了流浪武士的麻烦，又得到了大家的认可…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "不过之后应该做些什么呢？还是回去问问心海吧。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "嘉久",
+     "text": "这次终于出了口恶气，早就看这帮流浪武士不顺眼了，不过幸德以前一直不让打。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "幸德",
+     "text": "啊？说得好像没有队长在，你们打得过一样。我不是为了你们好吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "嘉久",
+     "text": "明明是你比较胆小…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "喂喂，不可以吵架哦！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#真是的…，我们还是先去跟<color=#00E1FFFF>心海</color>复命吧。",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "没事。",
+     "options": [
+      "没事。",
+      "就是有点累。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "move",
+   "amber_id": 201011,
+   "comment": "回到本部，与珊瑚宫心海对话",
+   "class": "move",
+   "hold": 0,
+   "evidence": "回到",
+   "text": "#怎么样，，上任的过程还顺利吗？",
+   "role": "珊瑚宫心海",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "#怎么样，，上任的过程还顺利吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "很顺利。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "呵呵…虽然这么说，但幸德他们应该还是稍微考验了你一下吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "遇到了一点「考验」。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "嗯，确实是他们的性格。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不过，相信以你的能力，通过这种考验还是很轻松的。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "你回来复命，说明登陆海祇岛的流浪武士已经被赶跑了吧？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "这样就可以了，接下来只要让大久保派人严加看守，就可以避免他们再次闹事。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "辛苦了。有功当赏，必须要给你奖励才行。让我想想…升职不行，太快了。增加军饷…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "怎么没看见哲平？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "我给哲平也安排了任务，是一个奇袭幕府海军的作战。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "他不愿意呆在后方，我也尊重他的选择。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "#言归正传，，有一项特殊的任务，我想要交给你。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "「特殊的任务」？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "是的。在海祇岛和踏鞴砂之间，有一处<color=#00E1FFFF>魔神遗迹</color>。那里有几个小岛，经常被当做运送物资的中转站。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "不过这段时间，存放在那里的粮草经常会莫名其妙地消失。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "但是，军队路过的时候，却又说没有发现危险…我想委托你帮忙查证一下真相。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "此事并不急迫，不必太过匆忙。这几天，你们不妨先熟悉一下军队，也可以在海祇岛各处转转。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "珊瑚宫心海",
+     "text": "等哲平回来之后，你可以跟他聊聊天，然后找个天气晴朗的日子出海。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哲平他真的没事吗…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "#一想到他以前冒失的样子，就有点担心。对了，，我们去<color=#00E1FFFF>训练营</color>等他吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "当然啦，我们可是把他们揍得落花流水呢！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "很顺利。",
+     "options": [
+      "很顺利。",
+      "遇到了一点「考验」。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "talk",
+   "amber_id": 201009,
+   "comment": "与哲平对话",
+   "class": "talk",
+   "hold": 0,
+   "evidence": "",
+   "text": "#好久不见啦，。",
+   "role": "？？？",
+   "dialog": [
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#好久不见啦，。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "怎么样，和剑鱼二番队那些人还合得来吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "合得来。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "有些苦恼…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "嘿嘿，就让我这个前辈教你一些统兵之道吧！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你要给他们增加军饷，还要设置一些悬赏，要让他们遵守纪律…还有什么来着？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "哇哦…哲平，你是从哪听来的啊？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "从一本八重堂出版的小说…那是好久以前的事了。当时我用好几个团子当贿赂，那个朋友才答应借我看。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "居然试图用小说里的东西指导军队，这就是别人说的「纸上谈兵」吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "哼哼，不要小看我哦。现在我可是和你们一样，正在学习和摸索「治军之道」呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "旅人",
+     "text": "哲平也…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "没错！因为在海战中立下了汗马功劳，现在我也是特别行动队的队长了！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "而且还是一个全新的小队，「鲱鱼一番队」！怎么样，听起来是不是很厉害？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "我问过珊瑚宫大人啦，珊瑚宫大人说，我们的队服都已经在制作中了。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "等制作好了，我们一起去把队服取回来。之后换上全新的队服见面，想想就觉得很酷！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "真好啊，多亏了从资助方那里拿到的东西…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "那个队服，我也会有吗？",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "当然了！你也是我们海祇岛军队的一员呀。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "好耶！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "内村",
+     "text": "队长，有新的作战任务到了…",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "#嗯，我现在过去。那我先走啦，，下次再见。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "你可要小心一点，不要被我轻易地超过去了哦。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们才不会输给你呢！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "？？？",
+     "text": "咳咳…这可难说。现在我的状态超级好，正是建功立业的好时候！",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "没想到哲平居然也升到小队长啦，看来他真的很努力呢。",
+     "options": []
+    },
+    {
+     "type": "SingleDialog",
+     "role": "派蒙",
+     "text": "我们休息一下，然后去<color=#00E1FFFF>魔神战争遗迹</color>那边看看吧！",
+     "options": []
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "合得来。",
+     "options": [
+      "合得来。",
+      "有些苦恼…"
+     ]
+    },
+    {
+     "type": "MultiDialog",
+     "role": "旅人",
+     "text": "难道说…",
+     "options": [
+      "难道说…",
+      "哲平也…"
+     ]
+    }
+   ]
+  }
+ ]
+}

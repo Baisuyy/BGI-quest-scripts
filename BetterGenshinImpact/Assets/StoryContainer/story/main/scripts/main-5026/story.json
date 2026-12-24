@@ -1,0 +1,24 @@
+{
+ "id": "main-5026",
+ "name": "5026 为同一片土地",
+ "desc": "第五章 幕间·万火归一 · 2 段 89 点",
+ "source": "Baisuyy/BGI-quest-scripts@main:第五章-纳塔/幕间-万火归一/5026-为同一片土地",
+ "steps": [
+  {
+   "type": "route",
+   "file": "main/scripts/main-5026/pathing/01.json",
+   "map": "Teyvat",
+   "comment": "[1] 前往花羽会 → 返回花羽会",
+   "optional": true
+  },
+  {
+   "type": "route",
+   "file": "main/scripts/main-5026/pathing/02.json",
+   "map": "Teyvat",
+   "comment": "[2] 制服奥科兰 → 制服奥科兰",
+   "optional": true,
+   "skip": true,
+   "skip_reason": "只有 1 个点，是任务提示点不是路线"
+  }
+ ]
+}
