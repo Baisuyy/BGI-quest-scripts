@@ -683,5 +683,6 @@
 
         <!--  游戏一览：版本日历 / 当期卡池 / 版本活动 / 挑战刷新。可在「设置 → 特别版」里关掉。  -->
         <controls:GameOverviewPanel />
+
     </StackPanel>
 </Page>

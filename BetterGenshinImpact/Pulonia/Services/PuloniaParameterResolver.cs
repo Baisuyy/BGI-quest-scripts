@@ -9,7 +9,7 @@ namespace BetterGenshinImpact.Pulonia.Services;
 /// <summary>
 /// 运行准备与任务计划界面预览共用的有效参数解析，纯函数、不读存储。
 /// 层级顺序：能力默认值 → 共享设置（目录默认值，沿设置链由外到内叠加，每层先方案后节点自身，按绑定写入参数路径）
-/// → 任务参数（顶层整体替换）→ 本次调用覆盖；显式 null、false、0 与集合都保留。
+/// → 任务参数（顶层整体替换）；显式 null、false、0 与集合都保留。
 /// 设置链由调用方组装：普通情况为计划根到叶子；计划引用时为外部祖先 → 被引用计划根 → 引用节点 → 被引用计划内部节点。
 /// </summary>
 public static class PuloniaParameterResolver
@@ -72,9 +72,8 @@ public static class PuloniaParameterResolver
     /// <param name="task">要解析的具体任务。</param>
     /// <param name="definition">节点使用的能力说明；为空时跳过默认值和共享设置。</param>
     /// <param name="chain">由外到内的设置链，最后一层通常是任务自身。</param>
-    /// <param name="callOverride">本次调用对该节点地址的覆盖；没有时为 null。</param>
     public static PuloniaParameterResolution Resolve(PuloniaTask task, PuloniaTaskDefinition? definition,
-        IReadOnlyList<PuloniaSettingLevel> chain, JObject? callOverride = null)
+        IReadOnlyList<PuloniaSettingLevel> chain)
     {
         var parameters = new JObject();
         var sources = new Dictionary<string, PuloniaParameterLayer>(StringComparer.Ordinal);
@@ -96,15 +95,10 @@ public static class PuloniaParameterResolver
         // 3. 任务参数：被共享设置覆盖的顶层参数不接受直接写入
         var conflicts = ApplyTopLevel(parameters, sources, task.Parameters, PuloniaParameterLayer.Node, boundRoots);
 
-        // 4. 本次调用覆盖最后生效，同样不能直接改写共享设置
-        var callConflicts = callOverride is null
-            ? []
-            : ApplyTopLevel(parameters, sources, callOverride, PuloniaParameterLayer.Call, boundRoots);
-
         var unused = task.TaskType == "group"
             ? []
             : task.Settings.Properties().Select(property => property.Name).Where(name => !bindings.ContainsKey(name)).ToList();
-        return new PuloniaParameterResolution(parameters, sources, settings, bindings.Keys.ToList(), conflicts, callConflicts, unused);
+        return new PuloniaParameterResolution(parameters, sources, settings, bindings.Keys.ToList(), conflicts, unused);
     }
 
     /// <summary>
@@ -125,6 +119,22 @@ public static class PuloniaParameterResolver
         }
         current[segments[^1]] = value.DeepClone();
     }
+
+    /// <summary>
+    /// 按点分路径读取值；中间对象缺失时返回 null。
+    /// </summary>
+    internal static JToken? GetPath(JObject root, string path)
+    {
+        JToken? current = root;
+        foreach (var segment in path.Split('.'))
+            current = (current as JObject)?[segment];
+        return current;
+    }
+
+    /// <summary>
+    /// 按点分路径移除值；路径不存在时不做任何事。
+    /// </summary>
+    internal static void RemovePath(JObject root, string path) => GetPath(root, path)?.Parent?.Remove();
 
     /// <summary>
     /// 顶层字段整体替换并记录来源；返回因属于共享设置而被拒绝的字段。

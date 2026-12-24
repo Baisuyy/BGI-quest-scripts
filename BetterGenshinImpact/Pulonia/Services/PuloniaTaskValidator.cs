@@ -57,9 +57,14 @@ public static class PuloniaTaskValidator
         // 相同 ID 不能出现在不同位置；同一对象挂在两个父节点下或形成循环时，第二次出现同样因 ID 重复被拒绝。
         var tasks = new Dictionary<string, PuloniaTask>(StringComparer.Ordinal);
         ValidateTask(plan.RootTask, location, tasks, 0);
-        // 运行账户设置：为空表示跟随当前账户；指定账户是否存在且填写了 UID 由运行准备读取账户目录检查。
+        // 运行账户设置：为空表示为游戏里登录的账户执行；指定账户是否存在且填写了 UID 由运行准备读取账户目录检查。
         if (plan.AccountId is not null)
             ValidateId(plan.AccountId, location + "/account_id");
+        // 默认战斗队伍：为空表示使用外层计划或全局默认；队伍是否存在由运行准备读取目录检查。
+        if (plan.CombatTeamId is not null)
+            ValidateId(plan.CombatTeamId, location + "/combat_team_id");
+        if (!Enum.IsDefined(plan.Completion.Action))
+            throw new PuloniaTaskValidationException(location + "/completion", "完成后操作无效。");
         var triggerIds = new HashSet<string>(StringComparer.Ordinal);
         foreach (var trigger in plan.Triggers)
         {
@@ -360,16 +365,10 @@ public static class PuloniaTaskValidator
         ValidatePolicy(task.Policy, location);
         if (task.ProfileId is not null)
             ValidateId(task.ProfileId, location + "/profile_id");
-        if (task.ResourceVersion is not null
-            && (task.TaskType is not ("javascript" or "pathing" or "keymouse")
-                || !Regex.IsMatch(task.ResourceVersion, "^[0-9a-f]{64}\\z")))
-            throw new PuloniaTaskValidationException(location,
-                "只有资源任务可以保存 64 位小写 SHA-256 资源版本。");
-
         if (task.TaskType == "group"
-            && (task.Parameters.Count != 0 || task.Path is not null || task.Resource is not null || task.ResourceVersion is not null))
+            && (task.Parameters.Count != 0 || task.Path is not null || task.Resource is not null))
             throw new PuloniaTaskValidationException(location,
-                "分组通过共享设置向下传播配置，不使用任务参数、path 或资源版本。");
+                "分组通过共享设置向下传播配置，不使用任务参数或 path。");
 
         if (task.Source is { } source)
         {
@@ -378,15 +377,13 @@ public static class PuloniaTaskValidator
             if (task.TaskType == "group" && source.Kind == "plan")
             {
                 ValidateId(source.PlanId, location + "/source/plan_id");
-                if (source.Path is not null || source.Resource is not null || source.TaskType is not null || source.Version is not null)
+                if (source.Path is not null || source.Resource is not null || source.TaskType is not null)
                     throw new PuloniaTaskValidationException(location, "计划引用不能包含目录来源字段。");
             }
             else if (task.TaskType == "group" && source.Kind == "directory")
             {
                 if ((string.IsNullOrWhiteSpace(source.Path) && source.Resource is null) || source.TaskType is not ("pathing" or "keymouse") || source.PlanId is not null)
                     throw new PuloniaTaskValidationException(location, "目录引用需指定 pathing/keymouse 类型和非空路径。");
-                if (source.Version is not null && !Regex.IsMatch(source.Version, "^[0-9a-f]{64}\\z"))
-                    throw new PuloniaTaskValidationException(location, "目录引用版本必须是 64 位小写 SHA-256。");
             }
             else
                 throw new PuloniaTaskValidationException(location, "来源 kind 与节点类型不匹配。");
@@ -405,7 +402,7 @@ public static class PuloniaTaskValidator
         if (task.TaskType is "javascript" or "pathing" or "keymouse" && string.IsNullOrWhiteSpace(task.Path) && task.Resource is null)
             throw new PuloniaTaskValidationException(location, "资源任务必须填写 path。");
 
-        // 新引用必须明确仓库和版本；旧 path 模型保持兼容，但禁止两个定位同时生效。
+        // 仓库资源与本地 path 只能使用一种定位。
         if (task.Resource is { } resource)
         {
             if (task.Path is not null || task.TaskType is not ("javascript" or "pathing" or "keymouse"))

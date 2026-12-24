@@ -37,7 +37,7 @@ public sealed partial class PuloniaTaskService
 
     /// <summary>
     /// 整份路线成功后按固定顺序提交：先写运行账户的完成记录（耐久），再把节点结果和本次完成的路线写入本实例的运行状态。
-    /// 两步之间崩溃时完成记录已经存在，续跑或下次运行按 CD 跳过；任一步写盘失败都熔断，成功不能被当作可重试的普通节点失败。
+    /// 两步之间崩溃时完成记录已经存在，下次运行按 CD 跳过；任一步写盘失败都熔断，成功不能被当作可重试的普通节点失败。
     /// </summary>
     /// <param name="state">本次运行。</param>
     /// <param name="task">成功的地图追踪节点。</param>
@@ -71,7 +71,7 @@ public sealed partial class PuloniaTaskService
         {
             throw ReportRouteCommitFailure(state, "路线完成记录写盘失败，已停止自动运行：", ex);
         }
-        // 3. 第 2 步：节点结果、本次完成的路线与已完成地址在同一次替换中写入 state.json
+        // 3. 第 2 步：节点结果与本次完成的路线在同一次替换中写入 state.json
         try
         {
             // 先按运行集合投影再追加，不能使用投影在最后的 PersistStateAsync，否则追加内容会被覆盖。
@@ -82,7 +82,6 @@ public sealed partial class PuloniaTaskService
                     throw new InvalidOperationException("路线成功结算时活动运行已变化。");
                 active.NodeResults.Add(result);
                 active.RouteCompletions.Add(completion);
-                active.CompletedTaskAddresses.Add(task.TaskAddress);
             }, cleanup.Token, committed: () =>
             {
                 // 落盘成功后在同一状态门内更新内存，后续写入的活动运行一定包含这次成功。
@@ -90,7 +89,6 @@ public sealed partial class PuloniaTaskService
                 {
                     state.NodeResults.Add(result);
                     state.RouteCompletions.Add(completion);
-                    state.CompletedTaskAddresses.Add(task.TaskAddress);
                 }
             }).ConfigureAwait(false);
         }
@@ -122,9 +120,9 @@ public sealed partial class PuloniaTaskService
         ObjectDisposedException.ThrowIf(Volatile.Read(ref _disposeStarted) != 0, this);
         await _initialization.WaitAsync(ct).ConfigureAwait(false);
         // 1. 与提交相同地固定快照：运行账户设置、引用与目录展开都按当前配置
-        var fixedRequest = CloneAndValidateRequest(request, serverUtcOffsetMinutes: PuloniaServerTime.GetUtcOffsetMinutes());
+        var fixedRequest = CloneAndValidateRequest(request, PuloniaServerTime.GetUtcOffsetMinutes());
         var prepared = await PrepareRunAsync(fixedRequest, ct).ConfigureAwait(false);
-        // 2. 选账户：调用方指定 → 该账户；计划指定账户 → 该账户；跟随当前账户 → 本实例的当前账户（未确定时退回列表第一个）
+        // 2. 选账户：调用方指定 → 计划指定 → 本实例最近一次运行的账户 → 列表第一个
         var (account, notice) = await ResolvePreviewAccountAsync(prepared.Snapshot, accountId, ct).ConfigureAwait(false);
         var offset = PuloniaServerTime.GetUtcOffsetMinutes(account.ServerTimeZone);
         var index = await _accounts.GetRouteCompletionIndexAsync(account.Id, ct).ConfigureAwait(false);
@@ -169,13 +167,13 @@ public sealed partial class PuloniaTaskService
     }
 
     /// <summary>
-    /// 运行预览读取哪个账户的完成记录：调用方指定的账户；否则按计划的运行账户设置——指定账户为该账户，
-    /// 跟随当前账户为本实例的当前账户，未确定时退回账户列表第一个并给出说明。实际运行以运行开始时确定的运行账户为准。
+    /// 运行预览读取哪个账户的完成记录：调用方指定的账户；否则计划指定的账户；
+    /// 都没有时先按本实例最近一次运行的账户预测，没有运行过时按列表第一个。实际运行以运行开始时游戏里的 UID 为准。
     /// </summary>
     /// <param name="snapshot">预览准备的快照。</param>
-    /// <param name="accountId">调用方要查看的账户 ID；为空时按计划设置选择。</param>
+    /// <param name="accountId">调用方要查看的账户 ID；为空时按上面的顺序选择。</param>
     /// <param name="ct">取消令牌。</param>
-    /// <returns>预览账户与说明（正常选出时为空）。</returns>
+    /// <returns>预览账户与说明（账户已确定或目录只有一个账户时为空）。</returns>
     private async Task<(PuloniaGenshinAccountProfile Account, string? Notice)> ResolvePreviewAccountAsync(
         PuloniaTaskSnapshot snapshot, string? accountId, CancellationToken ct)
     {
@@ -190,10 +188,9 @@ public sealed partial class PuloniaTaskService
             var specified = PuloniaTaskJson.Read<PuloniaGenshinAccountProfile>(accountJson);
             return (accounts.FirstOrDefault(account => account.Id == specified.Id) ?? specified, null);
         }
-        // 3. 跟随当前账户：本实例的当前账户（运行总在提交它的实例执行）
-        if (await _accounts.GetCurrentAccountAsync(_accounts.CurrentInstanceKey, ct).ConfigureAwait(false) is { } current)
-            return (current, null);
-        var first = accounts[0];
-        return (first, $"本实例当前账户未确定，按账户列表第一个账户“{first.Name}”预测；实际运行前需要先设置本实例当前账户。");
+        // 3. 没有指定账户：开始前不知道会为谁执行，用本实例最近一次运行的账户预测
+        var latestId = await GetLatestRunAccountIdAsync(ct).ConfigureAwait(false);
+        var likely = accounts.FirstOrDefault(account => account.Id == latestId) ?? accounts[0];
+        return (likely, accounts.Count == 1 ? null : $"按账户“{likely.Name}”预测；实际为游戏里登录的账户执行。");
     }
 }

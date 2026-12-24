@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[2]
 EXTRA = Path(__file__).resolve().parent / "extra" / "067"
 PATHING = ROOT / "BetterGenshinImpact/GameTask/AutoBoss/Assets/Pathing"
 AUTO_BOSS = ROOT / "BetterGenshinImpact/GameTask/AutoBoss/AutoBossData.cs"
+AUTO_BOSS_MANIFEST = ROOT / "BetterGenshinImpact/GameTask/AutoBoss/Assets/AutoBossRoutes.json"
 CSPROJ = ROOT / "BetterGenshinImpact/BetterGenshinImpact.csproj"
 
 # 0.67.0 里下架的两条旧路线：强制传送 + 键鼠宏
@@ -135,9 +136,14 @@ def _less_than(left: str, right: str) -> bool:
 
 
 def main() -> int:
-    copy_paths()
-    remove_retired()
-    patch_auto_boss()
+    # 上游 0.68.1 已把首领清单改成 AutoBossRoutes.json（解耦名单与路线），
+    # 「浪涛锚定者」「蕴光月幻蝶」两条路线都已内置，这组 0.67 增量不再需要。
+    if AUTO_BOSS_MANIFEST.exists():
+        print("[=] 上游已改用 AutoBossRoutes.json，0.67 首领增量已内置，跳过")
+    else:
+        copy_paths()
+        remove_retired()
+        patch_auto_boss()
     bump_version()
     if failed:
         print("0.67 增量回填失败：锚点变了，按上面的提示修脚本", file=sys.stderr)

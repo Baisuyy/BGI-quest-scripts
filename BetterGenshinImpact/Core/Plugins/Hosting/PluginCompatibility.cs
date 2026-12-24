@@ -81,6 +81,13 @@ internal static partial class PluginCompatibility
     /// <returns>不兼容的原因；兼容时为 null。</returns>
     public static string? CheckHostVersion(string? sdkVersion, string? maxHostVersion, string? hostVersion)
     {
+        // 特别版版本号带 -special 后缀，SemVer 里低于同版本正式版；
+        // 不剥掉的话官方 SDK 编译的插件会被判成「需要更高版本」。
+        if (!string.IsNullOrEmpty(hostVersion))
+        {
+            hostVersion = Global.StripSpecialSuffix(hostVersion);
+        }
+
         if (!TryParse(sdkVersion, out var sdk))
         {
             return $"开发包版本“{sdkVersion}”不是有效的版本号";
@@ -91,10 +98,8 @@ internal static partial class PluginCompatibility
             return $"插件基于旧版本 BetterGI（{sdkVersion}）编译，请更新插件";
         }
 
-        // 开发版等无法解析版本号的主程序跳过以下比较。
-        // 特别版的版本号带 -special 后缀，SemVer 里它低于同版本号的正式版，
-        // 不剥掉的话用官方 SDK（sdk_version 0.68.0）编译的插件会被判成「需要更高版本」而装不上。
-        if (!TryParse(Global.StripSpecialSuffix(hostVersion), out var host))
+        // 开发版等无法解析版本号的主程序跳过以下比较
+        if (!TryParse(hostVersion, out var host))
         {
             return null;
         }

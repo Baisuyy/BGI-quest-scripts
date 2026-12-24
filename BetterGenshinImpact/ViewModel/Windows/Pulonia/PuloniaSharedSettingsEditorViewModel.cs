@@ -128,10 +128,13 @@ public partial class PuloniaSharedSettingsEditorViewModel : ObservableObject, ID
 
     /// <summary>
     /// 建立编辑器；节点模式需要会话以选择和保存方案、显示路线 CD 状态，窗口入口用于路线 CD 和方案管理。
+    /// 战斗队伍目录用于选择队伍和说明队伍决定的值，省略时取自会话。
     /// </summary>
     public PuloniaSharedSettingsEditorViewModel(PuloniaSharedSettingsTarget target,
-        PuloniaPlanEditingSession? session = null, IPuloniaTaskSettingsDialogs? dialogs = null)
+        PuloniaPlanEditingSession? session = null, IPuloniaTaskSettingsDialogs? dialogs = null,
+        PuloniaCombatTeamSettings? combatTeams = null)
     {
+        _combatTeams = combatTeams ?? session?.CombatTeams;
         _target = target;
         _session = session;
         _dialogs = dialogs;
@@ -150,6 +153,9 @@ public partial class PuloniaSharedSettingsEditorViewModel : ObservableObject, ID
             _rows.AddRange(rows);
             Categories.Add(new PuloniaSharedSettingCategoryViewModel(category, rows));
         }
+
+        foreach (var row in _rows.Where(row => row.Definition.Editor == PuloniaSettingEditorKind.CombatTeam))
+            row.Choices = BuildCombatTeamChoices();
 
         // 2. 读取当前值后默认选中第一个有覆盖的类别，其次第一个有任务使用的类别
         Refresh();
@@ -361,6 +367,7 @@ public partial class PuloniaSharedSettingsEditorViewModel : ObservableObject, ID
                 row.IsEditable = IsEditable && enabled;
                 row.DisabledReason = enabled ? null : row.Definition.DisabledReason;
             }
+            DescribeCombatTeamValues();
             ApplyWarnings();
 
             // 2. 类别：覆盖数与影响任务数；分组下没有任务使用的类别置灰

@@ -61,6 +61,13 @@ MUST_EXIST = (
     "BetterGenshinImpact/ViewModel/Pages/ResinPlannerPageViewModel.cs",
     "BetterGenshinImpact/GameTask/GenshinDatabase/Assets/resin_targets.json",
     "tools/resin-plan/build_targets.py",
+    # 剧情容器：原生内置模块（页面、独立窗口、引擎、路网与剧情数据）
+    "BetterGenshinImpact/Assets/StoryContainer/routenet.json",
+    "BetterGenshinImpact/Assets/StoryContainer/story/index.json",
+    "BetterGenshinImpact/GameTask/StoryContainer/StoryContainerEngine.cs",
+    "BetterGenshinImpact/View/Pages/StoryContainerPage.xaml",
+    "BetterGenshinImpact/View/Windows/StoryContainerWindow.xaml",
+    "BetterGenshinImpact/ViewModel/Windows/StoryContainerWindowViewModel.cs",
     # 特别版 CI 不跟上游。这两个文件上游没有，靠 KEEP 的 .github/workflows/ 保留；
     # 一旦 KEEP 被误删，它们会被当成「上游已废弃文件」清掉，这里立刻报出来。
     ".github/workflows/build-special.yml",
@@ -178,6 +185,18 @@ MUST_CONTAIN = (
      "pages:ResinPlannerPage", "体力计划导航项"),
     ("BetterGenshinImpact/Core/ResinBoard/ResinBoardModels.cs",
      "ResinBoardCalculator", "体力预算计算"),
+    # 剧情容器接入点在上游文件上，靠 patch_special 第 22 节补回
+    ("BetterGenshinImpact/App.xaml.cs",
+     "AddView<StoryContainerPage", "剧情容器页面注册"),
+    ("BetterGenshinImpact/View/MainWindow.xaml",
+     "StoryContainerNavItem_PreviewMouseLeftButtonDown", "剧情容器导航项"),
+    ("BetterGenshinImpact/View/MainWindow.xaml.cs",
+     "StoryContainerWindow.ShowOrActivate", "剧情容器独立窗口入口"),
+    # 自动对话图标识别：BvStatus / 调度器 / PathExecutor 靠第 21 节补回
+    ("BetterGenshinImpact/GameTask/Common/BgiVision/BvStatus.cs",
+     "IsInAutoTalkUi", "自动对话识别"),
+    ("BetterGenshinImpact/GameTask/AutoPathing/PathExecutor.cs",
+     "IsInAutoSkipTalk", "跑图内置自动剧情识别"),
 )
 
 # 反向检查：这些上游文件里不该出现特别版字段。

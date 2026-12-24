@@ -28,19 +28,19 @@ public static class DownloadCategories
         "主页网络背景图片的下载，完成后移入用户目录，留下的通常是未完成的下载");
 
     /// <summary>
-    /// 特别版增量包，安装完成后自动删除，留下的通常是未完成或校验失败的下载
-    /// </summary>
-    public static readonly DownloadCategory SpecialUpdate = new("special-update", "特别版增量包",
-        "特别版更新的增量包，安装完成后自动删除");
-
-    /// <summary>
     /// 插件商店下载的插件安装包
     /// </summary>
     public static readonly DownloadCategory Plugins = new("plugins", "插件安装包",
         "插件商店下载的插件安装包，安装成功后自动删除，留下的通常是未完成或安装失败的下载");
 
     /// <summary>
+    /// 特别版增量包，安装完成后自动删除，留下的通常是未完成或校验失败的下载
+    /// </summary>
+    public static readonly DownloadCategory SpecialUpdate = new("special-update", "特别版增量包",
+        "特别版更新的增量包，安装完成后自动删除");
+
+    /// <summary>
     /// 全部分类，供存储区域登记
     /// </summary>
-    public static IReadOnlyList<DownloadCategory> All { get; } = [OnnxRuntime, BannerImage, SpecialUpdate, Plugins];
+    public static IReadOnlyList<DownloadCategory> All { get; } = [OnnxRuntime, BannerImage, Plugins, SpecialUpdate];
 }

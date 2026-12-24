@@ -28,7 +28,7 @@ public sealed partial class PuloniaTaskStore
 
     /// <summary>
     /// 读取账户目录。文件尚不存在时（首次使用）在写锁内建立只含“我的账户”的目录并落盘，
-    /// 保证各实例首次读取当前账户时引用的是同一个已保存的账户。
+    /// 保证各实例首次读取时引用的是同一个已保存的账户。
     /// </summary>
     public async Task<PuloniaGenshinAccountSettings> LoadAccountSettingsAsync(CancellationToken ct = default)
     {
@@ -56,9 +56,9 @@ public sealed partial class PuloniaTaskStore
     /// 目录保存失败时不触碰任何凭据，不会留下孤立条目。
     /// </summary>
     /// <remarks>
-    /// 运行快照只记录凭据目标名，排队或续跑的运行在登录时读取当前凭据：改密码后旧运行使用新密码；
+    /// 运行快照只记录凭据目标名，排队的运行在登录时读取当前凭据：改密码后旧运行使用新密码；
     /// 账户被移除或改用不使用密码的登录方式后，旧运行也无法再用密码登录。
-    /// 删除账户前的引用检查（被计划指定、是某实例的当前账户）由账户应用服务负责，存储层只保证目录结构合法。
+    /// 删除账户前的引用检查（被计划指定、正在运行）由账户应用服务负责，存储层只保证目录结构合法。
     /// </remarks>
     /// <param name="settings">要保存的账户目录草稿，调用方对象不会被修改</param>
     /// <param name="credentials">以账户 ID 为键的新登录凭据；未列出的账户保留已保存凭据</param>
@@ -79,7 +79,7 @@ public sealed partial class PuloniaTaskStore
             using var writerLock = await AcquireWriterLockAsync(ct).ConfigureAwait(false);
             var current = await ReadAccountSettingsAsync(ct).ConfigureAwait(false);
             if (candidate.Revision != current.Revision)
-                throw new InvalidOperationException("账户目录已被其他编辑修改，请重新读取账户页后再修改。");
+                throw new InvalidOperationException("账户已在其他地方修改，请重新打开账户窗口后再修改。");
             candidate.Revision = checked(current.Revision + 1);
             await WriteAtomicallyAsync(AccountSettingsPath, PuloniaTaskJson.Write(candidate), ct).ConfigureAwait(false);
             // 目录已耐久保存，此后才提交凭据并清理被删除账户的图片与账户进度；仍在写锁内，避免与下一次保存交错。
@@ -87,6 +87,44 @@ public sealed partial class PuloniaTaskStore
             DeleteRemovedAccountImages(current, candidate);
             DeleteRemovedAccountProgress(current, candidate);
             return new PuloniaGenshinAccountSaveResult(candidate, credentialError);
+        }
+        finally { _gate.Release(); }
+    }
+
+    /// <summary>
+    /// 取得 UID 对应的账户；目录中没有时自动登记并保存：有未填 UID 的账户（最多一个）就把 UID 填给它，否则新建“账户 尾号 1234”。
+    /// 服务器按 UID 推断。查找与登记在同一把写锁内，两个实例同时登记不会互相覆盖。
+    /// </summary>
+    /// <param name="uid">游戏里读到的完整 UID</param>
+    /// <param name="ct">取消令牌</param>
+    /// <returns>对应的账户，以及本次是否登记了它</returns>
+    internal async Task<(PuloniaGenshinAccountProfile Account, bool Added)> GetOrAddAccountByUidAsync(string uid,
+        CancellationToken ct = default)
+    {
+        await _gate.WaitAsync(ct).ConfigureAwait(false);
+        try
+        {
+            using var writerLock = await AcquireWriterLockAsync(ct).ConfigureAwait(false);
+            var settings = await EnsureAccountSettingsCoreAsync(ct).ConfigureAwait(false);
+            if (settings.Accounts.FirstOrDefault(item => item.Uid == uid) is { } existing)
+                return (existing, false);
+            // 1. 没有填 UID 的账户就是用户最初使用的“我的账户”，优先填给它
+            var account = settings.Accounts.FirstOrDefault(item => item.Uid is null);
+            if (account is null)
+            {
+                // 2. 新建账户；名称已被占用（不同服务器可能有相同尾号）时改用完整 UID
+                var name = "账户 尾号 " + uid[^4..];
+                if (settings.Accounts.Any(item => item.Name.Trim() == name))
+                    name = "账户 " + uid;
+                account = new PuloniaGenshinAccountProfile { Name = name };
+                settings.Accounts.Add(account);
+            }
+            account.Uid = uid;
+            account.ServerTimeZone = PuloniaServerTime.GetServerTimeZoneByUid(uid);
+            ValidateAccountSettings(settings);
+            settings.Revision = checked(settings.Revision + 1);
+            await WriteAtomicallyAsync(AccountSettingsPath, PuloniaTaskJson.Write(settings), ct).ConfigureAwait(false);
+            return (account, true);
         }
         finally { _gate.Release(); }
     }
@@ -146,7 +184,7 @@ public sealed partial class PuloniaTaskStore
     /// 只删除 <c>account-images</c> 目录内的文件；仍被目录中其他账户引用的图片保留。删除失败不影响保存结果。
     /// </summary>
     /// <remarks>
-    /// 排队或待续跑的运行快照可能仍引用被删除账户的图片；账户已从目录删除，这类运行本就不能再正确执行，不额外处理。
+    /// 排队的运行快照可能仍引用被删除账户的图片；账户已从目录删除，这类运行本就不能再正确执行，不额外处理。
     /// 尚未保存就从界面草稿中移除的新账户所导入的图片不经过这里，暂不清理。
     /// </remarks>
     /// <param name="previous">保存前的耐久目录</param>

@@ -10,6 +10,7 @@ using BetterGenshinImpact.Helpers.Ui;
 using BetterGenshinImpact.Model;
 using BetterGenshinImpact.Pulonia.Remote;
 using BetterGenshinImpact.Pulonia.Services;
+using BetterGenshinImpact.ViewModel.Pages.Pulonia;
 using BetterGenshinImpact.Service.Interface;
 using BetterGenshinImpact.View;
 using BetterGenshinImpact.View.Pages;
@@ -225,15 +226,19 @@ public partial class MainWindowViewModel : ObservableObject, IViewModel, IDispos
         DownloadCenterViewModel downloadCenter,
         IGuideWindowService guideWindowService,
         IPuloniaAccountService puloniaAccounts,
-        PuloniaRunOverview? puloniaRunOverview = null,
-        PuloniaRunDispatcher? puloniaRunDispatcher = null)
+        IPuloniaTaskService puloniaTaskService,
+        PuloniaRunOverview puloniaRunOverview,
+        PuloniaRunDispatcher puloniaRunDispatcher,
+        IPuloniaWindowService puloniaWindows)
     {
         DownloadCenter = downloadCenter;
         _guideWindowService = guideWindowService;
+        // 标题栏胶囊，见 MainWindowViewModel.Capsule.cs
         _puloniaAccounts = puloniaAccounts;
-        // 标题栏子实例正在运行的计划，见 MainWindowViewModel.Runs.cs
+        _puloniaTaskService = puloniaTaskService;
         _puloniaRunOverview = puloniaRunOverview;
         _puloniaRunDispatcher = puloniaRunDispatcher;
+        _puloniaWindows = puloniaWindows;
         _inferenceDiagnostics = inferenceDiagnostics;
         _inferenceRuntime = inferenceRuntime;
         _navigationService = navigationService;
@@ -241,6 +246,7 @@ public partial class MainWindowViewModel : ObservableObject, IViewModel, IDispos
         _childSessionService = childSessionService;
         _instanceService = instanceService;
         _instanceVisualIdentity = instanceVisualIdentity;
+        LocalActivity = new InstanceActivity(instanceVisualIdentity.DisplayName, instanceService.Context.InstanceType);
         Config = _configService.Get();
         _logger = App.GetLogger<MainWindowViewModel>();
         // 订阅通用配置变更：设置页修改背景图路径或开关后，主窗口背景实时刷新
@@ -250,12 +256,10 @@ public partial class MainWindowViewModel : ObservableObject, IViewModel, IDispos
         if (_instanceService.Context.IsRoot)
         {
             _instanceService.ConnectedInstancesChanged += OnConnectedInstancesChanged;
-            InitializeChildInstanceRuns();
             RefreshConnectedChildInstances();
         }
 
-        // 标题栏 Pulonia 账户徽标与子实例账户，见 MainWindowViewModel.Accounts.cs
-        InitializeAccountBadge();
+        InitializeCapsule();
     }
 
     /// <summary>
@@ -271,8 +275,7 @@ public partial class MainWindowViewModel : ObservableObject, IViewModel, IDispos
         _disposed = true;
         Config.CommonConfig.PropertyChanged -= OnCommonConfigPropertyChanged;
         _instanceService.ConnectedInstancesChanged -= OnConnectedInstancesChanged;
-        DisposeAccountBadge();
-        DisposeChildInstanceRuns();
+        DisposeCapsule();
         _redeemCodeDismissCts?.Cancel();
         _redeemCodeDismissCts?.Dispose();
         _redeemCodeDismissCts = null;
@@ -462,9 +465,6 @@ public partial class MainWindowViewModel : ObservableObject, IViewModel, IDispos
     [RelayCommand]
     private async Task OnActivated()
     {
-        // 其他实例修改的账户设置不经过 IPC，窗口激活时重新读取标题栏账户
-        _ = RefreshAccountBadgeAsync();
-
         // 首次激活时不处理
         if (_firstActivated)
         {
@@ -669,7 +669,7 @@ public partial class MainWindowViewModel : ObservableObject, IViewModel, IDispos
             return;
         }
 
-        if (_instanceVisualIdentity.IsPrimary && _childSessionService.HasActiveChildSession())
+        if (_instanceVisualIdentity.IsPrimary && _childSessionService.HasActiveOwnedChildSession())
         {
             e.Cancel = true;
             ThemedMessageBox.Warning(

@@ -504,10 +504,11 @@ public sealed class AgentTasks(SoloTaskRegistry registry, SoloTaskExecutionServi
     }
 
     /// <summary>
-    /// 列出账户页里配置的账号，标出哪些能自动切换、当前登录的是哪个。
+    /// 列出账户页里配置的账号，标出哪些能自动切换。
     /// <para>
     /// 切号本身是内置任务 <c>switch_account</c>，但模型得先知道账号叫什么，
-    /// 否则只会凭空编一个名字，白跑一次失败。
+    /// 否则只会凭空编一个名字，白跑一次失败。上游 0.68.1 起「当前账户」
+    /// 改成运行开始时按游戏内 UID 动态确定，不再按实例保存，这里只列目录。
     /// </para>
     /// </summary>
     private static async Task<string> ListAccountsAsync(CancellationToken ct)
@@ -519,11 +520,9 @@ public sealed class AgentTasks(SoloTaskRegistry registry, SoloTaskExecutionServi
         }
 
         PuloniaGenshinAccountSettings settings;
-        PuloniaGenshinAccountProfile? current;
         try
         {
             settings = await accounts.LoadAccountsAsync(ct).ConfigureAwait(false);
-            current = await accounts.GetCurrentAccountAsync(accounts.CurrentInstanceKey, ct).ConfigureAwait(false);
         }
         catch (Exception e) when (e is not OperationCanceledException)
         {
@@ -537,19 +536,12 @@ public sealed class AgentTasks(SoloTaskRegistry registry, SoloTaskExecutionServi
         }
 
         var builder = new StringBuilder();
-        builder.Append("共 ").Append(list.Count).Append(" 个账号");
-        if (current is not null)
-        {
-            builder.Append("；本实例当前账户是「").Append(current.Name).Append('」');
-        }
-
-        builder.AppendLine("：");
+        builder.Append("共 ").Append(list.Count).AppendLine(" 个账号：");
         foreach (var account in list)
         {
             var uid = string.IsNullOrWhiteSpace(account.Uid) ? "无 UID" : "UID " + account.Uid;
             var ready = SwitchAccountTask.IsReady(account) ? "" : "，缺登录资料不能自动切";
-            builder.Append("- 「").Append(account.Name).Append("」").Append(uid).Append(ready)
-                .Append(current?.Id == account.Id ? "（当前）" : "").AppendLine();
+            builder.Append("- 「").Append(account.Name).Append("」").Append(uid).Append(ready).AppendLine();
         }
 
         builder.Append("切号：run_task switch_account，params 填 {\"account\":\"账号名或UID\"}。");

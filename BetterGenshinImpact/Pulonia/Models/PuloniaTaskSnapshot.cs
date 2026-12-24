@@ -30,13 +30,13 @@ public sealed class PuloniaTaskSnapshot
     public DateTimeOffset PreparedAt { get; }
 
     /// <summary>
-    /// 计划指定的账户 ID，准备时固定；跟随当前账户时为空（运行账户在运行开始时确定，写入运行记录）。
+    /// 计划指定的账户 ID，准备时固定；没有指定时为空（运行账户在运行开始时由游戏里的 UID 确定，写入运行记录）。
     /// 不代表已经核验游戏 UID。
     /// </summary>
     [JsonProperty("account_id")]
     public string? AccountId { get; }
 
-    /// <summary>计划指定账户时准备时固定的账户资料 JSON；跟随当前账户时为空。</summary>
+    /// <summary>计划指定账户时准备时固定的账户资料 JSON；没有指定时为空。</summary>
     [JsonProperty("genshin_account_json")]
     public string? GenshinAccountJson { get; }
 
@@ -53,12 +53,6 @@ public sealed class PuloniaTaskSnapshot
     public IReadOnlyDictionary<string, string> PlanJsonById { get; }
 
     /// <summary>
-    /// 旧版快照固定的预设 JSON；预设已由设置方案取代，新快照始终为空，仅为读取旧历史保留。
-    /// </summary>
-    [JsonProperty("preset_json_by_id")]
-    public IReadOnlyDictionary<string, string> PresetJsonById { get; }
-
-    /// <summary>
     /// 实际使用的设置方案 JSON，包含修订；修改方案不影响已固定的快照。
     /// </summary>
     [JsonProperty("profile_json_by_id")]
@@ -71,7 +65,7 @@ public sealed class PuloniaTaskSnapshot
     /// 复制来源记录并建立只读快照。
     /// </summary>
     /// <param name="plan">入口计划副本</param>
-    /// <param name="account">计划指定的账户资料；跟随当前账户时为空</param>
+    /// <param name="account">计划指定的账户资料；没有指定时为空</param>
     /// <param name="root">准备好的根节点</param>
     /// <param name="plans">入口及引用计划的原始 JSON</param>
     /// <param name="profiles">本次用到的设置方案 JSON</param>
@@ -86,7 +80,6 @@ public sealed class PuloniaTaskSnapshot
         GenshinAccountJson = account is null ? null : PuloniaTaskJson.Write(account);
         RootTask = root;
         PlanJsonById = new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(plans));
-        PresetJsonById = new ReadOnlyDictionary<string, string>(new Dictionary<string, string>());
         ProfileJsonById = new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(profiles));
     }
 
@@ -96,7 +89,7 @@ public sealed class PuloniaTaskSnapshot
     [JsonConstructor]
     internal PuloniaTaskSnapshot(string planId, long revision, DateTimeOffset preparedAt, string? accountId,
         PuloniaTaskPreparedTask rootTask, IDictionary<string, string> planJsonById,
-        IDictionary<string, string>? presetJsonById, string? genshinAccountJson = null,
+        string? genshinAccountJson = null,
         IDictionary<string, string>? profileJsonById = null)
     {
         PlanId = planId;
@@ -106,16 +99,13 @@ public sealed class PuloniaTaskSnapshot
         GenshinAccountJson = genshinAccountJson;
         RootTask = rootTask;
         PlanJsonById = new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(planJsonById));
-        PresetJsonById = new ReadOnlyDictionary<string, string>(presetJsonById is null
-            ? new Dictionary<string, string>()
-            : new Dictionary<string, string>(presetJsonById));
         ProfileJsonById = new ReadOnlyDictionary<string, string>(profileJsonById is null
             ? new Dictionary<string, string>()
             : new Dictionary<string, string>(profileJsonById));
     }
 
     /// <summary>
-    /// 输出运行快照供持久化和续跑。
+    /// 输出运行快照供持久化和执行记录查看。
     /// </summary>
     public string ToJson() => PuloniaTaskJson.Write(this);
 }

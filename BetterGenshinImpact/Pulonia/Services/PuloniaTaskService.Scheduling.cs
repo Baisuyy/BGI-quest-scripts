@@ -297,7 +297,7 @@ public sealed partial class PuloniaTaskService
 
     /// <summary>
     /// 检查忙碌策略，再把请求与定时游标一起提交；只由持有 <see cref="_triggerGate"/> 的调用方进入。
-    /// 手动和续跑请求不经过触发门，与这里的忙碌检查之间仍有窄竞态，最坏多排一个请求，可以接受。
+    /// 手动请求不经过触发门，与这里的忙碌检查之间仍有窄竞态，最坏多排一个请求，可以接受。
     /// </summary>
     /// <param name="plan">触发器所属计划。</param>
     /// <param name="trigger">触发配置。</param>
@@ -307,7 +307,7 @@ public sealed partial class PuloniaTaskService
     private async Task SubmitTriggerAsync(PuloniaTaskPlan plan, PuloniaTaskTrigger trigger,
         PuloniaTaskTriggerState? cursor, DateTimeOffset occurrence, CancellationToken ct)
     {
-        // 触发器不再有账户参数：运行账户由计划的运行账户设置和实例当前账户在运行开始时决定，忙碌只按计划判断。
+        // 触发器不再有账户参数：运行账户由计划的运行账户设置和游戏里的 UID 在运行开始时决定，忙碌只按计划判断。
         var next = PuloniaTaskSchedule.Next(trigger, occurrence);
         bool isBusy;
         bool hasQueued;
@@ -339,7 +339,7 @@ public sealed partial class PuloniaTaskService
             if (cursor is not null) cursor.LastOccurrenceUtc = occurrence;
             var runId = await EnqueueCoreAsync(request,
                 cursor is null ? null : (state, _) => PutCursor(state, cursor), ct).ConfigureAwait(false);
-            SetTriggerStatus(plan, trigger, PuloniaTaskTriggerOutcome.Submitted, "请求与调度游标已一并保存。", next, runId);
+            SetTriggerStatus(plan, trigger, PuloniaTaskTriggerOutcome.Submitted, string.Empty, next, runId);
         }
         catch (Exception ex) when (ex is not OperationCanceledException)
         {

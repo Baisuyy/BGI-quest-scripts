@@ -112,6 +112,17 @@ KEEP = (
     "BetterGenshinImpact/Core/Plugins/Market/",
     "BetterGenshinImpact/Core/Config/PluginMarketConfig.cs",
     "plugin-market/",
+    # 剧情容器：原生内置模块，数据与页面全部由特别版维护
+    "BetterGenshinImpact/Assets/StoryContainer/",
+    "BetterGenshinImpact/GameTask/StoryContainer/",
+    "BetterGenshinImpact/View/Pages/StoryContainerPage.xaml",
+    "BetterGenshinImpact/View/Pages/StoryContainerPage.xaml.cs",
+    "BetterGenshinImpact/View/Windows/StoryContainerWindow.xaml",
+    "BetterGenshinImpact/View/Windows/StoryContainerWindow.xaml.cs",
+    "BetterGenshinImpact/ViewModel/Pages/StoryContainerPageViewModel.cs",
+    "BetterGenshinImpact/ViewModel/Windows/StoryContainerWindowViewModel.cs",
+    # 自动剧情的图标模板与识别配置由特别版维护（自动对话图标兜底）
+    "BetterGenshinImpact/GameTask/AutoSkip/Assets/",
     # 路径进度（断点续跑）
     "BetterGenshinImpact/GameTask/AutoPathing/PathProgressStore.cs",
     "BetterGenshinImpact/GameTask/AutoPathing/AutoPathingPathTask.cs",
@@ -223,6 +234,8 @@ PROTECTED = (
     "BetterGenshinImpact/Core/Ai/",
     "BetterGenshinImpact/Core/Special/",
     "BetterGenshinImpact/Core/Mys/",
+    "BetterGenshinImpact/GameTask/StoryContainer/",
+    "BetterGenshinImpact/Assets/StoryContainer/",
     "BetterGenshinImpact/GameTask/GenshinAccountSwitch/",
 )
 

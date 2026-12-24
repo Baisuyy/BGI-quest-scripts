@@ -126,10 +126,14 @@ public class SwitchAccountTask : ISoloTask<SwitchAccountParam, NoData>
                 $"账户「{target.Name}」没有登录资料，不能自动切换。请在「账号」页为它采集或导入登录列表里的账号图片，或填写列表文字 / 密码。");
         }
 
-        // 已经在目标账号上就不折腾：只截图读 UID，不按键，读不到也不影响继续判断
-        if (await _switcher.TryReadUidAsync(_runtime, ct).ConfigureAwait(false) == target.Uid)
+        // 已经在目标账号上就不折腾：只截图读 UID，不按键，读不到也不影响继续判断。
+        // 上游 0.68.1 起 TryReadUidAsync 需要传入已知 UID 列表以减少误识别登记。
+        var knownUids = all.Select(a => a.Uid)
+            .Where(uid => !string.IsNullOrWhiteSpace(uid))
+            .Select(uid => uid!)
+            .ToList();
+        if (await _switcher.TryReadUidAsync(_runtime, knownUids, ct).ConfigureAwait(false) == target.Uid)
         {
-            await _accounts.SetCurrentAccountAsync(_accounts.CurrentInstanceKey, target.Id, ct).ConfigureAwait(false);
             Logger.LogInformation("切换账号：已经在「{Name}」（UID {Uid}），无需切换", target.Name, target.Uid);
             return SoloTaskResult.Success($"已经在账户「{target.Name}」（UID {target.Uid}），没有做切换。");
         }
@@ -157,8 +161,7 @@ public class SwitchAccountTask : ISoloTask<SwitchAccountParam, NoData>
         try
         {
             // 切换开始后游戏里登录的账号不再确定，失败时提示用户人工确认
-            var uid = await _switcher.PrepareAsync(_runtime, target, static () => { }, ct).ConfigureAwait(false);
-            await _accounts.SetCurrentAccountAsync(_accounts.CurrentInstanceKey, target.Id, ct).ConfigureAwait(false);
+            var uid = await _switcher.PrepareAsync(_runtime, target, ct).ConfigureAwait(false);
             Logger.LogInformation("切换账号：已切换到「{Name}」并核验 UID {Uid}", target.Name, uid);
             return SoloTaskResult.Success($"已切换到账户「{target.Name}」（UID {uid}），并核验通过。");
         }

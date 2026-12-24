@@ -8,7 +8,7 @@ using BetterGenshinImpact.Pulonia.Executors;
 using BetterGenshinImpact.Pulonia.Models;
 using BetterGenshinImpact.Pulonia.Services;
 using BetterGenshinImpact.Service;
-using BetterGenshinImpact.View.Pages;
+using BetterGenshinImpact.View.Controls;
 using BetterGenshinImpact.ViewModel.Pages;
 using BetterGenshinImpact.ViewModel.Pages.Pulonia;
 using BetterGenshinImpact.ViewModel.SoloTaskSettings;
@@ -20,8 +20,8 @@ namespace BetterGenshinImpact.UnitTest.Pulonia;
 
 /// <summary>
 /// 按账户查看路线 CD 与首领领奖的界面逻辑（统筹设计 5.6、9.3）：任务计划页“CD 按账户”的默认值与恢复、运行预览的账户选择、
-/// CD 总览的固定账户模式、账户页的“查看路线 CD”请求与“首领领奖”列表，以及首领讨伐设置中按账户显示的累计次数。
-/// 只构造视图模型（账户页另在 STA 线程实际实例化并布局），不启动主程序、不显示窗口、不触碰游戏。
+/// 路线 CD 总览、账户窗口的“查看路线 CD”请求与“首领领奖”列表，以及首领讨伐设置中按账户显示的累计次数。
+/// 只构造视图模型（账户窗口的内容另在 STA 线程实际实例化并布局），不启动主程序、不显示窗口、不触碰游戏。
 /// </summary>
 public sealed class PuloniaAccountProgressViewTests : IDisposable
 {
@@ -30,7 +30,7 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
 
     /// <summary>
     /// “CD 按账户”：账户目录读取后才显示；默认按计划的运行账户；临时改选只记在会话中、不修改计划，选回默认传 null；
-    /// 切换计划、离开页面时恢复；本实例当前账户变化后跟随当前账户的计划随之改变。
+    /// 切换计划、离开页面时恢复；没有指定账户的计划按本实例最近一次运行的账户，没有运行过时按列表第一个。
     /// </summary>
     [Fact]
     public async Task TaskPlanCooldownAccount_DefaultsToPlanAccountAndResets()
@@ -45,7 +45,7 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         var specified = AddDocument(session,
             new PuloniaTaskPlan { Name = "指定", AccountId = alt.Id, RootTask = new PuloniaTask { Name = "根" } });
 
-        // 1. 账户目录读取前不显示；读取后列出全部账户，跟随当前账户的计划默认按本实例当前账户
+        // 1. 账户目录读取前不显示；读取后列出全部账户，没有运行过时，没有指定账户的计划按列表第一个账户
         page.SelectedDocument = follow;
         Assert.False(page.ShowCooldownAccountSelector);
         await session.ReloadCooldownsAsync();
@@ -72,18 +72,13 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         Assert.Null(session.CooldownViewAccountId);
         Assert.Equal(alt.Id, page.SelectedCooldownAccountId);
 
-        // 5. 本实例当前账户变化后，跟随当前账户的计划改按新账户
+        // 5. 离开页面时恢复，新一条龙页等共用会话的页面不受影响
         page.SelectedDocument = follow;
-        await accounts.SetCurrentAccountAsync(PuloniaInstanceKey.Primary, alt.Id);
-        await session.ReloadCooldownsAsync();
-        Assert.Equal(alt.Id, page.SelectedCooldownAccountId);
-
-        // 6. 离开页面时恢复，新一条龙页等共用会话的页面不受影响
-        page.SelectedCooldownAccountId = my.Id;
-        Assert.Equal(my.Id, session.CooldownViewAccountId);
+        page.SelectedCooldownAccountId = alt.Id;
+        Assert.Equal(alt.Id, session.CooldownViewAccountId);
         await page.OnNavigatedFromAsync();
         Assert.Null(session.CooldownViewAccountId);
-        Assert.Equal(alt.Id, session.GetCooldownAccount(follow)?.Id);
+        Assert.Equal(my.Id, session.GetCooldownAccount(follow)?.Id);
     }
 
     /// <summary>
@@ -97,7 +92,7 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         var accounts = new PuloniaAccountService(store, new PuloniaInstanceKeyProvider(PuloniaInstanceKey.Primary));
         var (my, alt) = await AddAltAccountAsync(accounts);
         await using var service = new PuloniaTaskService(store, new PuloniaTaskBuilder(store),
-            [new PuloniaCSharpTaskExecutor(new PuloniaCSharpTaskRegistry())], new PuloniaGameTaskCoordinator(null!),
+            [new PuloniaTestTaskExecutor(new PuloniaTestTaskRegistry())], new PuloniaGameTaskCoordinator(null!),
             new TaskStopService(NullLogger<TaskStopService>.Instance), accountService: accounts);
         var session = CreateSession(store, service, accounts);
         var plan = await store.SavePlanAsync(new PuloniaTaskPlan
@@ -106,14 +101,14 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
             RootTask = new PuloniaTask
             {
                 Name = "根",
-                Children = [new PuloniaTask { Name = "计算", TaskType = "csharp",
+                Children = [new PuloniaTask { Name = "计算", TaskType = PuloniaTestTaskExecutor.TaskType,
                     Parameters = new JObject { ["operation"] = "sample.sum", ["values"] = new JArray(1, 2) } }]
             }
         });
         var document = AddDocument(session, plan);
         await session.ReloadCooldownsAsync();
 
-        // 1. 页面按计划设置显示时，预览也按计划设置（跟随当前账户：我的账户）
+        // 1. 页面按计划设置显示时，预览也按计划设置（没有运行过：列表第一个“我的账户”）
         var preview = new PuloniaTaskRunPreviewViewModel(session, document);
         Assert.True(preview.ShowAccountSelector);
         Assert.Equal(my.Id, preview.SelectedAccountId);
@@ -142,9 +137,9 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         Assert.Equal(alt.Id, session.CooldownViewAccountId);
     }
 
-    /// <summary>CD 总览的固定账户模式：只列出该账户的记录并隐藏账户筛选，关键词筛选照常；尚未选中账户时为空并说明。</summary>
+    /// <summary>路线 CD 总览：只列出所选账户的记录，关键词筛选照常；尚未选中账户时为空并说明。</summary>
     [Fact]
-    public async Task RouteCooldownOverview_FixedAccountListsOnlyThatAccount()
+    public async Task RouteCooldownOverview_ListsOnlySelectedAccount()
     {
         using var store = new PuloniaTaskStore(_directory);
         var accounts = new PuloniaAccountService(store, new PuloniaInstanceKeyProvider(PuloniaInstanceKey.Primary));
@@ -158,33 +153,43 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         using var overview = new PuloniaRouteCooldownOverviewViewModel(session);
         await session.ReloadCooldownsAsync();
 
-        // 1. 未固定：列出全部账户的记录，显示账户筛选
-        Assert.True(overview.IsAccountFilterVisible);
-        Assert.Equal(3, overview.Entries.Count);
+        // 1. 尚未选中账户时为空
+        Assert.Empty(overview.Entries);
+        Assert.Equal("请先选择账户。", overview.EmptyText);
 
-        // 2. 固定为乙：只列出乙的记录并隐藏账户筛选，账户筛选的选择不再生效
-        overview.SetFixedAccount(alt.Id);
-        Assert.False(overview.IsAccountFilterVisible);
+        // 2. 选中乙：只列出乙的记录，关键词筛选照常
+        overview.SetAccount(alt.Id);
         Assert.Equal(2, overview.Entries.Count);
         Assert.All(overview.Entries, entry => Assert.Equal(alt.Id, entry.Key.AccountId));
-        overview.SelectedAccount = overview.AccountOptions.First(option => option.Key == my.Id);
-        Assert.Equal(2, overview.Entries.Count);
         overview.SearchText = "二号";
         Assert.Equal("二号", Assert.Single(overview.Entries).RouteName);
         overview.SearchText = string.Empty;
 
-        // 3. 尚未选中账户时为空
-        overview.SetFixedAccount(null);
-        Assert.Empty(overview.Entries);
-        Assert.Equal("请先选择账户。", overview.EmptyText);
+        // 3. 切换账户后只列出新账户的记录
+        overview.SetAccount(my.Id);
+        Assert.Equal(my.Id, Assert.Single(overview.Entries).Key.AccountId);
+    }
+
+    /// <summary>路线 CD 总览：记录时未识别规则的路线，规则表补上后按现在的规则显示为 CD 中；手动设为不检查的仍按记录显示。</summary>
+    [Fact]
+    public void RouteCooldownEntry_ReidentifiesUnmatchedRecord()
+    {
+        PuloniaRouteCooldownState GetState(PuloniaRouteRefreshRuleSource source) => new PuloniaRouteCooldownEntryViewModel(
+            new PuloniaRouteCompletion
+            {
+                Route = "repository:official/pathing/地方特产/至冬/妖精绿艾/01-妖精绿艾.json", CompletedAt = DateTimeOffset.UtcNow,
+                Rule = new PuloniaRouteCompletionRule { Mode = PuloniaRouteRefreshMode.Disabled, Source = source }
+            }, "acc_x", 480, DateTimeOffset.UtcNow).State;
+        Assert.Equal(PuloniaRouteCooldownState.CoolingDown, GetState(PuloniaRouteRefreshRuleSource.Unmatched));
+        Assert.Equal(PuloniaRouteCooldownState.NotChecked, GetState(PuloniaRouteRefreshRuleSource.Manual));
     }
 
     /// <summary>
-    /// 账户页：“查看路线 CD”请求在进入页面后选中账户、切到“路线 CD”并按计划筛选；“首领领奖”按所选账户列出各计划（含一条龙配置）
+    /// 账户窗口：“查看路线 CD”请求在窗口打开后选中账户、切到“路线 CD”并按计划筛选；“首领领奖”按所选账户列出各计划（含一条龙配置）
     /// 首领讨伐节点当前批次的次数，没有记录时说明；两个新页签都能实际实例化并布局。
     /// </summary>
     [Fact]
-    public Task AccountsPage_AppliesRouteCooldownRequestAndListsBossRewards() => RunSta(async () =>
+    public Task AccountsWindow_AppliesRouteCooldownRequestAndListsBossRewards() => RunSta(async () =>
     {
         using var store = new PuloniaTaskStore(_directory);
         var accounts = new PuloniaAccountService(store, new PuloniaInstanceKeyProvider(PuloniaInstanceKey.Primary));
@@ -216,15 +221,14 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         await accounts.IncrementBossRewardCountAsync(alt.Id, plan.Id, boss.Id, "old");
         await accounts.IncrementBossRewardCountAsync(alt.Id, dragon.Id, dragonBoss.Id, "");
         await using var service = CreateService(store, accounts);
-        var vm = new PuloniaAccountsPageViewModel(accounts, store, new PuloniaGameTaskCoordinator(null!), new NoGameSwitcher(),
+        var vm = new PuloniaAccountsViewModel(accounts, store, new PuloniaGameTaskCoordinator(null!), new NoGameSwitcher(),
             CreateSession(store, service, accounts));
 
-        // 1. 先记下请求再进入页面：账户列表就绪后选中乙、切到“路线 CD”，计划选项建立后按一条龙配置筛选
+        // 1. 先记下请求再打开窗口：账户列表就绪后选中乙、切到“路线 CD”，计划选项建立后按一条龙配置筛选
         vm.RequestShowRouteCooldowns(alt.Id, dragon.Id);
-        await vm.OnNavigatedToAsync();
+        await vm.OpenAsync();
         Assert.Equal(alt.Id, vm.SelectedAccount?.Id);
-        Assert.Equal(PuloniaAccountsPageViewModel.RouteCooldownTabIndex, vm.SelectedDetailTabIndex);
-        Assert.False(vm.RouteCooldowns.IsAccountFilterVisible);
+        Assert.Equal(PuloniaAccountsViewModel.RouteCooldownTabIndex, vm.SelectedDetailTabIndex);
         await vm.RouteCooldowns.RefreshCommand.ExecuteAsync(null);
         Assert.Equal(dragon.Id, vm.RouteCooldowns.SelectedPlan?.Key);
 
@@ -232,25 +236,24 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
         await vm.BossRewards.LoadAsync();
         Assert.Equal([("日常", "周常 / 讨伐", "2 次（上限 10）"), ("一条龙：乙的一条龙", "首领", "1 次")],
             vm.BossRewards.Entries.Select(entry => (entry.PlanName, entry.NodeName, entry.CountText)));
-        Assert.StartsWith("共 2 个自动首领讨伐任务，其中 2 个", vm.BossRewards.SummaryText);
 
         // 3. 切换到没有记录的账户：列表为空并说明
         vm.SelectedAccount = vm.Accounts.First(item => item.Id == my.Id);
         await vm.BossRewards.LoadAsync();
         Assert.Empty(vm.BossRewards.Entries);
-        Assert.Equal("这个账户在当前重置批次内还没有首领领奖记录。", vm.BossRewards.EmptyText);
+        Assert.Equal("这个账户还没有领奖记录。", vm.BossRewards.EmptyText);
         Assert.False(vm.HasUnsavedChanges);
 
         // 4. 两个新页签都能实际实例化并布局
-        var page = new PuloniaAccountsPage(vm);
-        vm.SelectedDetailTabIndex = PuloniaAccountsPageViewModel.RouteCooldownTabIndex;
+        var page = new PuloniaAccountsView { DataContext = vm };
+        vm.SelectedDetailTabIndex = PuloniaAccountsViewModel.RouteCooldownTabIndex;
         Layout(page, 1100, 720);
         Assert.Contains(VisualChildren(page).OfType<ListBox>(), list => list.Name == "CooldownList");
-        vm.SelectedDetailTabIndex = PuloniaAccountsPageViewModel.BossRewardTabIndex;
+        vm.SelectedDetailTabIndex = PuloniaAccountsViewModel.BossRewardTabIndex;
         Layout(page, 1100, 720);
         Assert.Contains(VisualChildren(page).OfType<TextBlock>(),
             text => text.Text == vm.BossRewards.EmptyText && text.Visibility == Visibility.Visible);
-        await vm.OnNavigatedFromAsync();
+        vm.Close();
     });
 
     /// <summary>首领讨伐设置：账户目录只有一个账户时只显示一行，不出现账户名。</summary>
@@ -359,7 +362,7 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
     private sealed class NoGameSwitcher : IPuloniaGenshinAccountSwitcher
     {
         /// <inheritdoc />
-        public Task<string> PrepareAsync(GameRuntime runtime, PuloniaGenshinAccountProfile account, Action switchStarted, CancellationToken ct)
+        public Task<string> PrepareAsync(GameRuntime runtime, PuloniaGenshinAccountProfile account, CancellationToken ct)
             => throw new InvalidOperationException("页面测试不应切换账户。");
 
         /// <inheritdoc />
@@ -367,7 +370,7 @@ public sealed class PuloniaAccountProgressViewTests : IDisposable
             => throw new InvalidOperationException("页面测试不应核验 UID。");
 
         /// <inheritdoc />
-        public Task<string?> TryReadUidAsync(GameRuntime runtime, CancellationToken ct)
+        public Task<string?> TryReadUidAsync(GameRuntime runtime, IReadOnlyCollection<string> knownUids, CancellationToken ct)
             => throw new InvalidOperationException("页面测试不应读取 UID。");
 
         /// <inheritdoc />

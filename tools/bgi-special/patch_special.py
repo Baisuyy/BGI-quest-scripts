@@ -131,6 +131,7 @@ EXTRA_ASSET_GLOBS = (
     ("Core\\GameOverview\\Assets\\**", "PreserveNewest"),
     ("Assets\\Voice\\**", "PreserveNewest"),
     ("Service\\Voice\\voice-catalog.json", "PreserveNewest"),
+    ("Assets\\StoryContainer\\**", "PreserveNewest"),
 )
 
 
@@ -155,6 +156,7 @@ def ensure_asset_copies() -> None:
     block = "".join(
         f'\t\t<None Update="{glob}">\n'
         f'\t\t  <CopyToOutputDirectory>{mode}</CopyToOutputDirectory>\n'
+        f'\t\t  <CopyToPublishDirectory>{mode}</CopyToPublishDirectory>\n'
         f'\t\t</None>\n'
         for glob, mode in missing)
 
@@ -852,20 +854,38 @@ def patch_plugin_version_compare() -> None:
         raise SystemExit(2)
 
     text = path.read_text(encoding="utf-8")
+    if "StripSpecialSuffix(" in text:
+        print("[=] 插件版本比较：已剥后缀，跳过")
+        return
+
     old = """        // 开发版等无法解析版本号的主程序跳过以下比较
         if (!TryParse(Global.Version, out var host))"""
     new = """        // 开发版等无法解析版本号的主程序跳过以下比较。
         // 特别版的版本号带 -special 后缀，SemVer 里它低于同版本号的正式版，
         // 不剥掉的话用官方 SDK（sdk_version 0.67.0）编译的插件会被判成「需要更高版本」而装不上。
         if (!TryParse(Global.StripSpecialSuffix(Global.Version), out var host))"""
-    if "StripSpecialSuffix(Global.Version)" in text:
-        print("[=] 插件版本比较：已剥后缀，跳过")
-    elif old in text:
-        path.write_text(text.replace(old, new, 1), encoding="utf-8")
-        print("[+] 插件版本比较剥掉 -special 后缀")
+    # 上游 0.68.1 起把宿主版本做成参数，CheckHostVersion 被 Check 与商店两处调用；
+    # 在入口统一剥后缀，两个调用点都覆盖。
+    anchor = """    public static string? CheckHostVersion(string? sdkVersion, string? maxHostVersion, string? hostVersion)
+    {"""
+    if old in text:
+        text = text.replace(old, new, 1)
+    elif anchor in text:
+        inject = anchor + """
+        // 特别版版本号带 -special 后缀，SemVer 里低于同版本正式版；
+        // 不剥掉的话官方 SDK 编译的插件会被判成「需要更高版本」。
+        if (!string.IsNullOrEmpty(hostVersion))
+        {
+            hostVersion = Global.StripSpecialSuffix(hostVersion);
+        }
+"""
+        text = text.replace(anchor, inject, 1)
     else:
         print("[x] PluginCompatibility：锚点不匹配，上游可能改过", file=sys.stderr)
         raise SystemExit(3)
+
+    path.write_text(text, encoding="utf-8")
+    print("[+] 插件版本比较剥掉 -special 后缀")
 
 
 # ---------------------------------------------------------------- 19. 首页游戏一览
@@ -948,7 +968,8 @@ def patch_resin_board() -> None:
         app.write_text(text, encoding="utf-8")
         print("[+] 注册体力计划页面")
 
-    # 2) 导航项，挂在「狛荷屋(test)」后面，保持测试功能集中在一处
+    # 2) 导航项：上游 0.68.1 删掉了「狛荷屋(test)」页面（账户页改成独立窗口），
+    #    改挂在「辅助工具」子菜单的「悬浮小窗」后面，与特别版实验功能放一起。
     win = ROOT / MAIN_WINDOW
     if not win.is_file():
         print(f"[x] 找不到 {MAIN_WINDOW}", file=sys.stderr)
@@ -959,16 +980,475 @@ def patch_resin_board() -> None:
         print("[=] 体力计划导航项：已存在，跳过")
         return
 
-    marker = 'TargetPageType="{x:Type pages:AccountRecordsPage}">'
+    marker = """                        <ui:NavigationViewItem Content="{i18n:T 悬浮小窗}"
+                                               NavigationCacheMode="Enabled"
+                                               TargetPageType="{x:Type pages:GuideWindowSettingsPage}">
+                            <ui:NavigationViewItem.Icon>
+                                <ui:SymbolIcon Symbol="VideoClip24" />
+                            </ui:NavigationViewItem.Icon>
+                        </ui:NavigationViewItem>"""
     if marker not in text:
-        print(f"[x] {MAIN_WINDOW} 里找不到狛荷屋导航项，上游结构可能已改动", file=sys.stderr)
+        print(f"[x] {MAIN_WINDOW} 里找不到辅助工具的悬浮小窗导航项，上游结构可能已改动", file=sys.stderr)
         raise SystemExit(3)
 
-    start = text.index(marker)
-    end = text.index("</ui:NavigationViewItem>", start) + len("</ui:NavigationViewItem>")
-    text = text[:end] + "\n\n" + RESIN_NAV_BLOCK.rstrip("\n") + text[end:]
+    block = """
+                        <ui:NavigationViewItemSeparator />
+                        <!-- 特别版实验功能：体力计划看板（只做预算，不驱动游戏） -->
+                        <ui:NavigationViewItem Content="体力计划(test)"
+                                               NavigationCacheMode="Enabled"
+                                               TargetPageType="{x:Type pages:ResinPlannerPage}">
+                            <ui:NavigationViewItem.Icon>
+                                <ui:SymbolIcon Symbol="Food24" />
+                            </ui:NavigationViewItem.Icon>
+                        </ui:NavigationViewItem>"""
+    text = text.replace(marker, marker + block, 1)
     win.write_text(text, encoding="utf-8")
     print("[+] 导航新增体力计划(test)")
+
+
+# ---------------------------------------------------------------- 21. 自动对话图标识别
+#
+# 自动剧情原本只认左上角「隐藏界面（小眼睛）」按钮，有些对话没有这个按钮，
+# 导致整段自动剧情不生效。特别版改成优先认「自动对话」按钮（双竖条）/「播放中」文字，
+# 小眼睛只作兼容兜底。涉及 BvStatus / TaskTriggerDispatcher / PathExecutor 三个上游文件，
+# 同步整份覆盖后靠这里贴回。
+
+BV_STATUS = "BetterGenshinImpact/GameTask/Common/BgiVision/BvStatus.cs"
+TRIGGER_DISPATCHER = "BetterGenshinImpact/GameTask/TaskTriggerDispatcher.cs"
+ELEMENT_RECOGNITION = "BetterGenshinImpact/GameTask/Common/Element/Assets/Recognition.json"
+
+BV_ANCHOR = """    public static bool IsInTalkUi(ImageRegion captureRa)
+    {
+        using var ra = captureRa.Find(RecognitionAssets.Get("AutoSkip", "DisabledUiButton", captureRa.Width, captureRa.Height));
+        return ra.IsExist();
+    }
+"""
+
+BV_BLOCK = BV_ANCHOR + '''
+    /// <summary>
+    /// 左上角是否存在「自动对话」按钮（自动播放中为暂停双竖条图标）。
+    /// 只匹配模板，便宜；供自动剧情补充判断，不改 <see cref="IsInTalkUi"/> 的语义。
+    /// </summary>
+    public static bool HasAutoTalkButton(ImageRegion captureRa)
+    {
+        using var ra = captureRa.Find(RecognitionAssets.Get("AutoSkip", "StopAutoButton", captureRa.Width, captureRa.Height));
+        return ra.IsExist();
+    }
+
+    private static readonly object AutoTalkOcrGate = new();
+    private static long _autoTalkOcrStamp = long.MinValue;
+    private static bool _autoTalkOcrHit;
+
+    /// <summary>
+    /// 是否处于「自动对话」界面：左上角识别自动对话按钮（双竖条），
+    /// 或识别到「播放中 / 自动播放」文字。有些剧情没有隐藏界面（小眼睛）按钮，
+    /// 但自动对话按钮/文字仍在；只在自动剧情场景使用。
+    /// </summary>
+    /// <param name="captureRa">当前帧</param>
+    /// <param name="includeText">
+    /// 是否允许 OCR 文字兜底。OCR 按 700ms 节流缓存，避免每帧都跑；
+    /// 调度器判断是否要调用自动剧情时也走这里。
+    /// </param>
+    public static bool IsInAutoTalkUi(ImageRegion captureRa, bool includeText = true)
+    {
+        if (HasAutoTalkButton(captureRa))
+        {
+            return true;
+        }
+
+        if (!includeText)
+        {
+            return false;
+        }
+
+        var now = Environment.TickCount64;
+        lock (AutoTalkOcrGate)
+        {
+            if (now - _autoTalkOcrStamp < 700)
+            {
+                return _autoTalkOcrHit;
+            }
+        }
+
+        var hit = false;
+        try
+        {
+            using var ra = captureRa.Find(RecognitionAssets.Get("AutoSkip", "PlayingText", captureRa.Width, captureRa.Height));
+            hit = ra.IsExist();
+        }
+        catch (Exception)
+        {
+            // OCR 失败按未识别处理，不能打断触发器
+        }
+
+        lock (AutoTalkOcrGate)
+        {
+            _autoTalkOcrStamp = now;
+            _autoTalkOcrHit = hit;
+        }
+
+        return hit;
+    }
+'''
+
+DISPATCHER_ANCHOR = """                    foreach (var trigger in needRunTriggers)
+                    {
+                        if ((PrevGameUiCategory != content.CurrentGameUiCategory || (DateTime.Now - PrevGameUiChangeTime).TotalSeconds <= 30) // UI变化了后的30s内则所有触发器执行一遍
+                            || trigger.SupportsGameUiCategory(content.CurrentGameUiCategory))
+                        {
+                            trigger.OnCapture(content);
+                            speedTimer.Record(trigger.Name);
+                        }
+                    }"""
+
+DISPATCHER_NEW = """                    foreach (var trigger in needRunTriggers)
+                    {
+                        // 自动剧情特例：有些剧情对话没有隐藏界面（小眼睛）按钮，
+                        // 但左上角有「自动对话」按钮/文字，此时也要让自动剧情继续处理。
+                        // 主界面一定不是对话，先用派蒙图标挡掉，避免日常跑图时反复 OCR。
+                        var autoSkipInTalk = trigger is AutoSkipTrigger
+                                             && content.CurrentGameUiCategory == GameUiCategory.Unknown
+                                             && !Bv.IsInMainUi(content.CaptureRectArea)
+                                             && Bv.IsInAutoTalkUi(content.CaptureRectArea);
+                        if ((PrevGameUiCategory != content.CurrentGameUiCategory || (DateTime.Now - PrevGameUiChangeTime).TotalSeconds <= 30) // UI变化了后的30s内则所有触发器执行一遍
+                            || trigger.SupportsGameUiCategory(content.CurrentGameUiCategory)
+                            || autoSkipInTalk)
+                        {
+                            trigger.OnCapture(content);
+                            speedTimer.Record(trigger.Name);
+                        }
+                    }"""
+
+PATH_EXECUTOR = "BetterGenshinImpact/GameTask/AutoPathing/PathExecutor.cs"
+
+AUTO_SKIP_NEW = '''    /// <summary>
+    /// 是否在剧情对话中：优先认「自动对话」按钮/文字，小眼睛（隐藏界面）只作兼容兜底；
+    /// 有些对话没有小眼睛按钮，只认它会直接跳过整段自动剧情。
+    /// </summary>
+    private static bool IsInAutoSkipTalk(ImageRegion region)
+        => Bv.IsInAutoTalkUi(region) || Bv.IsInTalkUi(region);
+
+    private async Task AutoSkip()
+    {
+        using var ra = _runtime.CaptureToRectArea();
+        if (!IsInAutoSkipTalk(ra))
+        {
+            return;
+        }
+
+        Logger.LogWarning("进入剧情，自动点击剧情直到结束");
+
+        if (_autoSkipTrigger == null)
+        {
+            _autoSkipTrigger = new AutoSkipTrigger(_runtime, _config, new AutoSkipConfig
+            {
+                Enabled = true,
+                QuicklySkipConversationsEnabled = true, // 快速点击过剧情
+                ClosePopupPagedEnabled = true,
+                ClickChatOption = "优先选择最后一个选项",
+            });
+            // 这个实例由路径追踪自己驱动，不经过调度器，需要手动进入启用状态
+            _autoSkipTrigger.OnEnabled(null);
+        }
+
+        int noTalkIconTimes = 0;
+
+        while (true)
+        {
+            using var captureContent = new CaptureContent(_runtime.CaptureToRectArea());
+            var currentCapture = captureContent.CaptureRectArea;
+            if (IsInAutoSkipTalk(currentCapture))
+            {
+                _autoSkipTrigger.OnCapture(captureContent);
+                noTalkIconTimes = 0;
+            }
+            else
+            {
+                noTalkIconTimes++;
+                if (noTalkIconTimes > 10)
+                {
+                    Logger.LogInformation("自动剧情结束");
+                    break;
+                }
+            }
+
+            await _runtime.Delay(210, ct);
+        }
+    }
+'''
+
+BLUE_TRACK_BLOCK = '''    "BlueTrackPoint": {
+      "type": "TemplateMatch",
+      "template": "blue_track_point_28x.png",
+      "roi": "@blueTrack",
+      "threshold": 0.6,
+      "draw": true
+    },'''
+
+YELLOW_TRACK_BLOCK = BLUE_TRACK_BLOCK + '''
+    "YellowTrackPoint": {
+      "type": "TemplateMatch",
+      "template": "yellow_track_point_28x.png",
+      "roi": "@blueTrack",
+      "threshold": 0.6,
+      "draw": true
+    },'''
+
+
+def patch_auto_talk() -> None:
+    # 1) BvStatus：补充自动对话图标 / 文字识别
+    path = ROOT / BV_STATUS
+    if not path.is_file():
+        print(f"[x] 找不到 {BV_STATUS}", file=sys.stderr)
+        raise SystemExit(2)
+    text = path.read_text(encoding="utf-8")
+    if "IsInAutoTalkUi" in text:
+        print("[=] 自动对话识别：BvStatus 已存在，跳过")
+    elif BV_ANCHOR not in text:
+        print(f"[x] {BV_STATUS} 缺少 IsInTalkUi 锚点，上游结构可能已改动", file=sys.stderr)
+        raise SystemExit(3)
+    else:
+        path.write_text(text.replace(BV_ANCHOR, BV_BLOCK, 1), encoding="utf-8")
+        print("[+] 自动对话识别：BvStatus 补充 IsInAutoTalkUi")
+
+    # 2) 触发器调度：自动剧情在没有小眼睛的对话里也能继续跑
+    patch(TRIGGER_DISPATCHER, "autoSkipInTalk", DISPATCHER_ANCHOR, DISPATCHER_NEW,
+          "自动对话识别：调度器特判")
+
+    # 3) PathExecutor 内置 AutoSkip 循环改认自动对话按钮
+    path = ROOT / PATH_EXECUTOR
+    if not path.is_file():
+        print(f"[x] 找不到 {PATH_EXECUTOR}", file=sys.stderr)
+        raise SystemExit(2)
+    text = path.read_text(encoding="utf-8")
+    if "IsInAutoSkipTalk" in text:
+        print("[=] 自动对话识别：PathExecutor 已改，跳过")
+    else:
+        start = text.find("    private async Task AutoSkip()")
+        end = text.find("    private void EndJudgment", start) if start != -1 else -1
+        if start == -1 or end == -1:
+            print(f"[x] {PATH_EXECUTOR} 里找不到 AutoSkip 方法，上游结构可能已改动", file=sys.stderr)
+            raise SystemExit(3)
+        text = text[:start] + AUTO_SKIP_NEW + "\n" + text[end:]
+        path.write_text(text, encoding="utf-8")
+        print("[+] 自动对话识别：PathExecutor AutoSkip 循环")
+
+    # 4) 任务追踪黄标模板（跟随任务黄标走路用）
+    path = ROOT / ELEMENT_RECOGNITION
+    if not path.is_file():
+        print(f"[x] 找不到 {ELEMENT_RECOGNITION}", file=sys.stderr)
+        raise SystemExit(2)
+    text = path.read_text(encoding="utf-8")
+    if "YellowTrackPoint" in text:
+        print("[=] 任务黄标模板：已存在，跳过")
+    elif BLUE_TRACK_BLOCK not in text:
+        print(f"[x] {ELEMENT_RECOGNITION} 缺少 BlueTrackPoint 锚点，上游可能已改动", file=sys.stderr)
+        raise SystemExit(3)
+    else:
+        path.write_text(text.replace(BLUE_TRACK_BLOCK, YELLOW_TRACK_BLOCK, 1), encoding="utf-8")
+        print("[+] 任务黄标模板 YellowTrackPoint")
+
+
+# ---------------------------------------------------------------- 22. 剧情容器接入
+#
+# 页面、VM、引擎、资源都是特别版自有文件（在 KEEP 里），但 App.xaml.cs 注册、
+# MainWindow 导航项与代码后置都落在上游文件上，同步覆盖后必须补回。
+
+STORY_APP_ANCHOR = "                services.AddView<AiSettingsPage, AiSettingsPageViewModel>();"
+STORY_APP_BLOCK = STORY_APP_ANCHOR + """
+                // 剧情容器：原生内置模块，路网/剧情数据随客户端发布
+                services.AddView<StoryContainerPage, StoryContainerPageViewModel>();
+                services.AddTransient<StoryContainerWindowViewModel>();
+                services.AddTransient<StoryContainerWindow>();"""
+
+STORY_NAV_ANCHOR = '''                        <ui:NavigationViewItem Content="{i18n:T 地图追踪}"
+                                               NavigationCacheMode="Enabled"
+                                               TargetPageType="{x:Type pages:MapPathingPage}">
+                            <ui:NavigationViewItem.Icon>
+                                <ui:SymbolIcon Symbol="Map24" />
+                            </ui:NavigationViewItem.Icon>
+                        </ui:NavigationViewItem>'''
+
+STORY_NAV_BLOCK = STORY_NAV_ANCHOR + '''
+                        <ui:NavigationViewItem Content="剧情容器"
+                                               PreviewMouseLeftButtonDown="StoryContainerNavItem_PreviewMouseLeftButtonDown">
+                            <ui:NavigationViewItem.Icon>
+                                <ui:SymbolIcon Symbol="BookOpen24" />
+                            </ui:NavigationViewItem.Icon>
+                        </ui:NavigationViewItem>'''
+
+STORY_CS_CTOR = """    public MainWindow(MainWindowViewModel viewModel, INavigationService navigationService, ISnackbarService snackbarService)
+    {"""
+
+STORY_CS_HANDLER = """    /// <summary>导航里的「剧情容器」是独立窗口，不开主窗口内的页面。</summary>
+    private void StoryContainerNavItem_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+    {
+        StoryContainerWindow.ShowOrActivate();
+        e.Handled = true;
+    }
+
+""" + STORY_CS_CTOR
+
+
+def patch_story_container() -> None:
+    # 1) App.xaml.cs 注册页面/窗口
+    patch(APP, "StoryContainerPageViewModel", STORY_APP_ANCHOR, STORY_APP_BLOCK,
+          "剧情容器页面注册")
+
+    # 2) MainWindow.xaml 导航项，放在「全自动 → 地图追踪」后面
+    patch(MAIN_WINDOW, "StoryContainerNavItem_PreviewMouseLeftButtonDown",
+          STORY_NAV_ANCHOR, STORY_NAV_BLOCK, "剧情容器导航项")
+
+    # 3) MainWindow.xaml.cs：using + 点击打开独立窗口
+    path = ROOT / MAIN_WINDOW_CS
+    if not path.is_file():
+        print(f"[x] 找不到 {MAIN_WINDOW_CS}", file=sys.stderr)
+        raise SystemExit(2)
+    text = path.read_text(encoding="utf-8")
+    if "using BetterGenshinImpact.View.Windows;" not in text:
+        anchor = "using BetterGenshinImpact.View.Behavior;"
+        if anchor not in text:
+            print(f"[x] {MAIN_WINDOW_CS} 缺少 using 锚点：{anchor}", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(anchor, anchor + "\nusing BetterGenshinImpact.View.Windows;", 1)
+        path.write_text(text, encoding="utf-8")
+        print("[+] 剧情容器代码：补充 using")
+    if "StoryContainerNavItem_PreviewMouseLeftButtonDown" not in text:
+        if STORY_CS_CTOR not in text:
+            print(f"[x] {MAIN_WINDOW_CS} 缺少构造函数锚点，上游结构可能已改动", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(STORY_CS_CTOR, STORY_CS_HANDLER, 1)
+        path.write_text(text, encoding="utf-8")
+        print("[+] 剧情容器代码：导航点击处理")
+    else:
+        print("[=] 剧情容器代码：已存在，跳过")
+
+
+# ---------------------------------------------------------------- 23. 语音栈与崩溃捕获接入
+#
+# 语音（CosyVoice3 + Edge TTS 兜底）与启动期原生崩溃捕获落在上游文件上：
+# App.xaml.cs 的 DI 注册 / 静态构造、设置页 VM 的字段与构造注入。同步覆盖后靠这里补回。
+
+VOICE_SETTINGS_VM = "BetterGenshinImpact/ViewModel/Pages/CommonSettingsPageViewModel.cs"
+
+VOICE_APP_USINGS_ANCHOR = "using BetterGenshinImpact.Service.I18n;"
+VOICE_APP_USINGS = """using BetterGenshinImpact.Service.Voice;
+using BetterGenshinImpact.Service.Voice.CosyVoice;
+""" + VOICE_APP_USINGS_ANCHOR
+
+VOICE_CRASH_ANCHOR = """    private readonly IHost _host = CreateHost();
+
+    /// <summary>在 WPF 初始化资源之前发布已构建的应用服务。</summary>"""
+VOICE_CRASH_BLOCK = """    private readonly IHost _host = CreateHost();
+
+    static App()
+    {
+        // 先于宿主构建安装原生崩溃捕获，启动早期崩溃也能留下 dump。
+        Core.Special.CrashCapture.Install();
+    }
+
+    /// <summary>在 WPF 初始化资源之前发布已构建的应用服务。</summary>"""
+
+VOICE_DI_ANCHOR = "                services.AddSingleton<QqBotService>();"
+VOICE_DI_BLOCK = """                // AI 语音：本地 CosyVoice3 走 ONNX Runtime，在线 Edge 音色做兜底
+                services.AddSingleton<CosyVoiceModelStore>();
+                services.AddSingleton<CosyVoiceEngine>();
+                services.AddSingleton<EdgeTtsClient>();
+                services.AddSingleton<VoiceSynthesisService>();
+""" + VOICE_DI_ANCHOR
+
+VOICE_VM_USINGS_ANCHOR = "using BetterGenshinImpact.Service.Interface;"
+VOICE_VM_USINGS = """using BetterGenshinImpact.Service.Voice;
+using BetterGenshinImpact.Service.Voice.CosyVoice;
+""" + VOICE_VM_USINGS_ANCHOR
+
+VOICE_VM_FIELDS_ANCHOR = """    private readonly IStorageService _storageService;
+"""
+VOICE_VM_FIELDS_BLOCK = VOICE_VM_FIELDS_ANCHOR + """
+    /// <summary>
+    /// 语音合成入口，用来读模型状态。
+    /// </summary>
+    private readonly VoiceSynthesisService _voiceService;
+
+    /// <summary>
+    /// 语音模型仓库，负责下载与完整性检查。
+    /// </summary>
+    private readonly CosyVoiceModelStore _voiceModelStore;
+"""
+
+VOICE_VM_CTOR_ANCHOR = """        NetworkSettingsViewModel networkSettings, PluggableRegistry pluggables, GameTextService gameTextService)
+    {
+        NetworkSettings = networkSettings;"""
+VOICE_VM_CTOR_BLOCK = """        NetworkSettingsViewModel networkSettings, PluggableRegistry pluggables, GameTextService gameTextService,
+        VoiceSynthesisService voiceService, CosyVoiceModelStore voiceModelStore)
+    {
+        NetworkSettings = networkSettings;
+        _voiceService = voiceService;
+        _voiceModelStore = voiceModelStore;
+        RefreshVoiceStatus();"""
+
+
+def patch_voice_stack() -> None:
+    # 1) App.xaml.cs：using + 崩溃捕获 + 语音服务注册
+    path = ROOT / APP
+    text = path.read_text(encoding="utf-8")
+    changed = False
+    if "using BetterGenshinImpact.Service.Voice;" not in text:
+        if VOICE_APP_USINGS_ANCHOR not in text:
+            print(f"[x] {APP} 缺少语音 using 锚点", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(VOICE_APP_USINGS_ANCHOR, VOICE_APP_USINGS, 1)
+        changed = True
+        print("[+] 语音：补充 App using")
+
+    if "CrashCapture.Install()" not in text:
+        if VOICE_CRASH_ANCHOR not in text:
+            print(f"[x] {APP} 缺少静态构造锚点，上游结构可能已改动", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(VOICE_CRASH_ANCHOR, VOICE_CRASH_BLOCK, 1)
+        changed = True
+        print("[+] 崩溃捕获：静态构造安装 CrashCapture")
+
+    if "AddSingleton<CosyVoiceModelStore>" not in text:
+        if VOICE_DI_ANCHOR not in text:
+            print(f"[x] {APP} 缺少 QqBotService 注册锚点，上游结构可能已改动", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(VOICE_DI_ANCHOR, VOICE_DI_BLOCK, 1)
+        changed = True
+        print("[+] 语音：注册 CosyVoice 与合成服务")
+
+    if changed:
+        path.write_text(text, encoding="utf-8")
+
+    # 2) 设置页 VM：语音字段与构造注入
+    path = ROOT / VOICE_SETTINGS_VM
+    if not path.is_file():
+        print(f"[x] 找不到 {VOICE_SETTINGS_VM}", file=sys.stderr)
+        raise SystemExit(2)
+    text = path.read_text(encoding="utf-8")
+    changed = False
+    if "using BetterGenshinImpact.Service.Voice;" not in text:
+        if VOICE_VM_USINGS_ANCHOR not in text:
+            print(f"[x] {VOICE_SETTINGS_VM} 缺少 using 锚点", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(VOICE_VM_USINGS_ANCHOR, VOICE_VM_USINGS, 1)
+        changed = True
+    if "_voiceModelStore" not in text:
+        if VOICE_VM_FIELDS_ANCHOR not in text:
+            print(f"[x] {VOICE_SETTINGS_VM} 缺少存储服务字段锚点", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(VOICE_VM_FIELDS_ANCHOR, VOICE_VM_FIELDS_BLOCK, 1)
+        changed = True
+        print("[+] 语音：设置页 VM 字段")
+    if "VoiceSynthesisService voiceService" not in text:
+        if VOICE_VM_CTOR_ANCHOR not in text:
+            print(f"[x] {VOICE_SETTINGS_VM} 缺少构造函数锚点，上游结构可能已改动", file=sys.stderr)
+            raise SystemExit(3)
+        text = text.replace(VOICE_VM_CTOR_ANCHOR, VOICE_VM_CTOR_BLOCK, 1)
+        changed = True
+        print("[+] 语音：设置页 VM 构造注入与状态刷新")
+    if changed:
+        path.write_text(text, encoding="utf-8")
 
 
 def main() -> int:
@@ -1001,6 +1481,9 @@ def main() -> int:
     patch_plugin_version_compare()
     patch_game_overview()
     patch_resin_board()
+    patch_auto_talk()
+    patch_story_container()
+    patch_voice_stack()
 
     # EngineExtend / App / VM 需要引用 Core.Ai 里的 AiKernel
     for rel, anchor, line in (

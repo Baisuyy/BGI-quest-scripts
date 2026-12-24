@@ -27,6 +27,10 @@
     </b:Interaction.Triggers>
 
     <UserControl.Resources>
+        <ResourceDictionary>
+        <ResourceDictionary.MergedDictionaries>
+            <ResourceDictionary Source="../Controls/Combat/CombatTeamResources.xaml" />
+        </ResourceDictionary.MergedDictionaries>
         <!-- ContextMenu 位于独立可视树，必须通过 Freezable 代理稳定访问页面 ViewModel。 -->
         <behavior:BindingProxy x:Key="PageBindingProxy" Data="{Binding}" />
         <converters:MultiValueArrayConverter x:Key="MultiValueArrayConverter" />
@@ -108,7 +112,7 @@
             <Setter Property="Background" Value="{DynamicResource DividerStrokeColorDefaultBrush}" />
         </Style>
 
-        <!-- 任务树名称后的小标签（执行次数、路线 CD、资源更新、设置方案）共用的胶囊外观。 -->
+        <!-- 任务树名称后的小标签（执行次数、路线 CD、设置方案）共用的胶囊外观。 -->
         <Style x:Key="TreeBadgeStyle" TargetType="Border">
             <Setter Property="Margin" Value="8,0,0,0" />
             <Setter Property="Padding" Value="6,1" />
@@ -150,10 +154,6 @@
                          Command="{Binding Data.ViewModel.AddShellTaskCommand, Source={StaticResource PageBindingProxy}}"
                          CommandParameter="{Binding Data.ViewModel.InsertTargetNode, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
                          Icon="{ui:SymbolIcon WindowConsole20}" />
-            <ui:MenuItem Header="进程内 C# 任务…"
-                         Command="{Binding Data.ViewModel.AddCSharpTaskCommand, Source={StaticResource PageBindingProxy}}"
-                         CommandParameter="{Binding Data.ViewModel.InsertTargetNode, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
-                         Icon="{ui:SymbolIcon CodeBlock24}" />
             <Separator />
             <ui:MenuItem Header="引用已有任务计划…"
                          Command="{Binding Data.ViewModel.AddPlanReferenceCommand, Source={StaticResource PageBindingProxy}}"
@@ -402,10 +402,6 @@
                                      Command="{Binding Data.ViewModel.AddShellTaskCommand, Source={StaticResource PageBindingProxy}}"
                                      CommandParameter="{Binding}"
                                      Icon="{ui:SymbolIcon WindowConsole20}" />
-                        <ui:MenuItem Header="添加进程内 C# 任务"
-                                     Command="{Binding Data.ViewModel.AddCSharpTaskCommand, Source={StaticResource PageBindingProxy}}"
-                                     CommandParameter="{Binding}"
-                                     Icon="{ui:SymbolIcon CodeBlock24}" />
                         <ui:MenuItem Header="引用已有任务计划…"
                                      Command="{Binding Data.ViewModel.AddPlanReferenceCommand, Source={StaticResource PageBindingProxy}}"
                                      CommandParameter="{Binding}"
@@ -435,11 +431,12 @@
                                      Command="{Binding EnableAllChildrenCommand}"
                                      Icon="{ui:SymbolIcon CheckmarkCircle24}"
                                      IsEnabled="{Binding HasChildren}" />
-                        <ui:MenuItem Header="更新此任务资源…"
-                                     Command="{Binding Data.ViewModel.Session.UpdateResourceVersionCommand, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
+                        <!-- 用计划的当前内容从这里开始运行，之前的任务记为跳过；从中断处继续也用这个入口。 -->
+                        <ui:MenuItem Header="从此任务开始运行"
+                                     Command="{Binding Data.ViewModel.RunFromTaskCommand, Source={StaticResource PageBindingProxy}}"
                                      CommandParameter="{Binding}"
-                                     Icon="{ui:SymbolIcon ArrowDownload24}"
-                                     IsEnabled="{Binding CanUpdateResourceVersion}" />
+                                     Icon="{ui:SymbolIcon Play24}"
+                                     IsEnabled="{Binding IsRoot, Converter={StaticResource InverseBooleanConverter}}" />
                     </ContextMenu>
                 </Border.ContextMenu>
                 <Grid>
@@ -452,7 +449,6 @@
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
@@ -498,25 +494,8 @@
                                 </TextBlock.Style>
                             </TextBlock>
                         </Border>
-                        <!-- 资源更新或读取错误标记：带图标的提示色胶囊，悬停查看原因。 -->
-                        <Border Grid.Column="4"
-                                Style="{StaticResource TreeBadgeStyle}"
-                                Visibility="{Binding HasResourceNotice, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}"
-                                ToolTip="{Binding ResourceUpdateToolTip, Mode=OneWay}">
-                            <StackPanel Orientation="Horizontal">
-                                <ui:SymbolIcon FontSize="11"
-                                               VerticalAlignment="Center"
-                                               Foreground="{DynamicResource SystemFillColorCautionBrush}"
-                                               Symbol="ArrowDownload24" />
-                                <TextBlock Margin="3,0,0,0"
-                                           VerticalAlignment="Center"
-                                           FontSize="11"
-                                           Text="{Binding ResourceUpdateText, Mode=OneWay}"
-                                           Foreground="{DynamicResource SystemFillColorCautionBrush}" />
-                            </StackPanel>
-                        </Border>
                         <!-- 共享设置标记：方案名与本节点覆盖数量，悬停列出覆盖的设置项。 -->
-                        <StackPanel Grid.Column="5" Margin="8,0,0,0" Orientation="Horizontal" VerticalAlignment="Center"
+                        <StackPanel Grid.Column="4" Margin="8,0,0,0" Orientation="Horizontal" VerticalAlignment="Center"
                                     ToolTip="{Binding SharedSettingsToolTip, Mode=OneWay}"
                                     Visibility="{Binding HasSharedSettingsBadge, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}">
                             <Border Margin="0,0,4,0"
@@ -573,6 +552,7 @@
                 </DataTrigger>
             </HierarchicalDataTemplate.Triggers>
         </HierarchicalDataTemplate>
+        </ResourceDictionary>
     </UserControl.Resources>
 
     <Grid Margin="16,12,16,16">
@@ -604,34 +584,12 @@
                                        Command="{Binding ViewModel.NewPlanCommand, Mode=OneWay}"
                                        ToolTip="新建任务计划"
                                        AutomationProperties.Name="新建任务计划" />
-                            <!-- 三项资源操作收进带文字的菜单，避免多个相似箭头图标难以区分。 -->
-                            <ui:DropDownButton Height="32"
-                                               MinWidth="0"
-                                               MinHeight="0"
-                                               Margin="2,0,0,0"
-                                               Padding="6,0"
-                                               Appearance="Transparent"
-                                               BorderThickness="0"
-                                               Icon="{ui:SymbolIcon ArrowSync24}"
-                                               ToolTip="任务资源同步与更新"
-                                               AutomationProperties.Name="任务资源同步与更新">
-                                <ui:DropDownButton.Flyout>
-                                    <ContextMenu>
-                                        <ui:MenuItem Header="一键同步并更新"
-                                                     Command="{Binding Data.ViewModel.Session.SyncAndUpdateResourcesCommand, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
-                                                     Icon="{ui:SymbolIcon ArrowSync24}"
-                                                     ToolTip="同步全部计划引用的仓库，并更新所有可用任务资源" />
-                                        <ui:MenuItem Header="使用本机仓库更新所有计划"
-                                                     Command="{Binding Data.ViewModel.Session.UpdateAllResourceVersionsCommand, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
-                                                     Icon="{ui:SymbolIcon ArrowDownload24}"
-                                                     ToolTip="使用本机仓库内容更新所有任务计划" />
-                                        <ui:MenuItem Header="检查任务资源更新"
-                                                     Command="{Binding Data.ViewModel.Session.RefreshResourceVersionsCommand, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
-                                                     Icon="{ui:SymbolIcon ArrowClockwise24}"
-                                                     ToolTip="只检查本机仓库与任务使用版本，不访问远端" />
-                                    </ContextMenu>
-                                </ui:DropDownButton.Flyout>
-                            </ui:DropDownButton>
+                            <!-- 任务直接读取本机仓库的当前内容，同步完成即生效。 -->
+                            <ui:Button Style="{StaticResource ToolbarIconButtonStyle}"
+                                       Icon="{ui:SymbolIcon ArrowSync24}"
+                                       Command="{Binding ViewModel.Session.SyncUsedRepositoriesCommand, Mode=OneWay}"
+                                       ToolTip="同步计划用到的仓库，之后执行的任务使用新内容"
+                                       AutomationProperties.Name="同步计划用到的仓库" />
                         </StackPanel>
                         <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
                             <TextBlock FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" Text="计划" />
@@ -693,6 +651,9 @@
                                 <ui:MenuItem Header="设置方案…"
                                              Icon="{ui:SymbolIcon Options24}"
                                              Command="{Binding Data.ViewModel.ManageSettingsProfilesCommand, Source={StaticResource PageBindingProxy}}" />
+                                <ui:MenuItem Header="战斗队伍…"
+                                             Icon="{ui:SymbolIcon People24}"
+                                             Command="{Binding Data.ViewModel.ManageCombatTeamsCommand, Source={StaticResource PageBindingProxy}}" />
                                 <Separator />
                                 <ui:MenuItem Header="重新加载"
                                              Icon="{ui:SymbolIcon ArrowClockwise24}"
@@ -759,21 +720,13 @@
                                             </TextBlock>
                                         </StackPanel>
                                     </ContentControl>
-                                    <!-- 新运行入口位于每张计划卡片，不依赖历史选中状态；续跑仍使用记录视图中的独立命令。 -->
+                                    <!-- 新运行入口位于每张计划卡片，不依赖历史选中状态。 -->
                                     <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
-                                        <!-- 资源已是最新或没有可更新项时，直接隐藏按钮而不是置灰。 -->
-                                        <ui:Button Width="26" Height="26" MinWidth="0" MinHeight="0" Padding="3" Margin="0,0,2,0"
-                                                   Appearance="Transparent" Icon="{ui:SymbolIcon ArrowDownload24}"
-                                                   Visibility="{Binding HasResourceUpdates, Converter={StaticResource BooleanToVisibilityConverter}}"
-                                                   Command="{Binding Data.ViewModel.Session.ConfirmResourceUpdatesCommand, Source={StaticResource PageBindingProxy}, Mode=OneWay}"
-                                                   CommandParameter="{Binding}" ToolTip="{Binding ResourceUpdateSummary}"
-                                                   ToolTipService.ShowOnDisabled="True"
-                                                   AutomationProperties.Name="更新此计划任务资源" />
                                         <!-- 快速执行按钮只在悬停或选中时显示，列表平时更整洁；占位保持不变，避免悬停时文字跳动。 -->
                                         <ui:Button Width="26" Height="26" MinWidth="0" MinHeight="0" Padding="3"
                                                    Appearance="Transparent" Icon="{ui:SymbolIcon Play24}"
                                                    Command="{Binding Data.ViewModel.RunPlanCommand, Source={StaticResource PageBindingProxy}}"
-                                                   CommandParameter="{Binding}" ToolTip="新执行此计划（默认不限时，不续跑历史）"
+                                                   CommandParameter="{Binding}" ToolTip="从头执行此计划（不限时）"
                                                    AutomationProperties.Name="新执行此计划">
                                             <ui:Button.Style>
                                                 <Style BasedOn="{StaticResource {x:Type ui:Button}}" TargetType="ui:Button">
@@ -899,7 +852,7 @@
                                         </TextBlock>
                                     </StackPanel>
                                 </ui:Button>
-                                <!-- 运行账户：跟随当前账户或指定填写了 UID 的账户；账户目录只有一个账户且计划跟随当前账户时不显示，规则与新一条龙相同。 -->
+                                <!-- 运行账户：游戏里登录的账户或指定填写了 UID 的账户；账户目录只有一个账户且计划没有指定账户时不显示，规则与新一条龙相同。 -->
                                 <StackPanel Margin="0,0,10,0"
                                             VerticalAlignment="Center"
                                             Orientation="Horizontal"
@@ -922,8 +875,16 @@
                                               SelectedValuePath="Key"
                                               ItemsSource="{Binding ViewModel.RunAccountOptions, Mode=OneWay}"
                                               SelectedValue="{Binding ViewModel.SelectedRunAccountId, Mode=TwoWay}"
-                                              ToolTip="跟随当前账户：不切换，为本实例当前账户执行。指定账户：运行前切换到该账户并核验 UID，只能选择填写了 UID 的账户。"
+                                              ToolTip="游戏里登录的账户：不切换，运行开始时按画面右下角的 UID 确定。指定账户：运行前切换到该账户并核验 UID，只能选择填写了 UID 的账户。"
                                               AutomationProperties.Name="运行账户" />
+                                    <ui:Button Margin="4,0,0,0"
+                                               Padding="6"
+                                               Appearance="Transparent"
+                                               BorderThickness="0"
+                                               Command="{Binding ViewModel.ManageAccountsCommand, Mode=OneWay}"
+                                               Icon="{ui:SymbolIcon PersonAccounts24}"
+                                               ToolTip="管理账户"
+                                               AutomationProperties.Name="管理账户" />
                                     <TextBlock MaxWidth="320"
                                                Margin="8,0,0,0"
                                                VerticalAlignment="Center"
@@ -933,8 +894,73 @@
                                                TextWrapping="Wrap"
                                                Visibility="{Binding ViewModel.HasRunAccountProblem, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}" />
                                 </StackPanel>
+                                <!-- 默认战斗队伍：没有单独选择队伍的战斗任务都使用它，与新一条龙页共用；计划中没有战斗任务和计划引用时不显示。 -->
+                                <StackPanel Margin="0,0,10,0"
+                                            VerticalAlignment="Center"
+                                            DataContext="{Binding ViewModel.DefaultCombatTeam, Mode=OneWay}"
+                                            Orientation="Horizontal"
+                                            Visibility="{Binding IsVisible, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}">
+                                    <ui:SymbolIcon Margin="0,0,5,0"
+                                                   VerticalAlignment="Center"
+                                                   FontSize="14"
+                                                   Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                                                   Symbol="People24" />
+                                    <TextBlock Margin="0,0,6,0"
+                                               VerticalAlignment="Center"
+                                               FontSize="12"
+                                               Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                                               Text="默认战斗队伍"
+                                               ToolTip="没有单独选择战斗队伍的任务都使用这支队伍" />
+                                    <ContentControl VerticalAlignment="Center"
+                                                    Content="{Binding Mode=OneWay}"
+                                                    ContentTemplate="{StaticResource CombatTeamMenuButton}"
+                                                    Focusable="False" />
+                                    <ContentControl MaxWidth="320"
+                                                    Margin="8,0,0,0"
+                                                    VerticalAlignment="Center"
+                                                    Content="{Binding Mode=OneWay}"
+                                                    ContentTemplate="{StaticResource CombatTeamWarningTemplate}"
+                                                    Focusable="False"
+                                                    Visibility="{Binding HasWarning, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                </StackPanel>
                                 <!--
-                                    CD 按账户（统筹设计 5.6）：账户目录有多个账户时显示，默认按计划的运行账户（指定账户或本实例当前账户）。
+                                    完成后：通知、检查每日奖励和关闭操作，与新一条龙页共用。按钮上显示当前设置，弹出层中修改。
+                                    弹出层打开时按钮不响应点击，避免点击按钮关闭弹出层后又立即打开。
+                                -->
+                                <Grid Margin="0,0,10,0"
+                                      VerticalAlignment="Center"
+                                      DataContext="{Binding ViewModel.Completion, Mode=OneWay}">
+                                    <ui:Button Padding="6,3"
+                                               MinHeight="0"
+                                               Appearance="Transparent"
+                                               BorderThickness="0"
+                                               Command="{Binding OpenCommand, Mode=OneWay}"
+                                               IsHitTestVisible="{Binding IsOpen, Mode=OneWay, Converter={StaticResource InverseBooleanConverter}}"
+                                               ToolTip="计划中的任务全部执行后做什么：检查每日奖励、发送通知、关闭游戏或关机"
+                                               AutomationProperties.Name="完成后">
+                                        <StackPanel Orientation="Horizontal">
+                                            <ui:SymbolIcon Margin="0,0,5,0"
+                                                           VerticalAlignment="Center"
+                                                           FontSize="14"
+                                                           Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                                                           Symbol="Flag24" />
+                                            <TextBlock VerticalAlignment="Center"
+                                                       FontSize="12"
+                                                       Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                                                       Text="{Binding Summary, Mode=OneWay, StringFormat=完成后：{0}}" />
+                                        </StackPanel>
+                                    </ui:Button>
+                                    <ui:Flyout MinWidth="0"
+                                               MinHeight="0"
+                                               HorizontalAlignment="Left"
+                                               VerticalAlignment="Bottom"
+                                               IsOpen="{Binding IsOpen, Mode=TwoWay}"
+                                               Placement="Bottom">
+                                        <controls:PuloniaPlanCompletionView Width="440" />
+                                    </ui:Flyout>
+                                </Grid>
+                                <!--
+                                    CD 按账户（统筹设计 5.6）：账户目录有多个账户时显示，默认按计划的运行账户（指定账户或本实例最近一次运行的账户）。
                                     临时改选只改变本页的任务树标记、摘要和路线 CD 表单，不修改计划和实例设置，切换计划或离开本页后恢复。
                                 -->
                                 <StackPanel Margin="0,0,10,0"
@@ -959,7 +985,7 @@
                                               SelectedValuePath="Key"
                                               ItemsSource="{Binding ViewModel.CooldownAccountOptions, Mode=OneWay}"
                                               SelectedValue="{Binding ViewModel.SelectedCooldownAccountId, Mode=TwoWay}"
-                                              ToolTip="任务树的路线 CD 标记、计划摘要和路线 CD 表单按这个账户的完成记录显示。默认按计划的运行账户：指定账户的计划为该账户，跟随当前账户的计划为本实例当前账户。临时改选只影响本页显示，不修改计划和实例设置，切换计划后恢复。"
+                                              ToolTip="任务树的路线 CD 标记、计划摘要和路线 CD 表单按这个账户的完成记录显示。默认按计划的运行账户：指定账户的计划为该账户，没有指定账户的计划为本实例最近一次运行的账户。临时改选只影响本页显示，不修改计划，切换计划后恢复。"
                                               AutomationProperties.Name="CD 按账户" />
                                     <TextBlock Margin="8,0,0,0"
                                                VerticalAlignment="Center"
@@ -986,22 +1012,12 @@
                             </WrapPanel>
                         </StackPanel>
                         <StackPanel Grid.Column="1" VerticalAlignment="Center" Orientation="Horizontal">
-                            <!-- 有可更新资源时才显示，悬停查看待更新数量。 -->
-                            <ui:Button Margin="0,0,8,0"
-                                       Appearance="Caution"
-                                       Command="{Binding ViewModel.Session.ConfirmResourceUpdatesCommand, Mode=OneWay}"
-                                       CommandParameter="{Binding ViewModel.SelectedDocument, Mode=OneWay}"
-                                       Content="更新资源"
-                                       Icon="{ui:SymbolIcon ArrowDownload24}"
-                                       ToolTip="{Binding ViewModel.SelectedDocument.ResourceUpdateSummary, Mode=OneWay}"
-                                       ToolTipService.ShowOnDisabled="True"
-                                       Visibility="{Binding ViewModel.SelectedDocument.HasResourceUpdates, Mode=OneWay, Converter={StaticResource BooleanToVisibilityConverter}}" />
-                            <!-- 查看路线 CD：跳到账户页的“路线 CD”，选中“CD 按账户”显示的账户，并按当前计划筛选。 -->
+                            <!-- 查看路线 CD：打开账户窗口的“路线 CD”，选中“CD 按账户”显示的账户，并按当前计划筛选。 -->
                             <ui:Button Margin="0,0,8,0"
                                        Command="{Binding ViewModel.ShowRouteCooldownsCommand, Mode=OneWay}"
                                        Content="查看路线 CD"
                                        Icon="{ui:SymbolIcon Timer24}"
-                                       ToolTip="到账户页查看当前显示账户的路线 CD 记录（按本计划筛选），可在那里清除记录" />
+                                       ToolTip="查看或清除这份计划用到的路线 CD 记录" />
                             <ui:Button Margin="0,0,8,0"
                                        Command="{Binding ViewModel.PreviewRunCommand, Mode=OneWay}"
                                        CommandParameter="{Binding ViewModel.SelectedDocument, Mode=OneWay}"
@@ -1009,7 +1025,7 @@
                                        Icon="{ui:SymbolIcon Eye24}"
                                        ToolTip="按当前配置逐项查看本次会执行还是因路线 CD 跳过，可在预览中清除记录后开始执行" />
                             <!--
-                                运行于：主实例且有在线子实例时显示，与新一条龙页共用；跟随当前账户的计划可多选，每个实例各运行一次，
+                                运行于：主实例且有在线子实例时显示，与新一条龙页共用；没有指定账户的计划可多选，每个实例各运行一次，
                                 指定账户的计划只能选一个。子实例不显示，运行提交到本实例。
                             -->
                             <controls:PuloniaRunTargetsView MaxWidth="280"
@@ -1022,7 +1038,7 @@
                                        CommandParameter="{Binding ViewModel.SelectedDocument, Mode=OneWay}"
                                        Content="开始执行"
                                        Icon="{ui:SymbolIcon Play24}"
-                                       ToolTip="新执行此计划（默认不限时，不续跑历史）" />
+                                       ToolTip="从头执行此计划（不限时）" />
                         </StackPanel>
                     </Grid>
                     <TabControl Grid.Row="1" BorderThickness="0" SelectedIndex="{Binding ViewModel.SelectedPlanTabIndex}">
@@ -1171,10 +1187,6 @@
                                                                  Icon="{ui:SymbolIcon WindowConsole20}"
                                                                  Command="{Binding Data.ViewModel.AddShellTaskCommand, Source={StaticResource PageBindingProxy}}"
                                                                  CommandParameter="{Binding Data.ViewModel.SelectedDocument.RootNode, Source={StaticResource PageBindingProxy}}" />
-                                                    <ui:MenuItem Header="添加进程内 C# 任务"
-                                                                 Icon="{ui:SymbolIcon CodeBlock24}"
-                                                                 Command="{Binding Data.ViewModel.AddCSharpTaskCommand, Source={StaticResource PageBindingProxy}}"
-                                                                 CommandParameter="{Binding Data.ViewModel.SelectedDocument.RootNode, Source={StaticResource PageBindingProxy}}" />
                                                     <ui:MenuItem Header="引用已有任务计划…"
                                                                  Icon="{ui:SymbolIcon Link24}"
                                                                  Command="{Binding Data.ViewModel.AddPlanReferenceCommand, Source={StaticResource PageBindingProxy}}"
@@ -1187,6 +1199,9 @@
                                                     <ui:MenuItem Header="设置方案…"
                                                                  Icon="{ui:SymbolIcon Options24}"
                                                                  Command="{Binding Data.ViewModel.ManageSettingsProfilesCommand, Source={StaticResource PageBindingProxy}}" />
+                                                    <ui:MenuItem Header="战斗队伍…"
+                                                                 Icon="{ui:SymbolIcon People24}"
+                                                                 Command="{Binding Data.ViewModel.ManageCombatTeamsCommand, Source={StaticResource PageBindingProxy}}" />
                                                     <Separator />
                                                     <ui:MenuItem Header="粘贴到计划末尾"
                                                                  Icon="{ui:SymbolIcon ClipboardPaste24}"
