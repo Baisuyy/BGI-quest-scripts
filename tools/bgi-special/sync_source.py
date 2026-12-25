@@ -447,9 +447,20 @@ def main() -> int:
         shutil.copy2(upstream / rel, dst)
         copied += 1
 
-    # 清空目录，保留 .git
+    # 清空目录，保留 .git 与子模块目录
+    # 子模块（gitlink）在工作区是个空目录，上游 archive 里也是空目录，
+    # 不跳过的话 rmdir 会把它删掉，同步提交就多出一条「删除子模块」的记录。
+    submodule_paths = set()
+    gitmodules = local / ".gitmodules"
+    if gitmodules.is_file():
+        for line in gitmodules.read_text(encoding="utf-8", errors="ignore").splitlines():
+            m = re.match(r"\s*path\s*=\s*(.+?)\s*$", line)
+            if m:
+                submodule_paths.add(m.group(1))
     for d in sorted((p for p in local.rglob("*") if p.is_dir()), key=lambda p: len(p.parts), reverse=True):
         if ".git" in d.relative_to(local).parts:
+            continue
+        if d.relative_to(local).as_posix() in submodule_paths:
             continue
         try:
             d.rmdir()
