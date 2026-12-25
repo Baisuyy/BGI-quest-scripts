@@ -68,6 +68,15 @@ MUST_EXIST = (
     "BetterGenshinImpact/View/Pages/StoryContainerPage.xaml",
     "BetterGenshinImpact/View/Windows/StoryContainerWindow.xaml",
     "BetterGenshinImpact/ViewModel/Windows/StoryContainerWindowViewModel.cs",
+    # 内置音乐播放器：引擎、业务、页面、配置（上游没有，靠 KEEP 保留）
+    "BetterGenshinImpact/Core/Music/",
+    "BetterGenshinImpact/Core/Music/IMusicPlayerEngine.cs",
+    "BetterGenshinImpact/Core/Music/NaudioMusicPlayerEngine.cs",
+    "BetterGenshinImpact/Core/Music/MusicPlayerService.cs",
+    "BetterGenshinImpact/Core/Config/MusicPlayerConfig.cs",
+    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml",
+    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml.cs",
+    "BetterGenshinImpact/ViewModel/Pages/MusicPlayerPageViewModel.cs",
     # 特别版 CI 不跟上游。这两个文件上游没有，靠 KEEP 的 .github/workflows/ 保留；
     # 一旦 KEEP 被误删，它们会被当成「上游已废弃文件」清掉，这里立刻报出来。
     ".github/workflows/build-special.yml",
@@ -197,6 +206,15 @@ MUST_CONTAIN = (
      "IsInAutoTalkUi", "自动对话识别"),
     ("BetterGenshinImpact/GameTask/AutoPathing/PathExecutor.cs",
      "IsInAutoSkipTalk", "跑图内置自动剧情识别"),
+    # 内置音乐播放器：页面注册、导航项靠 patch_special 第 24 节补回
+    ("BetterGenshinImpact/App.xaml.cs",
+     "AddView<MusicPlayerPage", "音乐播放器页面注册"),
+    ("BetterGenshinImpact/App.xaml.cs",
+     "AddSingleton<MusicPlayerService>", "音乐播放服务注册"),
+    ("BetterGenshinImpact/View/MainWindow.xaml",
+     "pages:MusicPlayerPage", "音乐播放器导航项"),
+    ("BetterGenshinImpact/Core/Config/AllConfig.Special.cs",
+     "MusicPlayerConfig MusicPlayerConfig", "音乐播放器配置节点"),
 )
 
 # 反向检查：这些上游文件里不该出现特别版字段。
@@ -207,7 +225,7 @@ MUST_NOT_CONTAIN = (
      "特别版字段请写在 CommonConfig.Special.cs"),
 
     ("BetterGenshinImpact/Core/Config/AllConfig.cs",
-     ("AiConfig AiConfig", "RemoteTaskConfig RemoteTaskConfig"),
+     ("AiConfig AiConfig", "RemoteTaskConfig RemoteTaskConfig", "MusicPlayerConfig MusicPlayerConfig"),
      "特别版节点请写在 AllConfig.Special.cs"),
 )
 

@@ -161,6 +161,12 @@ KEEP = (
     "BetterGenshinImpact/View/Pages/ResinPlannerPage.xaml.cs",
     "BetterGenshinImpact/ViewModel/Pages/ResinPlannerPageViewModel.cs",
     "tools/resin-plan/",
+    # 内置音乐播放器：可插拔引擎、业务服务、页面与配置都是特别版自有
+    "BetterGenshinImpact/Core/Music/",
+    "BetterGenshinImpact/Core/Config/MusicPlayerConfig.cs",
+    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml",
+    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml.cs",
+    "BetterGenshinImpact/ViewModel/Pages/MusicPlayerPageViewModel.cs",
 )
 
 
