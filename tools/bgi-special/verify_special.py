@@ -77,6 +77,8 @@ MUST_EXIST = (
     "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml",
     "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml.cs",
     "BetterGenshinImpact/ViewModel/Pages/MusicPlayerPageViewModel.cs",
+    # Pulonia 旧数据兼容层（7.13 上游格式升级不兼容 7.12 用户数据）
+    "BetterGenshinImpact/Pulonia/Compatibility/PuloniaLegacyCompat.cs",
     # 特别版 CI 不跟上游。这两个文件上游没有，靠 KEEP 的 .github/workflows/ 保留；
     # 一旦 KEEP 被误删，它们会被当成「上游已废弃文件」清掉，这里立刻报出来。
     ".github/workflows/build-special.yml",
@@ -215,6 +217,21 @@ MUST_CONTAIN = (
      "pages:MusicPlayerPage", "音乐播放器导航项"),
     ("BetterGenshinImpact/Core/Config/AllConfig.Special.cs",
      "MusicPlayerConfig MusicPlayerConfig", "音乐播放器配置节点"),
+    # Pulonia 旧数据兼容：读取入口靠 patch_special 第 25 节补回（上游同步会覆盖 Pulonia 文件）
+    ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskJson.cs",
+     "PuloniaLegacyCompat.UpgradePlanJson", "Pulonia 旧计划兼容"),
+    ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskJson.cs",
+     "PuloniaLegacyCompat.UpgradeRunRecordJson", "Pulonia 旧历史兼容"),
+    ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskJson.cs",
+     "PuloniaLegacyCompat.UpgradeSnapshotJson", "Pulonia 旧快照兼容"),
+    ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskStore.cs",
+     "PuloniaLegacyCompat.TryResetLegacyState", "Pulonia 旧状态重置"),
+    ("BetterGenshinImpact/Pulonia/Models/PuloniaTaskStateLoadResult.cs",
+     "LegacyStateReset", "Pulonia 状态读取结果标记"),
+    ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskService.cs",
+     "LegacyStateReset", "Pulonia 旧状态重置提示"),
+    ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskStore.RunOverview.cs",
+     "PuloniaLegacyCompat.ReadStateOrNull", "Pulonia 旧状态只读兼容"),
 )
 
 # 反向检查：这些上游文件里不该出现特别版字段。

@@ -1498,6 +1498,116 @@ def patch_music_player() -> None:
         print("[+] 音乐播放器：App 补充 using")
 
 
+# ---------------------------------------------------------------- 25. Pulonia 旧数据兼容
+#
+# 7.13 同步的上游 Pulonia 重构把计划格式 v4→v6、运行状态 v7→v9，且明确不读取旧格式。
+# 兼容逻辑在 Pulonia/Compatibility/PuloniaLegacyCompat.cs（走 KEEP），这里只把读取入口接上：
+#   - 计划/历史/快照：删废弃字段后按当前格式读（PuloniaTaskJson 三个入口）
+#   - 运行状态：旧格式备份后重置为空状态（PuloniaTaskStore.LoadStateAsync + 结果提示）
+
+PULONIA_JSON = "BetterGenshinImpact/Pulonia/Services/PuloniaTaskJson.cs"
+PULONIA_STORE = "BetterGenshinImpact/Pulonia/Services/PuloniaTaskStore.cs"
+PULONIA_STATE_RESULT = "BetterGenshinImpact/Pulonia/Models/PuloniaTaskStateLoadResult.cs"
+PULONIA_RUN_STATE_STORE = "BetterGenshinImpact/Pulonia/Services/PuloniaTaskRunStateStore.cs"
+PULONIA_SERVICE = "BetterGenshinImpact/Pulonia/Services/PuloniaTaskService.cs"
+PULONIA_RUN_OVERVIEW = "BetterGenshinImpact/Pulonia/Services/PuloniaTaskStore.RunOverview.cs"
+
+LEGACY_PLAN_ANCHOR = """    public static PuloniaTaskPlan ReadPlan(string json)
+    {
+        var plan = Read<PuloniaTaskPlan>(json);"""
+LEGACY_PLAN_BLOCK = """    public static PuloniaTaskPlan ReadPlan(string json)
+    {
+        var plan = Read<PuloniaTaskPlan>(PuloniaLegacyCompat.UpgradePlanJson(json));"""
+
+LEGACY_SNAPSHOT_ANCHOR = "    public static PuloniaTaskSnapshot ReadSnapshot(string json) => Read<PuloniaTaskSnapshot>(json);"
+LEGACY_SNAPSHOT_BLOCK = "    public static PuloniaTaskSnapshot ReadSnapshot(string json) => Read<PuloniaTaskSnapshot>(PuloniaLegacyCompat.UpgradeSnapshotJson(json));"
+
+LEGACY_RECORD_ANCHOR = """    public static PuloniaTaskRunRecord ReadRunRecord(string json)
+    {
+        var record = Read<PuloniaTaskRunRecord>(json);"""
+LEGACY_RECORD_BLOCK = """    public static PuloniaTaskRunRecord ReadRunRecord(string json)
+    {
+        var record = Read<PuloniaTaskRunRecord>(PuloniaLegacyCompat.UpgradeRunRecordJson(json));"""
+
+LEGACY_STATE_LOAD_ANCHOR = """            _preserveStateBackups.Remove(path);
+            var json = await ReadIfExistsAsync(path, ct).ConfigureAwait(false);"""
+LEGACY_STATE_LOAD_BLOCK = """            _preserveStateBackups.Remove(path);
+            if (PuloniaLegacyCompat.TryResetLegacyState(path, out _))
+            {
+                // 旧版运行状态无法安全升级：已备份并重置为空状态，调度按当前格式重新建立
+                return new PuloniaTaskStateLoadResult(new PuloniaTaskState(), false, true);
+            }
+
+            var json = await ReadIfExistsAsync(path, ct).ConfigureAwait(false);"""
+
+LEGACY_STATE_RESULT_ANCHOR = """    /// <summary>
+    /// 建立状态读取结果。
+    /// </summary>
+    public PuloniaTaskStateLoadResult(PuloniaTaskState state, bool recoveredFromBackup)
+    {
+        State = state;
+        RecoveredFromBackup = recoveredFromBackup;
+    }"""
+LEGACY_STATE_RESULT_BLOCK = """    /// <summary>
+    /// 是否加载到旧版（升级前）运行状态并已备份重置。
+    /// </summary>
+    public bool LegacyStateReset { get; }
+
+    /// <summary>
+    /// 建立状态读取结果。
+    /// </summary>
+    public PuloniaTaskStateLoadResult(PuloniaTaskState state, bool recoveredFromBackup, bool legacyStateReset = false)
+    {
+        State = state;
+        RecoveredFromBackup = recoveredFromBackup;
+        LegacyStateReset = legacyStateReset;
+    }"""
+
+LEGACY_RUN_STATE_LOAD_ANCHOR = """        var loaded = await _store.LoadStateAsync(_instanceKey, ct).ConfigureAwait(false);
+        Volatile.Write(ref _persistentState, loaded.State);"""
+LEGACY_RUN_STATE_LOAD_BLOCK = """        var loaded = await _store.LoadStateAsync(_instanceKey, ct).ConfigureAwait(false);
+        LegacyStateReset = loaded.LegacyStateReset;
+        Volatile.Write(ref _persistentState, loaded.State);"""
+
+LEGACY_RUN_STATE_PROP_ANCHOR = "    public Exception? Failure => Volatile.Read(ref _persistenceFailure);"
+LEGACY_RUN_STATE_PROP_BLOCK = """    public Exception? Failure => Volatile.Read(ref _persistenceFailure);
+
+    /// <summary>
+    /// 加载时是否检测到旧版运行状态并已备份重置。
+    /// </summary>
+    public bool LegacyStateReset { get; private set; }"""
+
+LEGACY_SERVICE_ANCHOR = """        if (await _runState.LoadAsync(ct).ConfigureAwait(false))
+            Notify("运行状态已从备份回退；回退时间段内的游戏操作需要核验。");"""
+LEGACY_SERVICE_BLOCK = LEGACY_SERVICE_ANCHOR + """
+        if (_runState.LegacyStateReset)
+            Notify("检测到旧版运行状态（升级前格式），已备份为 legacy 文件并重置；旧状态中的排队与未完成记录不会自动重放。");"""
+
+LEGACY_OVERVIEW_ANCHOR = "        => await ReadIfExistsAsync(path, ct).ConfigureAwait(false) is { } json ? PuloniaTaskJson.ReadState(json) : null;"
+LEGACY_OVERVIEW_BLOCK = "        => await ReadIfExistsAsync(path, ct).ConfigureAwait(false) is { } json ? PuloniaLegacyCompat.ReadStateOrNull(json) : null;"
+
+
+def patch_pulonia_legacy() -> None:
+    patch(PULONIA_JSON, "PuloniaLegacyCompat.UpgradePlanJson", LEGACY_PLAN_ANCHOR, LEGACY_PLAN_BLOCK,
+          "Pulonia 旧计划格式兼容")
+    patch(PULONIA_JSON, "PuloniaLegacyCompat.UpgradeSnapshotJson", LEGACY_SNAPSHOT_ANCHOR, LEGACY_SNAPSHOT_BLOCK,
+          "Pulonia 旧快照格式兼容")
+    patch(PULONIA_JSON, "PuloniaLegacyCompat.UpgradeRunRecordJson", LEGACY_RECORD_ANCHOR, LEGACY_RECORD_BLOCK,
+          "Pulonia 旧历史记录格式兼容")
+    patch(PULONIA_STORE, "PuloniaLegacyCompat.TryResetLegacyState", LEGACY_STATE_LOAD_ANCHOR, LEGACY_STATE_LOAD_BLOCK,
+          "Pulonia 旧运行状态备份重置")
+    patch(PULONIA_STATE_RESULT, "LegacyStateReset", LEGACY_STATE_RESULT_ANCHOR, LEGACY_STATE_RESULT_BLOCK,
+          "Pulonia 状态读取结果标记")
+    patch(PULONIA_RUN_STATE_STORE, "LegacyStateReset = loaded.LegacyStateReset;",
+          LEGACY_RUN_STATE_LOAD_ANCHOR, LEGACY_RUN_STATE_LOAD_BLOCK, "Pulonia 运行状态重置标记透传")
+    patch(PULONIA_RUN_STATE_STORE, "public bool LegacyStateReset", LEGACY_RUN_STATE_PROP_ANCHOR,
+          LEGACY_RUN_STATE_PROP_BLOCK, "Pulonia 运行状态重置属性")
+    patch(PULONIA_SERVICE, "_runState.LegacyStateReset", LEGACY_SERVICE_ANCHOR, LEGACY_SERVICE_BLOCK,
+          "Pulonia 旧运行状态重置提示")
+    patch(PULONIA_RUN_OVERVIEW, "PuloniaLegacyCompat.ReadStateOrNull", LEGACY_OVERVIEW_ANCHOR, LEGACY_OVERVIEW_BLOCK,
+          "Pulonia 旧状态只读兼容")
+
+
 def main() -> int:
     ensure_packages()
     ensure_onnx_runtime()
@@ -1531,6 +1641,7 @@ def main() -> int:
     patch_auto_talk()
     patch_story_container()
     patch_music_player()
+    patch_pulonia_legacy()
     patch_voice_stack()
 
     # EngineExtend / App / VM 需要引用 Core.Ai 里的 AiKernel

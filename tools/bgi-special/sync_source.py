@@ -167,6 +167,9 @@ KEEP = (
     "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml",
     "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml.cs",
     "BetterGenshinImpact/ViewModel/Pages/MusicPlayerPageViewModel.cs",
+    # Pulonia 旧数据兼容层：读取入口的接入点在上游 Pulonia 文件上（patch_special 第 25 节），
+    # 兼容逻辑本身是特别版新增文件，不登记会被每日同步当无主文件删掉
+    "BetterGenshinImpact/Pulonia/Compatibility/",
 )
 
 

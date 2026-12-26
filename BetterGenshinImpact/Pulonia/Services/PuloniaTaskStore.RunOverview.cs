@@ -75,5 +75,5 @@ public sealed partial class PuloniaTaskStore
     /// <returns>运行状态；文件已不存在时为 null</returns>
     /// <exception cref="PuloniaTaskValidationException">文件格式无效</exception>
     internal static async Task<PuloniaTaskState?> ReadInstanceStateAsync(string path, CancellationToken ct)
-        => await ReadIfExistsAsync(path, ct).ConfigureAwait(false) is { } json ? PuloniaTaskJson.ReadState(json) : null;
+        => await ReadIfExistsAsync(path, ct).ConfigureAwait(false) is { } json ? PuloniaLegacyCompat.ReadStateOrNull(json) : null;
 }

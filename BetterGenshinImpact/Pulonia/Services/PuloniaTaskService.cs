@@ -414,6 +414,8 @@ public sealed partial class PuloniaTaskService : IPuloniaTaskService, IAsyncDisp
         // 1. 当前状态：正式文件损坏时从备份回退
         if (await _runState.LoadAsync(ct).ConfigureAwait(false))
             Notify("运行状态已从备份回退；回退时间段内的游戏操作需要核验。");
+        if (_runState.LegacyStateReset)
+            Notify("检测到旧版运行状态（升级前格式），已备份为 legacy 文件并重置；旧状态中的排队与未完成记录不会自动重放。");
 
         // 2. 历史：逐个读取，坏文件跳过并提示；常驻内存的记录去掉快照正文，快照按需读取
         var history = await _store.ListHistoryWithFailuresAsync(ct).ConfigureAwait(false);

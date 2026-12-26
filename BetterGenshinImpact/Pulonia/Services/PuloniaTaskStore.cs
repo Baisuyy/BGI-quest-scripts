@@ -375,6 +375,12 @@ public sealed partial class PuloniaTaskStore : IDisposable
         try
         {
             _preserveStateBackups.Remove(path);
+            if (PuloniaLegacyCompat.TryResetLegacyState(path, out _))
+            {
+                // 旧版运行状态无法安全升级：已备份并重置为空状态，调度按当前格式重新建立
+                return new PuloniaTaskStateLoadResult(new PuloniaTaskState(), false, true);
+            }
+
             var json = await ReadIfExistsAsync(path, ct).ConfigureAwait(false);
             if (json is null)
             {

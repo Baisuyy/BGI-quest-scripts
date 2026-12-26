@@ -19,7 +19,7 @@ public static class PuloniaTaskJson
     /// </summary>
     public static PuloniaTaskPlan ReadPlan(string json)
     {
-        var plan = Read<PuloniaTaskPlan>(json);
+        var plan = Read<PuloniaTaskPlan>(PuloniaLegacyCompat.UpgradePlanJson(json));
         PuloniaTaskValidator.ValidatePlan(plan);
         return plan;
     }
@@ -89,7 +89,7 @@ public static class PuloniaTaskJson
     /// <summary>
     /// 从历史记录恢复提交时固定的不可变运行快照。
     /// </summary>
-    public static PuloniaTaskSnapshot ReadSnapshot(string json) => Read<PuloniaTaskSnapshot>(json);
+    public static PuloniaTaskSnapshot ReadSnapshot(string json) => Read<PuloniaTaskSnapshot>(PuloniaLegacyCompat.UpgradeSnapshotJson(json));
 
     /// <summary>
     /// 读取并校验当前运行状态文件；只接受当前格式版本，开发期不升级旧版本文件。
@@ -153,7 +153,7 @@ public static class PuloniaTaskJson
     /// </summary>
     public static PuloniaTaskRunRecord ReadRunRecord(string json)
     {
-        var record = Read<PuloniaTaskRunRecord>(json);
+        var record = Read<PuloniaTaskRunRecord>(PuloniaLegacyCompat.UpgradeRunRecordJson(json));
         ValidateRunRecord(record, "history");
         return record;
     }

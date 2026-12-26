@@ -64,6 +64,11 @@ internal sealed class PuloniaTaskRunStateStore : IDisposable
     public Exception? Failure => Volatile.Read(ref _persistenceFailure);
 
     /// <summary>
+    /// 加载时是否检测到旧版运行状态并已备份重置。
+    /// </summary>
+    public bool LegacyStateReset { get; private set; }
+
+    /// <summary>
     /// 从文件加载本实例的状态（含备份回退），作为后续写入的起点。只在服务初始化时调用一次。
     /// </summary>
     /// <param name="ct">取消令牌。</param>
@@ -71,6 +76,7 @@ internal sealed class PuloniaTaskRunStateStore : IDisposable
     public async Task<bool> LoadAsync(CancellationToken ct)
     {
         var loaded = await _store.LoadStateAsync(_instanceKey, ct).ConfigureAwait(false);
+        LegacyStateReset = loaded.LegacyStateReset;
         Volatile.Write(ref _persistentState, loaded.State);
         return loaded.RecoveredFromBackup;
     }

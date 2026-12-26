@@ -16,11 +16,17 @@ public sealed class PuloniaTaskStateLoadResult
     public bool RecoveredFromBackup { get; }
 
     /// <summary>
+    /// 是否加载到旧版（升级前）运行状态并已备份重置。
+    /// </summary>
+    public bool LegacyStateReset { get; }
+
+    /// <summary>
     /// 建立状态读取结果。
     /// </summary>
-    public PuloniaTaskStateLoadResult(PuloniaTaskState state, bool recoveredFromBackup)
+    public PuloniaTaskStateLoadResult(PuloniaTaskState state, bool recoveredFromBackup, bool legacyStateReset = false)
     {
         State = state;
         RecoveredFromBackup = recoveredFromBackup;
+        LegacyStateReset = legacyStateReset;
     }
 }
