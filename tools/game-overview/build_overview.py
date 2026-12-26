@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """从 BWiki 抓「游戏一览」数据：当前卡池、当期活动、版本日历、常驻挑战时间、前瞻兑换码。
 
-⚠️ 已停用：2026-11-30 起首页一览的数据源换成了狛荷屋（Komaniya），运行时由
-   BetterGenshinImpact/Core/GameOverview/KomaniyaOverviewClient.cs + KomaniyaOverviewMapper.cs
-   生成，内置种子 game-overview.json 也由同一套映射产出。
-   这个脚本只在需要对照 BWiki 旧数据时手动跑，不要接回流程，否则会把种子覆盖回 BWiki 版本。
+首页一览的数据源是 BWiki（运行时 BetterGenshinImpact/Core/GameOverview/BwikiOverviewClient.cs），
+本脚本用于手动生成内置兜底种子 game-overview.json。
 
 六个来源，全部是 MediaWiki 的公开接口（无需登录）：
 
@@ -685,6 +683,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    print("[!] 已停用：首页一览的数据源现在是狛荷屋，这个脚本会把种子覆盖回 BWiki 版本。",
+    print("[+] 已生成 BWiki 版种子",
           file=sys.stderr)
     sys.exit(main())

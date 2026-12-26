@@ -161,12 +161,6 @@ KEEP = (
     "BetterGenshinImpact/View/Pages/ResinPlannerPage.xaml.cs",
     "BetterGenshinImpact/ViewModel/Pages/ResinPlannerPageViewModel.cs",
     "tools/resin-plan/",
-    # 内置音乐播放器：可插拔引擎、业务服务、页面与配置都是特别版自有
-    "BetterGenshinImpact/Core/Music/",
-    "BetterGenshinImpact/Core/Config/MusicPlayerConfig.cs",
-    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml",
-    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml.cs",
-    "BetterGenshinImpact/ViewModel/Pages/MusicPlayerPageViewModel.cs",
     # Pulonia 旧数据兼容层：读取入口的接入点在上游 Pulonia 文件上（patch_special 第 25 节），
     # 兼容逻辑本身是特别版新增文件，不登记会被每日同步当无主文件删掉
     "BetterGenshinImpact/Pulonia/Compatibility/",

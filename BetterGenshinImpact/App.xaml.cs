@@ -12,7 +12,6 @@ using BetterGenshinImpact.Core.Ai;
 using BetterGenshinImpact.Core.Config;
 using BetterGenshinImpact.Core.Mys;
 using BetterGenshinImpact.Core.Mask;
-using BetterGenshinImpact.Core.Music;
 using BetterGenshinImpact.Core.Recognition.OCR;
 using BetterGenshinImpact.Core.Recognition.ONNX;
 using BetterGenshinImpact.Core.Monitor;
@@ -390,9 +389,6 @@ public partial class App : Application
                 services.AddSingleton<IStorageAreaProvider>(sp => sp.GetRequiredService<InventoryIconCache>());
                 services.AddTransient<AccountRecordsInventoryViewModel>();
                 services.AddView<MusicPage, MusicPageViewModel>();
-                // 内置音乐播放器：播放引擎为可插拔能力 music_engine
-                services.AddView<MusicPlayerPage, MusicPlayerPageViewModel>();
-                services.AddSingleton<MusicPlayerService>();
                 // 全局搜索：顶栏输入，结果在独立页面里分组展示
                 services.AddSingleton<GlobalSearchState>();
                 services.AddSingleton<GlobalSearchService>();

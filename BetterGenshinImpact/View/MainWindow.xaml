@@ -271,13 +271,6 @@
                                 <ui:SymbolIcon Symbol="MusicNote224" />
                             </ui:NavigationViewItem.Icon>
                         </ui:NavigationViewItem>
-                        <ui:NavigationViewItem Content="音乐播放"
-                                               NavigationCacheMode="Enabled"
-                                               TargetPageType="{x:Type pages:MusicPlayerPage}">
-                            <ui:NavigationViewItem.Icon>
-                                <ui:SymbolIcon Symbol="Headphones24" />
-                            </ui:NavigationViewItem.Icon>
-                        </ui:NavigationViewItem>
 
                         <ui:NavigationViewItem Content="{i18n:T 悬浮小窗}"
                                                NavigationCacheMode="Enabled"

@@ -68,15 +68,6 @@ MUST_EXIST = (
     "BetterGenshinImpact/View/Pages/StoryContainerPage.xaml",
     "BetterGenshinImpact/View/Windows/StoryContainerWindow.xaml",
     "BetterGenshinImpact/ViewModel/Windows/StoryContainerWindowViewModel.cs",
-    # 内置音乐播放器：引擎、业务、页面、配置（上游没有，靠 KEEP 保留）
-    "BetterGenshinImpact/Core/Music/",
-    "BetterGenshinImpact/Core/Music/IMusicPlayerEngine.cs",
-    "BetterGenshinImpact/Core/Music/NaudioMusicPlayerEngine.cs",
-    "BetterGenshinImpact/Core/Music/MusicPlayerService.cs",
-    "BetterGenshinImpact/Core/Config/MusicPlayerConfig.cs",
-    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml",
-    "BetterGenshinImpact/View/Pages/MusicPlayerPage.xaml.cs",
-    "BetterGenshinImpact/ViewModel/Pages/MusicPlayerPageViewModel.cs",
     # Pulonia 旧数据兼容层（7.13 上游格式升级不兼容 7.12 用户数据）
     "BetterGenshinImpact/Pulonia/Compatibility/PuloniaLegacyCompat.cs",
     # 特别版 CI 不跟上游。这两个文件上游没有，靠 KEEP 的 .github/workflows/ 保留；
@@ -161,13 +152,11 @@ MUST_CONTAIN = (
      "GameOverviewAttach", "游戏一览挂载入口"),
     ("BetterGenshinImpact/Core/Config/CommonConfig.Special.cs",
      "showGameOverviewOnHome", "游戏一览开关"),
-    # 首页一览的数据源：狛荷屋首页快照（版本 / 祈愿 / 活动 / 前瞻）
-    ("BetterGenshinImpact/Core/GameOverview/KomaniyaOverviewClient.cs",
-     "data/home.json", "狛荷屋首页数据源"),
-    ("BetterGenshinImpact/Core/GameOverview/KomaniyaOverviewMapper.cs",
-     "BuildWishCards", "狛荷屋卡池拆分"),
-    ("BetterGenshinImpact/Core/GameOverview/Assets/komaniya-index.json",
-     '"chars"', "狛荷屋 ID 索引"),
+    # 首页一览的数据源：BWiki（首页 / 版本页 / 挑战页 / SMW 查询）
+    ("BetterGenshinImpact/Core/GameOverview/GameOverviewService.cs",
+     "BwikiOverviewClient", "游戏一览使用 BWiki 数据源"),
+    ("BetterGenshinImpact/Core/GameOverview/BwikiOverviewClient.cs",
+     "BWiki 首页返回空内容", "BWiki 数据抓取"),
     ("BetterGenshinImpact/Core/GameOverview/BwikiOverviewParser.cs",
      "ParseAskPools", "卡池结构化解析"),
     ("BetterGenshinImpact/Core/GameOverview/BwikiOverviewParser.cs",
@@ -208,15 +197,6 @@ MUST_CONTAIN = (
      "IsInAutoTalkUi", "自动对话识别"),
     ("BetterGenshinImpact/GameTask/AutoPathing/PathExecutor.cs",
      "IsInAutoSkipTalk", "跑图内置自动剧情识别"),
-    # 内置音乐播放器：页面注册、导航项靠 patch_special 第 24 节补回
-    ("BetterGenshinImpact/App.xaml.cs",
-     "AddView<MusicPlayerPage", "音乐播放器页面注册"),
-    ("BetterGenshinImpact/App.xaml.cs",
-     "AddSingleton<MusicPlayerService>", "音乐播放服务注册"),
-    ("BetterGenshinImpact/View/MainWindow.xaml",
-     "pages:MusicPlayerPage", "音乐播放器导航项"),
-    ("BetterGenshinImpact/Core/Config/AllConfig.Special.cs",
-     "MusicPlayerConfig MusicPlayerConfig", "音乐播放器配置节点"),
     # Pulonia 旧数据兼容：读取入口靠 patch_special 第 25 节补回（上游同步会覆盖 Pulonia 文件）
     ("BetterGenshinImpact/Pulonia/Services/PuloniaTaskJson.cs",
      "PuloniaLegacyCompat.UpgradePlanJson", "Pulonia 旧计划兼容"),
@@ -242,7 +222,7 @@ MUST_NOT_CONTAIN = (
      "特别版字段请写在 CommonConfig.Special.cs"),
 
     ("BetterGenshinImpact/Core/Config/AllConfig.cs",
-     ("AiConfig AiConfig", "RemoteTaskConfig RemoteTaskConfig", "MusicPlayerConfig MusicPlayerConfig"),
+     ("AiConfig AiConfig", "RemoteTaskConfig RemoteTaskConfig"),
      "特别版节点请写在 AllConfig.Special.cs"),
 )
 

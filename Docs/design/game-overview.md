@@ -4,63 +4,32 @@
 
 - 代码：`Core/GameOverview/`（数据）+ `View/Controls/GameOverviewPanel.xaml`（界面）+ `ViewModel/Pages/HomePageViewModel.GameOverview.cs`（绑定）
 - 开关：设置 → 特别版 → 首页游戏一览（`CommonConfig.ShowGameOverviewOnHome`，默认开）
+- 数据源：**BWiki**（`wiki.biligame.com/ys`，只读公开接口，不需要登录）
 
-第 1 版（2026-11-28）只读首页，卡池和活动各占一半；第 2 版（2026-11-29）改成多源：卡池走 SMW 结构化查询，深渊/剧诗/危战各读自己的当期页；第 3 版把角色头像随包发布；第 4 版补上武器立绘、去掉四星行、集录池改小标；第 5 版（2026-11-30）**数据源整体换成狛荷屋**，不再解析 BWiki 页面。
+第 1 版（2026-11-28）只读首页，卡池和活动各占一半；第 2 版（2026-11-29）改成多源：卡池走 SMW 结构化查询，深渊/剧诗/危战各读自己的当期页；第 3 版把角色头像随包发布；第 4 版补上武器立绘、去掉四星行、集录池改小标；第 5 版（2026-11-30）曾整体换用狛荷屋快照，**2026-12-26 已按用户要求改回 BWiki**（移除 `KomaniyaOverviewClient` / `KomaniyaOverviewMapper`）。
 
 > 兑换码不在这里做。原版 BGI 已经有「兑换码」窗口（`FeedWindow`，含实时获取前瞻码）、
 > 自动兑换任务（`GameTask/UseRedeemCode`）和主界面提醒。首页再列一遍只是重复，还会把版面撑长。
 > 前瞻直播页仍然会显示（只取直播时间，用于版本日历里的「前瞻 12-04 20:00」）。
 
-## 为什么换成狛荷屋
+## 数据源（BWiki）
 
-原来的实现抓 BWiki 首页的 `eventTimer` 块 + 五个页面 + 一次 SMW 查询，六个请求拼出四块内容。问题是这套解析绑死在页面结构上：BWiki 改一次版式、给时间加个 `%` 占位符、换个模板名，任意一处对不上就少一块数据，而且每次都要重新对着 HTML 调正则。
+`BwikiOverviewClient` 并行请求 BWiki 的公开接口，`BwikiOverviewParser` 把页面文本解析成 `GameOverviewData`：
 
-狛荷屋（B 站「更好的原神·狛荷屋」，`bilibili.com/toy/Komaniya`）的首页已经把同样的东西做完了，并且是**结构化数据**：
-
-```text
-data/home.json
-├── versionMeta  { version: "7.2", title: {zh-CN: "坏灭肇始之时", …} }
-├── events[]     每条含 kind(wish/…)、tag(chronicled/flagship/tcg/quest/explore/stream)、
-│                title/sub（三语）、start/end、chars[]、weapons[]
-├── domains      今日可刷秘境（books / weapons）
-└── birthdays[]  角色生日
-```
-
-版本、当期与往期祈愿、活动排期、前瞻节目全在这一个文件里，UP 角色和武器直接给 ID，不用再从 `img alt` 里猜。所以这次只换数据源，界面和版式一行没动。
-
-## 数据映射
-
-| 界面 | 数据 | 规则 |
+| 界面 | 数据来源 | 规则 |
 |---|---|---|
-| 版本日历 | `versionMeta` + `events[kind=wish]` | 版本号/标题取 `versionMeta`；起止取最早一期祈愿的开始、最后一期祈愿结束后的**最近一个周三 06:00**（国服更新点） |
-| 当期祈愿 | `events[kind=wish]` | 取当前时间落在区间内的条目。一条 event 同时含角色和武器，按现有版式拆成「每个五星一张角色池 + 一张神铸赋形」；集录池（`tag=chronicled`）单独一张 |
-| 上期提示 | 已结束的最后一期 `kind=wish` | 只取角色池，避免提示变成一长串 |
-| 版本活动 | `events[kind!=wish]` | 过滤已结束；`tag=stream` 不算活动，拿去做前瞻 |
-| 前瞻 | `events[tag=stream]` | 标题里的版本号（`7.3`）写进「下版本」，`start` 写进「前瞻」 |
-| 挑战刷新 | 本地规则 | 深境螺旋（每月 16 日 04:00）、剧诗（每月 1 日 04:00）、幽境危战（版本开始 +7 天）——狛荷屋不提供这三项，沿用 `BwikiOverviewParser.BuildChallenges` 的规则推算 |
+| 版本日历 | `api.php?action=parse&page=版本历史&prop=wikitext` | 每个版本是一次 `{{版本历史|…}}` 调用；取当前版本开始时间，后续版本按「6 周、周三」推算 |
+| 当期 / 上期祈愿 | `api.php?action=ask&query=[[分类:祈愿]]…`（SMW） | 结构化字段给出 UP 名单、起止时间、期数；比首页 `img alt` 可靠，也能拿到上一期 |
+| 版本活动 | `api.php?action=parse&page=首页&prop=text` | 首页活动区的 `eventTimer` 块（BWiki 自己的倒计时脚本用），时间即国服时间（UTC+8） |
+| 挑战刷新 | `渊月螺旋`、`幻想真境剧诗/当期`、`幽境危战/7.X` 的 wikitext | 深渊祝福表头、剧诗本期计时、危战爆发期；拿不到时用规则推算（每月 16 日 04:00 / 每月 1 日 04:00 / 版本开始 +7 天） |
+| 前瞻直播 | `原神{版本}版本前瞻直播总结` | 取直播时间；页面地址带版本号，所以要先解析版本表 |
+| 角色头像 / 武器图 | `Special:FilePath/<名字>.png`、`无背景-武器-<名字>.png` | 先读随包资源，缺的运行时下载到 `User/GameOverview/` |
 
-两个约定：
+要点：
 
-1. **时间不带时区**：`home.json` 里是 `2026-11-04T11:00:00` 这种服务器本地时间，国服按 UTC+8 解释。按 UTC 解会整体差 8 小时。
-2. **ID 要转名字**：`chars` / `weapons` 只有数字 ID，随包带一份 `Assets/komaniya-index.json`（138 个角色、253 把武器，21 KB）做 ID → 中文名 + 星级，五星判定看 `QUALITY_ORANGE`。
-
-## 资源地址是带构建号的
-
-狛荷屋挂在 B 站玩具容器里，静态资源路径形如：
-
-```text
-https://www.bilibilitoy.com/toy/Komaniya/58414416002048-v68924/data/home.json.gz
-                                        └────── 构建号，每次更新会变 ──────┘
-```
-
-所以取数分两步：
-
-1. GET `https://www.bilibili.com/toy/Komaniya`，从入口页的 iframe 地址里正则出当前构建号；
-2. 拼 `{DataRoot}/{build}/data/home.json.gz` 下载快照。
-
-构建号缓存 12 小时，同时写一份到 `User/GameOverview/komaniya-build.txt`。入口页抓不到时退回上次成功的构建号，只有连缓存都没有才报错。
-
-数据文件可能是真 gzip（前两字节 `1F 8B`），也可能已经被 CDN 解成明文 JSON，两种都要接。
+- **时间格式**：BWiki 把时间写成 `%2026/%11/%24 %18:%00`，去掉 `%` 再解析；首页 `eventTimer` 的 `data-start` / `data-end` 是时间戳。
+- **WAF**：头像和武器图请求带 `Referer: https://wiki.biligame.com/ys/`；被拦截时返回 567 + HTML，必须校验 PNG 魔数（`89 50 4E 47`）才能落盘。
+- **任一来源失败**只影响对应部分，其余照常显示。
 
 ## 刷新策略
 
@@ -69,19 +38,19 @@ https://www.bilibilitoy.com/toy/Komaniya/58414416002048-v68924/data/home.json.gz
       ↓ 没有
       读内置 Assets/game-overview.json（随包发布，打开就能看到内容）
       ↓
-      请求入口页拿构建号 → 请求 data/home.json.gz
+      并行请求 BWiki 接口
       ↓ 成功则覆盖缓存
 ```
 
 - 缓存超过 30 分钟会在进首页时顺手刷新一次，失败静默；失败后再冷却 5 分钟。
-- 断网、入口页改版、构建号拿不到都只影响「能不能更新」，不影响已经显示的内容。
+- 断网、页面改版都只影响「能不能更新」，不影响已经显示的内容。
 - 挑战时间如果缓存里已经过期（例如两个月没联网），会用规则重算。
 - 手动刷新：面板右上角的刷新按钮。
 
 ## 界面
 
 ```
-┌ 游戏一览 ─────────────────── 数据更新于 11-30 08:21 · 狛荷屋   [刷新] ┐
+┌ 游戏一览 ─────────────────── 数据更新于 11-30 08:21 · BWiki   [刷新] ┐
 │ 版本 7.2  坏灭肇始之时                            剩余 16 天 21 时    │
 │ ████████████████████░░░░░░░                                          │
 │ 前瞻 12-04 20:00 · 7.3 版本 12-16 06:00                              │
@@ -100,9 +69,9 @@ https://www.bilibilitoy.com/toy/Komaniya/58414416002048-v68924/data/home.json.gz
 │ [██████████ 全域镇卫·逆捍谬罚   15 天 19 时]                         │
 │                                                                       │
 │ ▼ ⚡ 挑战刷新                                                        │
-│ ┌ ☾ 深境螺旋         ┐ ┌ ♠ 幻想真境剧诗       ┐ ┌ ⚡ 幽境危战        ┐
-│ │ 每月 16 日 04:00 重置│ │ 1 天 19 时            │ │ 版本内限时        │
-│ └─────────────────────┘ └───────────────────────┘ └───────────────────┘
+│ ┌ ☾ 深境螺旋         ┐ ┌ ♠ 幻想真境剧诗       ┐ ┌ ⚡ 幽境危战        ┐ │
+│ │ 每月 16 日 04:00 重置│ │ 1 天 19 时            │ │ 版本内限时        │ │
+│ └─────────────────────┘ └───────────────────────┘ └───────────────────┘ │
 ```
 
 - 卡池卡：左侧 88px 图标，右上角是池别标签（`上半` / `下半`）。角色头像优先读随包的 `Core/GameOverview/Assets/avatars/<角色名>.png`（观测枢抓的 128px 头像，断网/首启/换池都能立刻出图）；包里没有的新角色才联网补，下到 `User/GameOverview/avatars/`。全都没有时用元素色底 + 首字占位。武器池两把五星拼成「朏魄含光 ＋ 霜结的誓金枝」。
@@ -118,11 +87,10 @@ https://www.bilibilitoy.com/toy/Komaniya/58414416002048-v68924/data/home.json.gz
 
 ## 已知限制
 
-- **构建号会变**：入口页结构如果大改，正则就抓不到构建号。此时退回 `komaniya-build.txt` 里上次的值；数据文件路径没变的话还能继续用，变了就只能在下次发版时更新解析。
+- **依赖页面结构**：BWiki 改版式或模板名时对应解析可能失效，解析器已对 `eventTimer`、SMW 字段、各模板分别容错，任一来源失败只影响该部分。
 - **集录池只到小头像**：混池的五星能拿全，但谁在哪个位置、有没有武器混排，数据里没有可靠字段，所以只按顺序平铺。
-- **活动没有图标**：`home.json` 只给标题和颜色，没有独立图标文件，所以用进度条代替。
-- **挑战不是数据源给的**：深渊/剧诗/危战按固定规则推算，界面会标注「按版本推算」；规则变了要改 `BwikiOverviewParser.BuildChallenges`。
+- **活动没有图标**：首页只给标题和颜色，没有独立图标文件，所以用进度条代替。
+- **挑战不是每次都抓**：抓到当期页面就用抓到的；拿不到时按固定规则推算，界面会标注「按版本推算」；规则变了要改 `BwikiOverviewParser.BuildChallenges`。
 - **折叠状态不记忆**：`Expander` 每次进首页都按默认展开。
 - **武器图标要随包更新**：新武器进池时包里没有，运行时会现抓一次。发版前跑一遍 `tools/game-overview/build_weapon_icons.py` 就能补齐。
-- **内置数据**：`GameTask/GenshinDatabase/Assets/game-overview.json` 是最后一次成功映射的快照，只用于「第一次打开又没网」。正常运行时会被缓存覆盖。
-- **旧脚本**：`tools/game-overview/build_overview.py` 是 BWiki 时代的种子生成脚本，已不参与流程，保留仅供对照；`BwikiOverviewClient.cs` 同理（BWiki 的头像 / 武器图地址仍在用，但数据不再走它）。
+- **内置数据**：`GameTask/GenshinDatabase/Assets/game-overview.json` 是最后一次生成的兜底快照，只用于「第一次打开又没网」。正常运行时会被缓存覆盖；`tools/game-overview/build_overview.py` 可重新生成。

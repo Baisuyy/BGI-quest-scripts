@@ -88,9 +88,4 @@ public partial class AllConfig
     ///     插件市场配置（索引地址）
     /// </summary>
     public PluginMarketConfig PluginMarketConfig { get; set; } = new();
-
-    /// <summary>
-    ///     内置音乐播放器配置（播放列表、音量、循环模式）
-    /// </summary>
-    public MusicPlayerConfig MusicPlayerConfig { get; set; } = new();
 }

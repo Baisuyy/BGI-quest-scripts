@@ -9,12 +9,8 @@ using System.Threading.Tasks;
 namespace BetterGenshinImpact.Core.GameOverview;
 
 /// <summary>
-///     BWiki 抓取客户端。三个页面并行请求，任一失败只影响对应部分。
-///     <para>
-///         <b>已停用</b>：首页一览的数据源在 2026-11-30 换成了狛荷屋
-///         （<see cref="KomaniyaOverviewClient" />），这里不再被调用。
-///         保留是为了对照原来的字段含义和回退路径；BWiki 的解包 / 头像 / 武器图地址仍在用。
-///     </para>
+///     BWiki 抓取客户端（首页「游戏一览」的数据源）。
+///     首页 / 版本页 / 挑战页并行请求，任一失败只影响对应部分；BWiki 的解包 / 头像 / 武器图地址也在这里用。
 ///     <para>
 ///         只用 MediaWiki 的公开 api.php，不需要登录。首页返回的是渲染后的 HTML（约 450 KB，
 ///         gzip 后不到 100 KB），版本页返回 wikitext，几十 KB。

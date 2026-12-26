@@ -6,8 +6,8 @@ namespace BetterGenshinImpact.Core.GameOverview;
 /// <summary>
 ///     首页「游戏一览」的数据快照：当前版本、卡池、活动、常驻挑战。
 ///     <para>
-///         数据来自狛荷屋（见 <see cref="KomaniyaOverviewClient" />）的首页快照，
-///         结构由 <see cref="KomaniyaOverviewMapper" /> 映射成下面这些字段。
+///         数据来自 BWiki（见 <see cref="BwikiOverviewClient" />），
+///         页面与接口的解析在 <see cref="BwikiOverviewParser" /> 里。
 ///     </para>
 /// </summary>
 public sealed class GameOverviewData
@@ -17,7 +17,7 @@ public sealed class GameOverviewData
     /// <summary>抓取时间，用来在界面上显示「数据更新于 …」。</summary>
     public DateTimeOffset? FetchedAt { get; set; }
 
-    /// <summary>komaniya / cache / seed。</summary>
+    /// <summary>bwiki / cache / seed。</summary>
     public string Source { get; set; } = "";
 
     public GameVersionInfo? Version { get; set; }

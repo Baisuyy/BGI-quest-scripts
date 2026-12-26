@@ -17,7 +17,7 @@ namespace BetterGenshinImpact.Core.GameOverview;
 ///     首页「游戏一览」的数据服务：缓存、后台刷新、头像下载。
 ///     <para>
 ///         显示顺序永远是「先用已有数据渲染，再后台更新」：启动时读本地缓存，
-///         没有缓存就用打包的内置数据，然后异步去狛荷屋拉最新的一份。
+///         没有缓存就用打包的内置数据，然后异步去 BWiki 拉最新的一份。
 ///         这样断网也不会白屏，联网时又能自动跟上换池。
 ///     </para>
 /// </summary>
@@ -39,7 +39,7 @@ public sealed class GameOverviewService
 
     private static readonly Lazy<Task<Dictionary<string, string>>> RoleIconIndex =
         new(LoadRoleIconIndexAsync);
-    private readonly KomaniyaOverviewClient _client = new();
+    private readonly BwikiOverviewClient _client = new();
 
     private DateTimeOffset _lastAttempt = DateTimeOffset.MinValue;
 

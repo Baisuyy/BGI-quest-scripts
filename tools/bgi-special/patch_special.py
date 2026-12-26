@@ -1451,53 +1451,6 @@ def patch_voice_stack() -> None:
         path.write_text(text, encoding="utf-8")
 
 
-# ---------------------------------------------------------------- 24. 内置音乐播放器
-#
-# 特别版内置的音乐播放器：页面和业务代码在 Core/Music 等新增文件里（走 KEEP），
-# 这里只补 App.xaml.cs 的 DI 注册/using 与 MainWindow.xaml 的侧边栏入口。
-# 播放引擎是主程序自己的可插拔能力 music_engine（builtin.naudio 为默认实现），
-# 插件页的「功能选择」会自动多出「音乐播放引擎」一行。
-
-MUSIC_APP_ANCHOR = "                services.AddView<MusicPage, MusicPageViewModel>();"
-MUSIC_APP_BLOCK = MUSIC_APP_ANCHOR + """
-                // 内置音乐播放器：播放引擎为可插拔能力 music_engine
-                services.AddView<MusicPlayerPage, MusicPlayerPageViewModel>();
-                services.AddSingleton<MusicPlayerService>();"""
-
-MUSIC_NAV_ANCHOR = '''                        <ui:NavigationViewItem Content="{i18n:T 自动演奏}"
-                                               NavigationCacheMode="Enabled"
-                                               TargetPageType="{x:Type pages:MusicPage}">
-                            <ui:NavigationViewItem.Icon>
-                                <ui:SymbolIcon Symbol="MusicNote224" />
-                            </ui:NavigationViewItem.Icon>
-                        </ui:NavigationViewItem>'''
-
-MUSIC_NAV_BLOCK = MUSIC_NAV_ANCHOR + '''
-                        <ui:NavigationViewItem Content="音乐播放"
-                                               NavigationCacheMode="Enabled"
-                                               TargetPageType="{x:Type pages:MusicPlayerPage}">
-                            <ui:NavigationViewItem.Icon>
-                                <ui:SymbolIcon Symbol="Headphones24" />
-                            </ui:NavigationViewItem.Icon>
-                        </ui:NavigationViewItem>'''
-
-
-def patch_music_player() -> None:
-    patch(APP, "MusicPlayerPageViewModel", MUSIC_APP_ANCHOR, MUSIC_APP_BLOCK, "音乐播放器页面注册")
-    patch(MAIN_WINDOW, "pages:MusicPlayerPage", MUSIC_NAV_ANCHOR, MUSIC_NAV_BLOCK, "侧边栏音乐播放器入口")
-
-    path = ROOT / APP
-    text = path.read_text(encoding="utf-8")
-    if "using BetterGenshinImpact.Core.Music;" not in text:
-        anchor = "using BetterGenshinImpact.Core.Mask;"
-        if anchor not in text:
-            print(f"[x] {APP} 缺少 using 锚点：{anchor}", file=sys.stderr)
-            raise SystemExit(3)
-        path.write_text(text.replace(anchor, anchor + "\nusing BetterGenshinImpact.Core.Music;", 1),
-                        encoding="utf-8")
-        print("[+] 音乐播放器：App 补充 using")
-
-
 # ---------------------------------------------------------------- 25. Pulonia 旧数据兼容
 #
 # 7.13 同步的上游 Pulonia 重构把计划格式 v4→v6、运行状态 v7→v9，且明确不读取旧格式。
@@ -1640,7 +1593,6 @@ def main() -> int:
     patch_resin_board()
     patch_auto_talk()
     patch_story_container()
-    patch_music_player()
     patch_pulonia_legacy()
     patch_voice_stack()
 
