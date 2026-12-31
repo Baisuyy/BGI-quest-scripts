@@ -306,6 +306,11 @@ public partial class AllConfig : ObservableObject
     public ExternalAccessConfig ExternalAccessConfig { get; set; } = new();
 
     /// <summary>
+    /// 远程回传（手机观看）配置
+    /// </summary>
+    public RemoteAccessConfig RemoteAccessConfig { get; set; } = new();
+
+    /// <summary>
     /// 网络与代理设置
     /// </summary>
     public NetworkConfig NetworkConfig { get; set; } = new();

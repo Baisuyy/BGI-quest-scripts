@@ -84,6 +84,19 @@ public sealed class ExternalLogHub
     }
 
     /// <summary>
+    /// 取最近的历史日志快照（不建立订阅），供非 WebSocket 渠道（如远程回传）回放使用。
+    /// </summary>
+    /// <param name="max">最多返回条数。</param>
+    /// <returns>按时间升序的最近日志。</returns>
+    public ExternalLogEvent[] GetRecent(int max)
+    {
+        lock (_locker)
+        {
+            return _replayBuffer.Skip(Math.Max(0, _replayBuffer.Count - Math.Max(1, max))).ToArray();
+        }
+    }
+
+    /// <summary>
     /// 建立客户端订阅，并在同一临界区内取得历史快照，避免遗漏边界日志。
     /// </summary>
     /// <param name="minimumLevel">客户端要求的最低日志级别。</param>

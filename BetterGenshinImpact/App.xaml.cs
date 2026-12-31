@@ -337,6 +337,8 @@ public partial class App : Application
                 services.AddSingleton<ExternalLogWebSocketHandler>();
                 services.AddSingleton<ExternalAccessHost>();
                 services.AddHostedService(sp => sp.GetRequiredService<ExternalAccessHost>());
+                // 远程回传（手机 App 实时观看）服务
+                services.AddSingleton<Service.RemoteAccess.RemoteAccessService>();
                 // App Host
                 services.AddHostedService<ApplicationHostService>();
                 // Page resolver service

@@ -15,6 +15,7 @@ using BetterGenshinImpact.GameTask;
 using BetterGenshinImpact.Helpers;
 using BetterGenshinImpact.Service.Instance;
 using Microsoft.Extensions.DependencyInjection;
+using Serilog;
 using Wpf.Ui;
 
 namespace BetterGenshinImpact.Service;
@@ -41,6 +42,19 @@ public class ApplicationHostService(
 
         // 特别版：注册助手小面板的全局快捷键。失败只记日志，不阻断启动
         BetterGenshinImpact.View.Windows.AgentPanelWindow.EnsureGlobalHotkey();
+
+        // 特别版：上次会话启用了远程回传时，随应用自动恢复信令连接
+        if (config.RemoteAccessConfig.Enabled)
+        {
+            try
+            {
+                _ = serviceProvider.GetRequiredService<RemoteAccess.RemoteAccessService>().StartAsync();
+            }
+            catch (Exception ex)
+            {
+                Log.Information(ex, "远程回传服务自动启动失败");
+            }
+        }
 
         instanceService.MarkApplicationReady();
     }
