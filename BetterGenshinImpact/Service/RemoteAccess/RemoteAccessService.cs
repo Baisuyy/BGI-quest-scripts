@@ -76,10 +76,18 @@ public sealed class RemoteAccessService : IDisposable
             throw new InvalidOperationException("尚未注册设备，请先启用远程回传");
         }
 
-        var client = new RemotePairingClient(config.ServerBase);
-        var (code, expiresAt) = await client.CreatePairCodeAsync(config.DeviceToken);
-        Logger.Information("生成绑定码，{ExpiresAt} 过期", expiresAt.ToLocalTime());
-        return (code, expiresAt);
+        try
+        {
+            var client = new RemotePairingClient(config.ServerBase);
+            var (code, expiresAt) = await client.CreatePairCodeAsync(config.DeviceToken);
+            Logger.Information("生成绑定码，{ExpiresAt} 过期", expiresAt.ToLocalTime());
+            return (code, expiresAt);
+        }
+        catch (Exception ex)
+        {
+            Logger.Error(ex, "生成绑定码失败：{Server}", config.ServerBase);
+            throw;
+        }
     }
 
     /// <summary>
