@@ -34,6 +34,17 @@ public sealed class RemoteAccessService : IDisposable
     /// <summary>状态变化通知（连接成功/断开/推流开始/结束），供设置页刷新。</summary>
     public event Action<string>? StatusChanged;
 
+    private string _status = "未启用";
+
+    /// <summary>当前状态文本（设置页直接展示）。</summary>
+    public string CurrentStatus => _status;
+
+    private void SetStatus(string status)
+    {
+        _status = status;
+        StatusChanged?.Invoke(status);
+    }
+
     public RemoteAccessService(IConfigService configService, IScriptService scriptService,
         TaskStopService taskStopService, ExternalAccess.Logging.ExternalLogHub logHub)
     {
@@ -59,7 +70,7 @@ public sealed class RemoteAccessService : IDisposable
             return Task.CompletedTask;
         }
 
-        StatusChanged?.Invoke("启动中");
+        SetStatus("启动中");
         _connectCts = new CancellationTokenSource();
         _connectLoop = Task.Run(() => ConnectLoopAsync(_connectCts.Token));
         return Task.CompletedTask;
@@ -113,7 +124,7 @@ public sealed class RemoteAccessService : IDisposable
 
         _signal?.Dispose();
         _signal = null;
-        StatusChanged?.Invoke("已停止");
+        SetStatus("已停止");
         Logger.Information("远程回传服务已停止");
     }
 
@@ -163,12 +174,12 @@ public sealed class RemoteAccessService : IDisposable
                     await RegisterDeviceAsync(config, ct);
                 }
 
-                StatusChanged?.Invoke("连接服务器中");
+                SetStatus("连接服务器中");
                 _signal = new RemoteSignalClient(config.ServerBase, config.DeviceToken);
-                _signal.Connected += () => StatusChanged?.Invoke("已连接");
+                _signal.Connected += () => SetStatus("已连接");
                 _signal.Disconnected += () =>
                 {
-                    StatusChanged?.Invoke("连接断开，自动重连");
+                    SetStatus("连接断开，自动重连");
                     StopSession();
                 };
                 _signal.MessageReceived += OnMessage;
@@ -176,7 +187,7 @@ public sealed class RemoteAccessService : IDisposable
 
                 await _signal.ConnectAsync(ct);
                 attempt = 0;
-                StatusChanged?.Invoke("已连接");
+                SetStatus("已连接");
 
                 // 连接期间阻塞等待断开
                 while (_signal.IsConnected && !ct.IsCancellationRequested)
@@ -255,8 +266,9 @@ public sealed class RemoteAccessService : IDisposable
                     if (msg.GetPropertyOrNull("event")?.ValueEquals("paired") == true)
                     {
                         var data = msg.GetPropertyOrNull("data");
-                        Logger.Information("新手机绑定：{Name}",
-                            data?.GetPropertyOrNull("name")?.GetString() ?? "?");
+                        var phoneName = data?.GetPropertyOrNull("name")?.GetString() ?? "手机";
+                        Logger.Information("新手机绑定：{Name}", phoneName);
+                        SetStatus($"已配对：{phoneName}，等待手机发起观看");
                     }
                     break;
 
@@ -308,22 +320,22 @@ public sealed class RemoteAccessService : IDisposable
             var session = new RemoteStreamSession(_signal!, config.LocalUdpPort, _relayUdp, parameters);
             session.Ended += reason =>
             {
-                StatusChanged?.Invoke($"观看会话结束：{reason}");
-                StopSession();
+                SetStatus($"观看会话结束（{reason}）");
+                StopSession(raiseStatus: false);
             };
             _session = session;
-            StatusChanged?.Invoke("推流中");
+            SetStatus("推流中（手机观看）");
             await session.StartAsync();
         }
         catch (Exception ex)
         {
             Logger.Error(ex, "观看会话启动失败");
             _session = null;
-            StatusChanged?.Invoke("会话启动失败");
+            SetStatus("会话启动失败");
         }
     }
 
-    private void StopSession(string reason = "stopped")
+    private void StopSession(string reason = "stopped", bool raiseStatus = true)
     {
         var session = _session;
         _session = null;
@@ -340,6 +352,10 @@ public sealed class RemoteAccessService : IDisposable
 
             session.Dispose();
             _ = SendSignalAsync(new { type = "session_end", reason });
+            if (raiseStatus)
+            {
+                SetStatus(IsConnected ? "已连接" : "连接断开，自动重连");
+            }
         }
     }
 }

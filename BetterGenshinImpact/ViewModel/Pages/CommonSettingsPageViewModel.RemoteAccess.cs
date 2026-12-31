@@ -1,4 +1,5 @@
 using BetterGenshinImpact.Service.RemoteAccess;
+using BetterGenshinImpact.View.Windows;
 using System;
 using System.Threading.Tasks;
 using Wpf.Ui.Violeta.Controls;
@@ -11,6 +12,7 @@ namespace BetterGenshinImpact.ViewModel.Pages;
 public partial class CommonSettingsPageViewModel
 {
     private RemoteAccessService? _remoteAccessService;
+    private string? _pairCodeHint;
 
     /// <summary>
     /// 远程回传开关：打开立即连接信令，关闭立即断开（无需重启）。
@@ -34,24 +36,33 @@ public partial class CommonSettingsPageViewModel
             }
             else
             {
+                _pairCodeHint = null;
                 GetRemoteService().Stop();
             }
+
+            OnPropertyChanged(nameof(RemoteAccessStatus));
         }
     }
 
-    private string _remoteAccessStatus = "未启用";
-
     /// <summary>
-    /// 远程回传连接/推流状态（来自服务事件）。
+    /// 远程回传连接/推流状态（始终取自服务当前状态，避免启动时未订阅显示成「未启用」）。
     /// </summary>
     public string RemoteAccessStatus
     {
-        get => _remoteAccessStatus;
-        set => SetProperty(ref _remoteAccessStatus, value);
+        get
+        {
+            if (!Config.RemoteAccessConfig.Enabled)
+            {
+                return "未启用";
+            }
+
+            var status = GetRemoteService().CurrentStatus;
+            return string.IsNullOrEmpty(_pairCodeHint) ? status : $"{status} · {_pairCodeHint}";
+        }
     }
 
     /// <summary>
-    /// 生成 6 位绑定码并在提示中展示，手机 App 输入后完成配对。
+    /// 生成 6 位绑定码：模态窗口常驻展示（气泡会自动消失）+ 状态栏保留显示直到配对成功。
     /// </summary>
     [CommunityToolkit.Mvvm.Input.RelayCommand]
     private async Task CreateRemotePairCodeAsync()
@@ -65,13 +76,16 @@ public partial class CommonSettingsPageViewModel
         try
         {
             var (code, expiresAt) = await GetRemoteService().CreatePairCodeAsync();
-            BetterGenshinImpact.Helpers.UIDispatcherHelper.Invoke(() =>
-                Toast.Information($"绑定码 {code}，{expiresAt.ToLocalTime():HH:mm} 前在手机 App 输入即可完成配对"));
+            _pairCodeHint = $"绑定码 {code}（{expiresAt:HH:mm} 前有效）";
+            BetterGenshinImpact.Helpers.UIDispatcherHelper.Invoke(() => OnPropertyChanged(nameof(RemoteAccessStatus)));
+            await ThemedMessageBox.InformationAsync(
+                $"绑定码：{code}\n\n请在手机 App 输入此码完成配对，{expiresAt:HH:mm} 前有效。\n关闭窗口后，本页状态栏会继续显示该绑定码。",
+                "手机配对绑定码");
         }
         catch (Exception ex)
         {
-            BetterGenshinImpact.Helpers.UIDispatcherHelper.Invoke(() =>
-                Toast.Error($"生成绑定码失败：{ex.Message}"));
+            BetterGenshinImpact.Helpers.UIDispatcherHelper.Invoke(() => OnPropertyChanged(nameof(RemoteAccessStatus)));
+            await ThemedMessageBox.ErrorAsync($"生成绑定码失败：{ex.Message}", "远程回传");
         }
     }
 
@@ -82,7 +96,15 @@ public partial class CommonSettingsPageViewModel
             var service = App.GetService<RemoteAccessService>()!;
             service.StatusChanged += status =>
             {
-                RemoteAccessStatus = Config.RemoteAccessConfig.Enabled ? status : "未启用";
+                if (status.StartsWith("已配对", StringComparison.Ordinal))
+                {
+                    _pairCodeHint = null; // 配对成功，不再提示绑定码
+                }
+
+                BetterGenshinImpact.Helpers.UIDispatcherHelper.Invoke(() =>
+                {
+                    OnPropertyChanged(nameof(RemoteAccessStatus));
+                });
             };
             _remoteAccessService = service;
         }
