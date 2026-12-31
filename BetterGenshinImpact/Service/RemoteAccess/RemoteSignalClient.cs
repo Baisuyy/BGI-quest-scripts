@@ -19,6 +19,8 @@ public sealed class RemoteSignalClient : IDisposable
 
     private Task? _receiveLoop;
     private Task? _pingLoop;
+    private readonly SemaphoreSlim _sendLock = new(1, 1);
+    private long _lastReceivedTicks;
 
     /// <summary>连接成功并收到 hello_ok 时触发（UI 线程外）。</summary>
     public event Action? Connected;
@@ -52,48 +54,41 @@ public sealed class RemoteSignalClient : IDisposable
     {
         await _socket.ConnectAsync(_endpoint, ct).ConfigureAwait(false);
 
-        await SendAsync(new
-        {
-            type = "hello",
-            role = "pc",
-            version = "1.0",
-        }, ct).ConfigureAwait(false);
-
-        // 等 hello_ok，超时视为失败
-        using var timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(ct);
-        timeoutCts.CancelAfter(TimeSpan.FromSeconds(10));
-        var helloOk = await WaitHelloOkAsync(timeoutCts.Token).ConfigureAwait(false);
-        if (!helloOk)
-        {
-            throw new TimeoutException("等待 hello_ok 超时");
-        }
-
-        _receiveLoop = Task.Run(() => ReceiveLoopAsync(_cts.Token));
-        _pingLoop = Task.Run(() => PingLoopAsync(_cts.Token));
-    }
-
-    private TaskCompletionSource<bool> _helloOkTcs = new(TaskCreationOptions.RunContinuationsAsynchronously);
-
-    private async Task<bool> WaitHelloOkAsync(CancellationToken ct)
-    {
+        // 关键：接收循环必须先启动——hello_ok 是靠接收循环分发的，
+        // 先等 hello_ok 再启动接收循环会永远等不到（10s 超时，信令永远连不上）
         _helloOkTcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
         MessageReceived += OnHello;
+        _lastReceivedTicks = Environment.TickCount64;
+        _receiveLoop = Task.Run(() => ReceiveLoopAsync(_cts.Token));
         try
         {
-            var done = await Task.WhenAny(_helloOkTcs.Task, Task.Delay(Timeout.Infinite, ct)).ConfigureAwait(false);
-            if (done == _helloOkTcs.Task)
+            await SendAsync(new
             {
-                return _helloOkTcs.Task.Result;
-            }
+                type = "hello",
+                role = "pc",
+                version = "1.0",
+            }, ct).ConfigureAwait(false);
 
-            ct.ThrowIfCancellationRequested();
-            return false;
+            // 等 hello_ok，超时视为失败
+            using var timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(ct);
+            timeoutCts.CancelAfter(TimeSpan.FromSeconds(10));
+            var done = await Task.WhenAny(_helloOkTcs.Task,
+                Task.Delay(Timeout.Infinite, timeoutCts.Token)).ConfigureAwait(false);
+            if (done != _helloOkTcs.Task)
+            {
+                ct.ThrowIfCancellationRequested();
+                throw new TimeoutException("等待 hello_ok 超时");
+            }
         }
         finally
         {
             MessageReceived -= OnHello;
         }
+
+        _pingLoop = Task.Run(() => PingLoopAsync(_cts.Token));
     }
+
+    private TaskCompletionSource<bool> _helloOkTcs = new(TaskCreationOptions.RunContinuationsAsynchronously);
 
     private void OnHello(JsonElement msg)
     {
@@ -109,7 +104,16 @@ public sealed class RemoteSignalClient : IDisposable
     {
         var json = JsonSerializer.Serialize(message);
         var bytes = Encoding.UTF8.GetBytes(json);
-        await _socket.SendAsync(bytes, WebSocketMessageType.Text, true, ct).ConfigureAwait(false);
+        // ClientWebSocket 同一时刻只允许一个 SendAsync：命令、心跳、会话信令共用连接必须串行
+        await _sendLock.WaitAsync(ct).ConfigureAwait(false);
+        try
+        {
+            await _socket.SendAsync(bytes, WebSocketMessageType.Text, true, ct).ConfigureAwait(false);
+        }
+        finally
+        {
+            _sendLock.Release();
+        }
     }
 
     private async Task ReceiveLoopAsync(CancellationToken ct)
@@ -132,6 +136,7 @@ public sealed class RemoteSignalClient : IDisposable
                     message.Append(buffer, result.Count);
                 } while (!result.EndOfMessage);
 
+                Interlocked.Exchange(ref _lastReceivedTicks, Environment.TickCount64);
                 var text = Encoding.UTF8.GetString(message.ToArray());
                 JsonElement json;
                 try
@@ -173,7 +178,14 @@ public sealed class RemoteSignalClient : IDisposable
         {
             try
             {
-                await Task.Delay(TimeSpan.FromSeconds(30), ct).ConfigureAwait(false);
+                await Task.Delay(TimeSpan.FromSeconds(20), ct).ConfigureAwait(false);
+                var idleMs = Environment.TickCount64 - Interlocked.Read(ref _lastReceivedTicks);
+                if (idleMs > 75_000)
+                {
+                    // 75 秒没收到任何帧（含 pong）：连接已死，主动中断让上层重连
+                    _socket.Abort();
+                    return;
+                }
                 await SendAsync(new { type = "ping" }, ct).ConfigureAwait(false);
             }
             catch (OperationCanceledException)

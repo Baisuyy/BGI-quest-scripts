@@ -5,6 +5,7 @@ using OpenCvSharp;
 using Serilog;
 using System;
 using System.Diagnostics;
+using System.Linq;
 using System.Net;
 using System.Net.Sockets;
 using System.Security.Cryptography;
@@ -60,6 +61,7 @@ public sealed class RemoteStreamSession : IDisposable
     private DateTime _lastStatsTime = DateTime.UtcNow;
 
     private TaskCompletionSource<string?>? _pendingRelayProbe;
+    private int _ended;
 
     /// <summary>会话结束（正常或异常）时触发。</summary>
     public event Action<string>? Ended;
@@ -268,6 +270,15 @@ public sealed class RemoteStreamSession : IDisposable
             return;
         }
 
+        lock (_stateLock)
+        {
+            if (_directEndpoint != null)
+            {
+                _logger.Information("直连已建立，忽略 relay_ready");
+                return;
+            }
+        }
+
         _relaySession = session;
         _relayEndpoint = ep;
         _logger.Information("中继就绪：会话 {Session} → {Relay}", _relaySession, ep);
@@ -313,26 +324,31 @@ public sealed class RemoteStreamSession : IDisposable
         switch (header.Type)
         {
             case RemoteUdpPacket.TypeProbe:
+                bool newlyDirect = false;
                 lock (_stateLock)
                 {
                     if (_directEndpoint == null && _relaySession == 0)
                     {
                         _directEndpoint = remote;
-                        _logger.Information("UDP 直连建立：{Remote}", remote);
-                        _ = _signal.SendAsync(new
-                        {
-                            type = "punch_ok",
-                            session = (int)SessionId,
-                            addr = remote.ToString(),
-                        }, CancellationToken.None);
-                        StartEncodingLoop();
+                        newlyDirect = true;
                     }
                 }
 
-                // 回一个 probe，让对方也能确定方向可达
-                if (_directEndpoint != null)
+                if (newlyDirect)
                 {
+                    _logger.Information("UDP 直连建立：{Remote}", remote);
+                    // addr 必须是本机（PC）可达地址，手机收到后才能把视频发过来；
+                    // 原实现填的是 remote（手机地址），手机照做会把包发给自己
+                    var lanAddr = GetLanEndpoints().FirstOrDefault() ?? remote.ToString();
+                    _ = _signal.SendAsync(new
+                    {
+                        type = "punch_ok",
+                        session = (int)SessionId,
+                        addr = lanAddr,
+                    }, CancellationToken.None);
+                    // 只回一次 probe：双向都回会形成 probe 乒乓死循环
                     _ = SendUdpAsync(MakeProbe(), remote);
+                    StartEncodingLoop();
                 }
                 break;
 
@@ -370,11 +386,11 @@ public sealed class RemoteStreamSession : IDisposable
 
     private static byte[] MakeProbe()
     {
-        var probe = new byte[RemoteUdpPacket.HeaderSize + 8];
-        RandomNumberGenerator.Fill(probe.AsSpan(RemoteUdpPacket.HeaderSize));
-        probe[3] = RemoteUdpPacket.TypeProbe;
-        probe[15] = 0; // probe 无会话
-        return probe;
+        // 必须用 BuildControl 写完整的 16 字节头（magic/版本/长度），
+        // 原实现只置了 type，magic 为 0 会被服务器直接丢弃，中继地址探测必失败
+        var payload = new byte[8];
+        RandomNumberGenerator.Fill(payload);
+        return RemoteUdpPacket.BuildControl(RemoteUdpPacket.TypeProbe, 0, payload);
     }
 
     // ---- 推流循环 ----
@@ -559,7 +575,20 @@ public sealed class RemoteStreamSession : IDisposable
 
     private void End(string reason)
     {
-        _cts.Cancel();
+        if (Interlocked.Exchange(ref _ended, 1) == 1)
+        {
+            return;
+        }
+
+        try
+        {
+            _cts.Cancel();
+        }
+        catch (ObjectDisposedException)
+        {
+            // 已释放
+        }
+
         Ended?.Invoke(reason);
     }
 

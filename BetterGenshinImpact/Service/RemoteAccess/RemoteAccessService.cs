@@ -151,6 +151,10 @@ public sealed class RemoteAccessService : IDisposable
         {
             await signal.SendAsync(message, CancellationToken.None);
         }
+        catch (Exception ex)
+        {
+            Logger.Debug(ex, "信令发送失败（连接切换中）");
+        }
         finally
         {
             _sendLock.Release();
@@ -310,6 +314,20 @@ public sealed class RemoteAccessService : IDisposable
                 return;
             }
 
+            if (_session != null)
+            {
+                try
+                {
+                    _session.Dispose();
+                }
+                catch
+                {
+                    // 忽略
+                }
+
+                _session = null;
+            }
+
             var config = _configService.Get().RemoteAccessConfig;
             var parameters = RemoteStreamParams.FromJson(msg);
             if (parameters.BitrateKbps == 1500 && config.DefaultBitrateKbps != 1500)
@@ -330,7 +348,18 @@ public sealed class RemoteAccessService : IDisposable
         catch (Exception ex)
         {
             Logger.Error(ex, "观看会话启动失败");
+            var failed = _session;
             _session = null;
+            try
+            {
+                failed?.Dispose();
+            }
+            catch
+            {
+                // 忽略
+            }
+
+            await SendSignalAsync(new { type = "session_end", reason = "start_failed" });
             SetStatus("会话启动失败");
         }
     }
