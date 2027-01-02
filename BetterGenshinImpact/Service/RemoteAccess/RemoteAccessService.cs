@@ -28,6 +28,7 @@ public sealed class RemoteAccessService : IDisposable
     private int _started;
 
     private string _relayUdp = string.Empty;
+    private string _pairSessionKey = string.Empty;
     private RemoteCommandHandler? _commandHandler;
     private readonly SemaphoreSlim _sendLock = new(1, 1);
 
@@ -242,6 +243,18 @@ public sealed class RemoteAccessService : IDisposable
                 case "hello_ok":
                     _relayUdp = msg.GetPropertyOrNull("relay_udp")?.GetString() ?? string.Empty;
                     var peers = msg.GetPropertyOrNull("peers");
+                    if (peers is { ValueKind: JsonValueKind.Array })
+                    {
+                        foreach (var p in peers.Value.EnumerateArray())
+                        {
+                            var sk = p.GetPropertyOrNull("session_key")?.GetString();
+                            if (!string.IsNullOrEmpty(sk))
+                            {
+                                _pairSessionKey = sk;
+                                break; // peers 已按最新配对在前
+                            }
+                        }
+                    }
                     Logger.Information("信令就绪，绑定设备 {Count} 台，中继端口 {Relay}",
                         peers?.GetArrayLength() ?? 0, _relayUdp);
                     break;
@@ -271,6 +284,11 @@ public sealed class RemoteAccessService : IDisposable
                     {
                         var data = msg.GetPropertyOrNull("data");
                         var phoneName = data?.GetPropertyOrNull("name")?.GetString() ?? "手机";
+                        var sk = data?.GetPropertyOrNull("session_key")?.GetString();
+                        if (!string.IsNullOrEmpty(sk))
+                        {
+                            _pairSessionKey = sk;
+                        }
                         Logger.Information("新手机绑定：{Name}", phoneName);
                         SetStatus($"已配对：{phoneName}，等待手机发起观看");
                     }
@@ -335,7 +353,19 @@ public sealed class RemoteAccessService : IDisposable
                 parameters = parameters with { BitrateKbps = config.DefaultBitrateKbps };
             }
 
-            var session = new RemoteStreamSession(_signal!, config.LocalUdpPort, _relayUdp, parameters);
+            if (string.IsNullOrEmpty(_pairSessionKey))
+            {
+                Logger.Warning("没有绑定 session_key，拒绝推流（等待手机重新配对）");
+                await SendSignalAsync(new
+                {
+                    type = "event",
+                    @event = "session_rejected",
+                    reason = "缺少会话密钥",
+                });
+                return;
+            }
+
+            var session = new RemoteStreamSession(_signal!, config.LocalUdpPort, _relayUdp, parameters, _pairSessionKey);
             session.Ended += reason =>
             {
                 SetStatus($"观看会话结束（{reason}）");

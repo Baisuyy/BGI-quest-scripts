@@ -48,6 +48,7 @@ public sealed class RemoteStreamSession : IDisposable
     private byte _relaySession;
     private IPEndPoint? _relayEndpoint;
     private string _sessionKeyHex = string.Empty;
+    private readonly string _pairSessionKey;
 
     private uint _streamSeq;
     private volatile bool _forceKeyframe = true; // 会话开始即关键帧
@@ -68,12 +69,14 @@ public sealed class RemoteStreamSession : IDisposable
 
     public bool IsActive => !_cts.IsCancellationRequested;
 
-    public RemoteStreamSession(RemoteSignalClient signal, int localUdpPort, string relayUdpText, RemoteStreamParams parameters)
+    public RemoteStreamSession(RemoteSignalClient signal, int localUdpPort, string relayUdpText,
+        RemoteStreamParams parameters, string pairSessionKey)
     {
         _signal = signal;
         _localUdpPort = localUdpPort;
         _relayUdpText = relayUdpText;
         _params = parameters;
+        _pairSessionKey = pairSessionKey;
         _udp.Bind(new IPEndPoint(IPAddress.Any, localUdpPort));
     }
 
@@ -85,8 +88,13 @@ public sealed class RemoteStreamSession : IDisposable
         _width = Math.Clamp(_params.Width, 256, 2560) & ~1;
         _height = Math.Clamp(_params.Height, 256, 1440) & ~1;
         _fps = Math.Clamp(_params.Fps, 5, 60);
-        var keyBytes = RandomNumberGenerator.GetBytes(16);
-        _sessionKeyHex = Convert.ToHexString(keyBytes);
+        // session_key 必须用配对时服务器颁发的绑定密钥：服务器 relay_hello 会校验
+        // 它与绑定一致，自行随机生成会被拒「session_key 与绑定不符」
+        if (string.IsNullOrEmpty(_pairSessionKey))
+        {
+            throw new InvalidOperationException("缺少配对 session_key，无法建立中继会话（请让手机重新配对）");
+        }
+        _sessionKeyHex = _pairSessionKey;
 
         _ = Task.Run(() => ReceiveLoopAsync(_cts.Token));
         StartPunchTimeoutTimer();
